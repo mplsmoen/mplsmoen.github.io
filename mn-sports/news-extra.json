@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-28T22:36:43.632Z",
+ "updated": "2026-11-28T23:34:10.714Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|Twins Daily": "ok 12",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|Twins Daily": "ok 12"
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
@@ -22,22 +22,6 @@
    "url": "https://www.nytimes.com/athletic/7819219/2026/11/28/wild-john-hynes-video-avalanche/",
    "ts": "2026-11-28T19:27:49.000Z",
    "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating Cal and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41840/3-keys-to-beating-cal-and-how-to-watch",
-   "ts": "2026-11-28T19:00:00.000Z",
-   "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football vs. Wisconsin: The Elite, The Meh & The Ugly",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41890/minnesota-football-vs-wisconsin-the-elite-the-meh-the-ugly",
-   "ts": "2026-11-28T14:55:00.000Z",
-   "desc": "The Minnesota Golden Gophers (6-6) played what observers described as something resembling a football game against the Wisconsin Badgers (8-4) and lost in an embarrassing 28-5 rout. The Ugly Paul Bunyan’s Axe is gone. And that sucks. As much as I covet the Little Brown Jug and the Floyd of Rosedale, it’s going to take […]"
   },
   {
    "team": "twins",
@@ -358,6 +342,22 @@
    "url": "https://www.nytimes.com/athletic/7807735/2026/11/23/twins-sonny-gray-free-agent-names/",
    "ts": "2026-11-24T02:11:20.000Z",
    "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm."
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Staff predictions for Gopher basketball",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41656/staff-predictions-for-gopher-basketball",
+   "ts": "2026-11-23T22:00:00.000Z",
+   "desc": "Gopher basketball is off to a 6-0 start and they are looking like a team that just might have a chance at making the NCAA Tournament. Now that we have had a chance to get a look at this team, it is time for a roundtable of elite basketball minds (and Blake) to predict what […]"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "The Monday Perspective is thankful",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41856/the-monday-perspective-is-thankful",
+   "ts": "2026-11-23T20:42:39.000Z",
+   "desc": "It is good to express gratitude and recognize things to be thankful for. Here is my non-exhaustive list of things I am thankful for when it comes to Gopher athletics. Truthfully, I could stop after the first two and be perfectly content. Holding all three rivalry trophies! For many Gopher fans, this is the first […]"
   },
   {
    "team": "timberwolves",
