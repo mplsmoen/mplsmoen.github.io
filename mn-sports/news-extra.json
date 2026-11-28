@@ -1,20 +1,36 @@
 {
- "updated": "2026-11-28T18:38:23.456Z",
+ "updated": "2026-11-28T19:45:09.527Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "twins|Twins Daily": "ok 12",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "twins|Twins Daily": "ok 12"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "'You end the game’: John Hynes delivers 15-minute video tutorial to Wild after blowing 3-0 lead",
+   "url": "https://www.nytimes.com/athletic/7819219/2026/11/28/wild-john-hynes-video-avalanche/",
+   "ts": "2026-11-28T19:27:49.000Z",
+   "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys to beating Cal and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41840/3-keys-to-beating-cal-and-how-to-watch",
+   "ts": "2026-11-28T19:00:00.000Z",
+   "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -344,14 +360,6 @@
    "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm."
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Staff predictions for Gopher basketball",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41656/staff-predictions-for-gopher-basketball",
-   "ts": "2026-11-23T22:00:00.000Z",
-   "desc": "Gopher basketball is off to a 6-0 start and they are looking like a team that just might have a chance at making the NCAA Tournament. Now that we have had a chance to get a look at this team, it is time for a roundtable of elite basketball minds (and Blake) to predict what […]"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "NBA Power Rankings: Karl-Anthony Towns, Knicks have much to be thankful for",
@@ -406,14 +414,6 @@
    "url": "https://www.nytimes.com/athletic/7802002/2026/11/22/jaden-mcdaniels-timberwolves-reliable/",
    "ts": "2026-11-22T15:52:29.000Z",
    "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night."
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Marco Rossi, Zeev Buium help snap Wild's road winning streak in 4-3 shootout loss: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7802018/2026/11/22/wild-road-win-streak-snapped-canucks-rossi-buium/",
-   "ts": "2026-11-22T13:00:34.000Z",
-   "desc": "Players Minnesota gave up to acquire Quinn Hughes make vital contributions to Canucks' victory."
   },
   {
    "team": "twins",
