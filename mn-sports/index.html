@@ -528,7 +528,7 @@ function render(){
   if(rec.length){
     const showRec=recapShow===null?new Date().getHours()<19:recapShow;
     html+=`<h2>Last night's scores <a href="#" class="shl" id="recapToggle">${showRec?"hide":"show"}</a></h2>`+(showRec?rec.map(g=>card(g,"final")).join(""):"");
-    if(list.length)html+=`<h2 style="margin-top:34px">Today and upcoming</h2>`;
+    if(list.length)html+=`<div style="height:20px"></div>`;
   }
   list.forEach(g=>{
     const d=dayFmt.format(g.date);
