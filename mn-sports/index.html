@@ -128,6 +128,8 @@ h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mut
 .side{margin-top:104px;min-width:0}
 .nfoot{padding:0 20px 30px}
 .nhead h2{margin:14px 0 8px}
+.shl{font:500 13px Barlow,sans-serif;letter-spacing:0;margin-left:6px;color:var(--mute);text-decoration:underline}
+.shl:hover{color:var(--ink)}
 .pill-btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 13px Barlow,sans-serif;cursor:pointer}
 .pill-btn:hover{border-color:var(--mute)}
 #newslist{padding:14px 20px 16px}
@@ -174,7 +176,7 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-
 <header>
   <h1><img class="logo" src="mnsports.png" alt="Minnesota Sports" width="606" height="281"></h1>
 </header>
-<section class="newsblk"><div id="newslist"><div class="msg">Loading headlines…</div></div><div class="nfoot"><button class="pill-btn" id="reorderBtn">Reorder teams</button></div></section>
+<section class="newsblk"><div id="newslist"><div class="msg">Loading headlines…</div></div><div class="nfoot"><button class="pill-btn" id="sortBtn">Sort: my order</button> <button class="pill-btn" id="reorderBtn">Reorder teams</button></div></section>
 <div class="sheet" id="picksheet" hidden><div class="sheetp" id="picksp"></div></div>
 <footer><div id="diag"></div>Schedules and scores come from ESPN's public data. Headlines come from ESPN, Pioneer Press, Twins Daily, The Daily Gopher and The Athletic. Not affiliated with ESPN, any league, team, or the University of Minnesota.</footer>
 </div>
@@ -443,11 +445,15 @@ const SECTIONS=[
 ];
 const secOf=n=>SECTIONS.find(x=>x.teams.includes(n));
 let ORDER=[];try{ORDER=JSON.parse(localStorage.getItem("mn-order")||"[]")}catch(e){}
+let SORTNEW=false;try{SORTNEW=localStorage.getItem("mn-sortnew")==="1"}catch(e){}
 let NEWS=[],reorder=false;const MORE=new Set();
 function orderedSections(){
   const ids=ORDER.filter(id=>SECTIONS.some(x=>x.id===id));
   SECTIONS.forEach(x=>{if(!ids.includes(x.id))ids.push(x.id)});
-  return ids.map(id=>SECTIONS.find(x=>x.id===id));
+  const list=ids.map(id=>SECTIONS.find(x=>x.id===id));
+  if(!SORTNEW)return list;
+  const newest=x=>{const n=NEWS.find(y=>y.sid===x.id);return n?n.ts:0};
+  return list.map((x,i)=>({x,i,t:newest(x)})).sort((a,b)=>b.t-a.t||a.i-b.i).map(o=>o.x);
 }
 async function loadNews(){
   const all=[],seen=new Set();let got=0,fail=0,extra=null;
@@ -478,13 +484,14 @@ async function loadNews(){
 function renderNews(){
   const el=document.getElementById("newslist");if(!el)return;
   const show=x=>filter==="all"||filter===x.id||(filter==="pro"&&x.id!=="gophers")||(filter==="gopher"&&x.id==="gophers")||x.teams.includes(filter);
-  const all=orderedSections(),ro=reorder&&filter==="all";
+  const all=orderedSections(),ro=reorder&&filter==="all"&&!SORTNEW;
   el.innerHTML=all.filter(show).map(x=>{
     const t=TEAMS.find(y=>y.n===x.teams[0]),items=NEWS.filter(n=>n.sid===x.id),lim=MORE.has(x.id)?8:3,i=all.indexOf(x);
     const rows=items.slice(0,lim).map((n,i)=>`<a class="nrow${i?" sm":""}" href="${esc(n.href)}" target="_blank" rel="noopener"><span class="nt">${esc(n.h)}</span>${!i&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<span class="nd">${esc(n.d)}</span>`:""}<span class="nm"><b>${esc(n.src)}</b> \u00b7 ${relTime(n.ts)}</span></a>`).join("");
     return `<section class="nsec" style="--c:${t.c};--c2:${t.c2}"><div class="nshead"><img class="nlogo" src="${logoFor(t)}" alt="" onerror="this.style.visibility='hidden'"><h3>${x.id==="gophers"?esc(x.n):`<a class="tl" href="team.html?team=${x.id}">${esc(x.n)}</a>`}</h3>${ro?`<span class="mv"><button data-mv="${x.id}" data-d="-1" aria-label="Move up"${i===0?" disabled":""}>\u25B2</button><button data-mv="${x.id}" data-d="1" aria-label="Move down"${i===all.length-1?" disabled":""}>\u25BC</button></span>`:""}</div>${rows||`<div class="stmsg">${NEWS.length?"No headlines for this team right now.":"Loading headlines\u2026"}</div>`}${items.length>3?`<button class="nmore" data-more="${x.id}">${MORE.has(x.id)?"Show fewer":"Show more"}</button>`:""}</section>`;
   }).join("")||`<div class="msg">No teams for this filter.</div>`;
-  const b=document.getElementById("reorderBtn");if(b)b.textContent=ro?"Done":"Reorder teams";
+  const b=document.getElementById("reorderBtn");if(b){b.textContent=ro?"Done":"Reorder teams";b.style.display=SORTNEW?"none":""}
+  const sb=document.getElementById("sortBtn");if(sb)sb.textContent=SORTNEW?"Sort: newest first":"Sort: my order";
 }
 function tparts(d){const p=timeFmt.formatToParts(d);
   return [p.filter(x=>x.type!=="dayPeriod"&&x.type!=="literal"||x.type==="literal"&&x.value===":").map(x=>x.value).join(""),(p.find(x=>x.type==="dayPeriod")||{}).value||""]}
@@ -508,6 +515,7 @@ function card(g,mode){
     <div class="opp"><em>${g.home?"vs":"at"}</em>${nameRec(g.opp,recFor(g,"o"))}</div>
     <div class="sub">${extra}${pk.pill}</div>${pk.row}</div></div>`;
 }
+let recapShow=null;
 function render(){
   const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
   const cap=new Date();cap.setHours(0,0,0,0);cap.setDate(cap.getDate()+15);
@@ -518,7 +526,8 @@ function render(){
   const nextDays=[7,14].find(d=>d>days&&cntTo(d)>list.length)||14,added=cntTo(nextDays)-list.length;
   let html="",last="";
   if(rec.length){
-    html+=`<h2>Last night's scores</h2>`+rec.map(g=>card(g,"final")).join("");
+    const showRec=recapShow===null?new Date().getHours()<19:recapShow;
+    html+=`<h2>Last night's scores <a href="#" class="shl" id="recapToggle">${showRec?"hide":"show"}</a></h2>`+(showRec?rec.map(g=>card(g,"final")).join(""):"");
     if(list.length)html+=`<h2 style="margin-top:34px">Today and upcoming</h2>`;
   }
   list.forEach(g=>{
@@ -535,6 +544,12 @@ function render(){
   updateBadge();
   renderNews();
 }
+out.addEventListener("click",e=>{
+  const a=e.target.closest("#recapToggle");if(!a)return;
+  e.preventDefault();
+  const cur=recapShow===null?new Date().getHours()<19:recapShow;
+  recapShow=!cur;render();
+});
 const themeBtn=document.getElementById("theme");
 function applyTheme(t){
   document.documentElement.setAttribute("data-theme",t);
@@ -630,6 +645,7 @@ document.getElementById("newslist").addEventListener("click",e=>{
   }else if(mo){const id=mo.dataset.more;MORE.has(id)?MORE.delete(id):MORE.add(id);renderNews()}
 });
 document.getElementById("reorderBtn").onclick=()=>{reorder=!reorder;renderNews()};
+document.getElementById("sortBtn").onclick=()=>{SORTNEW=!SORTNEW;reorder=false;try{localStorage.setItem("mn-sortnew",SORTNEW?"1":"0")}catch(e){}renderNews()};
 initAuth();
 buildChips();load();loadNews();setInterval(loadNews,15*6e4);
 </script>
