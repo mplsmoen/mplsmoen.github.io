@@ -513,8 +513,8 @@ function renderMag(){
     const kick=x.id==="gophers"?`<span class="mk">${esc(lab)}</span>`:`<a class="mk" href="team.html?team=${x.id}">${esc(lab)}</a>`;
     return `<article class="mst ${cls}" style="--c:${t.c}">${img&&n.img?`<a class="mimgw" href="${u}" target="_blank" rel="noopener"><img class="mimg" src="${esc(n.img)}" alt="" referrerpolicy="no-referrer"${cls==="feat"?"":' loading="lazy"'} onerror="this.parentNode.remove()"></a>`:""}${kick}<a class="mh" href="${u}" target="_blank" rel="noopener">${esc(n.h)}</a>${desc&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<a class="md" href="${u}" target="_blank" rel="noopener">${esc(n.d)}</a>`:""}<span class="mm"><b>${esc(n.src)}</b> \u00b7 ${relTime(n.ts)}</span></article>`;
   };
-  const left=items.slice(0,2),mid=items.slice(2,4),rest=items.slice(4);
-  el.innerHTML=`<div class="mag"><div class="mcol">${left.map(n=>card(n,"",true,false)).join("")}</div><div class="mcol">${mid.map((n,i)=>card(n,"feat",true,true)).join("")}</div><div class="mcol">${rest.map(n=>card(n,"sm",false,false)).join("")}</div></div>`;
+  const mid=items.slice(0,2),left=items.slice(2,4),rest=items.slice(4);
+  el.innerHTML=`<div class="mag"><div class="mcol">${left.map(n=>card(n,"",true,true)).join("")}</div><div class="mcol">${mid.map((n,i)=>card(n,"feat",true,true)).join("")}</div><div class="mcol">${rest.map(n=>card(n,"sm",false,false)).join("")}</div></div>`;
 }
 function renderNews(){
   renderMag();
@@ -539,7 +539,7 @@ function nameRec(n,r){
 function card(g,mode){
   const live=g.state==="in",done=mode==="final";
   const [tm,ap]=tparts(g.date);
-  const when=g.tbd&&!live&&!done?`<div class="when">TBD</div>`:live?`<div class="when live">LIVE</div>`:done?`<div class="when">FINAL</div>`:`<div class="when">${tm}<i>${ap}</i></div>`;
+  const when=g.tbd&&!live&&!done?`<div class="when">TBD</div>`:live?`<div class="when live">LIVE</div>`:done?"":`<div class="when">${tm}<i>${ap}</i></div>`;
   const r=done?(g.win===true?"w":g.win===false?"l":""):"";
   const score=(live||done)?(g.my==null&&g.their==null?"":`<div class="res ${r}">${r?`<small>${r==="w"?"WIN":"LOSS"}</small>`:""}${esc(g.my??"")}–${esc(g.their??"")}</div>`):(g.tv?`<div><span class="pill tv">${esc(g.tv)}</span></div>`:"");
   const lks=done?[[g.prev,"Recap"],[g.box,"Box score"]]:live?[[g.prev,"Live"]]:[[g.prev,"Preview"]];
