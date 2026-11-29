@@ -1,27 +1,36 @@
 {
- "updated": "2026-11-29T12:16:50.828Z",
+ "updated": "2026-11-29T13:35:22.026Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "twins|Twins Daily": "ok 12",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
    "team": "twins",
+   "src": "Twins Daily",
+   "title": "The Twins Aren't Alone. The AL Central Means Business.",
+   "url": "https://twinsdaily.com/minnesota-twins-news/twins/the-twins-arent-alone-the-al-central-means-business-r21528/",
+   "ts": "2026-11-29T12:32:01.000Z",
+   "desc": "We're only about a month into the offseason, but already the AL Central has made collectively made a big statement. The Minnesota Twins are leading that charge, having invested nearly $90 million between the signings of Ryan Jeffers, Sonny Gray and Kevin Ginkel. But they're hardly alone in braki..."
+  },
+  {
+   "team": "twins",
    "src": "The Athletic",
    "title": "Twins sign utility player Edmundo Sosa to two-year, $17.5M deal: Sources",
    "url": "https://www.nytimes.com/athletic/7820060/2026/11/28/twins-edmundo-sosa-two-year-deal/",
    "ts": "2026-11-29T04:39:10.000Z",
-   "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield."
+   "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28233449/2026-09-30T210208Z_875578704_MT1USATODAY29960999_RTRMADP_3_MLB-WILDCARD-PHILADELPHIA-PHILLIES-AT-ATLANTA-BRAVES-scaled.jpg"
   },
   {
    "team": "twins",
@@ -37,7 +46,8 @@
    "title": "Gophers lose to Cal 66-54 in Sioux Falls",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41847/gophers-lose-to-cal-66-54-in-sioux-falls",
    "ts": "2026-11-29T03:33:38.000Z",
-   "desc": "Meeting on a neutral site, the Cal Golden Bears handed Minnesota their first loss of the season with a 66-54 win. In a low-scoring affair, Micheal Cooper scored 24 points off the bench to lead all scorers. Minnesota took a 46-48 lead when Kai Shinholster hit a basket in the lane with 10:38 to play. […]"
+   "desc": "Meeting on a neutral site, the Cal Golden Bears handed Minnesota their first loss of the season with a 66-54 win. In a low-scoring affair, Micheal Cooper scored 24 points off the bench to lead all scorers. Minnesota took a 46-48 lead when Kai Shinholster hit a basket in the lane with 10:38 to play. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303962424.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "wild",
@@ -45,7 +55,8 @@
    "title": "'You end the game’: John Hynes delivers 15-minute video tutorial to Wild after blowing 3-0 lead",
    "url": "https://www.nytimes.com/athletic/7819219/2026/11/28/wild-john-hynes-video-avalanche/",
    "ts": "2026-11-28T19:27:49.000Z",
-   "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”"
+   "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28135903/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-1-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -53,7 +64,8 @@
    "title": "3 Keys to beating Cal and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41840/3-keys-to-beating-cal-and-how-to-watch",
    "ts": "2026-11-28T19:00:00.000Z",
-   "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]"
+   "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "gophers",
@@ -61,7 +73,8 @@
    "title": "Minnesota Football vs. Wisconsin: The Elite, The Meh & The Ugly",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41890/minnesota-football-vs-wisconsin-the-elite-the-meh-the-ugly",
    "ts": "2026-11-28T14:55:00.000Z",
-   "desc": "The Minnesota Golden Gophers (6-6) played what observers described as something resembling a football game against the Wisconsin Badgers (8-4) and lost in an embarrassing 28-5 rout. The Ugly Paul Bunyan’s Axe is gone. And that sucks. As much as I covet the Little Brown Jug and the Floyd of Rosedale, it’s going to take […]"
+   "desc": "The Minnesota Golden Gophers (6-6) played what observers described as something resembling a football game against the Wisconsin Badgers (8-4) and lost in an embarrassing 28-5 rout. The Ugly Paul Bunyan’s Axe is gone. And that sucks. As much as I covet the Little Brown Jug and the Floyd of Rosedale, it’s going to take […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307200939.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "twins",
@@ -85,7 +98,8 @@
    "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
    "url": "https://www.nytimes.com/athletic/7687434/2026/11/28/minnesota-wild-news-schedule/",
    "ts": "2026-11-28T10:25:03.000Z",
-   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild."
+   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28100128/AP26331823550029-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -93,7 +107,8 @@
    "title": "Gophers surrender the Axe in 28-5 loss to Wisconsin",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41889/gophers-surrender-the-axe-in-28-5-loss-to-wisconsin",
    "ts": "2026-11-28T04:00:18.000Z",
-   "desc": "The Minnesota Golden Gophers had the opportunity to beat Michigan, Iowa, and Wisconsin — and possess all three rivalry trophies — in the same season for the first time since 1967. That opportunity evaporated within the first 30 minutes of game time on Friday night, as the Badgers reclaimed Paul Bunyan’s Axe in dominating fashion, […]"
+   "desc": "The Minnesota Golden Gophers had the opportunity to beat Michigan, Iowa, and Wisconsin — and possess all three rivalry trophies — in the same season for the first time since 1967. That opportunity evaporated within the first 30 minutes of game time on Friday night, as the Badgers reclaimed Paul Bunyan’s Axe in dominating fashion, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307191028.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "wild",
@@ -101,7 +116,8 @@
    "title": "Wild stunningly blow 3-0 late lead to Avalanche: 'Don't know what happened'",
    "url": "https://www.nytimes.com/athletic/7817469/2026/11/27/wild-avalanche-blown-lead-nhl/",
    "ts": "2026-11-28T02:29:29.000Z",
-   "desc": "The Avalanche pulled their goalie three times, scoring on each, to come back and win 4-3 in shootout against the Wild."
+   "desc": "The Avalanche pulled their goalie three times, scoring on each, to come back and win 4-3 in shootout against the Wild.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27211826/2026-11-27T225131Z_876684082_MT1USATODAY30458478_RTRMADP_3_NHL-COLORADO-AVALANCHE-AT-MINNESOTA-WILD-scaled.jpg"
   },
   {
    "team": "twins",
@@ -117,7 +133,8 @@
    "title": "OPEN THREAD: Gophers in Madison for Paul Bunyan’s Axe",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41886/open-thread-gophers-in-madison-for-paul-bunyans-axe",
    "ts": "2026-11-28T00:15:00.000Z",
-   "desc": "Keep the Axe with the other trophies!"
+   "desc": "Keep the Axe with the other trophies!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/25110674/usa_today_19509802.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "twins",
@@ -149,7 +166,8 @@
    "title": "How Wild coach John Hynes has evolved, Quinn Hughes and Stanley Cup conversation",
    "url": "https://www.nytimes.com/athletic/7814753/2026/11/27/wild-coach-john-hynes-quinn-hughes-cup/",
    "ts": "2026-11-27T12:13:18.000Z",
-   "desc": "In an interview to mark his third anniversary, Hynes discussed Hughes' contract situation and whether he believes Minnesota is a contender."
+   "desc": "In an interview to mark his third anniversary, Hynes discussed Hughes' contract situation and whether he believes Minnesota is a contender.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26180243/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-scaled-e1795734271339.jpg"
   },
   {
    "team": "wild",
@@ -157,7 +175,8 @@
    "title": "NHL playoff tiers, buyers and sellers: Where each team stands at U.S. Thanksgiving",
    "url": "https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/",
    "ts": "2026-11-27T11:31:51.000Z",
-   "desc": "By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that."
+   "desc": "By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25212153/GettyImages-2304509775-scaled-e1795659747981.jpg"
   },
   {
    "team": "wild",
@@ -165,7 +184,8 @@
    "title": "NHL Power Rankings: Checking in on the playoff race at American Thanksgiving",
    "url": "https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/",
    "ts": "2026-11-27T11:02:09.000Z",
-   "desc": "Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season."
+   "desc": "Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26141223/1126_nhlpowerrankings.png"
   },
   {
    "team": "gophers",
@@ -173,7 +193,8 @@
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
-   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]"
+   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "twins",
@@ -189,7 +210,8 @@
    "title": "Minnesota Football vs. Wisconsin: Staff Predictions",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41877/minnesota-football-vs-wisconsin-staff-predictions",
    "ts": "2026-11-26T14:35:00.000Z",
-   "desc": "The Minnesota Golden Gophers (6-5) will cross the border on Black Friday to close out the regular season against the Wisconsin Badgers (7-4) in their annual rivalry battle for Paul Bunyan’s Axe. This Week’s Thoughts: GopherNation: P.J. Fleck does un-P.J. things against Wisconsin. Minnesota keeps the Axe. Andy York: One more walk-off for the Drz to […]"
+   "desc": "The Minnesota Golden Gophers (6-5) will cross the border on Black Friday to close out the regular season against the Wisconsin Badgers (7-4) in their annual rivalry battle for Paul Bunyan’s Axe. This Week’s Thoughts: GopherNation: P.J. Fleck does un-P.J. things against Wisconsin. Minnesota keeps the Axe. Andy York: One more walk-off for the Drz to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/13131413/TDG_Predictions_Crystal_Ball_smaller.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "twins",
@@ -205,7 +227,8 @@
    "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
    "url": "https://www.nytimes.com/athletic/7813840/2026/11/26/jaden-mcdaniels-timberwolves-nba-all-star-thunder/",
    "ts": "2026-11-26T12:00:54.000Z",
-   "desc": "The Wolves had not been able to put away OKC. The answer was McDaniels, who finished with 32 points, 10 rebounds and five assists."
+   "desc": "The Wolves had not been able to put away OKC. The answer was McDaniels, who finished with 32 points, 10 rebounds and five assists.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26052400/GettyImages-2306361398-scaled.jpg"
   },
   {
    "team": "wild",
@@ -213,7 +236,8 @@
    "title": "What will Filip Gustavsson's Wild return mean for Jesper Wallstedt? It's fluid",
    "url": "https://www.nytimes.com/athletic/7809763/2026/11/26/wild-crowded-crease-gustavsson-wallstedt/",
    "ts": "2026-11-26T11:55:07.000Z",
-   "desc": "Wallstedt is happy to have Gustavsson back but also has thrived with the increased workload and says he could start 70 games."
+   "desc": "Wallstedt is happy to have Gustavsson back but also has thrived with the increased workload and says he could start 70 games.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25162717/AP26003244576853-scaled.jpg"
   },
   {
    "team": "wild",
@@ -221,7 +245,8 @@
    "title": "Wild's 15-game point streak ends in rare sloppy effort against Mammoth: Takeaways",
    "url": "https://www.nytimes.com/athletic/7813213/2026/11/26/wild-mammoth-point-streak-takeaways/",
    "ts": "2026-11-26T05:13:47.000Z",
-   "desc": "The Wild suffered their first regulation loss since Oct. 22, falling 4-3 to Utah on Wednesday."
+   "desc": "The Wild suffered their first regulation loss since Oct. 22, falling 4-3 to Utah on Wednesday.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26000651/2026-11-26T013036Z_1732733061_MT1USATODAY30448771_RTRMADP_3_NHL-UTAH-MAMMOTH-AT-MINNESOTA-WILD-scaled-e1795669629639.jpg"
   },
   {
    "team": "timberwolves",
@@ -229,7 +254,8 @@
    "title": "LaMelo Ball injures left ankle in win over Thunder, in good spirits afterward",
    "url": "https://www.nytimes.com/athletic/7813533/2026/11/25/lamelo-ball-left-ankle-timberwolves-thunder-nba/",
    "ts": "2026-11-26T04:56:39.000Z",
-   "desc": "\"He means a lot to us,\" Rudy Gobert said. \"Obviously, we're just hoping it was nothing too serious. Hopefully, he will be back soon.\""
+   "desc": "\"He means a lot to us,\" Rudy Gobert said. \"Obviously, we're just hoping it was nothing too serious. Hopefully, he will be back soon.\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25234525/2026-11-26T025332Z_2067927417_MT1USATODAY30449871_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-OKLAHOMA-CITY-THUNDER-scaled.jpg"
   },
   {
    "team": "twins",
@@ -237,7 +263,8 @@
    "title": "Reliever Kevin Ginkel agrees to 2-year deal with Twins: Sources",
    "url": "https://www.nytimes.com/athletic/7813379/2026/11/25/kevin-ginkel-twins-mlb-free-agency/",
    "ts": "2026-11-26T03:49:54.000Z",
-   "desc": "The 32-year-old Ginkel struck out 72 batters in 67 2/3 innings last season for the Arizona Diamondbacks."
+   "desc": "The 32-year-old Ginkel struck out 72 batters in 67 2/3 innings last season for the Arizona Diamondbacks.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25222401/GettyImages-2296990436-scaled.jpg"
   },
   {
    "team": "twins",
@@ -261,15 +288,8 @@
    "title": "3 Keys to beating Wisconsin and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41741/3-keys-to-beating-wisconsin-and-how-to-watch",
    "ts": "2026-11-25T18:53:25.000Z",
-   "desc": "A Black Friday evening matchup in primetime for the 136th matchup between the Gophers and Badgers. A monumental game for both programs trying to finish the season strong. How to WatchTV: NBCTime: 6:30Stream: Peacock PJ Fleck and the Gophers have won four of the last five matchups with Wisconsin. Can Fleck maintain his dominance over […]"
-  },
-  {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "Could a Native Minnesotan Bolster the Twins Bullpen?",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/could-a-native-minnesotan-bolster-the-twins-bullpen-r21509/",
-   "ts": "2026-11-25T17:15:00.000Z",
-   "desc": "Among all potential additions to the 2027 bullpen, left-hander A.J. Puk stands out as a buy-low candidate for the Twins. There are big questions about his health, which could lead him to sign after the lockout, rather than this week&#x2014;but whenever he finds his next home, Minnesota should be in the..."
+   "desc": "A Black Friday evening matchup in primetime for the 136th matchup between the Gophers and Badgers. A monumental game for both programs trying to finish the season strong. How to WatchTV: NBCTime: 6:30Stream: Peacock PJ Fleck and the Gophers have won four of the last five matchups with Wisconsin. Can Fleck maintain his dominance over […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gettyimages-2297873710.jpg?quality=90&#038;strip=all&#038;crop=11.4,5.3967956525813,82.4,82.910147100159"
   },
   {
    "team": "timberwolves",
@@ -277,7 +297,8 @@
    "title": "Heat-76ers, Thunder-Timberwolves highlight penultimate night of NBA Cup group play",
    "url": "https://www.nytimes.com/athletic/7811649/2026/11/25/nba-cup-standings-heat-76ers-thunder-wolves/",
    "ts": "2026-11-25T14:35:45.000Z",
-   "desc": "The defending champion Knicks also still have one life raft for a wild-card spot that they can cling to."
+   "desc": "The defending champion Knicks also still have one life raft for a wild-card spot that they can cling to.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25085716/2026-11-07T025226Z_416185420_MT1USATODAY30294723_RTRMADP_3_NBA-OKLAHOMA-CITY-THUNDER-AT-MEMPHIS-GRIZZLIES-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -285,7 +306,8 @@
    "title": "2026 Minnesota Golden Gophers in the NFL: Week 11",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41867/2026-minnesota-golden-gophers-in-the-nfl-week-11",
    "ts": "2026-11-25T14:00:00.000Z",
-   "desc": "Week 11 saw the return of some offensive production from the former Gophers as both Rashod Bateman and Brevyn Span-Ford scored touchdowns this week. Add in a three sack game from Boye Mafe and this was one of the better weeks for Gophers in the NFL this season. Atlanta Falcons Week 12 @ Minnesota Vikings […]"
+   "desc": "Week 11 saw the return of some offensive production from the former Gophers as both Rashod Bateman and Brevyn Span-Ford scored touchdowns this week. Add in a three sack game from Boye Mafe and this was one of the better weeks for Gophers in the NFL this season. Atlanta Falcons Week 12 @ Minnesota Vikings […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2306101844.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "gophers",
@@ -293,7 +315,8 @@
    "title": "Big Ten Football Power Poll: Week Twelve",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41868/big-ten-football-power-poll-week-twelve",
    "ts": "2026-11-25T13:00:00.000Z",
-   "desc": "Welp. The cream went bad. The Big Ten has successfully eaten itself alive. Are there any actual good teams? Are there any actual bad teams? (Unfortunately the answer to that is yes, and Minnesota lost to at least one and maybe two of them…) There seem to be about 15 teams that on any given […]"
+   "desc": "Welp. The cream went bad. The Big Ten has successfully eaten itself alive. Are there any actual good teams? Are there any actual bad teams? (Unfortunately the answer to that is yes, and Minnesota lost to at least one and maybe two of them…) There seem to be about 15 teams that on any given […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30419067699132107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "team": "twins",
@@ -301,7 +324,8 @@
    "title": "Royce Lewis wrestles with emotions after trade to Dodgers: 'A bittersweet goodbye'",
    "url": "https://www.nytimes.com/athletic/7810577/2026/11/25/royce-lewis-emotions-trade-twins-dodgers/",
    "ts": "2026-11-25T12:00:24.000Z",
-   "desc": "The Southern California native is excited to head home, while recognizing his connection to the Twins, who picked him No. 1 in 2017."
+   "desc": "The Southern California native is excited to head home, while recognizing his connection to the Twins, who picked him No. 1 in 2017.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24204153/GettyImages-2288807079-scaled.jpg"
   },
   {
    "team": "wild",
@@ -309,7 +333,8 @@
    "title": "Minnesota Wild mailbag, Part 2: Jesper Wallstedt’s next contract, and should Yakov Trenin sit?",
    "url": "https://www.nytimes.com/athletic/7809380/2026/11/25/minnesota-wild-news-updates-jesper-wallstedt/",
    "ts": "2026-11-25T12:00:01.000Z",
-   "desc": "Also: What could Joel Eriksson Ek's next contract look like? How happy are the Wild with Adam Benak's start at Western Michigan?"
+   "desc": "Also: What could Joel Eriksson Ek's next contract look like? How happy are the Wild with Adam Benak's start at Western Michigan?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24172913/2026-10-28T014451Z_714216481_MT1USATODAY30203939_RTRMADP_3_NHL-MINNESOTA-WILD-AT-UTAH-MAMMOTH-scaled.jpg"
   },
   {
    "team": "twins",
@@ -317,7 +342,8 @@
    "title": "The Orioles made a choice with Freddy Peralta. Was it the right call?",
    "url": "https://www.nytimes.com/athletic/7810545/2026/11/24/orioles-freddy-peralta-trevor-rogers-mlb-free-agency/",
    "ts": "2026-11-25T02:39:56.000Z",
-   "desc": "Plus: What's next for Baltimore, comparing Kevin Gausman and Sonny Gray and more news and notes."
+   "desc": "Plus: What's next for Baltimore, comparing Kevin Gausman and Sonny Gray and more news and notes.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24212240/GettyImages-2301064022-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -325,7 +351,8 @@
    "title": "Donte DiVincenzo eyes January return from torn Achilles after being cleared to practice: Sources",
    "url": "https://www.nytimes.com/athletic/7808965/2026/11/24/donte-divincenzo-injury-timberwolves-achilles-practice/",
    "ts": "2026-11-24T17:01:27.000Z",
-   "desc": "A January return for DiVincenzo would mark one of the fastest recoveries from a torn Achilles in NBA history."
+   "desc": "A January return for DiVincenzo would mark one of the fastest recoveries from a torn Achilles in NBA history.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24095154/GettyImages-2203527681-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -333,7 +360,8 @@
    "title": "Julius Randle returns to Minnesota to find a new Timberwolves team on fire",
    "url": "https://www.nytimes.com/athletic/7808382/2026/11/24/julius-randle-minnesota-timberwolves-return-nets/",
    "ts": "2026-11-24T12:00:46.000Z",
-   "desc": "When the game was over, Randle embraced many former teammates. There were no thoughts of how it ended, only smiles for the good times."
+   "desc": "When the game was over, Randle embraced many former teammates. There were no thoughts of how it ended, only smiles for the good times.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24051500/GettyImages-2306105225-scaled.jpg"
   },
   {
    "team": "wild",
@@ -341,7 +369,8 @@
    "title": "Minnesota Wild mailbag, Part 1: What's Plan B after Dylan Larkin, and what if Quinn Hughes leaves?",
    "url": "https://www.nytimes.com/athletic/7806468/2026/11/24/minnesota-wild-news-updates/",
    "ts": "2026-11-24T11:57:22.000Z",
-   "desc": "Would the Wild ever trade Brock Faber? Is Auston Matthews their next trade target? Those questions and more in Part 1 of our Wild mailbag."
+   "desc": "Would the Wild ever trade Brock Faber? Is Auston Matthews their next trade target? Those questions and more in Part 1 of our Wild mailbag.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23160831/2026-01-20T041810Z_1068032808_MT1USATODAY28042975_RTRMADP_3_NHL-MINNESOTA-WILD-AT-TORONTO-MAPLE-LEAFS-scaled.jpg"
   },
   {
    "team": "wild",
@@ -349,7 +378,8 @@
    "title": "Filip Gustavsson solid in long-awaited return: Takeaways from Wild's win over Sharks",
    "url": "https://www.nytimes.com/athletic/7808329/2026/11/24/filip-gustavsson-wild-sharks-takeaways/",
    "ts": "2026-11-24T11:00:41.000Z",
-   "desc": "We also have an update on Quinn Hughes, take a look at Jared Spurgeon's longevity and consider a benching."
+   "desc": "We also have an update on Quinn Hughes, take a look at Jared Spurgeon's longevity and consider a benching.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24020949/GettyImages-2306113348-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -357,7 +387,8 @@
    "title": "The NBA's pleasant surprises: 2 Grizzlies, future Hall of Famers and defensive pests",
    "url": "https://www.nytimes.com/athletic/7806186/2026/11/24/nba-surprises-stephen-curry-paul-george-jrue-holiday/",
    "ts": "2026-11-24T10:21:59.000Z",
-   "desc": "Here are 10 players, vets and youngsters alike, who have been better than anyone could have expected in the first month of the season."
+   "desc": "Here are 10 players, vets and youngsters alike, who have been better than anyone could have expected in the first month of the season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23145246/261123-Cedric-Coward-Alperen-Sengun-scaled-e1795463612803.jpg"
   },
   {
    "team": "twins",
@@ -365,7 +396,8 @@
    "title": "The Twins, bolstered by Sonny Gray's return, aren't done yet. Here are 3 names to watch",
    "url": "https://www.nytimes.com/athletic/7807735/2026/11/23/twins-sonny-gray-free-agent-names/",
    "ts": "2026-11-24T02:11:20.000Z",
-   "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm."
+   "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23203300/GettyImages-2298597028-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -373,7 +405,8 @@
    "title": "NBA Power Rankings: Karl-Anthony Towns, Knicks have much to be thankful for",
    "url": "https://www.nytimes.com/athletic/7806039/2026/11/23/nba-power-rankings-knicks-sixers-spurs-lakers/",
    "ts": "2026-11-23T16:20:35.000Z",
-   "desc": "With the holiday near, let’s pause and acknowledge what each team has provided a month into the season."
+   "desc": "With the holiday near, let’s pause and acknowledge what each team has provided a month into the season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23094226/NBA_1123_PRs.jpg"
   },
   {
    "team": "wild",
@@ -381,7 +414,8 @@
    "title": "Wild’s Danila Yurov can finally exhale after months of trade rumors — at least for now",
    "url": "https://www.nytimes.com/athletic/7806228/2026/11/23/wild-danila-yurov-dylan-larkin-trade-rumors/",
    "ts": "2026-11-23T15:44:43.000Z",
-   "desc": "He has nine goals in 25 games despite not playing on Minnesota’s No. 1 power-play unit — a 30-goal pace after scoring 12 as a rookie."
+   "desc": "He has nine goals in 25 games despite not playing on Minnesota’s No. 1 power-play unit — a 30-goal pace after scoring 12 as a rookie.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23102425/2026-11-13T021459Z_608359221_MT1USATODAY30348344_RTRMADP_3_NHL-MINNESOTA-WILD-AT-TORONTO-MAPLE-LEAFS-1-scaled.jpg"
   },
   {
    "team": "wild",
@@ -389,7 +423,8 @@
    "title": "The Quinn Hughes trade made the Wild a Cup contender. The Canucks’ return is still taking shape",
    "url": "https://www.nytimes.com/athletic/7801248/2026/11/23/quinn-hughes-trade-canucks-wild-anniversary/",
    "ts": "2026-11-23T12:10:12.000Z",
-   "desc": "The trade sent four first-round players or picks to Vancouver, but even if it's for less than two years of Hughes, it has built a contender."
+   "desc": "The trade sent four first-round players or picks to Vancouver, but even if it's for less than two years of Hughes, it has built a contender.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22183803/GettyImages-2305797166-scaled.jpg"
   },
   {
    "team": "wild",
@@ -397,7 +432,8 @@
    "title": "NHL mailbag: Maple Leafs’ draft-pick dilemma, Connor Bedard’s injury and Quinn Hughes’ future",
    "url": "https://www.nytimes.com/athletic/7803138/2026/11/23/maple-leafs-draft-pick-trade-cassidy-sabres/",
    "ts": "2026-11-23T11:30:47.000Z",
-   "desc": "Also: Could the Red Wings still trade Edvinsson after the Dec. 1 deadline? When will the Wild re-sign Hughes?"
+   "desc": "Also: Could the Red Wings still trade Edvinsson after the Dec. 1 deadline? When will the Wild re-sign Hughes?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22160950/2026-11-15T030103Z_1011301698_MT1USATODAY30356512_RTRMADP_3_NHL-EDMONTON-OILERS-AT-TORONTO-MAPLE-LEAFS-1.jpg"
   },
   {
    "team": "wild",
@@ -405,7 +441,8 @@
    "title": "NHL goalie tandem Power Rankings 1.0: Wide gulf between haves and have-nots",
    "url": "https://www.nytimes.com/athletic/7801460/2026/11/23/nhl-goalie-tandem-rankings-2026-27/",
    "ts": "2026-11-23T11:02:40.000Z",
-   "desc": "League-wide, the average save percentage has dropped for an 11th consecutive season to .890. Which goalies are overcoming that?"
+   "desc": "League-wide, the average save percentage has dropped for an 11th consecutive season to .890. Which goalies are overcoming that?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22143534/GettyImages-2301957757-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -413,7 +450,8 @@
    "title": "LaMelo Ball makes Timberwolves staffers feel seen. It starts with remembering their names",
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/",
    "ts": "2026-11-23T07:00:46.000Z",
-   "desc": "A social media video of Ball remembering the names of those around him went viral recently. But he doesn't understand the fuss."
+   "desc": "A social media video of Ball remembering the names of those around him went viral recently. But he doesn't understand the fuss.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155631/2026-11-03T033023Z_540559203_MT1USATODAY30261849_RTRMADP_3_NBA-MILWAUKEE-BUCKS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -421,7 +459,8 @@
    "title": "Jaden McDaniels has become Mr. Reliable for Chris Finch and the Timberwolves",
    "url": "https://www.nytimes.com/athletic/7802002/2026/11/22/jaden-mcdaniels-timberwolves-reliable/",
    "ts": "2026-11-22T15:52:29.000Z",
-   "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night."
+   "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22100304/GettyImages-2305786080-scaled.jpg"
   },
   {
    "team": "twins",
@@ -429,7 +468,8 @@
    "title": "Dodgers, Twins deal former top prospects: Who gains from the change of scenery?",
    "url": "https://www.nytimes.com/athletic/7801427/2026/11/22/dodgers-twins-trade-royce-lewis-bobby-miller/",
    "ts": "2026-11-22T11:00:35.000Z",
-   "desc": "Royce Lewis and Bobby Miller are too good and too young to ignore, despite the lack of consistent production from either."
+   "desc": "Royce Lewis and Bobby Miller are too good and too young to ignore, despite the lack of consistent production from either.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21203929/GettyImages-2295837066-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -437,7 +477,8 @@
    "title": "Inside the viral moment between Kyrie Irving and a Palestinian teenager",
    "url": "https://www.nytimes.com/athletic/7797295/2026/11/22/kyrie-irving-palestinian-teenager-jersey/",
    "ts": "2026-11-22T08:00:21.000Z",
-   "desc": "Irving signed a jersey and took a photo with the brothers that has gone viral over several Palestinian and Muslim basketball accounts."
+   "desc": "Irving signed a jersey and took a photo with the brothers that has gone viral over several Palestinian and Muslim basketball accounts.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155259/Screenshot-2026-11-20-at-3.52.40%E2%80%AFPM.png"
   },
   {
    "team": "twins",
@@ -445,7 +486,8 @@
    "title": "Confident in youth movement, Twins move on from valued members of their former core",
    "url": "https://www.nytimes.com/athletic/7799534/2026/11/21/twins-royce-lewis-trade-confident-future-young-core/",
    "ts": "2026-11-21T12:00:22.000Z",
-   "desc": "The Twins will try to return to the playoffs without Royce Lewis and others who were part of the 2023 team that snapped a miserable streak."
+   "desc": "The Twins will try to return to the playoffs without Royce Lewis and others who were part of the 2023 team that snapped a miserable streak.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20221752/GettyImages-2296003169-scaled.jpg"
   },
   {
    "team": "twins",
@@ -453,7 +495,8 @@
    "title": "Bailey Ober, Nolan Gorman and other intriguing non-tendered players",
    "url": "https://www.nytimes.com/athletic/7799492/2026/11/20/mlb-non-tendered-players-bailey-ober-nolan-gorman/",
    "ts": "2026-11-21T03:10:04.000Z",
-   "desc": "These four players were non-tendered, and could be intriguing free-agent targets."
+   "desc": "These four players were non-tendered, and could be intriguing free-agent targets.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2025/06/27190944/bailey_ober_USATSI_26518083-1-scaled.jpg"
   },
   {
    "team": "twins",
@@ -461,7 +504,8 @@
    "title": "Dodgers get Royce Lewis in swap with Twins that's all about upside: MLB trade grades",
    "url": "https://www.nytimes.com/athletic/7799388/2026/11/20/dodgers-twins-royce-lewis-mlb-trade-grade/",
    "ts": "2026-11-21T02:27:37.000Z",
-   "desc": "Twins take a flier on Bobby Miller, whose velocity leaves the door open for a career revival in Minnesota."
+   "desc": "Twins take a flier on Bobby Miller, whose velocity leaves the door open for a career revival in Minnesota.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/05/07150901/2026-04-29T032838Z_1661316177_MT1USATODAY28835520_RTRMADP_3_MLB-SEATTLE-MARINERS-AT-MINNESOTA-TWINS-scaled.jpg"
   },
   {
    "team": "twins",
@@ -469,7 +513,8 @@
    "title": "The Twins value stuff over command. Bobby Miller is the latest example of that",
    "url": "https://www.nytimes.com/athletic/7799292/2026/11/20/bobby-miller-twins-dodgers-trade-analysis/",
    "ts": "2026-11-21T02:10:51.000Z",
-   "desc": "Miller needs to improve his command to succeed as an MLB starter. It's a project the Twins have embarked on before."
+   "desc": "Miller needs to improve his command to succeed as an MLB starter. It's a project the Twins have embarked on before.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20203852/GettyImages-2293485843-scaled.jpg"
   },
   {
    "team": "twins",
@@ -477,7 +522,8 @@
    "title": "Dodgers trade Bobby Miller, prospect for Twins’ Royce Lewis",
    "url": "https://www.nytimes.com/athletic/7799003/2026/11/20/dodgers-twins-trade-royce-lewis/",
    "ts": "2026-11-20T22:31:10.000Z",
-   "desc": "Lewis was two seasons away from becoming a free agent and projected by MLB Trade Rumors to earn $5.1 million next season."
+   "desc": "Lewis was two seasons away from becoming a free agent and projected by MLB Trade Rumors to earn $5.1 million next season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20171002/GettyImages-2293264326-scaled-e1795212673530.jpg"
   },
   {
    "team": "twins",
@@ -485,7 +531,8 @@
    "title": "Twins are not expected to offer contract to Trevor Larnach: Source",
    "url": "https://www.nytimes.com/athletic/7798491/2026/11/20/twins-nontender-trevor-larnach/",
    "ts": "2026-11-20T18:50:31.000Z",
-   "desc": "Larnach, a former first-round pick, slashed .269/.352/.436 in 122 games this past season."
+   "desc": "Larnach, a former first-round pick, slashed .269/.352/.436 in 122 games this past season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20133917/GettyImages-2288807012.jpg"
   },
   {
    "team": "twins",
@@ -493,7 +540,8 @@
    "title": "With Sonny Gray on board, Twins decline to bring back mainstay Bailey Ober: Source",
    "url": "https://www.nytimes.com/athletic/7798390/2026/11/20/twins-non-tender-bailey-ober/",
    "ts": "2026-11-20T17:45:19.000Z",
-   "desc": "Ober was the odd man out after the Twins’ spending spree."
+   "desc": "Ober was the odd man out after the Twins’ spending spree.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20123349/GettyImages-2297311925-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -501,7 +549,8 @@
    "title": "The similarities between Karl-Anthony Towns and LaMelo Ball are uncanny",
    "url": "https://www.nytimes.com/athletic/7796983/2026/11/20/karl-anthony-towns-lamelo-ball-timberwolves-knicks/",
    "ts": "2026-11-20T13:45:43.000Z",
-   "desc": "KAT and Melo are two easy-to-dismiss stars at first glance. Look closer, and the outlines of a winning player come into stark relief."
+   "desc": "KAT and Melo are two easy-to-dismiss stars at first glance. Look closer, and the outlines of a winning player come into stark relief.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20034217/AP26324081120136-scaled-e1795164175873.jpg"
   },
   {
    "team": "timberwolves",
@@ -509,7 +558,8 @@
    "title": "Karl-Anthony Towns extends double-double streak in 'bittersweet' return to Minnesota",
    "url": "https://www.nytimes.com/athletic/7796867/2026/11/20/karl-anthony-towns-minnesota-timberwolves-knicks-nba-return/",
    "ts": "2026-11-20T05:01:51.000Z",
-   "desc": "“It’s bittersweet to come back with a championship,\" Knicks center Karl-Anthony Towns said of Thursday's matchup in Minnesota."
+   "desc": "“It’s bittersweet to come back with a championship,\" Knicks center Karl-Anthony Towns said of Thursday's matchup in Minnesota.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19225536/GettyImages-2305975993-1.jpg"
   },
   {
    "team": "timberwolves",
@@ -517,7 +567,8 @@
    "title": "Grizzlies or Wolves likely to move to Eastern Conference after NBA expansion: Sources",
    "url": "https://www.nytimes.com/athletic/7795746/2026/11/19/nba-expansion-realignment-grizzlies-wolves/",
    "ts": "2026-11-20T00:07:23.000Z",
-   "desc": "Both teams are interested in making the move, sources told The Athletic, because of reduced travel and an easier path to the finals."
+   "desc": "Both teams are interested in making the move, sources told The Athletic, because of reduced travel and an easier path to the finals.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19152115/GettyImages-2259321871-scaled.jpg"
   },
   {
    "team": "twins",
@@ -525,7 +576,8 @@
    "title": "Why Sonny Gray believes Twins can win now: 'Near future is very bright in Minnesota'",
    "url": "https://www.nytimes.com/athletic/7795849/2026/11/19/sonny-gray-twins-win-now-future-very-bright/",
    "ts": "2026-11-19T21:43:15.000Z",
-   "desc": "“There’s no way I would have come back to Minnesota if I didn’t think we could win,” Gray said."
+   "desc": "“There’s no way I would have come back to Minnesota if I didn’t think we could win,” Gray said.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19155456/GettyImages-1717681217-scaled-e1795122413259.jpg"
   },
   {
    "team": "timberwolves",
@@ -533,7 +585,8 @@
    "title": "Anthony Edwards says injured knee reacted differently once season started, no set return date",
    "url": "https://www.nytimes.com/athletic/7795304/2026/11/19/anthony-edwards-injury-update-knee-minnesota-timberwolves/",
    "ts": "2026-11-19T19:13:54.000Z",
-   "desc": "After a hot start to the season, the star Timberwolves guard was forced to have arthroscopic surgery on his right knee on Oct. 29."
+   "desc": "After a hot start to the season, the star Timberwolves guard was forced to have arthroscopic surgery on his right knee on Oct. 29.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19122733/2026-10-26T001112Z_633204642_MT1USATODAY30188270_RTRMADP_3_NBA-TORONTO-RAPTORS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
   },
   {
    "team": "twins",
@@ -541,7 +594,8 @@
    "title": "Twins sign Sonny Gray to 2-year deal, bringing veteran starter back to Minnesota",
    "url": "https://www.nytimes.com/athletic/7740198/2026/11/18/sonny-gray-signs-with-twins/",
    "ts": "2026-11-18T20:45:49.000Z",
-   "desc": "Gray spent two seasons with Minnesota in a previous stint, finishing second in AL Cy Young voting in 2023."
+   "desc": "Gray spent two seasons with Minnesota in a previous stint, finishing second in AL Cy Young voting in 2023.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/10/30193437/GettyImages-2297973290-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -549,7 +603,8 @@
    "title": "Wolves sweep Blazers, keep finding ways to win. 'We’ve got a really good roster'",
    "url": "https://www.nytimes.com/athletic/7791665/2026/11/18/wolves-lyles-dosunmu-hyland-ball-blazers/",
    "ts": "2026-11-18T12:30:10.000Z",
-   "desc": "Minnesota moved to 11-4 to tie the 2023-24 team for the best start in franchise history after beating the Trail Blazers back-to-back."
+   "desc": "Minnesota moved to 11-4 to tie the 2023-24 team for the best start in franchise history after beating the Trail Blazers back-to-back.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/18062543/AP26322147393982-scaled.jpg"
   }
  ]
 }
