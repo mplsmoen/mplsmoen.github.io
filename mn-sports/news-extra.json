@@ -1,27 +1,35 @@
 {
- "updated": "2026-11-29T04:31:50.010Z",
+ "updated": "2026-11-29T05:50:59.829Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "twins|Twins Daily": "ok 12",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "twins|Twins Daily": "ok 12",
+  "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Twins sign utility player Edmundo Sosa to two-year, $17.5M deal: Sources",
+   "url": "https://www.nytimes.com/athletic/7820060/2026/11/28/twins-edmundo-sosa-two-year-deal/",
+   "ts": "2026-11-29T04:39:10.000Z",
+   "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield."
+  },
   {
    "team": "twins",
    "src": "Twins Daily",
    "title": "Utilityman Edmundo Sosa To Join The Twins on a Two-Year Deal",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/utilityman-edmundo-sosa-to-join-the-twins-on-a-two-year-deal-r21530/",
    "ts": "2026-11-29T04:28:00.000Z",
-   "desc": "The Twins have agreed to a two-year contract with free-agent infielder Edmundo Sosa, according to Jeff Passan. The deal is worth $17.5 million. Sosa, 30, broke in with the Cardinals and has been with the Phillies since 2022. He hit .247/.283/.429 with nine home runs in 250 plate appearances..."
+   "desc": "The Twins have agreed to a two-year contract with free-agent infielder Edmundo Sosa, according to Jeff Passan. The deal is worth $17.5 million. Sosa, 30, broke in with the Cardinals and had been with the Phillies since 2022. He hit .247/.283/.429 with nine home runs in 250 plate appearances..."
   },
   {
    "team": "gophers",
@@ -542,14 +550,6 @@
    "url": "https://www.nytimes.com/athletic/7791665/2026/11/18/wolves-lyles-dosunmu-hyland-ball-blazers/",
    "ts": "2026-11-18T12:30:10.000Z",
    "desc": "Minnesota moved to 11-4 to tie the 2023-24 team for the best start in franchise history after beating the Trail Blazers back-to-back."
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Ryan Jeffers re-signs with Twins after ownership's promises to improve",
-   "url": "https://www.nytimes.com/athletic/7790204/2026/11/17/ryan-jeffers-accepts-twins-qualifying-offer/",
-   "ts": "2026-11-17T21:21:57.000Z",
-   "desc": "Jeffers returns to the Twins on a one-year deal instead of pursuing a longer-term contract in free agency as was expected."
   }
  ]
 }
