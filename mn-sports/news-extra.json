@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-29T13:35:22.026Z",
+ "updated": "2026-11-29T14:41:08.533Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "twins|Twins Daily": "ok 12",
-  "timberwolves|The Athletic": "ok 15"
+  "twins|Twins Daily": "ok 12"
  },
  "items": [
   {
@@ -20,8 +20,8 @@
    "src": "Twins Daily",
    "title": "The Twins Aren't Alone. The AL Central Means Business.",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/the-twins-arent-alone-the-al-central-means-business-r21528/",
-   "ts": "2026-11-29T12:32:01.000Z",
-   "desc": "We're only about a month into the offseason, but already the AL Central has made collectively made a big statement. The Minnesota Twins are leading that charge, having invested nearly $90 million between the signings of Ryan Jeffers, Sonny Gray and Kevin Ginkel. But they're hardly alone in braki..."
+   "ts": "2026-11-29T12:32:00.000Z",
+   "desc": "We're only about a month into the offseason, but already the AL Central has made collectively made a big statement. The Minnesota Twins are leading that charge, having invested nearly $90 million between the signings of Ryan Jeffers, Sonny Gray and Kevin Ginkel. But they're hardly alone in break..."
   },
   {
    "team": "twins",
