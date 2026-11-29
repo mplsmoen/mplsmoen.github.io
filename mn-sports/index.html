@@ -469,6 +469,8 @@ const SECTIONS=[
   {id:"gophers",n:"Gophers",teams:TEAMS.filter(t=>t.g==="gopher").map(t=>t.n)}
 ];
 const secOf=n=>SECTIONS.find(x=>x.teams.includes(n));
+const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(wild|minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i,gophers:/\b(gophers?|minnesota)\b/i};
+const headHas=(sid,h)=>!HEADRX[sid]||HEADRX[sid].test(h);
 let ORDER=[];try{ORDER=JSON.parse(localStorage.getItem("mn-order")||"[]")}catch(e){}
 let SORTNEW=false;try{SORTNEW=localStorage.getItem("mn-sortnew")==="1"}catch(e){}
 let NEWS=[],reorder=false;const MORE=new Set();
@@ -488,10 +490,11 @@ async function loadNews(){
   await Promise.all([
     ...TEAMS.map(async t=>{
       try{
-        const j=await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${t.s}/${t.l}/news?team=${t.id}&limit=10`);
+        const j=await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${t.s}/${t.l}/news?team=${t.id}&limit=25`);
         (j.articles||[]).forEach(a=>{
           const href=a.links&&a.links.web&&a.links.web.href,ts=Date.parse(a.published);
           if(!href||!a.headline||isNaN(ts))return;
+          if(!headHas(secOf(t.n).id,a.headline))return;
           const tc=(a.categories||[]).filter(c=>c.type==="team");
           if(tc.length&&!tc.some(c=>String(c.teamId!=null?c.teamId:c.team&&c.team.id)===String(t.id)))return;
           got++;const im=(a.images||[]).find(i=>i.type==="header"&&i.url)||(a.images||[]).find(i=>i.url);add(secOf(t.n).id,"ESPN",a.headline,href,ts,a.description,im?String(im.url).replace(/^http:/,"https:"):"");

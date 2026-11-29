@@ -97,6 +97,7 @@ let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
 applyTheme(theme);
 themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);try{localStorage.setItem("mn-theme",theme)}catch(e){}};
 
+const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(wild|minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i};
 // ---- News: same sources and filter as the main page (ESPN + news-extra.json), newest 10 ----
 async function loadNews(){
   const all=[],seen=new Set();
@@ -104,9 +105,10 @@ async function loadNews(){
   const add=(src,h,href,ts,d)=>{const k=href.split("?")[0].replace(/\/$/,"");if(seen.has(k))return;seen.add(k);all.push({src,h,href,ts,d:clip(d)})};
   let e1="ok",e2="ok";
   await Promise.all([
-    getJSON(`${API}${T.s}/${T.l}/news?team=${T.id}&limit=20`).then(j=>(j.articles||[]).forEach(a=>{
+    getJSON(`${API}${T.s}/${T.l}/news?team=${T.id}&limit=40`).then(j=>(j.articles||[]).forEach(a=>{
       const href=a.links&&a.links.web&&a.links.web.href,ts=Date.parse(a.published);
       if(!href||!a.headline||isNaN(ts))return;
+      if(HEADRX[KEY]&&!HEADRX[KEY].test(a.headline))return;
       const tc=(a.categories||[]).filter(c=>c.type==="team");
       if(tc.length&&!tc.some(c=>String(c.teamId!=null?c.teamId:c.team&&c.team.id)===String(T.id)))return;
       add("ESPN",a.headline,href,ts,a.description);
