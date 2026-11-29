@@ -1,27 +1,35 @@
 {
- "updated": "2026-11-29T16:39:23.162Z",
+ "updated": "2026-11-29T17:33:29.927Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "twins|Twins Daily": "ok 12 (WARNING: feed has no author names, author filter not applied)",
+  "timberwolves|The Athletic": "ok 15",
   "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "twins|Twins Daily": "ok 12"
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "Twins Daily",
+   "title": "Jeff Hoffman, Kevin Ginkel and Jeremy Zoll’s Key Bullpen Trait",
+   "url": "https://twinsdaily.com/minnesota-twins-news/twins/jeff-hoffman-kevin-ginkel-and-jeremy-zolls-key-bullpen-trait-r21529/",
+   "ts": "2026-11-29T17:21:10.000Z",
+   "desc": "Jeremy Zoll had an opportunity to reshape parts of the Twins roster at last season’s trade deadline. One of his most important additions was Jeff Hoffman, who arrived to help stabilize the back end of Minnesota’s bullpen. Now, in his first full offseason leading the front office, Zoll has target..."
+  },
   {
    "team": "twins",
    "src": "Twins Daily",
    "title": "Edmundo Sosa Signing Could Give Twins Two Extra Bench Spots",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/edmundo-sosa-signing-could-give-twins-two-extra-bench-spots-r21531/",
    "ts": "2026-11-29T16:03:02.000Z",
-   "desc": "&#xA0; The value of Edmundo Sosa&#x2019;s signing for the Minnesota Twins might have less to do with where (or whether) he plays each day than with how many players the Twins no longer need to carry because of him.&#xA0;Sosa is a useful player in his own right. The 30-year-old agreed to a two-year, $17.5-mi..."
+   "desc": "The value of Edmundo Sosa’s signing for the Minnesota Twins might have less to do with where (or whether) he plays each day than with how many players the Twins no longer need to carry because of him. Sosa is a useful player in his own right. The 30-year-old agreed to a two-year, $17.5-mi..."
   },
   {
    "team": "twins",
@@ -63,7 +71,8 @@
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41847/gophers-lose-to-cal-66-54-in-sioux-falls",
    "ts": "2026-11-29T03:33:38.000Z",
    "desc": "Meeting on a neutral site, the Cal Golden Bears handed Minnesota their first loss of the season with a 66-54 win. In a low-scoring affair, Micheal Cooper scored 24 points off the bench to lead all scorers. Minnesota took a 46-48 lead when Kai Shinholster hit a basket in the lane with 10:38 to play. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303962424.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303962424.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
   },
   {
    "team": "wild",
@@ -81,7 +90,8 @@
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41840/3-keys-to-beating-cal-and-how-to-watch",
    "ts": "2026-11-28T19:00:00.000Z",
    "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
   },
   {
    "team": "gophers",
@@ -90,7 +100,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41890/minnesota-football-vs-wisconsin-the-elite-the-meh-the-ugly",
    "ts": "2026-11-28T14:55:00.000Z",
    "desc": "The Minnesota Golden Gophers (6-6) played what observers described as something resembling a football game against the Wisconsin Badgers (8-4) and lost in an embarrassing 28-5 rout. The Ugly Paul Bunyan’s Axe is gone. And that sucks. As much as I covet the Little Brown Jug and the Floyd of Rosedale, it’s going to take […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307200939.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307200939.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "twins",
@@ -103,10 +114,10 @@
   {
    "team": "twins",
    "src": "Twins Daily",
-   "title": "Baseball America Calls 2022 MLB Draft a &#x201C;Dud,&#x201D; But Twins May Have Avoided It",
+   "title": "Baseball America Calls 2022 MLB Draft a “Dud,” But Twins May Have Avoided It",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/baseball-america-calls-2022-mlb-draft-a-%E2%80%9Cdud%E2%80%9D-but-twins-may-have-avoided-it-r21510/",
    "ts": "2026-11-28T12:13:01.000Z",
-   "desc": "The 2022 MLB Draft isn't going to be remembered as one of the better draft classes in recent baseball history. In fact, Baseball America recently declared the first round &#x201C;a dud&#x201D; after examining how many of those selections have failed to establish themselves in professional baseball. However, t..."
+   "desc": "The 2022 MLB Draft isn't going to be remembered as one of the better draft classes in recent baseball history. In fact, Baseball America recently declared the first round “a dud” after examining how many of those selections have failed to establish themselves in professional baseball. However, t..."
   },
   {
    "team": "wild",
@@ -124,7 +135,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41889/gophers-surrender-the-axe-in-28-5-loss-to-wisconsin",
    "ts": "2026-11-28T04:00:18.000Z",
    "desc": "The Minnesota Golden Gophers had the opportunity to beat Michigan, Iowa, and Wisconsin — and possess all three rivalry trophies — in the same season for the first time since 1967. That opportunity evaporated within the first 30 minutes of game time on Friday night, as the Badgers reclaimed Paul Bunyan’s Axe in dominating fashion, […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307191028.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307191028.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "wild",
@@ -141,7 +153,7 @@
    "title": "Ryan Fitzgerald Returns to the Twins on MLB Deal",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/ryan-fitzgerald-returns-to-the-twins-on-mlb-deal-r21525/",
    "ts": "2026-11-28T01:28:00.000Z",
-   "desc": "News broke on Friday night that the Twins have veteran utility infielder Ryan Fitzgerald have agreed to terms. It is a one-year, MLB contract, meaning he has a spot on the team's 40-man roster, and he's got two options remaining.&#xA0; Last offseason, the Twins DFAd Fitzgerald and he was claimed..."
+   "desc": "News broke on Friday night that the Twins have veteran utility infielder Ryan Fitzgerald have agreed to terms. It is a one-year, MLB contract, meaning he has a spot on the team's 40-man roster, and he's got two options remaining. Last offseason, the Twins DFAd Fitzgerald and he was claimed..."
   },
   {
    "team": "gophers",
@@ -150,7 +162,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41886/open-thread-gophers-in-madison-for-paul-bunyans-axe",
    "ts": "2026-11-28T00:15:00.000Z",
    "desc": "Keep the Axe with the other trophies!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/25110674/usa_today_19509802.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/25110674/usa_today_19509802.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
   },
   {
    "team": "twins",
@@ -171,7 +184,7 @@
   {
    "team": "twins",
    "src": "Twins Daily",
-   "title": "What&#x2019;s Left on the Twins&#x2019; Offseason Shopping List",
+   "title": "What’s Left on the Twins’ Offseason Shopping List",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/whats-left-on-the-twins-offseason-shopping-list-r21521/",
    "ts": "2026-11-27T12:37:02.000Z",
    "desc": "The Minnesota Twins wasted little time getting their offseason started. The team brought back catcher Ryan Jeffers on his $23.15 million qualifying offer, reunited with starting pitcher Sonny Gray on a two-year contract, and added reliever Kevin Ginkel on a two-year deal. Minnesota also traded R..."
@@ -210,12 +223,13 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
    "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "twins",
    "src": "Twins Daily",
-   "title": "Did Luke Keaschall Have One of MLB&#x2019;s Most Underrated Seasons in 2026?",
+   "title": "Did Luke Keaschall Have One of MLB’s Most Underrated Seasons in 2026?",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/did-luke-keaschall-have-one-of-mlbs-most-underrated-seasons-in-2026-r21498/",
    "ts": "2026-11-26T16:09:01.000Z",
    "desc": "Luke Keaschall entered the 2026 season with plenty of expectations after an impressive rookie campaign. The young infielder hit .302/.382/.445 with a .827 OPS in 49 games during his debut season. He also demonstrated an ability to impact games with his speed, stealing 14 bases while looking like..."
@@ -227,15 +241,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41877/minnesota-football-vs-wisconsin-staff-predictions",
    "ts": "2026-11-26T14:35:00.000Z",
    "desc": "The Minnesota Golden Gophers (6-5) will cross the border on Black Friday to close out the regular season against the Wisconsin Badgers (7-4) in their annual rivalry battle for Paul Bunyan’s Axe. This Week’s Thoughts: GopherNation: P.J. Fleck does un-P.J. things against Wisconsin. Minnesota keeps the Axe. Andy York: One more walk-off for the Drz to […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/13131413/TDG_Predictions_Crystal_Ball_smaller.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-  },
-  {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "Twins Payroll Reset: Where Minnesota Stands After Another Busy Day",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/twins-payroll-reset-where-minnesota-stands-after-another-busy-day-r21517/",
-   "ts": "2026-11-26T12:30:02.000Z",
-   "desc": "The Minnesota Twins have been one of the most active teams in baseball this offseason. Between free-agent signings, trades, and non-tender decisions, the organization has reshaped and strengthened its roster heading into the 2027 season. The latest move came with the addition of right-handed rel..."
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/13131413/TDG_Predictions_Crystal_Ball_smaller.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -289,7 +296,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41741/3-keys-to-beating-wisconsin-and-how-to-watch",
    "ts": "2026-11-25T18:53:25.000Z",
    "desc": "A Black Friday evening matchup in primetime for the 136th matchup between the Gophers and Badgers. A monumental game for both programs trying to finish the season strong. How to WatchTV: NBCTime: 6:30Stream: Peacock PJ Fleck and the Gophers have won four of the last five matchups with Wisconsin. Can Fleck maintain his dominance over […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gettyimages-2297873710.jpg?quality=90&#038;strip=all&#038;crop=11.4,5.3967956525813,82.4,82.910147100159"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gettyimages-2297873710.jpg?quality=90&#038;strip=all&#038;crop=11.4,5.3967956525813,82.4,82.910147100159",
+   "by": "gophernation"
   },
   {
    "team": "timberwolves",
@@ -307,7 +315,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41867/2026-minnesota-golden-gophers-in-the-nfl-week-11",
    "ts": "2026-11-25T14:00:00.000Z",
    "desc": "Week 11 saw the return of some offensive production from the former Gophers as both Rashod Bateman and Brevyn Span-Ford scored touchdowns this week. Add in a three sack game from Boye Mafe and this was one of the better weeks for Gophers in the NFL this season. Atlanta Falcons Week 12 @ Minnesota Vikings […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2306101844.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2306101844.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "gophers",
@@ -316,7 +325,8 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41868/big-ten-football-power-poll-week-twelve",
    "ts": "2026-11-25T13:00:00.000Z",
    "desc": "Welp. The cream went bad. The Big Ten has successfully eaten itself alive. Are there any actual good teams? Are there any actual bad teams? (Unfortunately the answer to that is yes, and Minnesota lost to at least one and maybe two of them…) There seem to be about 15 teams that on any given […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30419067699132107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30419067699132107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "twins",
