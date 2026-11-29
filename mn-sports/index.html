@@ -129,7 +129,7 @@ h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mut
 .side{margin-top:104px;min-width:0}
 #mag{display:none}
 @media (min-width:1100px){#mag{display:block}#newslist,.nfoot{display:none}.game{grid-template-columns:78px 1fr;gap:12px;padding:10px 12px}}
-.mag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr) minmax(0,1fr);align-items:start;padding:14px 20px 30px}
+.mag{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start;padding:14px 20px 30px}
 .mcol{min-width:0;padding:0 20px}
 .mcol:first-child{padding-left:0}
 .mcol:last-child{padding-right:0}
@@ -142,9 +142,13 @@ h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mut
 a.mk:hover{text-decoration:underline}
 .mh{display:block;font:600 20px/1.2 Barlow,system-ui,sans-serif;color:var(--ink);text-decoration:none}
 .mh:hover{text-decoration:underline}
-.mst.feat .mimg{aspect-ratio:16/9}
+.mst.feat .mimg{aspect-ratio:2/1}
 .mst.feat .mh{font-size:27px;line-height:1.15;font-weight:700}
-.mst.sm .mh{font-size:17px}
+.mst.sm{padding-bottom:9px;margin-bottom:9px}
+.mst.sm:last-child{padding-bottom:0;margin-bottom:0}
+.mst.sm .mk{margin-bottom:3px}
+.mst.sm .mm{margin-top:4px}
+.mst.sm .mh{font-size:17px;line-height:1.18}
 .md{display:block;font:400 16px/1.5 Barlow,system-ui,sans-serif;color:var(--mute);text-decoration:none;margin-top:10px}
 .mm{display:block;font-size:12px;color:var(--mute);margin-top:7px}
 .mm b{font-weight:600}
@@ -478,7 +482,8 @@ function orderedSections(){
 }
 async function loadNews(){
   const all=[],seen=new Set();let got=0,fail=0,extra=null;
-  const clip=t=>{t=String(t||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();return t.length>240?t.slice(0,237).replace(/\s+\S*$/,"")+"\u2026":t};
+  const dec=t=>t.replace(/&#x([0-9a-f]+);/gi,(m,h)=>String.fromCodePoint(parseInt(h,16))).replace(/&#(\d+);/g,(m,d)=>String.fromCodePoint(+d)).replace(/&nbsp;/g," ").replace(/&rsquo;/g,"\u2019").replace(/&lsquo;/g,"\u2018").replace(/&ldquo;/g,"\u201c").replace(/&rdquo;/g,"\u201d").replace(/&mdash;/g,"\u2014").replace(/&ndash;/g,"\u2013").replace(/&amp;/g,"&");
+  const clip=t=>{t=dec(String(t||"").replace(/<[^>]+>/g," ")).replace(/\s+/g," ").trim();return t.length>240?t.slice(0,237).replace(/\s+\S*$/,"")+"\u2026":t};
   const add=(sid,src,h,href,ts,d,img)=>{if(ts>Date.now()+36e5)return;const k=href.split("?")[0].replace(/\/$/,"");if(seen.has(k))return;seen.add(k);all.push({sid,src,h,href,ts,d:clip(d),img:/^https:\/\//.test(img||"")?img:""})};
   await Promise.all([
     ...TEAMS.map(async t=>{
@@ -506,15 +511,15 @@ const secShown=x=>filter==="all"||filter===x.id||(filter==="pro"&&x.id!=="gopher
 // Desktop layout: newest story featured in the middle, the next two on the left, the next five as a list on the right
 function renderMag(){
   const el=document.getElementById("mag");if(!el)return;
-  const items=NEWS.filter(n=>{const x=SECTIONS.find(y=>y.id===n.sid);return x&&secShown(x)}).slice(0,9);
+  const items=NEWS.filter(n=>{const x=SECTIONS.find(y=>y.id===n.sid);return x&&secShown(x)}).slice(0,13);
   if(!items.length){el.innerHTML=`<div class="msg">${NEWS.length?"No headlines for this filter.":"Loading headlines\u2026"}</div>`;return}
   const card=(n,cls,img,desc)=>{
     const x=SECTIONS.find(y=>y.id===n.sid),t=TEAMS.find(y=>y.n===x.teams[0]),lab=x.id==="united"?"Minnesota United":shortName(x.n),u=esc(n.href);
     const kick=x.id==="gophers"?`<span class="mk">${esc(lab)}</span>`:`<a class="mk" href="team.html?team=${x.id}">${esc(lab)}</a>`;
     return `<article class="mst ${cls}" style="--c:${t.c}">${img&&n.img?`<a class="mimgw" href="${u}" target="_blank" rel="noopener"><img class="mimg" src="${esc(n.img)}" alt="" referrerpolicy="no-referrer"${cls==="feat"?"":' loading="lazy"'} onerror="this.parentNode.remove()"></a>`:""}${kick}<a class="mh" href="${u}" target="_blank" rel="noopener">${esc(n.h)}</a>${desc&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<a class="md" href="${u}" target="_blank" rel="noopener">${esc(n.d)}</a>`:""}<span class="mm"><b>${esc(n.src)}</b> \u00b7 ${relTime(n.ts)}</span></article>`;
   };
-  const mid=items.slice(0,2),left=items.slice(2,4),rest=items.slice(4);
-  el.innerHTML=`<div class="mag"><div class="mcol">${left.map(n=>card(n,"",true,true)).join("")}</div><div class="mcol">${mid.map((n,i)=>card(n,"feat",true,true)).join("")}</div><div class="mcol">${rest.map(n=>card(n,"sm",false,false)).join("")}</div></div>`;
+  const top=items.slice(0,3),rest=items.slice(3);
+  el.innerHTML=`<div class="mag"><div class="mcol">${top.map(n=>card(n,"feat",true,true)).join("")}</div><div class="mcol">${rest.map(n=>card(n,"sm",false,false)).join("")}</div></div>`;
 }
 function renderNews(){
   renderMag();
