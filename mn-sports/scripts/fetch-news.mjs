@@ -35,6 +35,13 @@ function findImg(b) {
   return /^https:\/\//i.test(u) && !/(1x1|pixel|spacer|\.(mp4|mov|m3u8)(\?|$))/i.test(u) ? u : "";
 }
 
+// Twins Daily's feed has no author names, so read the byline link ("By <a href=/profile/26399-ray-stuedemann/>") from the article page
+export function pageAuthor(html) {
+  let m = html.match(/\bBy,?\s*(?:<[^>]*>\s*)*<a\b[^>]*href=["'][^"']*\/profile\/(\d+-[a-z0-9-]+)\/?["']/i);
+  if (!m) m = html.match(/<a\b[^>]*href=["'][^"']*\/profile\/(\d+-[a-z0-9-]+)\/?["'][^>]*title=["']Go to [^"']*profile["']/i);
+  return m ? m[1] : "";
+}
+
 export function parseFeed(xml) {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) || [];
   return blocks.map(b => {
@@ -59,13 +66,20 @@ async function main() {
       if (!r.ok) throw new Error("HTTP " + r.status);
       let list = parseFeed(await r.text());
       let note = "";
-      if (f.authors) { // keep only stories by the listed writers (fail open if the feed carries no author names at all)
+      if (f.authors) { // keep only stories by the listed writers; the author comes from the feed, else from the article page (cached by URL)
         const norm = x => (x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
-        if (list.some(i => i.by)) {
-          const n0 = list.length;
-          list = list.filter(i => f.authors.some(a => norm(i.by).includes(a)));
-          note = ` (${n0 - list.length} by other writers skipped)`;
-        } else note = " (WARNING: feed has no author names, author filter not applied)";
+        const cache = new Map((prev.items || []).filter(i => i.by).map(i => [i.url, i.by]));
+        await Promise.all(list.map(async i => {
+          if (i.by) return;
+          if (cache.has(i.url)) { i.by = cache.get(i.url); return; }
+          try {
+            const pr = await fetch(i.url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+            if (pr.ok) i.by = pageAuthor(await pr.text());
+          } catch {}
+        }));
+        const n0 = list.length, unknown = list.filter(i => !i.by).length;
+        list = list.filter(i => i.by && f.authors.some(a => norm(i.by).includes(a)));
+        note = ` (${n0 - list.length} skipped: other writers${unknown ? `, ${unknown} author not found` : ""})`;
       }
       const got = list.sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, 15);
       if (!got.length && !f.authors) throw new Error("no items found");
