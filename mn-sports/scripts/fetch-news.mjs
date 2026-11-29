@@ -11,8 +11,6 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
-  {team: "twins", src: "Twins Daily", url: "https://twinsdaily.com/news-rumors/minnesota-twins/?d=1&rss=1",
-   authors: ["nick nelson", "john bonnes", "cody christie", "randballs"]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],

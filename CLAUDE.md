@@ -11,7 +11,7 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 ## Files
 - `mn-sports/index.html` — the whole app (CSS + JS inline). Scores, schedule, picks game, headlines.
 - `mn-sports/team.html` — per-team page (`?team=vikings|timberwolves|twins|wild|united|lynx`): news, division standings, last 5/next 3, stat leaders.
-- `mn-sports/scripts/fetch-news.mjs` — RSS/Atom fetcher (Athletic, Twins Daily, Daily Gopher, Pioneer Press) -> `news-extra.json` (`OUT` env). Run by `.github/workflows/news.yml`.
+- `mn-sports/scripts/fetch-news.mjs` — RSS/Atom fetcher (Athletic, Daily Gopher, Pioneer Press; Twins Daily was removed; `authors` option can filter a feed by writer via the article byline) -> `news-extra.json` (`OUT` env). Run by `.github/workflows/news.yml`.
 - `mn-sports/mnsports.png` — header logo (transparent background).
 
 ## Architecture notes
