@@ -559,7 +559,7 @@ function card(g,mode){
     <div class="opp"><em>${g.home?"vs":"at"}</em>${nameRec(g.opp,recFor(g,"o"))}</div>
     <div class="sub">${extra}${pk.pill}</div>${pk.row}</div></div>`;
 }
-let recapShow=null;
+let recapShow=false;
 function render(){
   const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
   const cap=new Date();cap.setHours(0,0,0,0);cap.setDate(cap.getDate()+15);
@@ -570,7 +570,7 @@ function render(){
   const nextDays=[7,14].find(d=>d>days&&cntTo(d)>list.length)||14,added=cntTo(nextDays)-list.length;
   let html="",last="";
   if(rec.length){
-    const showRec=recapShow===null?new Date().getHours()<19:recapShow;
+    const showRec=recapShow;
     html+=`<h2>Last night's scores <a href="#" class="shl" id="recapToggle">${showRec?"hide":"show"}</a></h2>`+(showRec?rec.map(g=>card(g,"final")).join(""):"");
     if(list.length)html+=`<div style="height:20px"></div>`;
   }
@@ -591,7 +591,7 @@ function render(){
 out.addEventListener("click",e=>{
   const a=e.target.closest("#recapToggle");if(!a)return;
   e.preventDefault();
-  const cur=recapShow===null?new Date().getHours()<19:recapShow;
+  const cur=recapShow;
   recapShow=!cur;render();
 });
 const themeBtn=document.getElementById("theme");
