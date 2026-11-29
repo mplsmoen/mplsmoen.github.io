@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-29T17:33:29.927Z",
+ "updated": "2026-11-29T17:37:18.378Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "twins|Twins Daily": "ok 12 (WARNING: feed has no author names, author filter not applied)",
-  "timberwolves|The Athletic": "ok 15",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "twins|Twins Daily": "ok 9 (3 skipped: other writers)"
  },
  "items": [
   {
@@ -21,15 +21,8 @@
    "title": "Jeff Hoffman, Kevin Ginkel and Jeremy Zoll’s Key Bullpen Trait",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/jeff-hoffman-kevin-ginkel-and-jeremy-zolls-key-bullpen-trait-r21529/",
    "ts": "2026-11-29T17:21:10.000Z",
-   "desc": "Jeremy Zoll had an opportunity to reshape parts of the Twins roster at last season’s trade deadline. One of his most important additions was Jeff Hoffman, who arrived to help stabilize the back end of Minnesota’s bullpen. Now, in his first full offseason leading the front office, Zoll has target..."
-  },
-  {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "Edmundo Sosa Signing Could Give Twins Two Extra Bench Spots",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/edmundo-sosa-signing-could-give-twins-two-extra-bench-spots-r21531/",
-   "ts": "2026-11-29T16:03:02.000Z",
-   "desc": "The value of Edmundo Sosa’s signing for the Minnesota Twins might have less to do with where (or whether) he plays each day than with how many players the Twins no longer need to carry because of him. Sosa is a useful player in his own right. The 30-year-old agreed to a two-year, $17.5-mi..."
+   "desc": "Jeremy Zoll had an opportunity to reshape parts of the Twins roster at last season’s trade deadline. One of his most important additions was Jeff Hoffman, who arrived to help stabilize the back end of Minnesota’s bullpen. Now, in his first full offseason leading the front office, Zoll has target...",
+   "by": "25-cody-christie"
   },
   {
    "team": "twins",
@@ -37,7 +30,8 @@
    "title": "Don't Look Now: Minnesota's 2027 Spending Could Set Up a Huge 2028",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/dont-look-now-minnesotas-2027-spending-could-set-up-a-huge-2028-r21512/",
    "ts": "2026-11-29T15:05:01.000Z",
-   "desc": "The Minnesota Twins are taking a different approach to building their roster this offseason. After several years of payroll reductions, the organization is making a substantial investment in its 2027 team. The additions of Ryan Jeffers on a $23.15-million qualifying offer and Sonny Gray on a two..."
+   "desc": "The Minnesota Twins are taking a different approach to building their roster this offseason. After several years of payroll reductions, the organization is making a substantial investment in its 2027 team. The additions of Ryan Jeffers on a $23.15-million qualifying offer and Sonny Gray on a two...",
+   "by": "25-cody-christie"
   },
   {
    "team": "twins",
@@ -45,7 +39,8 @@
    "title": "The Twins Aren't Alone. The AL Central Means Business.",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/the-twins-arent-alone-the-al-central-means-business-r21528/",
    "ts": "2026-11-29T12:32:00.000Z",
-   "desc": "We're only about a month into the offseason, but already the AL Central has made collectively made a big statement. The Minnesota Twins are leading that charge, having invested nearly $90 million between the signings of Ryan Jeffers, Sonny Gray and Kevin Ginkel. But they're hardly alone in break..."
+   "desc": "We're only about a month into the offseason, but already the AL Central has made collectively made a big statement. The Minnesota Twins are leading that charge, having invested nearly $90 million between the signings of Ryan Jeffers, Sonny Gray and Kevin Ginkel. But they're hardly alone in break...",
+   "by": "18-nick-nelson"
   },
   {
    "team": "twins",
@@ -62,7 +57,8 @@
    "title": "Utilityman Edmundo Sosa To Join The Twins on a Two-Year Deal",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/utilityman-edmundo-sosa-to-join-the-twins-on-a-two-year-deal-r21530/",
    "ts": "2026-11-29T04:28:00.000Z",
-   "desc": "The Twins have agreed to a two-year contract with free-agent infielder Edmundo Sosa, according to Jeff Passan. The deal is worth $17.5 million. Sosa, 30, broke in with the Cardinals and had been with the Phillies since 2022. He hit .247/.283/.429 with nine home runs in 250 plate appearances..."
+   "desc": "The Twins have agreed to a two-year contract with free-agent infielder Edmundo Sosa, according to Jeff Passan. The deal is worth $17.5 million. Sosa, 30, broke in with the Cardinals and had been with the Phillies since 2022. He hit .247/.283/.429 with nine home runs in 250 plate appearances...",
+   "by": "4-john-bonnes"
   },
   {
    "team": "gophers",
@@ -109,7 +105,8 @@
    "title": "Walker Jenkins Still Has Work to Do to Claim a Twins Opening Day Job",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/walker-jenkins-still-has-work-to-do-to-claim-a-twins-opening-day-job-r21515/",
    "ts": "2026-11-28T14:08:01.000Z",
-   "desc": "The Minnesota Twins made some significant changes to their outfield last week, removing Trevor Larnach and Matt Wallner from the 40-man roster. Those decisions created additional opportunities for younger players, and Walker Jenkins appears to be one of the biggest beneficiaries. However, an Ope..."
+   "desc": "The Minnesota Twins made some significant changes to their outfield last week, removing Trevor Larnach and Matt Wallner from the 40-man roster. Those decisions created additional opportunities for younger players, and Walker Jenkins appears to be one of the biggest beneficiaries. However, an Ope...",
+   "by": "25-cody-christie"
   },
   {
    "team": "twins",
@@ -117,7 +114,8 @@
    "title": "Baseball America Calls 2022 MLB Draft a “Dud,” But Twins May Have Avoided It",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/baseball-america-calls-2022-mlb-draft-a-%E2%80%9Cdud%E2%80%9D-but-twins-may-have-avoided-it-r21510/",
    "ts": "2026-11-28T12:13:01.000Z",
-   "desc": "The 2022 MLB Draft isn't going to be remembered as one of the better draft classes in recent baseball history. In fact, Baseball America recently declared the first round “a dud” after examining how many of those selections have failed to establish themselves in professional baseball. However, t..."
+   "desc": "The 2022 MLB Draft isn't going to be remembered as one of the better draft classes in recent baseball history. In fact, Baseball America recently declared the first round “a dud” after examining how many of those selections have failed to establish themselves in professional baseball. However, t...",
+   "by": "25-cody-christie"
   },
   {
    "team": "wild",
@@ -148,14 +146,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27211826/2026-11-27T225131Z_876684082_MT1USATODAY30458478_RTRMADP_3_NHL-COLORADO-AVALANCHE-AT-MINNESOTA-WILD-scaled.jpg"
   },
   {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "Ryan Fitzgerald Returns to the Twins on MLB Deal",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/ryan-fitzgerald-returns-to-the-twins-on-mlb-deal-r21525/",
-   "ts": "2026-11-28T01:28:00.000Z",
-   "desc": "News broke on Friday night that the Twins have veteran utility infielder Ryan Fitzgerald have agreed to terms. It is a one-year, MLB contract, meaning he has a spot on the team's 40-man roster, and he's got two options remaining. Last offseason, the Twins DFAd Fitzgerald and he was claimed..."
-  },
-  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers in Madison for Paul Bunyan’s Axe",
@@ -171,15 +161,8 @@
    "title": "4 Ways the Twins Could Get Creative to Reach the Proposed Salary Floor",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/4-ways-the-twins-could-get-creative-to-reach-the-proposed-salary-floor-r21452/",
    "ts": "2026-11-27T17:40:02.000Z",
-   "desc": "Major League Baseball owners have made it clear that they want a salary cap and floor included in the next Collective Bargaining Agreement. The proposal is designed to address the growing financial disparity between large- and small-market teams, while establishing a more consistent spending str..."
-  },
-  {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "Forum Friday: Bauers' Plan B, 2026 Free Agency, Donaldson's Talk, Pohlads' Sale, Lewis' Farewell",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/forum-friday-bauers-plan-b-2026-free-agency-donaldsons-talk-pohlads-sale-lewis-farewell-r21523/",
-   "ts": "2026-11-27T15:00:00.000Z",
-   "desc": "The forums are buzzing with reactions to the Twins' roster moves and front office news. This week's roundup covers five threads: the search for a Jake Bauers replacement, the impact of Skubal's contract on financial flexibility, Josh Donaldson's podcast remarks, Charley Walters' sale speculation..."
+   "desc": "Major League Baseball owners have made it clear that they want a salary cap and floor included in the next Collective Bargaining Agreement. The proposal is designed to address the growing financial disparity between large- and small-market teams, while establishing a more consistent spending str...",
+   "by": "25-cody-christie"
   },
   {
    "team": "twins",
@@ -187,7 +170,8 @@
    "title": "What’s Left on the Twins’ Offseason Shopping List",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/whats-left-on-the-twins-offseason-shopping-list-r21521/",
    "ts": "2026-11-27T12:37:02.000Z",
-   "desc": "The Minnesota Twins wasted little time getting their offseason started. The team brought back catcher Ryan Jeffers on his $23.15 million qualifying offer, reunited with starting pitcher Sonny Gray on a two-year contract, and added reliever Kevin Ginkel on a two-year deal. Minnesota also traded R..."
+   "desc": "The Minnesota Twins wasted little time getting their offseason started. The team brought back catcher Ryan Jeffers on his $23.15 million qualifying offer, reunited with starting pitcher Sonny Gray on a two-year contract, and added reliever Kevin Ginkel on a two-year deal. Minnesota also traded R...",
+   "by": "25-cody-christie"
   },
   {
    "team": "wild",
@@ -232,7 +216,8 @@
    "title": "Did Luke Keaschall Have One of MLB’s Most Underrated Seasons in 2026?",
    "url": "https://twinsdaily.com/minnesota-twins-news/twins/did-luke-keaschall-have-one-of-mlbs-most-underrated-seasons-in-2026-r21498/",
    "ts": "2026-11-26T16:09:01.000Z",
-   "desc": "Luke Keaschall entered the 2026 season with plenty of expectations after an impressive rookie campaign. The young infielder hit .302/.382/.445 with a .827 OPS in 49 games during his debut season. He also demonstrated an ability to impact games with his speed, stealing 14 bases while looking like..."
+   "desc": "Luke Keaschall entered the 2026 season with plenty of expectations after an impressive rookie campaign. The young infielder hit .302/.382/.445 with a .827 OPS in 49 games during his debut season. He also demonstrated an ability to impact games with his speed, stealing 14 bases while looking like...",
+   "by": "25-cody-christie"
   },
   {
    "team": "gophers",
