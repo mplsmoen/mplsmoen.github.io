@@ -11,7 +11,8 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
-  {team: "twins", src: "Twins Daily", url: "https://twinsdaily.com/news-rumors/minnesota-twins/?d=1&rss=1"},
+  {team: "twins", src: "Twins Daily", url: "https://twinsdaily.com/news-rumors/minnesota-twins/?d=1&rss=1",
+   authors: ["nick nelson", "john bonnes", "cody christie", "randballs"]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -42,7 +43,8 @@ export function parseFeed(xml) {
     const d = new Date(tag(b, "pubDate") || tag(b, "published") || tag(b, "updated") || tag(b, "dc:date"));
     const desc = (tag(b, "description") || tag(b, "summary") || tag(b, "content:encoded") || tag(b, "content")).replace(/\s+/g, " ").trim();
     const img = findImg(b);
-    return {title: tag(b, "title"), url, ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(img ? {img} : {})};
+    const by = (tag(b, "dc:creator") || tag(b, "author") || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    return {title: tag(b, "title"), url, ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(img ? {img} : {}), ...(by ? {by} : {})};
   }).filter(i => i.title && i.url && i.ts);
 }
 
@@ -55,10 +57,20 @@ async function main() {
     try {
       const r = await fetch(f.url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
       if (!r.ok) throw new Error("HTTP " + r.status);
-      const got = parseFeed(await r.text()).sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, 15);
-      if (!got.length) throw new Error("no items found");
+      let list = parseFeed(await r.text());
+      let note = "";
+      if (f.authors) { // keep only stories by the listed writers (fail open if the feed carries no author names at all)
+        const norm = x => (x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
+        if (list.some(i => i.by)) {
+          const n0 = list.length;
+          list = list.filter(i => f.authors.some(a => norm(i.by).includes(a)));
+          note = ` (${n0 - list.length} by other writers skipped)`;
+        } else note = " (WARNING: feed has no author names, author filter not applied)";
+      }
+      const got = list.sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, 15);
+      if (!got.length && !f.authors) throw new Error("no items found");
       got.forEach(i => items.push({team: f.team, src: f.src, ...i}));
-      status[key] = "ok " + got.length;
+      status[key] = "ok " + got.length + (typeof note === "string" ? note : "");
     } catch (e) {
       status[key] = "error: " + e.message;
       (prev.items || []).filter(i => i.team === f.team && i.src === f.src).forEach(i => items.push(i)); // keep the last good copy
