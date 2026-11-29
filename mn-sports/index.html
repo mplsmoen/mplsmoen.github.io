@@ -469,7 +469,7 @@ const SECTIONS=[
   {id:"gophers",n:"Gophers",teams:TEAMS.filter(t=>t.g==="gopher").map(t=>t.n)}
 ];
 const secOf=n=>SECTIONS.find(x=>x.teams.includes(n));
-const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(wild|minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i,gophers:/\b(gophers?|minnesota)\b/i};
+const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(Wild|Minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i,gophers:/\b(gophers?|minnesota)\b/i};
 const headHas=(sid,h)=>!HEADRX[sid]||HEADRX[sid].test(h);
 let ORDER=[];try{ORDER=JSON.parse(localStorage.getItem("mn-order")||"[]")}catch(e){}
 let SORTNEW=false;try{SORTNEW=localStorage.getItem("mn-sortnew")==="1"}catch(e){}

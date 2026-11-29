@@ -97,7 +97,7 @@ let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
 applyTheme(theme);
 themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);try{localStorage.setItem("mn-theme",theme)}catch(e){}};
 
-const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(wild|minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i};
+const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(Wild|Minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i};
 // ---- News: same sources and filter as the main page (ESPN + news-extra.json), newest 10 ----
 async function loadNews(){
   const all=[],seen=new Set();
