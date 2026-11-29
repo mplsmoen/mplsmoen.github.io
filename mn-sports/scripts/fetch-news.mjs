@@ -21,7 +21,18 @@ const FEEDS = [
 
 const dec = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"')
   .replace(/&#0?39;|&apos;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n)).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").trim();
-const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, "i")); return m ? dec(m[1]) : ""; };
+const tag = (x, t) => { const m = x.match(new RegExp(`<${t}(?![\\w:-])[^>]*>([\\s\\S]*?)</${t}>`, "i")); return m ? dec(m[1]) : ""; };
+const unesc = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, "&");
+
+// Finds a story photo: media:content / media:thumbnail, an image enclosure, or the first <img> in the item's HTML
+function findImg(b) {
+  let m = b.match(/<media:(?:content|thumbnail)\b[^>]*?\burl=["']([^"']+)["']/i);
+  if (!m) { const e = b.match(/<enclosure\b[^>]*>/i); if (e && /image\//i.test(e[0])) m = e[0].match(/\burl=["']([^"']+)["']/i); }
+  if (!m) m = unesc(b).match(/<img\b[^>]*?\bsrc=["']([^"']+)["']/i);
+  let u = m ? unesc(m[1]).trim() : "";
+  if (u.startsWith("//")) u = "https:" + u;
+  return /^https:\/\//i.test(u) && !/(1x1|pixel|spacer|\.(mp4|mov|m3u8)(\?|$))/i.test(u) ? u : "";
+}
 
 export function parseFeed(xml) {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) || [];
@@ -29,8 +40,9 @@ export function parseFeed(xml) {
     let url = tag(b, "link");
     if (!url) { const m = b.match(/<link[^>]*href="([^"]+)"/i); url = m ? m[1] : ""; }
     const d = new Date(tag(b, "pubDate") || tag(b, "published") || tag(b, "updated") || tag(b, "dc:date"));
-    const desc = (tag(b, "description") || tag(b, "summary")).replace(/\s+/g, " ").trim();
-    return {title: tag(b, "title"), url, ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc};
+    const desc = (tag(b, "description") || tag(b, "summary") || tag(b, "content:encoded") || tag(b, "content")).replace(/\s+/g, " ").trim();
+    const img = findImg(b);
+    return {title: tag(b, "title"), url, ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(img ? {img} : {})};
   }).filter(i => i.title && i.url && i.ts);
 }
 
