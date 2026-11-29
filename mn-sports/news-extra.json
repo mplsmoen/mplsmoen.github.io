@@ -1,20 +1,28 @@
 {
- "updated": "2026-11-29T15:36:58.589Z",
+ "updated": "2026-11-29T16:39:23.162Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
   "twins|Twins Daily": "ok 12"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "Twins Daily",
+   "title": "Edmundo Sosa Signing Could Give Twins Two Extra Bench Spots",
+   "url": "https://twinsdaily.com/minnesota-twins-news/twins/edmundo-sosa-signing-could-give-twins-two-extra-bench-spots-r21531/",
+   "ts": "2026-11-29T16:03:02.000Z",
+   "desc": "&#xA0; The value of Edmundo Sosa&#x2019;s signing for the Minnesota Twins might have less to do with where (or whether) he plays each day than with how many players the Twins no longer need to carry because of him.&#xA0;Sosa is a useful player in his own right. The 30-year-old agreed to a two-year, $17.5-mi..."
+  },
   {
    "team": "twins",
    "src": "Twins Daily",
@@ -273,14 +281,6 @@
    "ts": "2026-11-26T03:49:54.000Z",
    "desc": "The 32-year-old Ginkel struck out 72 batters in 67 2/3 innings last season for the Arizona Diamondbacks.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25222401/GettyImages-2296990436-scaled.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "Twins Daily",
-   "title": "BREAKING: Twins to Sign Reliever Kevin Ginkel to Two-Year Deal",
-   "url": "https://twinsdaily.com/minnesota-twins-news/twins/breaking-twins-to-sign-reliever-kevin-ginkel-to-two-year-deal-r21516/",
-   "ts": "2026-11-26T03:30:00.000Z",
-   "desc": "The Twins' bullpen has long been a fearsome lair of the slider monsters. That will continue in 2027, as the team signed slider specialist and long-time Diamondbacks setup man Kevin Ginkel to a two-year deal worth $18 million. Mark Feinsand of MLB.com broke the news on Twitter. Ginkel,..."
   },
   {
    "team": "gophers",
