@@ -130,8 +130,8 @@ h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mut
 @media (max-width:1099px){.tools{position:static;max-width:none;padding:12px 16px 0}.layout header{padding-top:12px}.tools .picksbtn{font-size:13px;padding:8px 12px}}
 .layout header,.layout footer{max-width:none;margin:0}
 .side{margin-top:104px;min-width:0}
-#mag{display:none}
-@media (min-width:1100px){#mag{display:block}#newslist,.nfoot{display:none}.game{grid-template-columns:78px 1fr;gap:12px;padding:10px 12px}}
+#newslist,.nfoot{display:none}
+@media (min-width:1100px){.game{grid-template-columns:78px 1fr;gap:12px;padding:10px 12px}}
 .mag{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start;padding:14px 20px 30px}
 .mcol{min-width:0;padding:0 20px}
 .mcol:first-child{padding-left:0}
@@ -181,11 +181,11 @@ a.mk:hover{text-decoration:underline}
 .nm{display:block;font-size:12px;color:var(--mute);margin-top:3px}
 .nm b{font-weight:600;color:color-mix(in srgb,var(--c) 55%,var(--ink))}
 .nmore{display:block;width:100%;border:0;border-top:1px solid var(--line);background:transparent;color:var(--mute);padding:10px 0 6px;font:600 13px Barlow,sans-serif;cursor:pointer}
-@media (max-width:1099px){.layout{display:flex;flex-direction:column}.col{display:contents}.layout header{order:1}.side{order:2;margin-top:0}.newsblk{order:3}.layout footer{order:4;width:100%}main{padding:0 20px 20px}}
+@media (max-width:1099px){.layout{display:flex;flex-direction:column}.col{display:contents}.layout header{order:1}.newsblk{order:2}.side{order:3;margin-top:0}.mag{grid-template-columns:minmax(0,1fr);padding-bottom:20px}.mcol{padding:0}.mcol+.mcol{border-left:0;border-top:1px solid var(--line);margin-top:18px;padding-top:18px}.layout footer{order:4;width:100%}main{padding:0 20px 20px}}
 .msg{padding:30px 0;color:var(--mute)}
 #diag{margin-bottom:8px}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:13px}
-@media (max-width:480px){.game{grid-template-columns:76px 1fr;gap:12px}.logo{font-size:60px}}
+@media (max-width:480px){.game{grid-template-columns:76px 1fr;gap:12px}.logo{font-size:60px}.mag{padding:10px 16px 20px}.mst.feat .mh{font-size:23px}}
 </style>
 </head>
 <body>
@@ -528,7 +528,6 @@ function renderMag(){
   el.innerHTML=`<div class="mag"><div class="mcol">${top.map(n=>card(n,"feat",true,true)).join("")}</div><div class="mcol">${rest.map(n=>card(n,"sm",false,false)).join("")}</div></div>`;
 }
 // Header logo takes the colors of whichever team leads the news section on screen
-const WIDE=matchMedia("(min-width:1100px)");
 function hexRgb(h){h=h.replace("#","");return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))}
 function lum(c){return c.map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0)}
 function readable(hex,light){
@@ -539,14 +538,12 @@ function readable(hex,light){
 function paintLogo(){
   const el=document.getElementById("logo");if(!el)return;
   let sid=null;
-  if(WIDE.matches){const n=NEWS.find(n=>{const x=SECTIONS.find(y=>y.id===n.sid);return x&&secShown(x)});sid=n&&n.sid}
-  else{const x=orderedSections().find(x=>secShown(x)&&NEWS.some(n=>n.sid===x.id));sid=x&&x.id}
+  const n=NEWS.find(n=>{const x=SECTIONS.find(y=>y.id===n.sid);return x&&secShown(x)});sid=n&&n.sid;
   const x=sid&&SECTIONS.find(y=>y.id===sid);
   if(!x){el.style.removeProperty("--l1");el.style.removeProperty("--l2");return}
   const t=TEAMS.find(y=>y.n===x.teams[0]),light=document.documentElement.dataset.theme==="light";
   el.style.setProperty("--l1",readable(t.c,light));el.style.setProperty("--l2",readable(t.c2,light));
 }
-WIDE.addEventListener("change",paintLogo);
 function renderNews(){
   renderMag();paintLogo();
   const el=document.getElementById("newslist");if(!el)return;
