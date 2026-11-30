@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-30T05:08:11.287Z",
+ "updated": "2026-11-30T06:47:09.505Z",
  "status": {
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403"
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
@@ -31,16 +31,6 @@
    "ts": "2026-11-29T04:39:10.000Z",
    "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28233449/2026-09-30T210208Z_875578704_MT1USATODAY29960999_RTRMADP_3_MLB-WILDCARD-PHILADELPHIA-PHILLIES-AT-ATLANTA-BRAVES-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers lose to Cal 66-54 in Sioux Falls",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41847/gophers-lose-to-cal-66-54-in-sioux-falls",
-   "ts": "2026-11-29T03:33:38.000Z",
-   "desc": "Meeting on a neutral site, the Cal Golden Bears handed Minnesota their first loss of the season with a 66-54 win. In a low-scoring affair, Micheal Cooper scored 24 points off the bench to lead all scorers. Minnesota took a 46-48 lead when Kai Shinholster hit a basket in the lane with 10:38 to play. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303962424.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "wild",
@@ -275,6 +265,16 @@
    "ts": "2026-11-24T17:01:27.000Z",
    "desc": "A January return for DiVincenzo would mark one of the fastest recoveries from a torn Achilles in NBA history.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24095154/GettyImages-2203527681-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: RoWINg to Wisconsin – Opponent Preview",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41836/minnesota-football-rowing-to-wisconsin-opponent-preview",
+   "ts": "2026-11-24T14:45:00.000Z",
+   "desc": "The Minnesota Golden Gophers (6-5) will cross the border on Black Friday to close out the regular season against the Wisconsin Badgers (7-4) in their annual rivalry battle for Paul Bunyan’s Axe. Can they score on offense? Under second-year offensive coordinator Jeff Grimes, Wisconsin has pivoted away from the failed “Dairy Raid” offense to be […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY29808015663971560.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
