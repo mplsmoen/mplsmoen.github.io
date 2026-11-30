@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concert Log</title>
+<meta name="description" content="Every concert I've been to since 1993: this week in concert history, venues, bands and setlists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121214; --panel:#1b1b1f; --panel2:#24242a; --line:#2e2e35;
+  --ink:#ececef; --ink2:#a9a9b3; --ink3:#74747e;
+  --accent:#e2563d; --accent-soft:color-mix(in srgb,var(--accent) 18%,transparent);
+  --bar:#d9573f; --star:#f2c14e;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#f6f4f0; --panel:#ffffff; --panel2:#f0ede7; --line:#e2ddd4;
+  --ink:#1c1b1a; --ink2:#5d5a55; --ink3:#8b8780;
+  --accent:#c2412a; --bar:#c94a33; --star:#c9930f;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font:italic 800 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;text-decoration:none;text-transform:uppercase}
+.logo span{color:var(--accent)}
+.sub{color:var(--ink2);font-size:14px;flex:1}
+.iconbtn{margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center}
+.iconbtn:hover{background:var(--panel2)}
+h2{font:700 22px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.6px;margin:0}
+h3{font:600 17px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:0 0 10px;color:var(--ink2)}
+section{margin:28px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.star{color:var(--star);font-size:.85em;margin-left:3px}
+.muted{color:var(--ink3)}
+.link{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.link:hover{text-decoration:underline;text-underline-offset:2px}
+
+/* stat tiles */
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tile b{display:block;font:700 34px/1 "Barlow Condensed",sans-serif}
+.tile span{color:var(--ink2);font-size:13px}
+
+/* this week */
+.weekhead{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.weekhead .range{color:var(--ink2);flex:1;white-space:nowrap}
+.wbtns{display:flex;gap:6px}
+.pill{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:13px}
+.pill:hover{background:var(--panel2)}
+.pill.on{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+.ann{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.ac{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px}
+.ac .ago{font:700 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.6px;color:var(--accent)}
+.ac .hl{font-weight:700;font-size:19px;line-height:1.2;margin:6px 0 3px}
+.ac .op{color:var(--ink2);font-size:14px}
+.ac .meta{color:var(--ink3);font-size:13px;margin-top:8px;display:flex;justify-content:space-between;gap:8px}
+.empty{color:var(--ink2);padding:6px 0;grid-column:1/-1;margin:0}
+.also{margin-top:16px}
+.also summary{cursor:pointer;color:var(--ink2);font-size:14px}
+
+/* stats */
+.grid3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
+.yrs{position:relative;display:flex;align-items:flex-end;gap:2px;height:240px;padding-top:6px;border-bottom:1px solid var(--line)}
+.yrs .c{flex:1;height:100%;display:flex;align-items:flex-end;cursor:pointer}
+.yrs .c i{display:block;width:100%;background:var(--bar);border-radius:3px 3px 0 0;min-height:2px}
+.yrs .c:hover i,.yrs .c.on i{background:var(--star)}
+.yaxis{display:flex;justify-content:space-between;color:var(--ink3);font-size:12px;margin-top:4px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:5px 9px;border-radius:6px;white-space:nowrap;z-index:9;display:none}
+.bars{list-style:none;margin:0;padding:0}
+.bars li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:4px 0}
+.bars .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars .ct{font-variant-numeric:tabular-nums;color:var(--ink2);font-size:14px}
+.bars .tr{grid-column:1/-1;height:5px;background:var(--panel2);border-radius:3px}
+.bars .tr i{display:block;height:100%;background:var(--bar);border-radius:3px}
+.seg{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.more{margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.fact{font-size:14px;color:var(--ink2)}
+.fact b{display:block;color:var(--ink);font-size:16px}
+
+/* list */
+.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
+.filters input{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:var(--ink);font:inherit}
+.filters input:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.count{color:var(--ink2);font-size:14px}
+.yr{font:700 20px/1 "Barlow Condensed",sans-serif;margin:22px 0 6px;display:flex;gap:10px;align-items:baseline}
+.yr small{font:400 13px Barlow,sans-serif;color:var(--ink3)}
+.row{display:grid;grid-template-columns:92px 1fr 220px 70px;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:baseline}
+.row .dt{color:var(--ink2);font-size:14px;font-variant-numeric:tabular-nums}
+.row .hl{font-weight:700}
+.row .op{color:var(--ink2);font-size:14px}
+.row .vn{color:var(--ink2);font-size:14px}
+.row .sl{font-size:13px;text-align:right}
+.sl a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.sl a:hover{text-decoration:underline}
+.sl a.exact::before{content:"♪ "}
+footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid var(--line);margin-top:40px}
+
+@media (max-width:900px){
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .grid3{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:78px 1fr;gap:2px 10px}
+  .row .vn{grid-column:2}
+  .row .sl{grid-column:2;text-align:left}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .tile:last-child{grid-column:1/-1}
+  .sub{display:none}
+  .weekhead .range{flex-basis:100%;order:3}
+  .weekhead h2{flex:1}
+  .wbtns{order:4}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./">Concert<span>Log</span></a>
+  <div class="sub" id="sub"></div>
+  <button class="iconbtn" id="theme" title="Toggle light/dark" aria-label="Toggle light/dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></header>
+
+<main class="wrap">
+  <div class="tiles" id="tiles"></div>
+
+  <section id="week">
+    <div class="weekhead">
+      <h2>This Week in Concerts</h2>
+      <span class="range" id="range"></span>
+      <span class="wbtns">
+      <button class="pill" id="wprev" aria-label="Previous week">‹ Prev</button>
+      <button class="pill" id="wnow">This week</button>
+      <button class="pill" id="wnext" aria-label="Next week">Next ›</button>
+      </span>
+    </div>
+    <div class="ann" id="ann"></div>
+    <details class="also" id="also"><summary></summary><div id="alsolist"></div></details>
+  </section>
+
+  <section>
+    <h2 style="margin-bottom:12px">Stats</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3>Shows per year</h3>
+        <div class="yrs" id="yrs"></div>
+        <div class="yaxis" id="yaxis"></div>
+        <div class="facts" id="facts"></div>
+      </div>
+      <div class="card">
+        <h3>Most-visited venues</h3>
+        <ul class="bars" id="venues"></ul>
+        <button class="pill more" id="vmore"></button>
+      </div>
+      <div class="card">
+        <h3>Most-seen bands</h3>
+        <div class="seg" id="bseg">
+          <button class="pill on" data-k="all">All sets</button>
+          <button class="pill" data-k="head">Headlining</button>
+          <button class="pill" data-k="mpls">Minneapolis ★</button>
+        </div>
+        <ul class="bars" id="bands"></ul>
+        <button class="pill more" id="bmore"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="all">
+    <h2>Every Show</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search band, venue or year…" aria-label="Search shows">
+      <button class="pill" id="mplsonly">★ Minneapolis bands</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="list"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span class="star">★</span> = Minneapolis band. <span style="color:var(--accent)">♪ setlist</span> links go to the exact setlist.fm page; plain "setlist" links search setlist.fm.
+  <span id="upd"></span>
+</div></footer>
+<div class="tip" id="tip"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const parse = (d) => { const [y, m, day] = d.split("-").map(Number); return new Date(y, m - 1, day); };
+const fmt = (d) => { const x = parse(d); return `${MON[x.getMonth()]} ${x.getDate()}, ${x.getFullYear()}`; };
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+
+// theme
+const applyTheme = (t) => document.documentElement.setAttribute("data-theme", t);
+applyTheme(store.get("concerts-theme") || "dark");
+$("theme").onclick = () => {
+  const t = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  applyTheme(t); store.set("concerts-theme", t);
+};
+
+// Band identity: "The Jayhawks" == "Jayhawks", "(solo)" etc. ignored.
+const bkey = (n) => n.toLowerCase().replace(/\(.*?\)/g, "").replace(/^the\s+/, "").replace(/[^a-z0-9&]+/g, " ").trim();
+
+let SHOWS = [], BANDNAME = {}, today = new Date();
+today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+
+fetch("concerts.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
+  SHOWS = data.shows.filter((s) => parse(s.d) <= today);
+  // pick the most common spelling as each band's display name
+  const spell = {};
+  for (const s of SHOWS) for (const [n] of s.a) { const k = bkey(n); (spell[k] ||= {})[n] = (spell[k][n] || 0) + 1; }
+  for (const k in spell) BANDNAME[k] = Object.entries(spell[k]).sort((a, b) => b[1] - a[1])[0][0];
+  renderTiles(); renderWeek(); renderYears(); renderVenues(); renderBands(); renderList();
+}).catch(() => { $("list").innerHTML = '<p class="empty">Couldn’t load concerts.json.</p>'; });
+
+function setlistLink(s) {
+  if (s.s) return `<a class="exact" href="${esc(s.s)}" target="_blank" rel="noopener">setlist</a>`;
+  const q = `${s.a[0][0].replace(/\(.*?\)/g, "")} ${s.v}`;
+  return `<a href="https://www.setlist.fm/search?query=${encodeURIComponent(q)}" target="_blank" rel="noopener" title="Search setlist.fm">setlist</a>`;
+}
+const band = (b) => `<button class="link" data-q="${esc(BANDNAME[bkey(b[0])] || b[0])}">${esc(b[0])}</button>${b[1] ? '<span class="star" title="Minneapolis band">★</span>' : ""}`;
+const openers = (s) => s.a.slice(1).map(band).join(" / ");
+
+/* ---------- tiles ---------- */
+function renderTiles() {
+  const bands = new Set(), venues = new Set(), mpls = new Set();
+  let apps = 0, mplsApps = 0;
+  for (const s of SHOWS) { venues.add(s.v.toLowerCase()); for (const b of s.a) { const k = bkey(b[0]); bands.add(k); apps++; if (b[1]) { mpls.add(k); mplsApps++; } } }
+  const first = SHOWS[SHOWS.length - 1].d.slice(0, 4);
+  $("sub").textContent = `Every show since ${first}`;
+  const t = [
+    [SHOWS.length, "shows"],
+    [bands.size, "different bands"],
+    [venues.size, "venues"],
+    [mpls.size, "Minneapolis bands ★"],
+    [Math.round((mplsApps / apps) * 100) + "%", "of sets by local bands"],
+  ];
+  $("tiles").innerHTML = t.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
+}
+
+/* ---------- this week ---------- */
+let weekOffset = 0;
+function renderWeek() {
+  const start = new Date(today); start.setDate(start.getDate() - start.getDay() + weekOffset * 7);
+  const end = new Date(start); end.setDate(end.getDate() + 6);
+  const sameMonth = start.getMonth() === end.getMonth();
+  $("range").textContent = `${MON[start.getMonth()]} ${start.getDate()} – ${sameMonth ? "" : MON[end.getMonth()] + " "}${end.getDate()}, ${end.getFullYear()}`;
+  $("wnow").classList.toggle("on", weekOffset === 0);
+  const refYear = end.getFullYear();
+  const hits = [];
+  for (const s of SHOWS) {
+    const x = parse(s.d);
+    for (const y of [refYear - 1, refYear]) {
+      const shifted = new Date(y, x.getMonth(), x.getDate());
+      if (shifted >= start && shifted <= end) {
+        const ago = y - x.getFullYear();
+        if (ago > 0) hits.push({ s, ago, shifted });
+      }
+    }
+  }
+  hits.sort((a, b) => a.ago - b.ago || a.shifted - b.shifted);
+  const mile = hits.filter((h) => h.ago % 5 === 0), other = hits.filter((h) => h.ago % 5 !== 0);
+  $("ann").innerHTML = mile.length ? mile.map(({ s, ago, shifted }) => `
+    <div class="ac">
+      <div class="ago">${ago} years ago · ${DOW[shifted.getDay()].slice(0, 3)}</div>
+      <div class="hl">${band(s.a[0])}</div>
+      ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
+      <div class="meta"><span>${esc(s.v)} · ${fmt(s.d)}</span><span class="sl">${setlistLink(s)}</span></div>
+    </div>`).join("")
+    : `<p class="empty">No 5, 10, 15… year anniversaries this week${other.length ? " — but see below." : "."}</p>`;
+  $("also").style.display = other.length ? "" : "none";
+  $("also").open = !mile.length;
+  $("also").querySelector("summary").textContent = `${other.length} more show${other.length === 1 ? "" : "s"} from this week in other years`;
+  $("alsolist").innerHTML = other.map(({ s, ago }) => rowHTML(s, `${ago} yr${ago === 1 ? "" : "s"} ago`)).join("");
+}
+$("wprev").onclick = () => { weekOffset--; renderWeek(); };
+$("wnext").onclick = () => { weekOffset++; renderWeek(); };
+$("wnow").onclick = () => { weekOffset = 0; renderWeek(); };
+
+/* ---------- stats ---------- */
+const tip = $("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block"; const r = tip.getBoundingClientRect(); tip.style.left = Math.min(innerWidth - r.width - 8, Math.max(8, e.clientX - r.width / 2)) + "px"; tip.style.top = e.clientY - r.height - 12 + "px"; }
+const hideTip = () => (tip.style.display = "none");
+
+function renderYears() {
+  const by = {};
+  for (const s of SHOWS) by[s.d.slice(0, 4)] = (by[s.d.slice(0, 4)] || 0) + 1;
+  const y0 = +SHOWS[SHOWS.length - 1].d.slice(0, 4), y1 = today.getFullYear();
+  const max = Math.max(...Object.values(by));
+  let h = "";
+  for (let y = y0; y <= y1; y++) h += `<div class="c" data-y="${y}" data-n="${by[y] || 0}"><i style="height:${((by[y] || 0) / max) * 100}%"></i></div>`;
+  $("yrs").innerHTML = h;
+  $("yaxis").innerHTML = `<span>${y0}</span><span>${Math.round((y0 + y1) / 2)}</span><span>${y1}</span>`;
+  $("yrs").onmousemove = (e) => { const c = e.target.closest(".c"); c ? showTip(e, `<b>${c.dataset.y}</b> · ${c.dataset.n} show${c.dataset.n == 1 ? "" : "s"}`) : hideTip(); };
+  $("yrs").onmouseleave = hideTip;
+  $("yrs").onclick = (e) => { const c = e.target.closest(".c"); if (c) search(c.dataset.y); };
+  const best = Object.entries(by).sort((a, b) => b[1] - a[1])[0];
+  const years = y1 - y0 + 1;
+  const dows = Array(7).fill(0); for (const s of SHOWS) dows[parse(s.d).getDay()]++;
+  const bestDow = dows.indexOf(Math.max(...dows));
+  const months = Array(12).fill(0); for (const s of SHOWS) months[parse(s.d).getMonth()]++;
+  const bestMon = months.indexOf(Math.max(...months));
+  $("facts").innerHTML = [
+    [`${best[0]}`, `busiest year (${best[1]} shows)`],
+    [(SHOWS.length / years).toFixed(1), "shows per year"],
+    [DOW[bestDow], `favorite night (${dows[bestDow]})`],
+    [["January","February","March","April","May","June","July","August","September","October","November","December"][bestMon], `busiest month (${months[bestMon]})`],
+  ].map(([v, l]) => `<div class="fact"><b>${v}</b>${l}</div>`).join("");
+}
+
+function barList(el, moreBtn, items, n, onMore) {
+  const max = items[0]?.[1] || 1;
+  el.innerHTML = items.slice(0, n).map(([name, c, star]) => `
+    <li><button class="link nm" data-q="${esc(name)}" title="${esc(name)}">${esc(name)}${star ? '<span class="star">★</span>' : ""}</button><span class="ct">${c}</span>
+    <span class="tr"><i style="width:${(c / max) * 100}%"></i></span></li>`).join("");
+  moreBtn.style.display = items.length > 10 ? "" : "none";
+  moreBtn.textContent = n > 10 ? "Show fewer" : `Show top ${Math.min(items.length, 40)}`;
+  moreBtn.onclick = onMore;
+}
+
+let vN = 10;
+function renderVenues() {
+  const c = {}, name = {};
+  for (const s of SHOWS) { const k = s.v.toLowerCase(); c[k] = (c[k] || 0) + 1; name[k] ||= s.v; }
+  const items = Object.entries(c).sort((a, b) => b[1] - a[1]).map(([k, n]) => [name[k], n]);
+  barList($("venues"), $("vmore"), items, vN, () => { vN = vN > 10 ? 10 : 40; renderVenues(); });
+}
+
+let bMode = "all", bN = 10;
+function renderBands() {
+  const c = {}, local = {};
+  for (const s of SHOWS) s.a.forEach((b, i) => {
+    if (bMode === "head" && i > 0) return;
+    if (bMode === "mpls" && !b[1]) return;
+    const k = bkey(b[0]); c[k] = (c[k] || 0) + 1; if (b[1]) local[k] = 1;
+  });
+  const items = Object.entries(c).sort((a, b) => b[1] - a[1] || BANDNAME[a[0]].localeCompare(BANDNAME[b[0]])).map(([k, n]) => [BANDNAME[k], n, local[k]]);
+  barList($("bands"), $("bmore"), items, bN, () => { bN = bN > 10 ? 10 : 40; renderBands(); });
+}
+$("bseg").onclick = (e) => {
+  const b = e.target.closest("[data-k]"); if (!b) return;
+  bMode = b.dataset.k; bN = 10;
+  for (const x of $("bseg").children) x.classList.toggle("on", x === b);
+  renderBands();
+};
+
+/* ---------- list ---------- */
+let mplsOnly = false;
+function rowHTML(s, dateLabel) {
+  return `<div class="row">
+    <span class="dt">${dateLabel || `${MON[parse(s.d).getMonth()]} ${parse(s.d).getDate()}`}</span>
+    <span><span class="hl">${band(s.a[0])}</span>${s.a.length > 1 ? `<span class="op"> / ${openers(s)}</span>` : ""}</span>
+    <span class="vn"><button class="link" data-q="${esc(s.v)}">${esc(s.v)}</button>${dateLabel ? ` · ${s.d.slice(0, 4)}` : ""}</span>
+    <span class="sl">${setlistLink(s)}</span>
+  </div>`;
+}
+function renderList() {
+  const q = $("q").value.trim().toLowerCase();
+  const terms = q.split(/\s+/).filter(Boolean);
+  const hay = (s) => `${s.d.slice(0, 4)} ${s.v} ${s.a.map((b) => b[0] + " " + bkey(b[0])).join(" ")}`.toLowerCase();
+  // Exact band or venue name (e.g. clicked "Low") -> exact match, so "Nick Lowe" isn't included.
+  const bk = bkey(q), isBand = q && BANDNAME[bk], isVenue = q && SHOWS.some((s) => s.v.toLowerCase() === q);
+  const match = isBand || isVenue
+    ? (s) => (isBand && s.a.some((b) => bkey(b[0]) === bk)) || (isVenue && s.v.toLowerCase() === q)
+    : (s) => terms.every((t) => hay(s).includes(t));
+  const list = SHOWS.filter((s) => (!mplsOnly || s.a.some((b) => b[1])) && match(s));
+  $("count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}`;
+  let h = "", yr = "";
+  const counts = {}; for (const s of list) counts[s.d.slice(0, 4)] = (counts[s.d.slice(0, 4)] || 0) + 1;
+  for (const s of list) {
+    const y = s.d.slice(0, 4);
+    if (y !== yr) { yr = y; h += `<div class="yr">${y} <small>${counts[y]} show${counts[y] === 1 ? "" : "s"}</small></div>`; }
+    h += rowHTML(s);
+  }
+  $("list").innerHTML = h || '<p class="empty">No shows match.</p>';
+  document.querySelectorAll(".yrs .c").forEach((c) => c.classList.toggle("on", q === c.dataset.y));
+}
+function search(q) { $("q").value = q; renderList(); $("all").scrollIntoView({ behavior: "smooth" }); }
+$("q").oninput = renderList;
+$("mplsonly").onclick = () => { mplsOnly = !mplsOnly; $("mplsonly").classList.toggle("on", mplsOnly); renderList(); };
+document.addEventListener("click", (e) => { const b = e.target.closest("button.link[data-q]"); if (b) search(b.dataset.q); });
+</script>
+</body>
+</html>

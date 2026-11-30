@@ -24,3 +24,11 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 - Picks: stored in `localStorage` (`mn-picks`); optional Google sign-in via Firebase Auth + Firestore (`users/{uid}.picksJson`), merged by `u` timestamp with tombstones (`x:1`). Other keys: `mn-theme`, `mn-order`, `mn-sortnew`.
 - Dark theme by default with light/dark toggle (CSS variables, team colors via `color-mix()`). Headline font is Barlow (serif was tried and rejected).
 - Used on desktop mainly, but keep mobile layout working.
+
+## Concert Log (`concerts/`)
+Second, separate project: https://mplsmoen.github.io/concerts/
+- Source: the user's Google Sheet (ID in `concerts/scripts/fetch-sheet.mjs`), tab `concerts`: Date | Venue | HEADLINER / OPENERS (split on "/") | NOTES. **Bold band = Minneapolis band.**
+- `.github/workflows/concerts.yml` (daily + manual + on script changes) downloads the sheet as .xlsx (CSV loses bold), writes `concerts/concerts.json` (`shows: [{d, v, a: [[name, mpls 0/1]], s?: setlist url}]`). Don't hand-edit it.
+- Notes column and other tabs (theater, Belle and Sebastian, dashboard) are deliberately NOT published: notes contain friends' names and the repo is public.
+- Optional `SETLISTFM_KEY` repo secret: exact setlist.fm URLs per headliner+date, cached in `concerts.json` (`setlists`). Without it the page links to a setlist.fm search.
+- `concerts/index.html` = whole app (inline CSS/JS): stat tiles, This Week in Concerts (5/10/15… year anniversaries, Sun–Sat week, prev/next), shows per year, top venues, most-seen bands (all / headlining / Minneapolis), searchable list. Band identity ignores case, leading "The", and "(...)". Theme key `concerts-theme`.

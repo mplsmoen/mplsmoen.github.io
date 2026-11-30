@@ -7,6 +7,7 @@ A collection of simple, standalone HTML apps, hosted for free with GitHub Pages 
 | Project | Description | Live Link |
 |---|---|---|
 | [Minnesota Sports](./mn-sports/) | A dashboard for following Minnesota sports teams: scores, schedules, and standings in one place. | [View live](https://mplsmoen.github.io/mn-sports/) |
+| [Concert Log](./concerts/) | Every concert I've been to since 1993: this week in concert history, venue and band stats, setlist links. | [View live](https://mplsmoen.github.io/concerts/) |
  
 ## Minnesota Sports
  
