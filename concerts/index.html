@@ -111,6 +111,9 @@ section{margin:28px 0}
   .cols .wbtns{flex-basis:100%;height:42px;align-items:center}
   .cols .filters{height:42px;margin:8px 0 0;flex-wrap:nowrap}
   .cols .filters input{min-width:0}
+  .side section{margin:0 0 28px}
+  .side .grid3{grid-template-columns:1fr 1fr}
+  .side .grid3 > .card:first-child{grid-column:1/-1}
   .cols .row{grid-template-columns:72px 1fr auto;gap:2px 12px}
   .cols .row .vn{grid-column:2}
   .cols .row .sl{grid-column:3;grid-row:1}
@@ -161,6 +164,7 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
     <div id="list"></div>
   </section>
 
+  <div class="side">
   <section id="week">
     <div class="weekhead">
       <h2>This Week in Concerts</h2>
@@ -173,7 +177,6 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
     </div>
     <div id="ann"></div>
   </section>
-  </div>
 
   <section>
     <h2 style="margin-bottom:12px">Stats</h2>
@@ -201,6 +204,8 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
       </div>
     </div>
   </section>
+  </div>
+  </div>
 </main>
 
 <footer><div class="wrap">
@@ -382,6 +387,7 @@ $("bseg").onclick = (e) => {
 
 /* ---------- list ---------- */
 let mplsOnly = false, showAll = false;
+const RECENT = 30; // shows listed before "Show all"
 function rowHTML(s, dateLabel) {
   return `<div class="row">
     <span class="dt">${dateLabel || `${MON[parse(s.d).getMonth()]} ${parse(s.d).getDate()}`}</span>
@@ -400,21 +406,21 @@ function renderList() {
     ? (s) => (isBand && s.a.some((b) => bkey(b[0]) === bk)) || (isVenue && s.v.toLowerCase() === q)
     : (s) => terms.every((t) => hay(s).includes(t));
   let list = SHOWS.filter((s) => (!mplsOnly || s.a.some((b) => b[1])) && match(s));
-  // With no search, only the latest year is shown; searching (or clicking a band,
-  // venue or year) searches every year.
-  const curYear = SHOWS[0]?.d.slice(0, 4);
-  const older = !q && !showAll ? list.filter((s) => s.d.slice(0, 4) !== curYear).length : 0;
-  if (older) list = list.filter((s) => s.d.slice(0, 4) === curYear);
-  $("count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}${older ? ` in ${curYear}` : ""}`;
-  let h = "", yr = "";
+  // With no search, only the most recent shows are listed; searching (or clicking a
+  // band, venue or year) searches every year.
+  const total = list.length;
   const counts = {}; for (const s of list) counts[s.d.slice(0, 4)] = (counts[s.d.slice(0, 4)] || 0) + 1;
+  const older = !q && !showAll ? Math.max(0, total - RECENT) : 0;
+  if (older) list = list.slice(0, RECENT);
+  $("count").textContent = older ? `${RECENT} most recent of ${total}` : `${total} show${total === 1 ? "" : "s"}`;
+  let h = "", yr = "";
   for (const s of list) {
     const y = s.d.slice(0, 4);
     if (y !== yr) { yr = y; h += `<div class="yr">${y} <small>${counts[y]} show${counts[y] === 1 ? "" : "s"}</small></div>`; }
     h += rowHTML(s);
   }
-  if (older) h += `<button class="pill more" id="showall">Show ${older} shows from previous years</button>`;
-  else if (showAll && !q) h += `<button class="pill more" id="showall">Hide previous years</button>`;
+  if (older) h += `<button class="pill more" id="showall">Show all ${total} shows</button>`;
+  else if (showAll && !q && total > RECENT) h += `<button class="pill more" id="showall">Show only the ${RECENT} most recent</button>`;
   $("list").innerHTML = h || '<p class="empty">No shows match.</p>';
   const sa = $("showall"); if (sa) sa.onclick = () => { showAll = !showAll; renderList(); };
   document.querySelectorAll(".yrs .c").forEach((c) => c.classList.toggle("on", q === c.dataset.y));
