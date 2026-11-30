@@ -64,8 +64,8 @@ section{margin:28px 0}
 .ac .op{color:var(--ink2);font-size:14px}
 .ac .meta{color:var(--ink3);font-size:13px;margin-top:8px;display:flex;justify-content:space-between;gap:8px}
 .empty{color:var(--ink2);padding:6px 0;grid-column:1/-1;margin:0}
-.also{margin-top:16px}
-.also summary{cursor:pointer;color:var(--ink2);font-size:14px}
+.ac.up{border-left-color:var(--star)}
+.ac.up .ago{color:var(--star)}
 
 /* stats */
 .grid3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
@@ -134,6 +134,11 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
 <main class="wrap">
   <div class="tiles" id="tiles"></div>
 
+  <section id="upcoming" hidden>
+    <div class="weekhead"><h2>Upcoming Concerts</h2><span class="range" id="upcount"></span></div>
+    <div class="ann" id="up"></div>
+  </section>
+
   <section id="week">
     <div class="weekhead">
       <h2>This Week in Concerts</h2>
@@ -145,7 +150,6 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
       </span>
     </div>
     <div class="ann" id="ann"></div>
-    <details class="also" id="also"><summary></summary><div id="alsolist"></div></details>
   </section>
 
   <section>
@@ -212,16 +216,17 @@ $("theme").onclick = () => {
 // Band identity: "The Jayhawks" == "Jayhawks", "(solo)" etc. ignored.
 const bkey = (n) => n.toLowerCase().replace(/\(.*?\)/g, "").replace(/^the\s+/, "").replace(/[^a-z0-9&]+/g, " ").trim();
 
-let SHOWS = [], BANDNAME = {}, today = new Date();
+let SHOWS = [], UPCOMING = [], BANDNAME = {}, today = new Date();
 today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
 fetch("concerts.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
   SHOWS = data.shows.filter((s) => parse(s.d) <= today);
+  UPCOMING = data.shows.filter((s) => parse(s.d) >= today).reverse();
   // pick the most common spelling as each band's display name
   const spell = {};
   for (const s of SHOWS) for (const [n] of s.a) { const k = bkey(n); (spell[k] ||= {})[n] = (spell[k][n] || 0) + 1; }
   for (const k in spell) BANDNAME[k] = Object.entries(spell[k]).sort((a, b) => b[1] - a[1])[0][0];
-  renderTiles(); renderWeek(); renderYears(); renderVenues(); renderBands(); renderList();
+  renderTiles(); renderUpcoming(); renderWeek(); renderYears(); renderVenues(); renderBands(); renderList();
 }).catch(() => { $("list").innerHTML = '<p class="empty">Couldn’t load concerts.json.</p>'; });
 
 function setlistLink(s) {
@@ -249,6 +254,23 @@ function renderTiles() {
   $("tiles").innerHTML = t.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 
+/* ---------- upcoming ---------- */
+function renderUpcoming() {
+  $("upcoming").hidden = !UPCOMING.length;
+  if (!UPCOMING.length) return;
+  $("upcount").textContent = `${UPCOMING.length} show${UPCOMING.length === 1 ? "" : "s"} on the calendar`;
+  $("up").innerHTML = UPCOMING.map((s) => {
+    const x = parse(s.d), days = Math.round((x - today) / 864e5);
+    const when = days === 0 ? "Tonight" : days === 1 ? "Tomorrow" : `In ${days} days · ${DOW[x.getDay()].slice(0, 3)}`;
+    return `<div class="ac up">
+      <div class="ago">${when}</div>
+      <div class="hl">${band(s.a[0])}</div>
+      ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
+      <div class="meta"><span>${esc(s.v)} · ${fmt(s.d)}</span></div>
+    </div>`;
+  }).join("");
+}
+
 /* ---------- this week ---------- */
 let weekOffset = 0;
 function renderWeek() {
@@ -270,19 +292,14 @@ function renderWeek() {
     }
   }
   hits.sort((a, b) => a.ago - b.ago || a.shifted - b.shifted);
-  const mile = hits.filter((h) => h.ago % 5 === 0), other = hits.filter((h) => h.ago % 5 !== 0);
-  $("ann").innerHTML = mile.length ? mile.map(({ s, ago, shifted }) => `
+  const card = ({ s, ago, shifted }) => `
     <div class="ac">
-      <div class="ago">${ago} years ago · ${DOW[shifted.getDay()].slice(0, 3)}</div>
+      <div class="ago">${ago} year${ago === 1 ? "" : "s"} ago · ${DOW[shifted.getDay()].slice(0, 3)}</div>
       <div class="hl">${band(s.a[0])}</div>
       ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
       <div class="meta"><span>${esc(s.v)} · ${fmt(s.d)}</span><span class="sl">${setlistLink(s)}</span></div>
-    </div>`).join("")
-    : `<p class="empty">No 5, 10, 15… year anniversaries this week${other.length ? " — but see below." : "."}</p>`;
-  $("also").style.display = other.length ? "" : "none";
-  $("also").open = !mile.length;
-  $("also").querySelector("summary").textContent = `${other.length} more show${other.length === 1 ? "" : "s"} from this week in other years`;
-  $("alsolist").innerHTML = other.map(({ s, ago }) => rowHTML(s, `${ago} yr${ago === 1 ? "" : "s"} ago`)).join("");
+    </div>`;
+  $("ann").innerHTML = hits.length ? hits.map(card).join("") : '<p class="empty">No shows this week in past years.</p>';
 }
 $("wprev").onclick = () => { weekOffset--; renderWeek(); };
 $("wnext").onclick = () => { weekOffset++; renderWeek(); };
