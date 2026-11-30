@@ -1,19 +1,39 @@
 {
- "updated": "2026-11-30T16:55:29.412Z",
+ "updated": "2026-11-30T17:58:03.759Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Drake Lindsey to enter the transfer portal",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41906/minnesota-football-drake-lindsey-to-enter-the-transfer-portal",
+   "ts": "2026-11-30T17:26:01.000Z",
+   "desc": "The Drake Lindsey era at Minnesota is over. The Golden Gophers’ starting quarterback announced Monday that he will enter the transfer portal with two years of eligibility remaining. Lindsey started all 12 games for Minnesota this season as the offense struggled in its fourth year under offensive coordinator and quarterbacks Greg Harbaugh Jr., who was […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY2998517416258386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Keeping the Core: Minnesota’s transfer portal priorities",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41917/keeping-the-core-minnesotas-transfer-portal-priorities",
+   "ts": "2026-11-30T16:48:30.000Z",
+   "desc": "It is unofficially transfer portal season. The time of year when players go to their social media profiles to announce if they are entering the transfer portal or if they have reached an agreement with their current school’s NIL collective and are going to return. Officially, the portal window is January 4-13. This is when […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2304074542.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
   {
    "team": "timberwolves",
    "src": "The Athletic",
@@ -246,26 +266,6 @@
    "ts": "2026-11-25T14:35:45.000Z",
    "desc": "The defending champion Knicks also still have one life raft for a wild-card spot that they can cling to.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25085716/2026-11-07T025226Z_416185420_MT1USATODAY30294723_RTRMADP_3_NBA-OKLAHOMA-CITY-THUNDER-AT-MEMPHIS-GRIZZLIES-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "2026 Minnesota Golden Gophers in the NFL: Week 11",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41867/2026-minnesota-golden-gophers-in-the-nfl-week-11",
-   "ts": "2026-11-25T14:00:00.000Z",
-   "desc": "Week 11 saw the return of some offensive production from the former Gophers as both Rashod Bateman and Brevyn Span-Ford scored touchdowns this week. Add in a three sack game from Boye Mafe and this was one of the better weeks for Gophers in the NFL this season. Atlanta Falcons Week 12 @ Minnesota Vikings […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2306101844.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Big Ten Football Power Poll: Week Twelve",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41868/big-ten-football-power-poll-week-twelve",
-   "ts": "2026-11-25T13:00:00.000Z",
-   "desc": "Welp. The cream went bad. The Big Ten has successfully eaten itself alive. Are there any actual good teams? Are there any actual bad teams? (Unfortunately the answer to that is yes, and Minnesota lost to at least one and maybe two of them…) There seem to be about 15 teams that on any given […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30419067699132107.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "twins",
