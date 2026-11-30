@@ -12,7 +12,8 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 - `mn-sports/index.html` — the whole app (CSS + JS inline). Scores, schedule, picks game, headlines.
 - `mn-sports/team.html` — per-team page (`?team=vikings|timberwolves|twins|wild|united|lynx`): news, division standings, last 5/next 3, stat leaders.
 - `mn-sports/scripts/fetch-news.mjs` — RSS/Atom fetcher (Athletic, Daily Gopher, Pioneer Press; Twins Daily was removed; `authors` option can filter a feed by writer via the article byline) -> `news-extra.json` (`OUT` env). Run by `.github/workflows/news.yml`.
-- `mn-sports/mnsports.png` — header logo (transparent background).
+- Header logo is text ("MN SPORTS", Barlow Condensed italic) colored by `paintLogo()` with the c/c2 colors of the team leading the news (top magazine story on desktop, first section on mobile); maroon/gold default.
+- `mn-sports/favicon.png`, `apple-touch-icon.png` — maroon square, gold "MN".
 
 ## Architecture notes
 - Data: ESPN public JSON endpoints called from the browser (no key). Other sites can't be read from the browser (CORS), hence the Action. Decided to stay with ESPN rather than API-Sports.
