@@ -1,27 +1,36 @@
 {
- "updated": "2026-11-30T11:34:02.580Z",
+ "updated": "2026-11-30T13:00:16.713Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "twins|The Athletic": "ok 15"
  },
  "items": [
   {
    "team": "wild",
    "src": "The Athletic",
-   "title": "NHL weekend rankings: Senators up, Sabres down and the drama gets even messier",
-   "url": "https://www.nytimes.com/athletic/7823025/2026/11/30/nhl-weekend-rankings-senators-sabres-drama/",
-   "ts": "2026-11-30T11:05:47.000Z",
-   "desc": "The Oscars may be in March, but several NHL teams are already putting up bids for best performance in a drama.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29213735/2026-11-29T003635Z_1011183776_MT1USATODAY30468616_RTRMADP_3_NHL-OTTAWA-SENATORS-AT-CAROLINA-HURRICANES.jpg"
+   "title": "Wild hit 'look in the mirror time' during their toughest stretch of the season",
+   "url": "https://www.nytimes.com/athletic/7823958/2026/11/30/wild-slump-secondary-scoring-special-teams/",
+   "ts": "2026-11-30T12:01:09.000Z",
+   "desc": "The Wild are off to a roaring start in the standings, but this latest funk is the first real test of a season they hope is special.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29235618/GettyImages-2307414112-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "A chicken, a farmer and Clifford: The stories behind Filip Gustavsson’s new Wild mask",
+   "url": "https://www.nytimes.com/athletic/7820992/2026/11/30/wild-filip-gustavsson-mask/",
+   "ts": "2026-11-30T11:30:14.000Z",
+   "desc": "Filip Gustavsson is once again playing games for the Wild, and this season's road mask had a specific inspiration behind the design.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29092046/IMG_9497-scaled.jpg"
   },
   {
    "team": "wild",
@@ -347,15 +356,6 @@
    "ts": "2026-11-23T15:44:43.000Z",
    "desc": "He has nine goals in 25 games despite not playing on Minnesota’s No. 1 power-play unit — a 30-goal pace after scoring 12 as a rookie.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23102425/2026-11-13T021459Z_608359221_MT1USATODAY30348344_RTRMADP_3_NHL-MINNESOTA-WILD-AT-TORONTO-MAPLE-LEAFS-1-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "The Quinn Hughes trade made the Wild a Cup contender. The Canucks’ return is still taking shape",
-   "url": "https://www.nytimes.com/athletic/7801248/2026/11/23/quinn-hughes-trade-canucks-wild-anniversary/",
-   "ts": "2026-11-23T12:10:12.000Z",
-   "desc": "The trade sent four first-round players or picks to Vancouver, but even if it's for less than two years of Hughes, it has built a contender.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22183803/GettyImages-2305797166-scaled.jpg"
   },
   {
    "team": "timberwolves",
