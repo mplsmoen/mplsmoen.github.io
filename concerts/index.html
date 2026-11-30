@@ -180,9 +180,9 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
   </section>
 
   <section id="all">
-    <h2>Every Show</h2>
+    <h2>Shows</h2>
     <div class="filters">
-      <input id="q" type="search" placeholder="Search band, venue or year…" aria-label="Search shows">
+      <input id="q" type="search" placeholder="Search all years: band, venue or year…" aria-label="Search shows">
       <button class="pill" id="mplsonly">★ Minneapolis bands</button>
       <span class="count" id="count"></span>
     </div>
@@ -368,7 +368,7 @@ $("bseg").onclick = (e) => {
 };
 
 /* ---------- list ---------- */
-let mplsOnly = false;
+let mplsOnly = false, showAll = false;
 function rowHTML(s, dateLabel) {
   return `<div class="row">
     <span class="dt">${dateLabel || `${MON[parse(s.d).getMonth()]} ${parse(s.d).getDate()}`}</span>
@@ -386,8 +386,13 @@ function renderList() {
   const match = isBand || isVenue
     ? (s) => (isBand && s.a.some((b) => bkey(b[0]) === bk)) || (isVenue && s.v.toLowerCase() === q)
     : (s) => terms.every((t) => hay(s).includes(t));
-  const list = SHOWS.filter((s) => (!mplsOnly || s.a.some((b) => b[1])) && match(s));
-  $("count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}`;
+  let list = SHOWS.filter((s) => (!mplsOnly || s.a.some((b) => b[1])) && match(s));
+  // With no search, only the latest year is shown; searching (or clicking a band,
+  // venue or year) searches every year.
+  const curYear = SHOWS[0]?.d.slice(0, 4);
+  const older = !q && !showAll ? list.filter((s) => s.d.slice(0, 4) !== curYear).length : 0;
+  if (older) list = list.filter((s) => s.d.slice(0, 4) === curYear);
+  $("count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}${older ? ` in ${curYear}` : ""}`;
   let h = "", yr = "";
   const counts = {}; for (const s of list) counts[s.d.slice(0, 4)] = (counts[s.d.slice(0, 4)] || 0) + 1;
   for (const s of list) {
@@ -395,7 +400,10 @@ function renderList() {
     if (y !== yr) { yr = y; h += `<div class="yr">${y} <small>${counts[y]} show${counts[y] === 1 ? "" : "s"}</small></div>`; }
     h += rowHTML(s);
   }
+  if (older) h += `<button class="pill more" id="showall">Show ${older} shows from previous years</button>`;
+  else if (showAll && !q) h += `<button class="pill more" id="showall">Hide previous years</button>`;
   $("list").innerHTML = h || '<p class="empty">No shows match.</p>';
+  const sa = $("showall"); if (sa) sa.onclick = () => { showAll = !showAll; renderList(); };
   document.querySelectorAll(".yrs .c").forEach((c) => c.classList.toggle("on", q === c.dataset.y));
 }
 function search(q) { $("q").value = q; renderList(); $("all").scrollIntoView({ behavior: "smooth" }); }
