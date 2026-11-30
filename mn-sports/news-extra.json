@@ -1,19 +1,38 @@
 {
- "updated": "2026-11-30T20:18:04.263Z",
+ "updated": "2026-11-30T21:18:41.544Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Twins' bullpen gets stronger with addition of Steven Okert: Sources",
+   "url": "https://www.nytimes.com/athletic/7819717/2026/11/30/twins-sign-steven-okert-mlb-contract-free-agency/",
+   "ts": "2026-11-30T20:35:39.000Z",
+   "desc": "An action-packed November continued with a reunion with the veteran lefty.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28184503/GettyImages-2284567373-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Be careful what you wish for",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41928/minnesota-football-be-careful-what-you-wish-for",
+   "ts": "2026-11-30T20:21:40.000Z",
+   "desc": "“I’m okay with Drake Lindsey leaving.” It’s a sentiment I’ve seen shared by many readers of this site following the news that the Minnesota quarterback is entering the transfer portal after a two-year stint as the Golden Gophers’ starting signal caller. Lindsey started 25 games for Minnesota, and the Gophers were 14-11 in those starts. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30173452389369983.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
   {
    "team": "twins",
    "src": "The Athletic",
@@ -258,16 +277,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25222401/GettyImages-2296990436-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating Wisconsin and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41741/3-keys-to-beating-wisconsin-and-how-to-watch",
-   "ts": "2026-11-25T18:53:25.000Z",
-   "desc": "A Black Friday evening matchup in primetime for the 136th matchup between the Gophers and Badgers. A monumental game for both programs trying to finish the season strong. How to WatchTV: NBCTime: 6:30Stream: Peacock PJ Fleck and the Gophers have won four of the last five matchups with Wisconsin. Can Fleck maintain his dominance over […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gettyimages-2297873710.jpg?quality=90&#038;strip=all&#038;crop=11.4,5.3967956525813,82.4,82.910147100159",
-   "by": "gophernation"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Heat-76ers, Thunder-Timberwolves highlight penultimate night of NBA Cup group play",
@@ -500,15 +509,6 @@
    "ts": "2026-11-20T00:07:23.000Z",
    "desc": "Both teams are interested in making the move, sources told The Athletic, because of reduced travel and an easier path to the finals.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19152115/GettyImages-2259321871-scaled.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Why Sonny Gray believes Twins can win now: 'Near future is very bright in Minnesota'",
-   "url": "https://www.nytimes.com/athletic/7795849/2026/11/19/sonny-gray-twins-win-now-future-very-bright/",
-   "ts": "2026-11-19T21:43:15.000Z",
-   "desc": "“There’s no way I would have come back to Minnesota if I didn’t think we could win,” Gray said.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19155456/GettyImages-1717681217-scaled-e1795122413259.jpg"
   },
   {
    "team": "timberwolves",
