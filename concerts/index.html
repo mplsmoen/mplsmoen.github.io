@@ -149,7 +149,7 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
       <button class="pill" id="wnext" aria-label="Next week">Next ›</button>
       </span>
     </div>
-    <div class="ann" id="ann"></div>
+    <div id="ann"></div>
   </section>
 
   <section>
@@ -292,14 +292,9 @@ function renderWeek() {
     }
   }
   hits.sort((a, b) => a.ago - b.ago || a.shifted - b.shifted);
-  const card = ({ s, ago, shifted }) => `
-    <div class="ac">
-      <div class="ago">${ago} year${ago === 1 ? "" : "s"} ago · ${DOW[shifted.getDay()].slice(0, 3)}</div>
-      <div class="hl">${band(s.a[0])}</div>
-      ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
-      <div class="meta"><span>${esc(s.v)} · ${fmt(s.d)}</span><span class="sl">${setlistLink(s)}</span></div>
-    </div>`;
-  $("ann").innerHTML = hits.length ? hits.map(card).join("") : '<p class="empty">No shows this week in past years.</p>';
+  $("ann").innerHTML = hits.length
+    ? hits.map(({ s, ago }) => rowHTML(s, `${ago} yr${ago === 1 ? "" : "s"} ago`)).join("")
+    : '<p class="empty">No shows this week in past years.</p>';
 }
 $("wprev").onclick = () => { weekOffset--; renderWeek(); };
 $("wnext").onclick = () => { weekOffset++; renderWeek(); };
