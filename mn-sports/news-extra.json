@@ -1,19 +1,29 @@
 {
- "updated": "2026-11-30T21:18:41.544Z",
+ "updated": "2026-11-30T22:34:23.867Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "twins|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers #5 Seed in Pittsburgh Regional of NCAA Volleyball Tournament",
+   "url": "https://www.thedailygopher.com/womens-volleyball/41932/minnesota-gophers-5-seed-in-pittsburgh-regional-ncaa-volleyball-tournament",
+   "ts": "2026-11-30T21:37:52.000Z",
+   "desc": "The Minnesota Golden Gophers volleyball found out their NCAA Tournament path when the brackets were revealed on Sunday evening. The Gophers were awarded the #5 seed in the Pittsburgh Regional and will need to hit the road for all of their NCAA Tournament games. Minnesota will open with a match against unseeded Georgia on Friday […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-30T153614.803.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
   {
    "team": "twins",
    "src": "The Athletic",
@@ -220,16 +230,6 @@
    "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Andy York"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football vs. Wisconsin: Staff Predictions",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41877/minnesota-football-vs-wisconsin-staff-predictions",
-   "ts": "2026-11-26T14:35:00.000Z",
-   "desc": "The Minnesota Golden Gophers (6-5) will cross the border on Black Friday to close out the regular season against the Wisconsin Badgers (7-4) in their annual rivalry battle for Paul Bunyan’s Axe. This Week’s Thoughts: GopherNation: P.J. Fleck does un-P.J. things against Wisconsin. Minnesota keeps the Axe. Andy York: One more walk-off for the Drz to […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/13131413/TDG_Predictions_Crystal_Ball_smaller.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
