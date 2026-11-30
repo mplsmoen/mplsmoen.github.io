@@ -168,13 +168,13 @@ footer{color:var(--ink3);font-size:13px;padding:30px 0 50px;border-top:1px solid
   <section id="week">
     <div class="weekhead">
       <h2>This Week in Concerts</h2>
-      <span class="range" id="range"></span>
       <span class="wbtns">
       <button class="pill" id="wprev" aria-label="Previous week">‹ Prev</button>
       <button class="pill" id="wnow">This week</button>
       <button class="pill" id="wnext" aria-label="Next week">Next ›</button>
       </span>
     </div>
+    <div class="yr" id="range"></div>
     <div id="ann"></div>
   </section>
 
@@ -295,7 +295,7 @@ function renderWeek() {
   const start = new Date(today); start.setDate(start.getDate() - start.getDay() + weekOffset * 7);
   const end = new Date(start); end.setDate(end.getDate() + 6);
   const sameMonth = start.getMonth() === end.getMonth();
-  $("range").textContent = `${MON[start.getMonth()]} ${start.getDate()} – ${sameMonth ? "" : MON[end.getMonth()] + " "}${end.getDate()}, ${end.getFullYear()}`;
+  const rangeText = `${MON[start.getMonth()]} ${start.getDate()} – ${sameMonth ? "" : MON[end.getMonth()] + " "}${end.getDate()}${end.getFullYear() !== today.getFullYear() ? ", " + end.getFullYear() : ""}`;
   $("wnow").classList.toggle("on", weekOffset === 0);
   const refYear = end.getFullYear();
   const hits = [];
@@ -310,6 +310,7 @@ function renderWeek() {
     }
   }
   hits.sort((a, b) => a.ago - b.ago || a.shifted - b.shifted);
+  $("range").innerHTML = `${rangeText} <small>${hits.length} show${hits.length === 1 ? "" : "s"} in past years</small>`;
   $("ann").innerHTML = hits.length
     ? hits.map(({ s, ago }) => rowHTML(s, `${ago} yr${ago === 1 ? "" : "s"} ago`)).join("")
     : '<p class="empty">No shows this week in past years.</p>';
