@@ -190,8 +190,8 @@ function render() {
     const tags = D.sources.filter(s => a.ranks[s.id] && (combined ? !off.has(s.id) : true)).map(s =>
       `<span class="tag${a.ranks[s.id] <= 10 ? " top" : ""}" title="${esc(s.name)}: #${a.ranks[s.id]}">${esc(s.short)} <b>#${a.ranks[s.id]}</b></span>`).join("");
     const every = combined && on.length > 1 && x.n === on.length ? `<span class="tag all">On every list</span>` : "";
-    const art = a.am?.art ? `<img class="art" src="${esc(a.am.art)}" alt="" loading="lazy" width="64" height="64">`
-      : `<div class="art ph" aria-hidden="true">${esc((a.album[0] || "?").toUpperCase())}</div>`;
+    const ph = `<div class="art ph" aria-hidden="true">${esc((a.album[0] || "?").toUpperCase())}</div>`;
+    const art = a.am?.art ? `<img class="art" src="${esc(a.am.art)}" alt="" loading="lazy" width="64" height="64" onerror="this.outerHTML=this.nextElementSibling.innerHTML"><template>${ph}</template>` : ph;
     const link = a.am?.u
       ? `<a class="am" href="${esc(a.am.u)}" target="_blank" rel="noopener">▶ Apple Music</a>`
       : `<a class="am s" href="https://music.apple.com/us/search?term=${encodeURIComponent(a.artist + " " + a.album)}" target="_blank" rel="noopener">Search Apple Music</a>`;
