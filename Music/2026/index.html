@@ -132,7 +132,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;",
 const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 const applyTheme = t => document.documentElement.setAttribute("data-theme", t);
-applyTheme(store.get("music-theme", "dark"));
+applyTheme(store.get("music-theme", "light"));
 $("theme").onclick = () => {
   const t = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
   applyTheme(t); store.set("music-theme", t);
