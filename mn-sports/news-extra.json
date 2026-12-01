@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-01T09:00:35.446Z",
+ "updated": "2026-12-01T11:41:49.518Z",
  "status": {
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "How baseball reached the brink: Why MLB’s owners may risk the 2027 season to get a salary cap",
+   "url": "https://www.nytimes.com/athletic/7827158/2026/12/01/mlb-lockout-salary-cap-owners-franchise-value/",
+   "ts": "2026-12-01T10:30:02.000Z",
+   "desc": "Baseball's owners have done the math, and they believe a salary cap is worth losing games over. The lockout is here.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01010913/GettyImages-2306291708-scaled.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -473,15 +482,6 @@
    "ts": "2026-11-20T18:50:31.000Z",
    "desc": "Larnach, a former first-round pick, slashed .269/.352/.436 in 122 games this past season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20133917/GettyImages-2288807012.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "With Sonny Gray on board, Twins decline to bring back mainstay Bailey Ober: Source",
-   "url": "https://www.nytimes.com/athletic/7798390/2026/11/20/twins-non-tender-bailey-ober/",
-   "ts": "2026-11-20T17:45:19.000Z",
-   "desc": "Ober was the odd man out after the Twins’ spending spree.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20123349/GettyImages-2297311925-scaled.jpg"
   },
   {
    "team": "timberwolves",
