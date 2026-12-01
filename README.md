@@ -8,6 +8,7 @@ A collection of simple, standalone HTML apps, hosted for free with GitHub Pages 
 |---|---|---|
 | [Minnesota Sports](./mn-sports/) | A dashboard for following Minnesota sports teams: scores, schedules, and standings in one place. | [View live](https://mplsmoen.github.io/mn-sports/) |
 | [Concert Log](./concerts/) | Every concert I've been to since 1993: this week in concert history, venue and band stats, setlist links. | [View live](https://mplsmoen.github.io/concerts/) |
+| [Best Albums of 2026](./Music/2026/) | Year-end best album lists (Paste, The Line of Best Fit, Consequence) combined into one ranking, with Apple Music links. | [View live](https://mplsmoen.github.io/Music/2026/) |
  
 ## Minnesota Sports
  

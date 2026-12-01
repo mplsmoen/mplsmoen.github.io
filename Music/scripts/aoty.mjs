@@ -1,0 +1,156 @@
+// Builds Music/<YEAR>/albums.json: fetches each year-end list, merges the same album across lists,
+// and finds it on Apple Music (iTunes Search API). Run by .github/workflows/music.yml, or locally:
+//   node Music/scripts/aoty.mjs            (YEAR=2026 by default)
+// To add a list: add a {id, name, short, url} entry under SOURCES[year]. If the site isn't one of the
+// PARSERS below, the generic parser tries "N. Artist: Album" / "N. Artist – Album" headings; if that
+// finds nothing, write a parser for the site (look at the page's HTML for the rank + title markup).
+import {readFileSync, writeFileSync} from "node:fs";
+import {dirname, join} from "node:path";
+import {fileURLToPath} from "node:url";
+
+const YEAR = process.env.YEAR || "2026";
+const OUT = process.env.OUT || join(dirname(fileURLToPath(import.meta.url)), "..", YEAR, "albums.json");
+
+const SOURCES = {
+  2026: [
+    {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
+    {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
+    {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
+  ],
+};
+
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+export const dec = s => s.replace(/<[^>]+>/g, "").replace(/&#x([0-9a-f]+);/gi, (m, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (m, d) => String.fromCodePoint(+d)).replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+
+// Each parser returns [{rank, artist, album}]
+export const PARSERS = {
+  // <h2>50. Greg Mendez: Beauty Land</h2>
+  "pastemagazine.com": html => headings(html, /^(\d{1,3})\.\s+(.+?):\s+(.+)$/),
+  // <span class="list_number">50</span> ... <h2 class="list_title">Jack White — <i>Frozen Charlotte</i></h2>
+  "consequence.net": html => [...html.matchAll(/class="list_number">\s*(\d+)\s*<[\s\S]{0,1200}?class="list_title">([\s\S]*?)<\/h2>/g)]
+    .map(m => { const [artist, ...rest] = dec(m[2]).split(/\s+[—–]\s+/); return {rank: +m[1], artist, album: rest.join(" — ")}; }),
+  // <h2><div class="... rounded-full ...">11</div><div>You Seem Pretty Sad For A Girl So In Love by Olivia Rodrigo</div></h2>
+  "thelineofbestfit.com": html => [...html.matchAll(/<h2[^>]*>\s*<div[^>]*rounded-full[^>]*>\s*(\d+)\s*<\/div>\s*<div>([\s\S]*?)<\/div>/g)]
+    .map(m => { const t = dec(m[2]), i = t.lastIndexOf(" by "); return {rank: +m[1], artist: t.slice(i + 4), album: t.slice(0, i)}; }),
+};
+function headings(html, re) {
+  return [...html.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/gi)].map(m => dec(m[1]).match(re)).filter(Boolean)
+    .map(m => ({rank: +m[1], artist: m[2].trim(), album: m[3].trim()}));
+}
+const generic = html => headings(html, /^#?(\d{1,3})[.)]?\s+(.+?)(?::|\s[—–-])\s+(.+)$/);
+
+async function get(url, tries = 3) {
+  for (let i = 1; ; i++) {
+    try {
+      const r = await fetch(url, {headers: {"user-agent": UA, accept: "text/html,application/json"}});
+      if (r.ok) return await r.text();
+      if (i >= tries || ![403, 429, 500, 502, 503, 504].includes(r.status)) throw new Error("HTTP " + r.status);
+    } catch (e) { if (i >= tries) throw e; }
+    await sleep(5000 * i);
+  }
+}
+
+async function readList(src) {
+  const host = new URL(src.url).hostname.replace(/^www\./, "");
+  const html = await get(src.url);
+  let items = (PARSERS[host] || generic)(html);
+  if (!items.length && PARSERS[host]) items = generic(html);
+  const seen = new Set();
+  items = items.filter(i => i.artist && i.album && !seen.has(i.rank) && seen.add(i.rank)).sort((a, b) => a.rank - b.rank);
+  if (items.length < 5) throw new Error(`only ${items.length} entries parsed`);
+  return items;
+}
+
+// --- matching ---
+export const norm = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+  .replace(/[‘’ʼ`]/g, "'").replace(/\s*[([][^)\]]*(deluxe|edition|version|remaster|expanded|bonus)[^)\]]*[)\]]/g, "")
+  .replace(/\s+-\s+(ep|single)$/, "").replace(/&/g, " and ").replace(/^the\s+/, "").replace(/[^a-z0-9$@]+/g, "");
+function bigrams(s) { const b = new Map(); for (let i = 0; i < s.length - 1; i++) { const g = s.slice(i, i + 2); b.set(g, (b.get(g) || 0) + 1); } return b; }
+export function sim(a, b) {
+  a = norm(a); b = norm(b);
+  if (a === b) return 1;
+  if (a.length < 2 || b.length < 2) return 0;
+  const A = bigrams(a), B = bigrams(b); let n = 0;
+  for (const [g, c] of A) n += Math.min(c, B.get(g) || 0);
+  return 2 * n / (a.length - 1 + b.length - 1);
+}
+const sameAlbum = (x, y) => sim(x.artist, y.artist) >= 0.8 && sim(x.album, y.album) >= 0.75;
+
+async function apple(artist, album) {
+  const terms = [`${artist} ${album}`, album];
+  for (const term of terms) {
+    const q = term.replace(/[$*@]/g, " ").replace(/\s+/g, " ").trim();
+    if (!q) continue;
+    let res;
+    try { res = JSON.parse(await get(`https://itunes.apple.com/search?country=us&entity=album&limit=25&term=${encodeURIComponent(q)}`, 4)).results || []; }
+    catch (e) { console.warn(`  apple lookup failed for ${artist} / ${album}: ${e.message}`); return undefined; }
+    finally { await sleep(3200); } // the Search API allows roughly 20 calls a minute
+    let best = null, bestScore = 0;
+    for (const r of res) {
+      const a = sim(artist, r.artistName), t = sim(album, r.collectionName);
+      if (a < 0.6 || t < 0.6) continue;
+      const score = a + t - (/ - Single$/.test(r.collectionName) ? 0.3 : 0) + (String(r.releaseDate).startsWith(YEAR) ? 0.15 : 0);
+      if (score > bestScore) { best = r; bestScore = score; }
+    }
+    if (best) return {id: best.collectionId, u: best.collectionViewUrl.replace(/[?&]uo=\d+/, ""),
+      art: best.artworkUrl100.replace(/\/100x100bb\./, "/300x300bb."), g: best.primaryGenreName || ""};
+  }
+  return null;
+}
+
+async function main() {
+  const sources = SOURCES[YEAR];
+  if (!sources) throw new Error("No SOURCES for " + YEAR);
+  let prev = {sources: [], albums: []};
+  try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
+
+  const lists = {}, meta = [];
+  for (const s of sources) {
+    try { lists[s.id] = await readList(s); console.log(`${s.id}: ${lists[s.id].length} albums`); }
+    catch (e) {
+      console.warn(`${s.id}: ${e.message}; keeping the previous copy`);
+      lists[s.id] = prev.albums.filter(a => a.ranks[s.id]).map(a => ({rank: a.ranks[s.id], artist: a.artist, album: a.album}));
+    }
+    meta.push({id: s.id, name: s.name, short: s.short, url: s.url, n: lists[s.id].length});
+  }
+
+  if (!Object.values(lists).some(l => l.length)) throw new Error("No list could be read; nothing written");
+
+  // merge the same album across lists; the first list that has it gives the spelling shown
+  let albums = [];
+  for (const s of sources) for (const it of lists[s.id]) {
+    let a = albums.find(x => sameAlbum(x, it));
+    if (!a) albums.push(a = {artist: it.artist, album: it.album, ranks: {}});
+    if (!a.ranks[s.id] || it.rank < a.ranks[s.id]) a.ranks[s.id] = it.rank;
+  }
+
+  const old = new Map(prev.albums.filter(a => a.am).map(a => [norm(a.artist) + "|" + norm(a.album), a.am]));
+  let looked = 0, miss = [];
+  for (const a of albums) {
+    const k = norm(a.artist) + "|" + norm(a.album);
+    let am = old.get(k) || prev.albums.find(p => p.am && sameAlbum(p, a))?.am;
+    if (!am) { am = await apple(a.artist, a.album); looked++; }
+    if (am) a.am = am; else miss.push(`${a.artist} — ${a.album}`);
+  }
+  // albums that turned out to be the same Apple Music release (spelled differently in two lists) are merged
+  const byId = new Map();
+  albums = albums.filter(a => {
+    const o = a.am && byId.get(a.am.id);
+    if (!o) { if (a.am) byId.set(a.am.id, a); return true; }
+    for (const [s, r] of Object.entries(a.ranks)) if (!o.ranks[s] || r < o.ranks[s]) o.ranks[s] = r;
+    console.log(`merged "${a.artist} — ${a.album}" into "${o.artist} — ${o.album}"`);
+    return false;
+  });
+
+  console.log(`${albums.length} albums, ${looked} Apple Music lookups, ${miss.length} not found${miss.length ? ":\n  " + miss.join("\n  ") : ""}`);
+  const out = {year: +YEAR, sources: meta, albums};
+  const json = JSON.stringify(out).replace(/\{"artist"/g, '\n{"artist"');
+  const was = JSON.stringify({...prev, updated: undefined});
+  if (JSON.stringify(out) !== was) writeFileSync(OUT, json.replace(/^\{/, `{"updated":"${new Date().toISOString()}",`) + "\n");
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error(e); process.exit(1); });
