@@ -1,19 +1,29 @@
 {
- "updated": "2026-12-01T16:03:39.587Z",
+ "updated": "2026-12-01T18:23:07.271Z",
  "status": {
+  "gophers|The Daily Gopher": "ok 10",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|The Daily Gopher": "ok 10",
   "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Cade Tyson is temporarily eligible for Gopher basketball",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41944/cade-tyson-is-temporarily-eligible-for-gopher-basketball",
+   "ts": "2026-12-01T17:25:26.000Z",
+   "desc": "Niko Medved and the Gopher basketball program received an early Christmas present as Cade Tyson was granted a temporary restraining order and preliminary injunction in Tippecanoe Superior Court this moring. What does this mean? 1 – Cade Tyson can legally play for the Gophers, starting right now. You can expect to see him playing tomorrow […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2270700689.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -229,16 +239,6 @@
    "ts": "2026-11-28T02:29:29.000Z",
    "desc": "The Avalanche pulled their goalie three times, scoring on each, to come back and win 4-3 in shootout against the Wild.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27211826/2026-11-27T225131Z_876684082_MT1USATODAY30458478_RTRMADP_3_NHL-COLORADO-AVALANCHE-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers in Madison for Paul Bunyan’s Axe",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41886/open-thread-gophers-in-madison-for-paul-bunyans-axe",
-   "ts": "2026-11-28T00:15:00.000Z",
-   "desc": "Keep the Axe with the other trophies!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/25110674/usa_today_19509802.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "wild",
