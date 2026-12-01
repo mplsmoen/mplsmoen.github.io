@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-01T11:41:49.518Z",
+ "updated": "2026-12-01T13:56:18.985Z",
  "status": {
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "gophers|The Daily Gopher": "ok 10",
   "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
-   "team": "twins",
+   "team": "wild",
    "src": "The Athletic",
-   "title": "How baseball reached the brink: Why MLB’s owners may risk the 2027 season to get a salary cap",
-   "url": "https://www.nytimes.com/athletic/7827158/2026/12/01/mlb-lockout-salary-cap-owners-franchise-value/",
-   "ts": "2026-12-01T10:30:02.000Z",
-   "desc": "Baseball's owners have done the math, and they believe a salary cap is worth losing games over. The lockout is here.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01010913/GettyImages-2306291708-scaled.jpg"
+   "title": "Life without Quinn Hughes: Why the Wild are 'way out of whack' without the star defenseman",
+   "url": "https://www.nytimes.com/athletic/7824241/2026/12/01/quinn-hughes-wild-injury/",
+   "ts": "2026-12-01T11:49:22.000Z",
+   "desc": "Hughes has missed the past five Wild games, giving fans a sobering glimpse of what the team without him could look like.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30184504/GettyImages-2301957585-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -72,6 +72,15 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30125014/GettyImages-2295835330-scaled-e1796068797991.jpg"
   },
   {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL Playoffs 2026: Latest projections",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
+   "ts": "2026-11-30T18:48:46.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "Minnesota Football: Drake Lindsey to enter the transfer portal",
@@ -103,6 +112,15 @@
   {
    "team": "wild",
    "src": "The Athletic",
+   "title": "NHL 2026-27: Schedule, game projections and scores",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
+   "ts": "2026-11-30T12:58:43.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
    "title": "Wild hit 'look in the mirror time' during their toughest stretch of the season",
    "url": "https://www.nytimes.com/athletic/7823958/2026/11/30/wild-slump-secondary-scoring-special-teams/",
    "ts": "2026-11-30T12:01:09.000Z",
@@ -117,6 +135,15 @@
    "ts": "2026-11-30T11:30:14.000Z",
    "desc": "Filip Gustavsson is once again playing games for the Wild, and this season's road mask had a specific inspiration behind the design.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29092046/IMG_9497-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL Playoffs 2026: Latest bracket projections",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/",
+   "ts": "2026-11-30T10:30:46.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161706/NHL_PlayoffProj_BracketPromo.jpg"
   },
   {
    "team": "wild",
@@ -304,15 +331,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24204153/GettyImages-2288807079-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild mailbag, Part 2: Jesper Wallstedt’s next contract, and should Yakov Trenin sit?",
-   "url": "https://www.nytimes.com/athletic/7809380/2026/11/25/minnesota-wild-news-updates-jesper-wallstedt/",
-   "ts": "2026-11-25T12:00:01.000Z",
-   "desc": "Also: What could Joel Eriksson Ek's next contract look like? How happy are the Wild with Adam Benak's start at Western Michigan?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24172913/2026-10-28T014451Z_714216481_MT1USATODAY30203939_RTRMADP_3_NHL-MINNESOTA-WILD-AT-UTAH-MAMMOTH-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "The Orioles made a choice with Freddy Peralta. Was it the right call?",
@@ -340,24 +358,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24051500/GettyImages-2306105225-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild mailbag, Part 1: What's Plan B after Dylan Larkin, and what if Quinn Hughes leaves?",
-   "url": "https://www.nytimes.com/athletic/7806468/2026/11/24/minnesota-wild-news-updates/",
-   "ts": "2026-11-24T11:57:22.000Z",
-   "desc": "Would the Wild ever trade Brock Faber? Is Auston Matthews their next trade target? Those questions and more in Part 1 of our Wild mailbag.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23160831/2026-01-20T041810Z_1068032808_MT1USATODAY28042975_RTRMADP_3_NHL-MINNESOTA-WILD-AT-TORONTO-MAPLE-LEAFS-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Filip Gustavsson solid in long-awaited return: Takeaways from Wild's win over Sharks",
-   "url": "https://www.nytimes.com/athletic/7808329/2026/11/24/filip-gustavsson-wild-sharks-takeaways/",
-   "ts": "2026-11-24T11:00:41.000Z",
-   "desc": "We also have an update on Quinn Hughes, take a look at Jared Spurgeon's longevity and consider a benching.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24020949/GettyImages-2306113348-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "The NBA's pleasant surprises: 2 Grizzlies, future Hall of Famers and defensive pests",
@@ -383,15 +383,6 @@
    "ts": "2026-11-23T16:20:35.000Z",
    "desc": "With the holiday near, let’s pause and acknowledge what each team has provided a month into the season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23094226/NBA_1123_PRs.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild’s Danila Yurov can finally exhale after months of trade rumors — at least for now",
-   "url": "https://www.nytimes.com/athletic/7806228/2026/11/23/wild-danila-yurov-dylan-larkin-trade-rumors/",
-   "ts": "2026-11-23T15:44:43.000Z",
-   "desc": "He has nine goals in 25 games despite not playing on Minnesota’s No. 1 power-play unit — a 30-goal pace after scoring 12 as a rookie.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23102425/2026-11-13T021459Z_608359221_MT1USATODAY30348344_RTRMADP_3_NHL-MINNESOTA-WILD-AT-TORONTO-MAPLE-LEAFS-1-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -482,6 +473,15 @@
    "ts": "2026-11-20T18:50:31.000Z",
    "desc": "Larnach, a former first-round pick, slashed .269/.352/.436 in 122 games this past season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20133917/GettyImages-2288807012.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "With Sonny Gray on board, Twins decline to bring back mainstay Bailey Ober: Source",
+   "url": "https://www.nytimes.com/athletic/7798390/2026/11/20/twins-non-tender-bailey-ober/",
+   "ts": "2026-11-20T17:45:19.000Z",
+   "desc": "Ober was the odd man out after the Twins’ spending spree.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20123349/GettyImages-2297311925-scaled.jpg"
   },
   {
    "team": "timberwolves",
