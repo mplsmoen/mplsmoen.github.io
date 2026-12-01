@@ -93,14 +93,14 @@ export function goodMatch(artist, album, r) {
 }
 
 async function itunes(q) {
-  for (let i = 1; i <= 4; i++) {
-    await sleep(4000); // the Search API allows roughly 20 calls a minute and answers 403 when called faster
+  for (let i = 1; i <= 8; i++) {
+    await sleep(3000); // the Search API allows roughly 20 calls a minute, and refuses some calls (403) at random
     try {
       const r = await fetch(`https://itunes.apple.com/search?country=us&entity=album&limit=25&term=${encodeURIComponent(q)}`, {headers: {"user-agent": UA}});
       if (r.ok) return (await r.json()).results || [];
-      console.warn(`  itunes HTTP ${r.status}, waiting`);
-    } catch (e) { console.warn(`  itunes ${e.message}, waiting`); }
-    await sleep(60000 * i);
+      if (i > 3) console.warn(`  itunes HTTP ${r.status}, retrying`);
+    } catch (e) { console.warn(`  itunes ${e.message}, retrying`); }
+    await sleep(i < 4 ? 2000 * i : 30000);
   }
   throw new Error("iTunes Search API kept refusing");
 }
