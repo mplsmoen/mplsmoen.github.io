@@ -92,11 +92,11 @@ export function goodMatch(artist, album, r) {
   return a + t - (/ - Single$/.test(r.collectionName) ? 0.3 : 0) + (y === +YEAR ? 0.15 : 0);
 }
 
-async function itunes(q) {
+async function itunes(q, path = "search", params = "entity=album&limit=25&term=") {
   for (let i = 1; i <= 8; i++) {
     await sleep(3000); // the Search API allows roughly 20 calls a minute, and refuses some calls (403) at random
     try {
-      const r = await fetch(`https://itunes.apple.com/search?country=us&entity=album&limit=25&term=${encodeURIComponent(q)}`, {headers: {"user-agent": UA}});
+      const r = await fetch(`https://itunes.apple.com/${path}?country=us&${params}${encodeURIComponent(q)}`, {headers: {"user-agent": UA}});
       if (r.ok) return (await r.json()).results || [];
       if (i > 3) console.warn(`  itunes HTTP ${r.status}, retrying`);
     } catch (e) { console.warn(`  itunes ${e.message}, retrying`); }
@@ -105,18 +105,31 @@ async function itunes(q) {
   throw new Error("iTunes Search API kept refusing");
 }
 
+const amOf = r => ({id: r.collectionId, u: r.collectionViewUrl.replace(/[?&]uo=\d+/, ""),
+  art: r.artworkUrl100.replace(/\/100x100bb\./, "/300x300bb."), g: r.primaryGenreName || "",
+  n: r.artistName + " — " + r.collectionName, y: String(r.releaseDate).slice(0, 10)});
+function pick(artist, album, res) {
+  let best = null, bestScore = 0;
+  for (const r of res) { const sc = r.collectionId && goodMatch(artist, album, r); if (sc > bestScore) { best = r; bestScore = sc; } }
+  return best && amOf(best);
+}
+
+// Album search first; the search index lags on many new releases, so then list the artist's albums (lookup by artist id)
 async function apple(artist, album) {
-  for (const term of [`${artist} ${album}`, album]) {
-    const q = term.replace(/[$*@]/g, " ").replace(/\s+/g, " ").trim();
-    if (!q) continue;
-    let res;
-    try { res = await itunes(q); } catch (e) { console.warn(`  apple lookup failed for ${artist} / ${album}: ${e.message}`); return undefined; }
-    let best = null, bestScore = 0;
-    for (const r of res) { const sc = goodMatch(artist, album, r); if (sc > bestScore) { best = r; bestScore = sc; } }
-    if (best) return {id: best.collectionId, u: best.collectionViewUrl.replace(/[?&]uo=\d+/, ""),
-      art: best.artworkUrl100.replace(/\/100x100bb\./, "/300x300bb."), g: best.primaryGenreName || "",
-      n: best.artistName + " — " + best.collectionName, y: String(best.releaseDate).slice(0, 10)};
-  }
+  try {
+    for (const term of [`${artist} ${album}`, album]) {
+      const q = term.replace(/[$*@]/g, " ").replace(/\s+/g, " ").trim();
+      const hit = q && pick(artist, album, await itunes(q));
+      if (hit) return hit;
+    }
+    const main = artist.split(/\s+(?:&|and|x|with|feat\.?)\s+|,\s*/i)[0];
+    const artists = (await itunes(main.replace(/[$*@]/g, " ").trim() || main, "search", "entity=musicArtist&limit=5&term="))
+      .filter(r => sim(main, r.artistName) >= 0.8).slice(0, 2);
+    for (const ar of artists) {
+      const hit = pick(artist, album, await itunes(String(ar.artistId), "lookup", "entity=album&limit=200&sort=recent&id="));
+      if (hit) return hit;
+    }
+  } catch (e) { console.warn(`  apple lookup failed for ${artist} / ${album}: ${e.message}`); return undefined; }
   return null;
 }
 
