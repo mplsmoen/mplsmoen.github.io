@@ -1,19 +1,39 @@
 {
- "updated": "2026-12-02T15:15:49.414Z",
+ "updated": "2026-12-02T17:26:30.014Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DT Lemani Fehoko signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42046/minnesota-football-recruiting-dt-lemani-fehoko-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T15:18:22.000Z",
+   "desc": "Lemani Fehoko Position: Defensive TackleHeight: 6’1”Weight: 275 Hometown: San Mateo, CA Power 4 Scholarship Offers: Arizona, Arizona State, Boston College, Cal, Duke, Michigan State, Tennessee, and Washington 247 Sports Composite Rating: .8611 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Fehoko logged 29 total tackles, 12 tackles for loss, three sacks, and one forced fumble […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DE Cameron Saunders signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42052/minnesota-football-recruiting-de-cameron-saunders-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T15:11:21.000Z",
+   "desc": "Cameron Saunders Position: Defensive EndHeight: 6’4”Weight: 245 Hometown: San Jose, CA Power 4 Scholarship Offers: Arizona State, Boston College, Cal, UCLA, and Utah 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Saunders recorded 64 total tackles, eight tackles for loss, 7.5 sacks, and five fumble recoveries last season. He has […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -95,25 +115,6 @@
    "by": "Blake Ruane"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: TE Brooks Bakko signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41977/minnesota-football-recruiting-te-brooks-bakko-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T13:58:23.000Z",
-   "desc": "Brooks Bakko Position: Tight EndHeight: 6’5”Weight: 210 Hometown: Kindred, SD Power 4 Scholarship Offers: Arizona, Duke, Iowa State, Kansas, Kansas State, Michigan, Michigan State, Oklahoma, Utah, Vanderbilt, and Wisconsin 247 Sports Composite Rating: .9344 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Bakko is a stud. He is a multi-sport athlete who also plays all […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: CB Jordan Walley signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41989/minnesota-football-recruiting-cb-jordan-walley-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T13:58:00.000Z",
-   "desc": "Jordan Walley Position: CornerbackHeight: 5’9”Weight: 160 Hometown: D’Iberville, MS Power 4 Scholarship Offers: Kansas State, Missouri, and Ole Miss 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Jordan is the brother of former Minnesota cornerback Justin Walley, who was a four-year starter with the Gophers and now plays for the […]",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "The Timberwolves are 13-5 without Anthony Edwards. How are they doing it?",
@@ -170,7 +171,7 @@
   {
    "team": "wild",
    "src": "The Athletic",
-   "title": "NHL arena attendance check-in: Mammoth, Jets surge while Senators, Canucks dip",
+   "title": "NHL arena attendance check-in: Mammoth, Sabres surge while Senators, Canucks dip",
    "url": "https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/",
    "ts": "2026-12-02T10:30:11.000Z",
    "desc": "An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.",
