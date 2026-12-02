@@ -1,19 +1,114 @@
 {
- "updated": "2026-12-02T10:54:59.424Z",
+ "updated": "2026-12-02T12:57:48.526Z",
  "status": {
-  "vikings|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "gophers|Pioneer Press": "error: HTTP 403"
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Timberwolves look like contenders through the first quarter of the season",
+   "url": "https://www.nytimes.com/athletic/7828694/2026/12/02/timberwolves-win-contenders-blazers/",
+   "ts": "2026-12-02T12:50:08.000Z",
+   "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DE Roy Price signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42055/minnesota-football-recruiting-de-roy-price-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T12:34:37.000Z",
+   "desc": "Roy Price Position: Defensive EndHeight: 6’3”Weight: 205 Hometown: Newark, OH Power 4 Scholarship Offers: Pittsburgh 247 Sports Composite Rating: .8744 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Price totaled 73 total tackles, 16 tackles for loss, seven sacks, and two forced fumbles last season. On tape, he shows standout motor, quickness, and closing speed […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DB Taylor Daniels signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41985/minnesota-football-recruiting-db-taylor-daniels-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T12:34:11.000Z",
+   "desc": "Taylor Daniels Position: SafetyHeight: 5’9”Weight: 180 Hometown: West Orange, NJ Power 4 Scholarship Offers: Boston College, Duke, Florida State, Maryland, Michigan State, NC State, Pittsburgh, Purdue, Syracuse, and Wake Forest 247 Sports Composite Rating: .8822 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Daniels tallied 53 total tackles last season, including 14 solo stops. As […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: WR Carlos Ferguson signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42028/minnesota-football-recruiting-wr-carlos-ferguson-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T12:33:45.000Z",
+   "desc": "Carlos Ferguson Position: Wide ReceiverHeight: 6’4”Weight: 180 Hometown: Owing Mills, MD Power 4 Scholarship Offers: Georgia, Georgia Tech, Louisville, NC State, Pittsburgh, Syracuse, Virginia Tech, Wake Forest, and West Virginia 247 Sports Composite Rating: .8811 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Ferguson posted 59 receptions for 900 yards and 10 receiving touchdowns las",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: LB Wyatt Wilber signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42049/minnesota-football-recruiting-lb-wyatt-wilber-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T12:33:09.000Z",
+   "desc": "Wyatt Wilber Position: LinebackerHeight: 6’4”Weight: 225 Hometown: Maryville, TN Power 4 Scholarship Offers: Mississippi State 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Wilber is coming off a very productive season in which he tallied 98 total tackles, seven tackles for loss, one sack, one interception, and one fumble recovery. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: Early Signing Day 2026 StoryStream",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41975/minnesota-football-recruiting-early-signing-day-2026-storystream",
+   "ts": "2026-12-02T12:32:34.000Z",
+   "desc": "Breakdowns of every new Gopher and more!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/16019068/Fist_Up.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
+   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
+   "ts": "2026-12-02T12:01:52.000Z",
+   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "How Taj Bradley found a home with the Minnesota Twins: 'They get my jokes'",
+   "url": "https://www.nytimes.com/athletic/7829393/2026/12/02/taj-bradley-twins-extension-announcement/",
+   "ts": "2026-12-02T12:00:39.000Z",
+   "desc": "The 25-year-old right-hander said he's never felt more comfortable in his own jersey than he does with the Twins.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01185614/GettyImages-2296661824-scaled-e1796169405725.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild snap recent funk with 'greasy' 5-4 overtime win over Ducks: 'We just kept coming back'",
+   "url": "https://www.nytimes.com/athletic/7830281/2026/12/02/wild-kaprizov-brink-ducks-takeaways/",
+   "ts": "2026-12-02T11:01:22.000Z",
+   "desc": "Minnesota snapped a three-game losing streak with a much-needed victory on Tuesday night.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02025341/2026-12-02T024155Z_1210259381_MT1USATODAY30492823_RTRMADP_3_NHL-MINNESOTA-WILD-AT-ANAHEIM-DUCKS-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Grading every MLB team’s offseason as baseball officially enters the lockout",
+   "url": "https://www.nytimes.com/athletic/7828555/2026/12/02/mlb-offseason-grades-2026-lockout-mets-padres/",
+   "ts": "2026-12-02T11:00:33.000Z",
+   "desc": "Grades from A to F for all 30 teams for the offseason work they did before the MLB lockout.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01152800/AP26335686389323-scaled.jpg"
+  },
   {
    "team": "twins",
    "src": "The Athletic",
@@ -119,16 +214,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28184503/GettyImages-2284567373-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Be careful what you wish for",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41928/minnesota-football-be-careful-what-you-wish-for",
-   "ts": "2026-11-30T20:21:40.000Z",
-   "desc": "“I’m okay with Drake Lindsey leaving.” It’s a sentiment I’ve seen shared by many readers of this site following the news that the Minnesota quarterback is entering the transfer portal after a two-year stint as the Golden Gophers’ starting signal caller. Lindsey started 25 games for Minnesota, and the Gophers were 14-11 in those starts. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY30173452389369983.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins agree to 5-year extension with Taj Bradley, continuing aggressive offseason: Sources",
@@ -145,26 +230,6 @@
    "ts": "2026-11-30T18:48:46.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Drake Lindsey to enter the transfer portal",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41906/minnesota-football-drake-lindsey-to-enter-the-transfer-portal",
-   "ts": "2026-11-30T17:26:01.000Z",
-   "desc": "The Drake Lindsey era at Minnesota is over. The Golden Gophers’ starting quarterback announced Monday that he will enter the transfer portal with two years of eligibility remaining. Lindsey started all 12 games for Minnesota this season as the offense struggled in its fourth year under offensive coordinator and quarterbacks Greg Harbaugh Jr., who was […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY2998517416258386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Keeping the Core: Minnesota’s transfer portal priorities",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41917/keeping-the-core-minnesotas-transfer-portal-priorities",
-   "ts": "2026-11-30T16:48:30.000Z",
-   "desc": "It is unofficially transfer portal season. The time of year when players go to their social media profiles to announce if they are entering the transfer portal or if they have reached an agreement with their current school’s NIL collective and are going to return. Officially, the portal window is January 4-13. This is when […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2304074542.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "timberwolves",
@@ -230,16 +295,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28233449/2026-09-30T210208Z_875578704_MT1USATODAY29960999_RTRMADP_3_MLB-WILDCARD-PHILADELPHIA-PHILLIES-AT-ATLANTA-BRAVES-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers lose to Cal 66-54 in Sioux Falls",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41847/gophers-lose-to-cal-66-54-in-sioux-falls",
-   "ts": "2026-11-29T03:33:38.000Z",
-   "desc": "Meeting on a neutral site, the Cal Golden Bears handed Minnesota their first loss of the season with a 66-54 win. In a low-scoring affair, Micheal Cooper scored 24 points off the bench to lead all scorers. Minnesota took a 46-48 lead when Kai Shinholster hit a basket in the lane with 10:38 to play. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303962424.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
    "team": "wild",
    "src": "The Athletic",
    "title": "'You end the game’: John Hynes delivers 15-minute video tutorial to Wild after blowing 3-0 lead",
@@ -247,16 +302,6 @@
    "ts": "2026-11-28T19:27:49.000Z",
    "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28135903/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-1-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating Cal and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41840/3-keys-to-beating-cal-and-how-to-watch",
-   "ts": "2026-11-28T19:00:00.000Z",
-   "desc": "Sioux Falls 7:00 BTN Cal Minnesota Golden GophersRecord: 7-0KenPom Rank: 18 Cal Golden BearsRecord: 5-2KenPom Rank: 88 Battle of the Golden mascots, and it will obviously be Goldy on top, right? Mark Madsen is in his fourth season leading Cal and he’s looking to get the Bears back into the NCAA Tournament for the first […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "wild",
@@ -286,15 +331,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25212153/GettyImages-2304509775-scaled-e1795659747981.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Power Rankings: Checking in on the playoff race at American Thanksgiving",
-   "url": "https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/",
-   "ts": "2026-11-27T11:02:09.000Z",
-   "desc": "Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26141223/1126_nhlpowerrankings.png"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
@@ -302,15 +338,6 @@
    "ts": "2026-11-26T12:00:54.000Z",
    "desc": "The Wolves had not been able to put away OKC. The answer was McDaniels, who finished with 32 points, 10 rebounds and five assists.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26052400/GettyImages-2306361398-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "What will Filip Gustavsson's Wild return mean for Jesper Wallstedt? It's fluid",
-   "url": "https://www.nytimes.com/athletic/7809763/2026/11/26/wild-crowded-crease-gustavsson-wallstedt/",
-   "ts": "2026-11-26T11:55:07.000Z",
-   "desc": "Wallstedt is happy to have Gustavsson back but also has thrived with the increased workload and says he could start 70 games.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25162717/AP26003244576853-scaled.jpg"
   },
   {
    "team": "timberwolves",
@@ -466,24 +493,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/05/07150901/2026-04-29T032838Z_1661316177_MT1USATODAY28835520_RTRMADP_3_MLB-SEATTLE-MARINERS-AT-MINNESOTA-TWINS-scaled.jpg"
   },
   {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "The Twins value stuff over command. Bobby Miller is the latest example of that",
-   "url": "https://www.nytimes.com/athletic/7799292/2026/11/20/bobby-miller-twins-dodgers-trade-analysis/",
-   "ts": "2026-11-21T02:10:51.000Z",
-   "desc": "Miller needs to improve his command to succeed as an MLB starter. It's a project the Twins have embarked on before.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20203852/GettyImages-2293485843-scaled.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Dodgers trade Bobby Miller, prospect for Twins’ Royce Lewis",
-   "url": "https://www.nytimes.com/athletic/7799003/2026/11/20/dodgers-twins-trade-royce-lewis/",
-   "ts": "2026-11-20T22:31:10.000Z",
-   "desc": "Lewis was two seasons away from becoming a free agent and projected by MLB Trade Rumors to earn $5.1 million next season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20171002/GettyImages-2293264326-scaled-e1795212673530.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "The similarities between Karl-Anthony Towns and LaMelo Ball are uncanny",
@@ -509,15 +518,6 @@
    "ts": "2026-11-20T00:07:23.000Z",
    "desc": "Both teams are interested in making the move, sources told The Athletic, because of reduced travel and an easier path to the finals.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19152115/GettyImages-2259321871-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Anthony Edwards says injured knee reacted differently once season started, no set return date",
-   "url": "https://www.nytimes.com/athletic/7795304/2026/11/19/anthony-edwards-injury-update-knee-minnesota-timberwolves/",
-   "ts": "2026-11-19T19:13:54.000Z",
-   "desc": "After a hot start to the season, the star Timberwolves guard was forced to have arthroscopic surgery on his right knee on Oct. 29.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19122733/2026-10-26T001112Z_633204642_MT1USATODAY30188270_RTRMADP_3_NBA-TORONTO-RAPTORS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
   }
  ]
 }
