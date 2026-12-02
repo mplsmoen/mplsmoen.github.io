@@ -1,77 +1,126 @@
 {
- "updated": "2026-12-02T12:57:48.526Z",
+ "updated": "2026-12-02T15:15:49.414Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
   "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "gophers|Pioneer Press": "error: HTTP 403"
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DB Maxwell Miles signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42037/minnesota-football-recruiting-db-maxwell-miles-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T15:07:35.000Z",
+   "desc": "Maxwell Miles Position: SafetyHeight: 6’1”Weight: 190 Hometown: Las Vegas, NV Power 4 Scholarship Offers: Cal, Michigan, Vanderbilt, and Wake Forest 247 Sports Composite Rating: .8800 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Miles recorded 77 total tackles, six tackles for loss, six interceptions, and 10 pass breakups last season. He possesses plus ball skills […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: OL Joseph Hamer signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42003/minnesota-football-recruiting-ol-joseph-hamer-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:26:22.000Z",
+   "desc": "Joseph Hamer Position: Offensive LineHeight: 6’6”Weight: 295 Hometown: Lakeville, MN Power 4 Scholarship Offers: Arkansas and Kansas State 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Hamer is a high-ceiling offensive tackle prospect. Even at 6’7” and weighing in at 315 lbs., he looks lean for his size and could easily […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: CB Zak Walker signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41994/minnesota-football-recruiting-cb-zak-walker-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:21:21.000Z",
+   "desc": "Zak Walker Position: CornerbackHeight: 5’11”Weight: 175 Hometown: Moorhead, MN Power 4 Scholarship Offers: None 247 Sports Composite Rating: .8811 TDG Commitment Profile Spring Enrollee: No Scouting Report Walker is a clear cut developmental prospect. Don’t expect him to see the field early in his career, as he needs to continue to add strength and refine […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DT Eli Diane signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42058/minnesota-football-recruiting-dt-eli-diane-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:18:32.000Z",
+   "desc": "Eli Diane Position: Defensive TackleHeight: 6’4”Weight: 275 Hometown: Plymouth, MN Power 4 Scholarship Offers: Georgia Tech, Iowa, Kansas State, North Carolina, Rutgers, and Wisconsin 247 Sports Composite Rating: .8958 Spring Enrollee: No Scouting Report Diane is an elite blend of size, strength, speed, and explosiveness. His technique lacks polish, but the building blocks for the […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: OL Dylan Mota signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42040/minnesota-football-recruiting-ol-dylan-mota-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:13:16.000Z",
+   "desc": "Dylan Mota Position: Offensive LineHeight: 6’7”Weight: 270 Hometown: Chicago, IL Power 4 Scholarship Offers: Boston College, Cincinnati, Indiana, Kansas, Kansas State, North Carolina, Northwestern, and UCF 247 Sports Composite Rating: .8778 TDG Commitment Profile Spring Enrollee: No Scouting Report Mota is a high-upside offensive tackle prospect with prototypical length and promising movement skil",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: TE Drake Mikkelsen signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42016/minnesota-football-recruiting-te-drake-mikkelsen-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:09:43.000Z",
+   "desc": "Drake Mikkelsen Position: Tight EndHeight: 6’5”Weight: 210 Hometown: Lennox, SD Power 4 Scholarship Offers: Iowa State, Kansas, Kansas State, Michigan State, and Wisconsin 247 Sports Composite Rating: .9145 TDG Commitment Profile Spring Enrollee: No Scouting Report Mikkelsen caught 70 passes for 1,111 receiving yards and 17 touchdowns last season. He is a big-bodied, pass-catching tight end […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: OL Drake Buthe signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42031/minnesota-football-recruiting-ol-drake-buthe-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:05:47.000Z",
+   "desc": "Drake Buthe Position: Offensive LineHeight: 6’5”Weight: 260 Hometown: Glenwood, IA Power 4 Scholarship Offers: UCF 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Buthe pairs a Big Ten-ready frame with high-level wrestling credentials, underscoring his leverage, balance, and toughness in the trenches. He is a hard-nosed and disciplined offensive linema",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: LB Kason Clayborne signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41997/minnesota-football-recruiting-lb-kason-clayborne-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:03:04.000Z",
+   "desc": "Kason Clayborne Position: LinebackerHeight: 6’2”Weight: 225 Hometown: Sioux City, IA Power 4 Scholarship Offers: Arizona, Kansas, Kansas State, Michigan State, and Purdue 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Clayborne recorded 51 total tackles, 10.5 tackles for loss, one sack, and one interception last season. He also hauled in 27 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: TE Brooks Bakko signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41977/minnesota-football-recruiting-te-brooks-bakko-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T13:58:23.000Z",
+   "desc": "Brooks Bakko Position: Tight EndHeight: 6’5”Weight: 210 Hometown: Kindred, SD Power 4 Scholarship Offers: Arizona, Duke, Iowa State, Kansas, Kansas State, Michigan, Michigan State, Oklahoma, Utah, Vanderbilt, and Wisconsin 247 Sports Composite Rating: .9344 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Bakko is a stud. He is a multi-sport athlete who also plays all […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: CB Jordan Walley signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41989/minnesota-football-recruiting-cb-jordan-walley-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T13:58:00.000Z",
+   "desc": "Jordan Walley Position: CornerbackHeight: 5’9”Weight: 160 Hometown: D’Iberville, MS Power 4 Scholarship Offers: Kansas State, Missouri, and Ole Miss 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Jordan is the brother of former Minnesota cornerback Justin Walley, who was a four-year starter with the Gophers and now plays for the […]",
+   "by": "Blake Ruane"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
-   "title": "Timberwolves look like contenders through the first quarter of the season",
+   "title": "The Timberwolves are 13-5 without Anthony Edwards. How are they doing it?",
    "url": "https://www.nytimes.com/athletic/7828694/2026/12/02/timberwolves-win-contenders-blazers/",
    "ts": "2026-12-02T12:50:08.000Z",
    "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DE Roy Price signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42055/minnesota-football-recruiting-de-roy-price-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T12:34:37.000Z",
-   "desc": "Roy Price Position: Defensive EndHeight: 6’3”Weight: 205 Hometown: Newark, OH Power 4 Scholarship Offers: Pittsburgh 247 Sports Composite Rating: .8744 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Price totaled 73 total tackles, 16 tackles for loss, seven sacks, and two forced fumbles last season. On tape, he shows standout motor, quickness, and closing speed […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DB Taylor Daniels signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41985/minnesota-football-recruiting-db-taylor-daniels-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T12:34:11.000Z",
-   "desc": "Taylor Daniels Position: SafetyHeight: 5’9”Weight: 180 Hometown: West Orange, NJ Power 4 Scholarship Offers: Boston College, Duke, Florida State, Maryland, Michigan State, NC State, Pittsburgh, Purdue, Syracuse, and Wake Forest 247 Sports Composite Rating: .8822 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Daniels tallied 53 total tackles last season, including 14 solo stops. As […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: WR Carlos Ferguson signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42028/minnesota-football-recruiting-wr-carlos-ferguson-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T12:33:45.000Z",
-   "desc": "Carlos Ferguson Position: Wide ReceiverHeight: 6’4”Weight: 180 Hometown: Owing Mills, MD Power 4 Scholarship Offers: Georgia, Georgia Tech, Louisville, NC State, Pittsburgh, Syracuse, Virginia Tech, Wake Forest, and West Virginia 247 Sports Composite Rating: .8811 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Ferguson posted 59 receptions for 900 yards and 10 receiving touchdowns las",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: LB Wyatt Wilber signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42049/minnesota-football-recruiting-lb-wyatt-wilber-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T12:33:09.000Z",
-   "desc": "Wyatt Wilber Position: LinebackerHeight: 6’4”Weight: 225 Hometown: Maryville, TN Power 4 Scholarship Offers: Mississippi State 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Wilber is coming off a very productive season in which he tallied 98 total tackles, seven tackles for loss, one sack, one interception, and one fumble recovery. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: Early Signing Day 2026 StoryStream",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41975/minnesota-football-recruiting-early-signing-day-2026-storystream",
-   "ts": "2026-12-02T12:32:34.000Z",
-   "desc": "Breakdowns of every new Gopher and more!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/16019068/Fist_Up.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "wild",
@@ -137,36 +186,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to knocking off #8 Michigan State and how to watch on Wednesday night",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41884/3-keys-to-knocking-off-8-michigan-state-and-how-to-watch-on-wednesday-night",
-   "ts": "2026-12-01T21:00:00.000Z",
-   "desc": "East Lansing 5:30 BTN Michigan State Minnesota Golden GophersRecord: 7-1 (0-0)KenPom Rank: 30 Michigan State SpartansRecord: 6-1 (0-0)KenPom Rank: 14 Here we go, nothing like starting the Big Ten schedule with a trip to East Lansing to face the #8 Spartans. Quite possibly the toughest game on the schedule, which will be immediately followed by […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football 2026 Transfer Portal Tracker",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41963/minnesota-football-2026-transfer-portal-tracker",
-   "ts": "2026-12-01T20:57:59.000Z",
-   "desc": "This is where we will be tracking the college football transfer portal — as it relates to the Minnesota Golden Gophers — during the offseason. We will update this post regularly with the latest on who is transferring from Minnesota, who in the portal the Golden Gophers have offered, and who has committed to play […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/25768354/2182137559.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Cade Tyson is temporarily eligible for Gopher basketball",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41944/cade-tyson-is-temporarily-eligible-for-gopher-basketball",
-   "ts": "2026-12-01T17:25:26.000Z",
-   "desc": "Niko Medved and the Gopher basketball program received an early Christmas present as Cade Tyson was granted a temporary restraining order and preliminary injunction in Tippecanoe Superior Court this moring. What does this mean? 1 – Cade Tyson can legally play for the Gophers, starting right now. You can expect to see him playing tomorrow […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2270700689.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Life without Quinn Hughes: Why the Wild are 'way out of whack' without the star defenseman",
@@ -183,26 +202,6 @@
    "ts": "2026-12-01T10:25:03.000Z",
    "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28100128/AP26331823550029-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Bowl projections after Week 13",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41938/minnesota-football-bowl-projections-after-week-13",
-   "ts": "2026-11-30T22:42:11.000Z",
-   "desc": "With the regular season now over, we won’t have to wait much longer to find out where the Minnesota Golden Gophers are headed for their bowl game. Unfortunately, due to their record and the fact that 14 Big Teams are now bowl-eligible, they aren’t likely to be headed to a desirable destination. Current projections are […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2307314475.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers #5 Seed in Pittsburgh Regional of NCAA Volleyball Tournament",
-   "url": "https://www.thedailygopher.com/womens-volleyball/41932/minnesota-gophers-5-seed-in-pittsburgh-regional-ncaa-volleyball-tournament",
-   "ts": "2026-11-30T21:37:52.000Z",
-   "desc": "The Minnesota Golden Gophers volleyball found out their NCAA Tournament path when the brackets were revealed on Sunday evening. The Gophers were awarded the #5 seed in the Pittsburgh Regional and will need to hit the road for all of their NCAA Tournament games. Minnesota will open with a match against unseeded Georgia on Friday […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-30T153614.803.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "twins",
