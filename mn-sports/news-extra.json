@@ -1,19 +1,29 @@
 {
- "updated": "2026-12-02T17:26:30.014Z",
+ "updated": "2026-12-02T19:22:39.579Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Big Ten Football Power Poll: Week Thirteen",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41967/big-ten-football-power-poll-week-thirteen",
+   "ts": "2026-12-02T16:00:00.000Z",
+   "desc": "Well here we are. The end of the road. One game left to see who wins the final Big Ten Championship game, and earns an auto bid into the College Football Playoff. Based upon the ranking released Tuesday night that will make a pair of Big Ten teams in the playoff as yes, you do […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2306615605.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -101,16 +111,6 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42031/minnesota-football-recruiting-ol-drake-buthe-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T14:05:47.000Z",
    "desc": "Drake Buthe Position: Offensive LineHeight: 6’5”Weight: 260 Hometown: Glenwood, IA Power 4 Scholarship Offers: UCF 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Buthe pairs a Big Ten-ready frame with high-level wrestling credentials, underscoring his leverage, balance, and toughness in the trenches. He is a hard-nosed and disciplined offensive linema",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: LB Kason Clayborne signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41997/minnesota-football-recruiting-lb-kason-clayborne-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T14:03:04.000Z",
-   "desc": "Kason Clayborne Position: LinebackerHeight: 6’2”Weight: 225 Hometown: Sioux City, IA Power 4 Scholarship Offers: Arizona, Kansas, Kansas State, Michigan State, and Purdue 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Clayborne recorded 51 total tackles, 10.5 tackles for loss, one sack, and one interception last season. He also hauled in 27 […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
