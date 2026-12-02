@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-02T19:22:39.579Z",
+ "updated": "2026-12-02T21:27:03.278Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "wild|The Athletic": "ok 15",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
+   "url": "https://www.nytimes.com/athletic/7831514/2026/12/02/twins-offseason-roster-status-lockout/",
+   "ts": "2026-12-02T20:35:27.000Z",
+   "desc": "The Twins orchestrated a rapid-fire, exciting offseason rarely seen in the Twin Cities.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02143556/AP26335684593863-scaled.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -482,15 +491,6 @@
    "ts": "2026-11-21T03:10:04.000Z",
    "desc": "These four players were non-tendered, and could be intriguing free-agent targets.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2025/06/27190944/bailey_ober_USATSI_26518083-1-scaled.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Dodgers get Royce Lewis in swap with Twins that's all about upside: MLB trade grades",
-   "url": "https://www.nytimes.com/athletic/7799388/2026/11/20/dodgers-twins-royce-lewis-mlb-trade-grade/",
-   "ts": "2026-11-21T02:27:37.000Z",
-   "desc": "Twins take a flier on Bobby Miller, whose velocity leaves the door open for a career revival in Minnesota.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/05/07150901/2026-04-29T032838Z_1661316177_MT1USATODAY28835520_RTRMADP_3_MLB-SEATTLE-MARINERS-AT-MINNESOTA-TWINS-scaled.jpg"
   },
   {
    "team": "timberwolves",
