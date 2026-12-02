@@ -1,19 +1,37 @@
 {
- "updated": "2026-12-02T08:08:47.286Z",
+ "updated": "2026-12-02T10:54:59.424Z",
  "status": {
-  "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "gophers|The Daily Gopher": "ok 10",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Winners, losers and snoozers after the first act of MLB free agency: Which teams got the job done?",
+   "url": "https://www.nytimes.com/athletic/7830268/2026/12/02/mlb-free-agency-lockout-winners-losers-snoozers/",
+   "ts": "2026-12-02T10:30:51.000Z",
+   "desc": "Which teams took care of business in this rushed free agency period, and which teams flopped?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02030644/GettyImages-2307746792-1-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL arena attendance check-in: Mammoth, Jets surge while Senators, Canucks dip",
+   "url": "https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/",
+   "ts": "2026-12-02T10:30:11.000Z",
+   "desc": "An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01161243/2026-11-22T003114Z_393771309_MT1USATODAY30420498_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-UTAH-MAMMOTH-scaled.jpg"
+  },
   {
    "team": "twins",
    "src": "The Athletic",
@@ -295,15 +313,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25162717/AP26003244576853-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild's 15-game point streak ends in rare sloppy effort against Mammoth: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7813213/2026/11/26/wild-mammoth-point-streak-takeaways/",
-   "ts": "2026-11-26T05:13:47.000Z",
-   "desc": "The Wild suffered their first regulation loss since Oct. 22, falling 4-3 to Utah on Wednesday.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26000651/2026-11-26T013036Z_1732733061_MT1USATODAY30448771_RTRMADP_3_NHL-UTAH-MAMMOTH-AT-MINNESOTA-WILD-scaled-e1795669629639.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "LaMelo Ball injures left ankle in win over Thunder, in good spirits afterward",
@@ -473,15 +482,6 @@
    "ts": "2026-11-20T22:31:10.000Z",
    "desc": "Lewis was two seasons away from becoming a free agent and projected by MLB Trade Rumors to earn $5.1 million next season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20171002/GettyImages-2293264326-scaled-e1795212673530.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Twins are not expected to offer contract to Trevor Larnach: Source",
-   "url": "https://www.nytimes.com/athletic/7798491/2026/11/20/twins-nontender-trevor-larnach/",
-   "ts": "2026-11-20T18:50:31.000Z",
-   "desc": "Larnach, a former first-round pick, slashed .269/.352/.436 in 122 games this past season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20133917/GettyImages-2288807012.jpg"
   },
   {
    "team": "timberwolves",
