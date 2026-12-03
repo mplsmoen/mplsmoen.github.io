@@ -1,29 +1,19 @@
 {
- "updated": "2026-12-03T16:55:01.264Z",
+ "updated": "2026-12-03T18:50:47.491Z",
  "status": {
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Who could be the Gophers’ next offensive coordinator?",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41760/minnesota-football-who-could-be-the-gophers-next-offensive-coordinator",
-   "ts": "2026-12-03T15:15:00.000Z",
-   "desc": "Who will be the next offensive coordinator at Minnesota? Only head coach P.J. Fleck knows (and even he may not know for sure yet). We can only speculate… so that’s what we’re going to do. With no inside knowledge — Fleck has generally kept a tight lid on coordinator search processes during his tenure at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2239222582.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
   {
    "team": "timberwolves",
    "src": "The Athletic",
@@ -138,6 +128,16 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41994/minnesota-football-recruiting-cb-zak-walker-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T14:21:21.000Z",
    "desc": "Zak Walker Position: CornerbackHeight: 5’11”Weight: 175 Hometown: Moorhead, MN Power 4 Scholarship Offers: None 247 Sports Composite Rating: .8811 TDG Commitment Profile Spring Enrollee: No Scouting Report Walker is a clear cut developmental prospect. Don’t expect him to see the field early in his career, as he needs to continue to add strength and refine […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DT Eli Diane signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42058/minnesota-football-recruiting-dt-eli-diane-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:18:32.000Z",
+   "desc": "Eli Diane Position: Defensive TackleHeight: 6’4”Weight: 275 Hometown: Plymouth, MN Power 4 Scholarship Offers: Georgia Tech, Iowa, Kansas State, North Carolina, Rutgers, and Wisconsin 247 Sports Composite Rating: .8958 Spring Enrollee: No Scouting Report Diane is an elite blend of size, strength, speed, and explosiveness. His technique lacks polish, but the building blocks for the […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
