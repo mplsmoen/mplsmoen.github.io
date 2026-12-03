@@ -1,5 +1,6 @@
 # Favorite albums (2010s and 2020s). One per line: Artist | Album
-# Optional third field: Apple Music album id, to pin the match (the number at the end of the album's music.apple.com link).
+# Optional extra fields, in any order: a year (e.g. 2015) to file the album under instead of Apple's release year,
+# and/or the Apple Music album id to pin the match (the number at the end of the album's music.apple.com link).
 # Editing this file on main rebuilds albums.json (.github/workflows/favorites.yml).
 Abby Hamilton | #1 Zookeeper (of the San Diego Zoo)
 Adrianne Lenker | Bright Future
@@ -197,7 +198,7 @@ Bully | Feels Like
 Bully | Losing
 Car Seat Headrest | Teens of Denial
 Carly Rae Jepsen | E•MO•TION: Side B
-Carly Rae Jepsen | Emotion (10th Anniversary Edition)
+Carly Rae Jepsen | Emotion (10th Anniversary Edition) | 2015
 Chance the Rapper | Coloring Book
 Charly Bliss | Young Enough
 Cloud Nothings | Life Without Sound

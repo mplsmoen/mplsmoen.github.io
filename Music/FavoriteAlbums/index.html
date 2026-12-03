@@ -167,7 +167,7 @@ function fromHash() {
 fromHash();
 const route = (t, v) => "#" + t + "/" + encodeURIComponent(v);
 
-const yearOf = a => a.am && a.am.y || 0;
+const yearOf = a => a.y || a.am && a.am.y || 0; // a.y: year set by hand in albums.txt
 const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
 const genreOf = a => { const g = a.am && a.am.g || "Unknown"; return GENRE[g] || g; };
 const link = a => a.am ? a.am.u : "https://music.apple.com/us/search?term=" + encodeURIComponent(a.artist + " " + a.album);

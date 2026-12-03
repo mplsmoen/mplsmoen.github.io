@@ -114,7 +114,9 @@ async function main() {
   try { prev = JSON.parse(readFileSync(OUT, "utf8")).albums; } catch {}
   const albums = [];
   for (const line of lines) {
-    const [artist, album, pin] = line.split("|").map(s => s.trim());
+    // extra fields: a 4-digit year (shown instead of Apple's, e.g. for an anniversary reissue) and/or an Apple album id
+    const [artist, album, ...extra] = line.split("|").map(s => s.trim());
+    const year = extra.find(x => /^(19|20)\d\d$/.test(x)), pin = extra.find(x => /^\d{5,}$/.test(x));
     if (!artist || !album) { console.warn("skipping line: " + line); continue; }
     const old = prev.find(p => p.artist === artist && p.album === album);
     let am = old && old.am && (!pin || String(old.am.id) === pin) ? old.am : undefined;
@@ -125,7 +127,7 @@ async function main() {
       } catch (e) { console.warn(`  lookup failed for ${artist} / ${album}: ${e.message}`); am = old && old.am; }
       console.log(`${am ? "✓" : "✗"} ${artist} — ${album}${am ? `  →  ${am.a} — ${am.n} (${am.y}, ${am.g})` : ""}`);
     }
-    albums.push(am ? {artist, album, am} : {artist, album});
+    albums.push({artist, album, ...(year ? {y: +year} : {}), ...(am ? {am} : {})});
   }
   // Apple Music's editorial album notes ("d"; "" = page read, no notes). The Search API doesn't have them, so read the album page.
   // music.apple.com is blocked in the cloud sandbox; the Action can reach it.
