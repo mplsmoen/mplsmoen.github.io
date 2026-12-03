@@ -1,0 +1,28 @@
+name: Update favorite albums
+# Rebuilds Music/FavoriteAlbums/albums.json (Apple Music links, years, genres) when albums.txt or the script changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "Music/FavoriteAlbums/albums.txt"
+      - "Music/scripts/favorites.mjs"
+      - ".github/workflows/favorites.yml"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Match albums on Apple Music
+        run: node Music/scripts/favorites.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "music-bot"
+          git config user.email "music-bot@users.noreply.github.com"
+          git add Music/FavoriteAlbums/albums.json
+          git diff --staged --quiet || (git commit -m "Update favorite albums" && git pull --rebase && git push)

@@ -1,0 +1,151 @@
+# Favorite albums of the 2020s. One per line: Artist | Album
+# Optional third field: Apple Music album id, to pin the match (the number at the end of the album's music.apple.com link).
+# Editing this file on main rebuilds albums.json (.github/workflows/favorites.yml).
+Abby Hamilton | #1 Zookeeper (of the San Diego Zoo)
+Adrianne Lenker | Bright Future
+Adrianne Lenker | songs
+Aeon Station | Observatory
+Alan Sparhawk & Trampled By Turtles | Alan Sparhawk with Trampled by Turtles
+Alex G | God Save the Animals
+Beach Bunny | Honeymoon
+Beach Bunny | Tunnel Vision
+Been Stellar | Scream from New York, NY
+Belle and Sebastian | Late Developers
+Ber | Halfway - EP
+The Beths | Expert in a Dying Field
+Big Red Machine | How Long Do You Think It's Gonna Last?
+Big Thief | Double Infinity
+Big Thief | Dragon New Warm Mountain I Believe In You
+Bleachers | Take the Sadness Out of Saturday Night
+Blondshell | Blondshell (Deluxe Edition)
+Blondshell | If You Asked For A Picture
+Bon Iver | SABLE, fABLE
+Bonny Light Horseman | Bonny Light Horseman (feat. Eric D. Johnson, Jos
+Bonny Light Horseman | Keep Me on Your Mind/See You Free
+Bonny Light Horseman | Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. J
+boygenius | the record
+Brian Dunne | Clams Casino
+Bully | Lucky for You
+Cameron Winter | Heavy Metal
+Car Seat Headrest | The Scholars
+Charley Crockett | The Man from Waco
+Christian Lee Hutson | Beginners
+CHVRCHES | Screen Violence
+Claud | Super Monster
+Cloud Cult | Metamorphosis
+Craig Finn | All These Perfect Crosses
+Craig Finn | Always Been
+The Cure | Songs Of A Lost World
+Death Cab for Cutie | Asphalt Meadows
+Death Cab for Cutie | Asphalt Meadows (Acoustic)
+The Decemberists | As It Ever Was, So It Will Be Again
+Deep Sea Diver | Billboard Heart
+Deer Tick | Emotional Contracts
+The Dirty Nil | F*** Art
+Dove Ellis | Blizzard
+Dry Cleaning | New Long Leg
+Fancy Gap | Fancy Gap
+Father John Misty | Mahashmashana
+Fiona Apple | Fetch The Bolt Cutters
+Fleet Foxes | Shore
+Fontaines D.C. | Skinty Fia go deo
+Friko | Where we've been, Where we go from here
+Fust | Big Ugly
+Futurebirds | Easy Company
+Geese | Getting Killed
+girl in red | if i could make it go quiet (Apple Music Edition)
+Goose | Dripfield
+Gully Boys | Gully Boys
+HAIM | Women In Music Pt. III
+Hayley Williams | Ego Death At A Bachelorette Party
+Heart To Gold | Free Help
+Hiss Golden Messenger | Jump for Joy
+Hiss Golden Messenger | Quietly Blowing It
+The Hold Steady | Open Door Policy
+Horsegirl | Phonetics On and On
+Hotline TNT | Cartwheel
+Hotline TNT | Raspberry Moon
+Hovvdy | Hovvdy
+Hum | Inlet
+Hurray for the Riff Raff | The Past Is Still Alive
+Hurry | Don't Look Back
+Iron & Wine | Light Verse
+J. Cole | The Off-Season
+Jake Blount | The New Faith
+Jason Isbell and the 400 Unit | Weathervanes
+Jeff Rosenstock | Ska Dream
+Jeremy Messersmith | The Summit Avenue Swingers Society Presents jer
+Johnny Blue Skies | Passage Du Desir
+Julien Baker | Little Oblivions
+Kathleen Edwards | Billionaire
+Kevin Morby | This Is a Photograph
+Laamar | In The Light
+Laura Marling | Song For Our Daughter
+Lo Tom | Lp2
+London Grammar | Californian Soil
+Low | HEY WHAT
+Lucy Dacus | Home Video
+LUMP, Laura Marling & Mike Lindsay | Animal
+Maggie Rogers | Don't Forget Me
+Medium Build | Country
+Michigander | Everything Will Be Ok Eventually - EP
+Michigander | Michigander
+MJ Lenderman | Boat Songs
+MJ Lenderman | Manning Fireworks
+Momma | Welcome to My Blue Sky
+Morgan Wade | Reckless
+The New Pornographers | Continue as a Guest
+Nur-D | Chicago Avenue
+Oceanator | Nothing's Ever Fine
+Olivia Rodrigo | GUTS
+Olivia Rodrigo | SOUR
+Panda Bear & Sonic Boom | Reset
+Phoebe Bridgers | Punisher
+Phosphorescent | Revelator
+Pony Bradshaw | North Georgia Rounder
+Porch Light | Navy Blue - EP
+Ratboys | The Window
+Rigmor | Glade blinde børn
+Rosali | Bite Down
+ROSALÍA | LUX
+Run The Jewels | RTJ4 (Deluxe Edition)
+Ruston Kelly | Pale, Through the Window
+Ruston Kelly | Shape & Destroy
+Ruston Kelly | The Weakness
+S.G. Goodman | Planting by the Signs
+ScHoolboy Q | BLUE LIPS
+Sharon Van Etten | Sharon Van Etten & The Attachment Theory
+she's green | wisteria - EP
+Slaughter Beach, Dog | Crying, Laughing, Waving, Smiling
+Snocaps | Snocaps
+Soccer Mommy | color theory
+Spoon | Lucifer On the Sofa
+Still Woozy | If This Isn’t Nice, I Don’t Know What Is
+Strand of Oaks | In Heaven
+The Strokes | The New Abnormal
+Sturgill Simpson | Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions)
+Sufjan Stevens | Javelin
+Superchunk | Misfits & Mistakes: Singles, B-sides & Strays 2007
+Superchunk | Songs in the Key of Yikes
+Taylor Swift | Red (Taylor’s Version) [+ A Message from Taylor]
+This Is Lorelei | Box for Buddy, Box for Star
+This Is Lorelei | Holo Boy
+The Tisburys | Exile On Main Street
+Turnpike Troubadours | The Price of Admission
+Turnstile | GLOW ON
+Turnstile | NEVER ENOUGH
+Twisted Teens | Blame The Clown
+Vampire Weekend | Only God Was Above Us
+The War on Drugs | I Don’t Live Here Anymore
+The War on Drugs | LIVE DRUGS
+Waxahatchee | Saint Cloud +3
+Waxahatchee | Tigers Blood
+The Weather Station | Ignorance (Deluxe Version)
+Wednesday | Bleeds
+Wednesday | Rat Saw God
+Wet Leg | Wet Leg
+Wild Pink | Dulling the Horns
+Zach Bryan | American Heartbreak
+Zach Bryan | Boys Of Faith - EP
+Zach Bryan | Zach Bryan
+100 gecs | 10,000 gecs

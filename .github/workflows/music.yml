@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - "Music/scripts/**"
+      - "!Music/scripts/favorites.mjs"
       - ".github/workflows/music.yml"
 permissions:
   contents: write
