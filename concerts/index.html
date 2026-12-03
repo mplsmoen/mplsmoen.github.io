@@ -239,7 +239,12 @@ today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
 
 fetch("concerts.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
   SHOWS = data.shows.filter((s) => parse(s.d) <= today);
-  UPCOMING = data.shows.filter((s) => parse(s.d) >= today).reverse();
+  // Upcoming = future rows in the spreadsheet + the calendar feed (feed shows are never
+  // added to the attended list). Same date + headliner counts as one show.
+  const seen = new Set();
+  UPCOMING = [...data.shows.filter((s) => parse(s.d) >= today).reverse(), ...(data.upcoming || []).filter((s) => parse(s.d) >= today)]
+    .filter((s) => { const k = s.d + "|" + bkey(s.a[0][0]); if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((x, y) => (x.d < y.d ? -1 : x.d > y.d ? 1 : 0));
   // pick the most common spelling as each band's display name
   const spell = {};
   for (const s of SHOWS) for (const [n] of s.a) { const k = bkey(n); (spell[k] ||= {})[n] = (spell[k][n] || 0) + 1; }
@@ -284,7 +289,7 @@ function renderUpcoming() {
       <div class="ago">${when}</div>
       <div class="hl">${band(s.a[0])}</div>
       ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
-      <div class="meta"><span>${esc(s.v)} · ${fmt(s.d)}</span></div>
+      <div class="meta"><span>${s.v ? esc(s.v) + " · " : ""}${fmt(s.d)}${s.t ? " · " + esc(s.t) : ""}</span></div>
     </div>`;
   }).join("");
 }

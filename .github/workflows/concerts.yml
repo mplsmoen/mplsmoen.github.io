@@ -24,6 +24,7 @@ jobs:
         env:
           OUT: ../concerts.json
           SETLISTFM_KEY: ${{ secrets.SETLISTFM_KEY }}
+          SHOWS_ICS_URL: ${{ secrets.SHOWS_ICS_URL }}
       - name: Commit changes
         run: |
           git config user.name "concert-bot"

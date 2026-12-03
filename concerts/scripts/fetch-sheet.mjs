@@ -6,8 +6,13 @@
 // Optional: SETLISTFM_KEY (repo secret) looks up the exact setlist.fm page for each
 // show's headliner. Results are cached in the output file, so only new shows are queried.
 //
-// Env: OUT (output path), SRC (local .xlsx instead of downloading), SETLISTFM_KEY.
+// Optional: SHOWS_ICS_URL (repo secret; it contains a private token) is a calendar feed
+// of upcoming shows. They go into `upcoming` only, never into the attended `shows`.
+//
+// Env: OUT (output path), SRC (local .xlsx instead of downloading), SETLISTFM_KEY,
+// SHOWS_ICS_URL, ICS_SRC (local .ics instead of downloading).
 import ExcelJS from "exceljs";
+import { parseICS } from "./ics.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 
 const SHEET_ID = "1z-S3qWX7ypq33PHO8S-ZSbpLgaD9SdewGELOV3HASD4";
@@ -72,10 +77,11 @@ ws.eachRow((row, i) => {
 shows.sort((x, y) => (x.d < y.d ? 1 : x.d > y.d ? -1 : 0));
 
 // ---- setlist.fm lookups (optional) ----
-let cache = {};
+let prev = {};
 try {
-  cache = JSON.parse(await readFile(OUT, "utf8")).setlists || {};
+  prev = JSON.parse(await readFile(OUT, "utf8"));
 } catch {}
+const cache = prev.setlists || {};
 const today = new Date().toISOString().slice(0, 10);
 const daysAgo = (d) => (Date.parse(today) - Date.parse(d)) / 864e5;
 
@@ -133,5 +139,29 @@ for (const s of shows) {
   if (u) s.s = u;
 }
 
-await writeFile(OUT, JSON.stringify({ shows, setlists: cache }) + "\n");
+// ---- upcoming shows from the calendar feed (optional) ----
+const bkey = (n) => n.toLowerCase().replace(/\(.*?\)/g, "").replace(/^the\s+/, "").replace(/[^a-z0-9&]+/g, " ").trim();
+const local = new Set(shows.flatMap((s) => s.a.filter((b) => b[1]).map((b) => bkey(b[0]))));
+let upcoming = (prev.upcoming || []).filter((u) => u.d >= today);
+const ICS = process.env.SHOWS_ICS_URL;
+if (ICS || process.env.ICS_SRC) {
+  try {
+    let text;
+    if (process.env.ICS_SRC) text = await readFile(process.env.ICS_SRC, "utf8");
+    else {
+      const res = await fetch(ICS.trim().replace(/^webcal:\/\//i, "https://"));
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      text = await res.text();
+    }
+    upcoming = parseICS(text)
+      .filter((u) => u.d >= today)
+      .map((u) => ({ ...u, a: u.a.map(([n]) => [n, local.has(bkey(n)) ? 1 : 0]) }))
+      .sort((x, y) => (x.d < y.d ? -1 : x.d > y.d ? 1 : 0));
+    console.log(`Calendar feed: ${upcoming.length} upcoming shows`);
+  } catch (e) {
+    console.log(`Calendar feed failed (${e.message}); keeping the previous upcoming list`);
+  }
+}
+
+await writeFile(OUT, JSON.stringify({ shows, upcoming, setlists: cache }) + "\n");
 console.log(`Wrote ${OUT}: ${shows.length} shows`);
