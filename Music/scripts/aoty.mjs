@@ -92,7 +92,9 @@ export function sim(a, b) {
   for (const [g, c] of A) n += Math.min(c, B.get(g) || 0);
   return 2 * n / (a.length - 1 + b.length - 1);
 }
-const sameAlbum = (x, y) => sim(x.artist, y.artist) >= 0.8 && sim(x.album, y.album) >= 0.75;
+// a list may bundle releases ("Blame the Clown + Florida Water Blues"): its first title matches the single album
+const first = t => t.split(/\s+\+\s+/)[0];
+const sameAlbum = (x, y) => sim(x.artist, y.artist) >= 0.8 && (sim(x.album, y.album) >= 0.75 || sim(first(x.album), first(y.album)) >= 0.9);
 
 const EXTRA = /\b(live|audiotree|session|sessions|remix|remixes|instrumentals?|karaoke|acoustic|demos?|commentary)\b/i;
 // Apple Music candidates must be the same artist and title, released this year or last, and not a live/remix version the list didn't name
