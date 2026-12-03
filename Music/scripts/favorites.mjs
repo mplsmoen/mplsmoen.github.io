@@ -75,9 +75,9 @@ async function apple(artist, album) {
 
 const decode = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
   .replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
-const clean = s => decode(String(s).replace(/<br\s*\/?>|<\/p>/gi, "\n").replace(/<[^>]+>/g, "")).replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n\n").trim();
+const clean = s => decode(String(s).replace(/<br\s*\/?>|<\/p>/gi, "\n").replace(/<[^>]+>/g, "")).replace(/[ \t\u00a0]+/g, " ").replace(/\n\s*\n+/g, "\n\n").trim();
 // Apple's generic page blurb, not an album note
-const generic = s => !s || /^Listen to .+ on Apple Music/i.test(s);
+const generic = s => !s || /^Listen to\b[\s\S]*\bon\s+Apple\s+Music/i.test(s);
 async function notes(url) {
   let html;
   for (let i = 1; i <= 3 && html === undefined; i++) {
@@ -131,6 +131,7 @@ async function main() {
   // music.apple.com is blocked in the cloud sandbox; the Action can reach it.
   let failed = 0;
   for (const a of albums) {
+    if (a.am && a.am.d && generic(a.am.d.replace(/\u00a0/g, " "))) a.am.d = "";
     if (!a.am || a.am.d !== undefined || failed >= 5) continue;
     const d = await notes(a.am.u);
     if (d === null) { failed++; continue; }
