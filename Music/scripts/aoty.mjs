@@ -16,7 +16,9 @@ const SOURCES = {
     {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
     {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
     {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
-    {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", url: "https://pitchfork.com/story/the-30-best-rock-albums-of-2026/"},
+    {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", ranked: false,
+     url: "https://www.albumoftheyear.org/list/2695-pitchforks-30-best-rock-albums-of-2026/?s=asc"}, // Pitchfork's list as mirrored by Album of the Year
+
   ],
 };
 
@@ -38,6 +40,18 @@ export const PARSERS = {
   "thelineofbestfit.com": html => [...html.matchAll(/<h2[^>]*>\s*<div[^>]*rounded-full[^>]*>\s*(\d+)\s*<\/div>\s*<div>([\s\S]*?)<\/div>/g)]
     .map(m => { const t = dec(m[2]), i = t.lastIndexOf(" by "); return {rank: +m[1], artist: t.slice(i + 4), album: t.slice(0, i)}; }),
   // Pitchfork lists: <h2>Artist: <em>Album</em></h2>, sometimes numbered ("30. Artist: Album"), often unranked
+  // Album of the Year list pages: <div class="albumListRow"> ... <span itemprop="position">1</span> ... <h2 class="albumListTitle"><a>Artist - Album</a></h2>
+  "albumoftheyear.org": html => {
+    const rows = html.split(/class="albumListRow\b/).slice(1);
+    const fromRows = rows.map(r => {
+      const t = r.match(/class="albumListTitle[^"]*"[^>]*>([\s\S]*?)<\/h2>/);
+      const n = r.match(/itemprop="position"[^>]*>\s*(\d+)/) || r.match(/class="albumListRank[^"]*"[^>]*>[\s\S]*?(\d+)/);
+      return t && {rank: n ? +n[1] : null, text: dec(t[1])};
+    }).filter(Boolean);
+    const items = fromRows.length ? fromRows
+      : [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map(m => ({rank: null, text: dec(m[1])}));
+    return items.map(({rank, text}) => { const m = text.match(/^(.+?)\s+[-–—]\s+(.+)$/); return m && {rank, artist: m[1], album: m[2]}; }).filter(Boolean);
+  },
   "pitchfork.com": html => {
     const hs = [...html.matchAll(/<h[2-3][^>]*>([\s\S]*?)<\/h[2-3]>/gi)].map(m => m[1]);
     const withEm = hs.filter(h => /<(em|i)\b/i.test(h));
@@ -68,12 +82,16 @@ async function readList(src) {
   let items = (PARSERS[host] || generic)(html);
   if (!items.length && PARSERS[host]) items = generic(html);
   // unranked list (no numbers): keep page order, flag it so every entry scores the same
-  const ranked = items.some(i => i.rank);
-  if (!ranked) items = items.map((i, n) => ({...i, rank: n + 1}));
+  const ranked = src.ranked !== false && items.some(i => i.rank);
+  if (!ranked) items = items.map((i, n) => ({...i, rank: src.ranked === false && i.rank ? i.rank : n + 1}));
   else items = items.filter(i => i.rank);
   const seen = new Set();
   items = items.filter(i => i.artist && i.album && !seen.has(i.rank) && seen.add(i.rank)).sort((a, b) => a.rank - b.rank);
-  if (items.length < 5) throw new Error(`only ${items.length} entries parsed`);
+  if (items.length < 5) {
+    const classes = [...new Set([...html.matchAll(/class="([^"]{3,40})"/g)].map(m => m[1]))].slice(0, 60).join(", ");
+    console.warn(`  page was ${html.length} bytes; title: ${dec((html.match(/<title>([\s\S]*?)<\/title>/i) || ["", ""])[1])}; classes: ${classes}`);
+    throw new Error(`only ${items.length} entries parsed`);
+  }
   console.log(`  ${ranked ? "ranked" : "UNRANKED"}; first: ${items.slice(0, 3).map(i => `${i.rank}. ${i.artist} — ${i.album}`).join(" | ")}`);
   items.ranked = ranked;
   return items;
