@@ -73,6 +73,41 @@ async function apple(artist, album) {
   return best ? amOf(best) : null;
 }
 
+const decode = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
+const clean = s => decode(String(s).replace(/<br\s*\/?>|<\/p>/gi, "\n").replace(/<[^>]+>/g, "")).replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n\n").trim();
+// Apple's generic page blurb, not an album note
+const generic = s => !s || /^Listen to .+ on Apple Music/i.test(s);
+async function notes(url) {
+  let html;
+  for (let i = 1; i <= 3 && html === undefined; i++) {
+    await sleep(1500);
+    try {
+      const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15", "accept-language": "en-US"}});
+      if (r.ok) html = await r.text(); else console.warn(`  ${url}: HTTP ${r.status}`);
+    } catch (e) { console.warn(`  ${url}: ${e.message}`); }
+  }
+  if (html === undefined) return null;
+  const found = [];
+  // 1. the page data: the album header's notes modal ("paragraphText"), or a standard/short editorial note
+  const data = html.match(/<script[^>]*id="serialized-server-data"[^>]*>([\s\S]*?)<\/script>/);
+  if (data) {
+    const walk = (o, depth = 0) => {
+      if (!o || typeof o !== "object" || depth > 40) return;
+      if (typeof o.paragraphText === "string") found.push(o.paragraphText);
+      if (o.editorialNotes && typeof o.editorialNotes === "object") found.push(o.editorialNotes.standard || o.editorialNotes.short || "");
+      for (const v of Object.values(o)) walk(v, depth + 1);
+    };
+    try { walk(JSON.parse(data[1])); } catch {}
+  }
+  // 2. schema.org JSON-LD
+  for (const m of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    try { const j = JSON.parse(m[1]); if (j.description) found.push(j.description); } catch {}
+  }
+  const best = found.map(clean).filter(t => !generic(t)).sort((x, y) => y.length - x.length)[0];
+  return best || "";
+}
+
 async function main() {
   const lines = readFileSync(join(DIR, "albums.txt"), "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#"));
   let prev = [];
@@ -91,6 +126,16 @@ async function main() {
       console.log(`${am ? "✓" : "✗"} ${artist} — ${album}${am ? `  →  ${am.a} — ${am.n} (${am.y}, ${am.g})` : ""}`);
     }
     albums.push(am ? {artist, album, am} : {artist, album});
+  }
+  // Apple Music's editorial album notes ("d"; "" = page read, no notes). The Search API doesn't have them, so read the album page.
+  // music.apple.com is blocked in the cloud sandbox; the Action can reach it.
+  let failed = 0;
+  for (const a of albums) {
+    if (!a.am || a.am.d !== undefined || failed >= 5) continue;
+    const d = await notes(a.am.u);
+    if (d === null) { failed++; continue; }
+    a.am.d = d;
+    console.log(`${d ? "✓ notes" : "· no notes"}: ${a.artist} — ${a.album}`);
   }
   writeFileSync(OUT, JSON.stringify({albums}, null, 1) + "\n");
   console.log(`${albums.length} albums, ${albums.filter(a => !a.am).length} without an Apple Music match`);

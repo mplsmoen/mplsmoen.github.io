@@ -22,6 +22,7 @@
   color-scheme:light;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{margin:0}
 html{scroll-padding-top:110px}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -58,7 +59,8 @@ section.grp{margin:22px 0 8px}
 section.grp h2{font:italic 800 28px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.4px;margin:0 0 12px;display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);padding-bottom:6px}
 section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transform:none;letter-spacing:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px 16px}
-.card{text-decoration:none;display:block;min-width:0}
+.card{display:block;min-width:0}
+.card .cv{display:block}
 .card .cv{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--panel2);box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
 .card .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);font:700 40px "Barlow Condensed",sans-serif}
@@ -67,6 +69,20 @@ section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transfo
 .card:hover .play,.card:focus-visible .play{opacity:1;transform:none}
 .card .t{font-weight:700;line-height:1.2;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .a{color:var(--ink2);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .a a,.card .m a{text-decoration:none}
+.card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
+.card .info{position:absolute;left:8px;bottom:8px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font:700 15px/1 Georgia,serif;cursor:pointer;display:none;place-items:center}
+@media (hover:none){.card .info{display:grid}}
+.focus{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 0;font-size:15px}
+.focus b{font-weight:700}
+.focus a{font-size:13px;text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.focus a:hover{border-color:var(--accent)}
+#pop{position:fixed;z-index:20;width:340px;max-width:calc(100vw - 24px);max-height:min(420px,70vh);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px;font-size:14px;line-height:1.5;display:none}
+#pop.on{display:block}
+#pop .pt{font-weight:700;font-size:16px;line-height:1.2}
+#pop .pa{color:var(--ink2);margin-bottom:8px}
+#pop .pd{white-space:pre-line;color:var(--ink)}
+@media (hover:hover){#pop{pointer-events:none}}
 .card .m{color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card.hl .cv{outline:3px solid var(--accent);outline-offset:2px}
 .empty{color:var(--ink2);padding:24px 0}
@@ -74,6 +90,7 @@ footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding
 footer a{color:var(--ink2)}
 @media (max-width:600px){
   .sub{display:none}
+  .logo{font-size:clamp(18px,6.2vw,26px);white-space:normal}
   .grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px 12px}
   .jump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
   html{scroll-padding-top:150px}
@@ -83,7 +100,7 @@ footer a{color:var(--ink2)}
 <body>
 <header>
   <div class="wrap">
-    <a class="logo" href="./">Favorite <span>2020s</span> Albums</a>
+    <a class="logo" href="./">Favorite Albums of the <span>2020s</span></a>
     <div class="sub" id="sub"></div>
     <button class="iconbtn" id="theme" title="Toggle light/dark" aria-label="Toggle light/dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </div>
@@ -103,13 +120,15 @@ footer a{color:var(--ink2)}
 </div>
 
 <main class="wrap">
+  <div class="focus" id="focus" hidden></div>
   <div class="summary" id="sum"></div>
   <div id="out"><p class="empty">Loading…</p></div>
 </main>
+<div id="pop" role="tooltip"></div>
 
 <footer>
   <div class="wrap">
-    Years and genres come from Apple Music. Click an album to open it in Apple Music.
+    Years and genres come from Apple Music. Click a cover to open the album in Apple Music; click an artist or genre to see just those albums. Album notes are Apple Music’s.
     · <a href="../">Best albums of the year</a>
   </div>
 </footer>
@@ -135,30 +154,53 @@ $("theme").onclick = () => {
 };
 
 const VIEWS = ["artists", "years", "genres"];
-let view = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : store.get("fav-view", "artists");
+let view = store.get("fav-view", "artists");
+let focus = null; // {t: "artist"|"genre", v} — just one artist's or genre's albums
 let albums = [];
+// #artists | #years | #genres | #artist/<name> | #genre/<name>
+function fromHash() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const m = h.match(/^(artist|genre)\/(.+)$/);
+  if (m) { focus = {t: m[1], v: m[2]}; view = m[1] + "s"; }
+  else { focus = null; if (VIEWS.includes(h)) view = h; }
+}
+fromHash();
+const route = (t, v) => "#" + t + "/" + encodeURIComponent(v);
 
 const yearOf = a => a.am && a.am.y || 0;
 const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
 const genreOf = a => { const g = a.am && a.am.g || "Unknown"; return GENRE[g] || g; };
 const link = a => a.am ? a.am.u : "https://music.apple.com/us/search?term=" + encodeURIComponent(a.artist + " " + a.album);
 
+// meta: which of year/genre to show under the artist
 function card(a, meta) {
   const cover = a.am && a.am.art
     ? `<img loading="lazy" src="${esc(a.am.art)}" alt="">`
     : `<div class="ph">${esc(letter(a.artist))}</div>`;
-  return `<a class="card" id="al-${a.i}" href="${esc(link(a))}" target="_blank" rel="noopener" title="${esc(a.artist + " — " + a.album)}${a.am ? "" : " (search Apple Music)"}">
-    <div class="cv">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></div>
-    <div class="t">${esc(a.album)}</div><div class="a">${esc(a.artist)}</div><div class="m">${esc(meta)}</div></a>`;
+  const y = yearOf(a), g = genreOf(a);
+  const bits = [];
+  if (meta.includes("y") && y) bits.push(esc(y));
+  if (meta.includes("g") && g !== "Unknown") bits.push(`<a href="${route("genre", g)}" title="All ${esc(g)} albums">${esc(g)}</a>`);
+  const info = a.am && a.am.d ? `<button class="info" data-i="${a.i}" aria-label="About this album">i</button>` : "";
+  return `<div class="card" id="al-${a.i}" data-i="${a.i}">
+    <a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>${info}</a>
+    <div class="t">${esc(a.album)}</div>
+    <div class="a"><a href="${route("artist", a.artist)}" title="All albums by ${esc(a.artist)}">${esc(a.artist)}</a></div>
+    <div class="m">${bits.join(" · ")}</div></div>`;
 }
 
+const artistKey = s => sortKey(s).replace(/\s*\([^)]*\)/g, "");
 function groups(list) {
+  if (focus) {
+    const items = [...list].sort((a, b) => yearOf(b) - yearOf(a) || cmp(sortKey(a.artist), sortKey(b.artist)));
+    return items.length ? [{k: focus.v, label: focus.v, items, meta: focus.t === "artist" ? "yg" : "y"}] : [];
+  }
   if (view === "artists") {
     const s = [...list].sort((a, b) => cmp(sortKey(a.artist), sortKey(b.artist)) || yearOf(a) - yearOf(b) || cmp(fold(a.album), fold(b.album)));
     const m = new Map();
     for (const a of s) { const k = letter(a.artist); if (!m.has(k)) m.set(k, []); m.get(k).push(a); }
     return [...m].sort(([x], [y]) => x === "#" ? 1 : y === "#" ? -1 : cmp(x, y))
-      .map(([k, v]) => ({k, label: k, items: v, meta: a => [yearOf(a) || "", genreOf(a)].filter(Boolean).join(" · ")}));
+      .map(([k, v]) => ({k, label: k, items: v, meta: "yg"}));
   }
   const key = view === "years" ? a => yearOf(a) || "Unknown" : genreOf;
   const m = new Map();
@@ -167,10 +209,10 @@ function groups(list) {
   const out = [...m].map(([k, v]) => ({k: String(k), label: String(k), items: v.sort(byArtist)}));
   if (view === "years") {
     out.sort((x, y) => (+y.k || 0) - (+x.k || 0));
-    out.forEach(g => g.meta = genreOf);
+    out.forEach(g => g.meta = "g");
   } else {
     out.sort((x, y) => (x.k === "Unknown") - (y.k === "Unknown") || y.items.length - x.items.length || cmp(x.k, y.k));
-    out.forEach(g => g.meta = a => String(yearOf(a) || ""));
+    out.forEach(g => g.meta = "y");
   }
   return out;
 }
@@ -180,26 +222,34 @@ const slug = s => "g-" + fold(s).replace(/[^a-z0-9]+/g, "-");
 function render() {
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === view));
   const q = fold($("q").value.trim());
-  const list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
+  let list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
+  if (focus) list = list.filter(a => focus.t === "artist" ? artistKey(a.artist) === artistKey(focus.v) : genreOf(a) === focus.v);
+  $("focus").hidden = !focus;
+  if (focus) $("focus").innerHTML = `<span>${focus.t === "artist" ? "Albums by" : "Genre:"} <b>${esc(focus.v)}</b></span><a href="#${focus.t}s">✕ All ${focus.t}s</a>`;
+  $("jump").hidden = !!focus;
   const gs = groups(list);
   $("jump").className = "jump" + (view === "artists" ? " letters" : "");
   $("jump").innerHTML = gs.map(g => `<a href="#${slug(g.k)}">${esc(g.label)}${view === "artists" ? "" : `<span class="n">${g.items.length}</span>`}</a>`).join("");
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
     ? `${list.length} of ${albums.length} albums match`
+    : focus ? `${list.length} album${list.length === 1 ? "" : "s"}${focus.t === "genre" ? ` by ${artists} artist${artists === 1 ? "" : "s"}` : ""}`
     : `${albums.length} albums by ${artists} artists`;
   $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp" id="${slug(g.k)}"><h2>${esc(g.label)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
-    <div class="grid">${g.items.map(a => card(a, g.meta(a))).join("")}</div></section>`).join("")
+    <div class="grid">${g.items.map(a => card(a, g.meta)).join("")}</div></section>`).join("")
     : `<p class="empty">No albums match “${esc($("q").value)}”.</p>`;
 }
 
 $("tabs").onclick = e => {
   const v = e.target.dataset && e.target.dataset.v;
-  if (!v || v === view) return;
-  view = v; store.set("fav-view", v); history.replaceState(null, "", "#" + v);
-  render(); window.scrollTo({top: 0});
+  if (!v || (v === view && !focus)) return;
+  location.hash = v;
 };
 $("q").oninput = render;
+window.addEventListener("hashchange", () => {
+  if (location.hash.startsWith("#g-")) return;
+  fromHash(); store.set("fav-view", view); hidePop(); render(); window.scrollTo({top: 0});
+});
 $("jump").onclick = e => {
   const a = e.target.closest("a"); if (!a) return;
   e.preventDefault();
@@ -212,15 +262,51 @@ $("rand").onclick = () => {
   const c = cards[Math.floor(Math.random() * cards.length)];
   c.classList.add("hl");
   c.scrollIntoView({behavior: "smooth", block: "center"});
-  c.focus({preventScroll: true});
+  c.querySelector(".cv").focus({preventScroll: true});
 };
+
+// Apple Music's album notes, on hovering a cover (or the ⓘ button on touch screens)
+const pop = $("pop");
+let popTimer, popFor = null;
+function showPop(cardEl) {
+  const a = albums[+cardEl.dataset.i];
+  if (!a || !a.am || !a.am.d) return;
+  popFor = cardEl;
+  pop.innerHTML = `<div class="pt">${esc(a.album)}</div><div class="pa">${esc(a.artist)}${yearOf(a) ? " · " + yearOf(a) : ""}</div><div class="pd">${esc(a.am.d)}</div>`;
+  pop.classList.add("on");
+  const r = cardEl.querySelector(".cv").getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+  const innerWidth = document.documentElement.clientWidth;
+  let x, y = Math.min(r.top, innerHeight - h - 8);
+  if (r.right + 12 + w <= innerWidth - 8) x = r.right + 12;          // right of the cover
+  else if (r.left - 12 - w >= 8) x = r.left - 12 - w;               // left of it
+  else { x = Math.min(Math.max(8, r.left), innerWidth - w - 8);      // below it (phones)
+    y = r.bottom + 8 + h <= innerHeight - 8 ? r.bottom + 8 : Math.max(8, r.top - 8 - h); }
+  pop.style.left = x + "px"; pop.style.top = Math.max(8, y) + "px";
+}
+function hidePop() { clearTimeout(popTimer); pop.classList.remove("on"); popFor = null; }
+$("out").addEventListener("mouseover", e => {
+  const cv = e.target.closest(".cv"); if (!cv || matchMedia("(hover:none)").matches) return;
+  const c = cv.closest(".card"); if (c === popFor) return;
+  clearTimeout(popTimer); popTimer = setTimeout(() => showPop(c), 250);
+});
+$("out").addEventListener("mouseout", e => {
+  if (matchMedia("(hover:none)").matches) return; // touch screens send a mouseout right after a tap
+  const cv = e.target.closest(".cv"); if (cv && !cv.contains(e.relatedTarget)) hidePop();
+});
+$("out").addEventListener("click", e => {
+  const b = e.target.closest(".info"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const c = b.closest(".card"); c === popFor ? hidePop() : showPop(c);
+});
+document.addEventListener("click", e => { if (popFor && !pop.contains(e.target) && !e.target.closest(".info")) hidePop(); });
+addEventListener("scroll", () => { if (popFor && matchMedia("(hover:hover)").matches) hidePop(); }, {passive: true});
 
 fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
   const ys = albums.map(yearOf).filter(Boolean);
   $("sub").textContent = ys.length ? `${albums.length} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
   render();
-}).catch(() => { $("out").innerHTML = `<p class="empty">Couldn’t load the album list.</p>`; });
+}).catch(e => { console.error(e); $("out").innerHTML = `<p class="empty">Couldn’t load the album list.</p>`; });
 </script>
 </body>
 </html>
