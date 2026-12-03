@@ -117,7 +117,7 @@ footer p{margin:0 0 6px}
 
 <footer>
   <div class="wrap">
-    <p><b>How the combined ranking works:</b> each list gives an album 51 points for #1, 50 for #2, and so on down to 1 point for #50 (anything lower still gets 1). Points are added up across the lists you have switched on. Ties go to the album on more lists, then to its best single ranking.</p>
+    <p><b>How the combined ranking works:</b> each list gives an album 51 points for #1, 50 for #2, and so on down to 1 point for #50 (anything lower still gets 1). Unranked lists give every album on them the same points: the middle of a ranked list that long (35 for a list of 30). Points are added up across the lists you have switched on. Ties go to the album on more lists, then to its best single ranking.</p>
     <p>Apple Music links are matched automatically; a “Search” button means no confident match was found.</p>
   </div>
 </footer>
@@ -140,7 +140,9 @@ $("theme").onclick = () => {
 
 const YEAR = 2026, K = "music-" + YEAR;
 let D, off = new Set(store.get(K + "-off", [])), view = store.get(K + "-view", "all");
-const pts = r => Math.max(1, 51 - r);
+// ranked lists: 51 for #1 ... 1 for #50; unranked lists give every entry the midpoint of a ranked list that long
+const pts = (r, s) => s.ranked === false ? Math.floor(51 - (s.n + 1) / 2) : Math.max(1, 51 - r);
+const best = (a, ss) => Math.min(...ss.filter(s => s.ranked !== false && a.ranks[s.id]).map(s => a.ranks[s.id]));
 
 function renderControls() {
   $("srcrow").innerHTML = "<h3>Lists</h3>" + D.sources.map(s => `<span class="src">
@@ -164,8 +166,8 @@ function ranked() {
     return D.albums.filter(a => a.ranks[view]).map(a => ({a, rank: a.ranks[view]})).sort((x, y) => x.rank - y.rank);
   }
   const rows = D.albums.map(a => {
-    const rs = on.map(s => a.ranks[s.id]).filter(Boolean);
-    return {a, n: rs.length, score: rs.reduce((t, r) => t + pts(r), 0), best: Math.min(...rs)};
+    const ss = on.filter(s => a.ranks[s.id]);
+    return {a, n: ss.length, score: ss.reduce((t, s) => t + pts(a.ranks[s.id], s), 0), best: best(a, ss)};
   }).filter(x => x.n).sort((x, y) => y.score - x.score || y.n - x.n || x.best - y.best || x.a.artist.localeCompare(y.a.artist));
   rows.forEach((x, i) => {
     const p = rows[i - 1];
@@ -188,14 +190,15 @@ function render() {
   $("list").innerHTML = rows.map(x => {
     const a = x.a;
     const tags = D.sources.filter(s => a.ranks[s.id] && (combined ? !off.has(s.id) : true)).map(s =>
-      `<span class="tag${a.ranks[s.id] <= 10 ? " top" : ""}" title="${esc(s.name)}: #${a.ranks[s.id]}">${esc(s.short)} <b>#${a.ranks[s.id]}</b></span>`).join("");
+      s.ranked === false ? `<span class="tag" title="On the ${esc(s.name)} list (unranked)">${esc(s.short)} <b>✓</b></span>`
+      : `<span class="tag${a.ranks[s.id] <= 10 ? " top" : ""}" title="${esc(s.name)}: #${a.ranks[s.id]}">${esc(s.short)} <b>#${a.ranks[s.id]}</b></span>`).join("");
     const every = combined && on.length > 1 && x.n === on.length ? `<span class="tag all">On every list</span>` : "";
     const ph = `<div class="art ph" aria-hidden="true">${esc((a.album[0] || "?").toUpperCase())}</div>`;
     const art = a.am?.art ? `<img class="art" src="${esc(a.am.art)}" alt="" loading="lazy" width="64" height="64" onerror="this.outerHTML=this.nextElementSibling.innerHTML"><template>${ph}</template>` : ph;
     const link = a.am?.u
       ? `<a class="am" href="${esc(a.am.u)}" target="_blank" rel="noopener">▶ Apple Music</a>`
       : `<a class="am s" href="https://music.apple.com/us/search?term=${encodeURIComponent(a.artist + " " + a.album)}" target="_blank" rel="noopener">Search Apple Music</a>`;
-    return `<li class="al"><div class="rk">${x.rank}</div>${art}
+    return `<li class="al"><div class="rk">${combined || D.sources.find(s => s.id === view).ranked !== false ? x.rank : "•"}</div>${art}
       <div class="ti"><div class="t">${esc(a.album)}</div><div class="a">${esc(a.artist)}${a.am?.g ? ` <span class="g">· ${esc(a.am.g)}</span>` : ""}</div><div class="tags">${every}${tags}</div></div>
       <div class="end">${link}${combined ? `<span class="pts">${x.score} pts</span>` : ""}</div></li>`;
   }).join("");
@@ -203,6 +206,7 @@ function render() {
 
 fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   D = d;
+  D.sources = D.sources.filter(s => s.n);
   for (const id of [...off]) if (!D.sources.some(s => s.id === id)) off.delete(id);
   if (off.size >= D.sources.length) off.clear();
   const genres = [...new Set(D.albums.map(a => a.am?.g).filter(Boolean))].sort();

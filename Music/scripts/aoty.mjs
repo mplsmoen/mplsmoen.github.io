@@ -16,6 +16,7 @@ const SOURCES = {
     {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
     {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
     {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
+    {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", url: "https://pitchfork.com/story/the-30-best-rock-albums-of-2026/"},
   ],
 };
 
@@ -36,6 +37,13 @@ export const PARSERS = {
   // <h2><div class="... rounded-full ...">11</div><div>You Seem Pretty Sad For A Girl So In Love by Olivia Rodrigo</div></h2>
   "thelineofbestfit.com": html => [...html.matchAll(/<h2[^>]*>\s*<div[^>]*rounded-full[^>]*>\s*(\d+)\s*<\/div>\s*<div>([\s\S]*?)<\/div>/g)]
     .map(m => { const t = dec(m[2]), i = t.lastIndexOf(" by "); return {rank: +m[1], artist: t.slice(i + 4), album: t.slice(0, i)}; }),
+  // Pitchfork lists: <h2>Artist: <em>Album</em></h2>, sometimes numbered ("30. Artist: Album"), often unranked
+  "pitchfork.com": html => {
+    const hs = [...html.matchAll(/<h[2-3][^>]*>([\s\S]*?)<\/h[2-3]>/gi)].map(m => m[1]);
+    const withEm = hs.filter(h => /<(em|i)\b/i.test(h));
+    return (withEm.length >= 5 ? withEm : hs).map(h => dec(h).match(/^(?:#?(\d{1,3})[.)]?\s+)?(.+?)(?::\s+|\s+[—–-]\s+)(.+)$/))
+      .filter(Boolean).map(m => ({rank: m[1] ? +m[1] : null, artist: m[2].trim(), album: m[3].trim()}));
+  },
 };
 function headings(html, re) {
   return [...html.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/gi)].map(m => dec(m[1]).match(re)).filter(Boolean)
@@ -59,9 +67,15 @@ async function readList(src) {
   const html = await get(src.url);
   let items = (PARSERS[host] || generic)(html);
   if (!items.length && PARSERS[host]) items = generic(html);
+  // unranked list (no numbers): keep page order, flag it so every entry scores the same
+  const ranked = items.some(i => i.rank);
+  if (!ranked) items = items.map((i, n) => ({...i, rank: n + 1}));
+  else items = items.filter(i => i.rank);
   const seen = new Set();
   items = items.filter(i => i.artist && i.album && !seen.has(i.rank) && seen.add(i.rank)).sort((a, b) => a.rank - b.rank);
   if (items.length < 5) throw new Error(`only ${items.length} entries parsed`);
+  console.log(`  ${ranked ? "ranked" : "UNRANKED"}; first: ${items.slice(0, 3).map(i => `${i.rank}. ${i.artist} — ${i.album}`).join(" | ")}`);
+  items.ranked = ranked;
   return items;
 }
 
@@ -146,7 +160,8 @@ async function main() {
       console.warn(`${s.id}: ${e.message}; keeping the previous copy`);
       lists[s.id] = prev.albums.filter(a => a.ranks[s.id]).map(a => ({rank: a.ranks[s.id], artist: a.artist, album: a.album}));
     }
-    meta.push({id: s.id, name: s.name, short: s.short, url: s.url, n: lists[s.id].length});
+    const ranked = lists[s.id].ranked ?? prev.sources.find(p => p.id === s.id)?.ranked ?? true;
+    meta.push({id: s.id, name: s.name, short: s.short, url: s.url, n: lists[s.id].length, ...(ranked ? {} : {ranked: false})});
   }
 
   if (!Object.values(lists).some(l => l.length)) throw new Error("No list could be read; nothing written");
