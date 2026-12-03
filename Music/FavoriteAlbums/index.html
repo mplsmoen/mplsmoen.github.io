@@ -139,7 +139,8 @@ let view = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : sto
 let albums = [];
 
 const yearOf = a => a.am && a.am.y || 0;
-const genreOf = a => a.am && a.am.g || "Unknown";
+const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
+const genreOf = a => { const g = a.am && a.am.g || "Unknown"; return GENRE[g] || g; };
 const link = a => a.am ? a.am.u : "https://music.apple.com/us/search?term=" + encodeURIComponent(a.artist + " " + a.album);
 
 function card(a, meta) {

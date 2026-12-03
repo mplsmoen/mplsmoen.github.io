@@ -1,0 +1,1928 @@
+{
+ "albums": [
+  {
+   "artist": "Abby Hamilton",
+   "album": "#1 Zookeeper (of the San Diego Zoo)",
+   "am": {
+    "id": 1702263638,
+    "u": "https://music.apple.com/us/album/1-zookeeper-of-the-san-diego-zoo/1702263638",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/50/e4/8a50e406-d5d1-8313-6209-9258ab1990f0/196922591174_Cover.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2023,
+    "n": "#1 Zookeeper (of the San Diego Zoo)",
+    "a": "Abby Hamilton"
+   }
+  },
+  {
+   "artist": "Adrianne Lenker",
+   "album": "Bright Future",
+   "am": {
+    "id": 1721534468,
+    "u": "https://music.apple.com/us/album/bright-future/1721534468",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/d5/b5/dbd5b594-1e28-23e0-c4b2-26ddbe473dfb/191400064973.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Bright Future",
+    "a": "Adrianne Lenker"
+   }
+  },
+  {
+   "artist": "Adrianne Lenker",
+   "album": "songs",
+   "am": {
+    "id": 1526437437,
+    "u": "https://music.apple.com/us/album/songs/1526437437",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/f0/a6/70f0a6a5-cd71-9da2-174b-41927d331cdd/cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "songs",
+    "a": "Adrianne Lenker"
+   }
+  },
+  {
+   "artist": "Aeon Station",
+   "album": "Observatory",
+   "am": {
+    "id": 1581188399,
+    "u": "https://music.apple.com/us/album/observatory/1581188399",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/1d/48/651d48e8-c371-97bc-dcda-95c9422a907f/098787145960.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Observatory",
+    "a": "Aeon Station"
+   }
+  },
+  {
+   "artist": "Alan Sparhawk & Trampled By Turtles",
+   "album": "Alan Sparhawk with Trampled by Turtles",
+   "am": {
+    "id": 1783079244,
+    "u": "https://music.apple.com/us/album/alan-sparhawk-with-trampled-by-turtles/1783079244",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/a8/85/91a885f6-ba07-aebe-256f-df93af0fa26e/098787168068.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Alan Sparhawk with Trampled by Turtles",
+    "a": "Alan Sparhawk & Trampled By Turtles"
+   }
+  },
+  {
+   "artist": "Alex G",
+   "album": "God Save the Animals",
+   "am": {
+    "id": 1621299044,
+    "u": "https://music.apple.com/us/album/god-save-the-animals/1621299044",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/82/d9/bb/82d9bbb3-0b7b-bb1d-9632-44bb2c70c744/887828050765.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "God Save the Animals",
+    "a": "Alex G"
+   }
+  },
+  {
+   "artist": "Beach Bunny",
+   "album": "Honeymoon",
+   "am": {
+    "id": 1881379832,
+    "u": "https://music.apple.com/us/album/honeymoon/1881379832",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/0c/c4/390cc45e-4a1e-9821-4d14-2ce487d918fd/112177.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Honeymoon",
+    "a": "Beach Bunny"
+   }
+  },
+  {
+   "artist": "Beach Bunny",
+   "album": "Tunnel Vision",
+   "am": {
+    "id": 1794412465,
+    "u": "https://music.apple.com/us/album/tunnel-vision/1794412465",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/d6/c6/5ad6c63d-a5b2-7a38-023d-4e45bd1e031c/199066752685.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Tunnel Vision",
+    "a": "Beach Bunny"
+   }
+  },
+  {
+   "artist": "Been Stellar",
+   "album": "Scream from New York, NY",
+   "am": {
+    "id": 1720555952,
+    "u": "https://music.apple.com/us/album/scream-from-new-york-ny/1720555952",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/93/f4/7893f410-5b1e-b3ff-424c-6e5b6d208aa0/196922756818_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Scream from New York, NY",
+    "a": "Been Stellar"
+   }
+  },
+  {
+   "artist": "Belle and Sebastian",
+   "album": "Late Developers",
+   "am": {
+    "id": 1652979276,
+    "u": "https://music.apple.com/us/album/late-developers/1652979276",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/03/54/f7/0354f77f-1eb0-da2e-be0b-86aab8af8c5f/191401189675.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Late Developers",
+    "a": "Belle and Sebastian"
+   }
+  },
+  {
+   "artist": "Ber",
+   "album": "Halfway - EP",
+   "am": {
+    "id": 1669190146,
+    "u": "https://music.apple.com/us/album/halfway-ep/1669190146",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/1e/7a/661e7a41-807e-8ce4-6a1e-400f17a3fa08/197187981694.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Halfway - EP",
+    "a": "Ber"
+   }
+  },
+  {
+   "artist": "The Beths",
+   "album": "Expert in a Dying Field",
+   "am": {
+    "id": 1620095921,
+    "u": "https://music.apple.com/us/album/expert-in-a-dying-field/1620095921",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/08/a8/8108a8ba-4b40-71d8-321b-6fe110a96bcb/677517016451.png/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2022,
+    "n": "Expert in a Dying Field",
+    "a": "The Beths"
+   }
+  },
+  {
+   "artist": "Big Red Machine",
+   "album": "How Long Do You Think It's Gonna Last?",
+   "am": {
+    "id": 1571575880,
+    "u": "https://music.apple.com/us/album/how-long-do-you-think-its-gonna-last/1571575880",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/01/6a/03016ab8-f732-ca90-b8c6-9d0bfc9b95c6/18094.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "How Long Do You Think It's Gonna Last?",
+    "a": "Big Red Machine"
+   }
+  },
+  {
+   "artist": "Big Thief",
+   "album": "Double Infinity",
+   "am": {
+    "id": 1813848690,
+    "u": "https://music.apple.com/us/album/double-infinity/1813848690",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/40/53/404053dc-586e-f51c-8de9-446eef5af471/191400085077.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Double Infinity",
+    "a": "Big Thief"
+   }
+  },
+  {
+   "artist": "Big Thief",
+   "album": "Dragon New Warm Mountain I Believe In You",
+   "am": {
+    "id": 1591284600,
+    "u": "https://music.apple.com/us/album/dragon-new-warm-mountain-i-believe-in-you/1591284600",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/c8/ea/14c8ea65-2155-8d44-f0c5-6faa8f51f95d/191400040878.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Dragon New Warm Mountain I Believe In You",
+    "a": "Big Thief"
+   }
+  },
+  {
+   "artist": "Bleachers",
+   "album": "Take the Sadness Out of Saturday Night",
+   "am": {
+    "id": 1567285157,
+    "u": "https://music.apple.com/us/album/take-the-sadness-out-of-saturday-night/1567285157",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/b4/90/87b49017-ae3f-888a-0d0c-bab4eaeb1077/886449225101.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Take the Sadness Out of Saturday Night",
+    "a": "Bleachers"
+   }
+  },
+  {
+   "artist": "Blondshell",
+   "album": "Blondshell (Deluxe Edition)",
+   "am": {
+    "id": 1783189282,
+    "u": "https://music.apple.com/us/album/blondshell-deluxe-edition/1783189282",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/84/3e/ef843e63-3a3a-372d-dfcc-e4945e25806f/0720841303381_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Blondshell (Deluxe Edition)",
+    "a": "Blondshell"
+   }
+  },
+  {
+   "artist": "Blondshell",
+   "album": "If You Asked For A Picture",
+   "am": {
+    "id": 1779137502,
+    "u": "https://music.apple.com/us/album/if-you-asked-for-a-picture/1779137502",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/76/03/2d760366-f2e8-c487-f4df-08e9885c874c/0720841305408_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "If You Asked For A Picture",
+    "a": "Blondshell"
+   }
+  },
+  {
+   "artist": "Bon Iver",
+   "album": "SABLE, fABLE",
+   "am": {
+    "id": 1791161215,
+    "u": "https://music.apple.com/us/album/sable-fable/1791161215",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/95/21/449521a9-3e07-9a15-02be-d1412884e240/51719.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "SABLE, fABLE",
+    "a": "Bon Iver"
+   }
+  },
+  {
+   "artist": "Bonny Light Horseman",
+   "album": "Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell)",
+   "am": {
+    "id": 1480433371,
+    "u": "https://music.apple.com/us/album/bonny-light-horseman-feat-eric-d-johnson-josh-kaufman/1480433371",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/42/45/684245d4-4861-6e08-8405-601350d82207/656605347981.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2020,
+    "n": "Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell)",
+    "a": "Bonny Light Horseman"
+   }
+  },
+  {
+   "artist": "Bonny Light Horseman",
+   "album": "Keep Me on Your Mind/See You Free",
+   "am": {
+    "id": 1736210718,
+    "u": "https://music.apple.com/us/album/keep-me-on-your-mind-see-you-free/1736210718",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a6/f0/76/a6f07643-38dd-1a54-62e4-c1568e519051/45106.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Keep Me on Your Mind/See You Free",
+    "a": "Bonny Light Horseman"
+   }
+  },
+  {
+   "artist": "Bonny Light Horseman",
+   "album": "Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johnson & Josh Kaufman)",
+   "am": {
+    "id": 1624495578,
+    "u": "https://music.apple.com/us/album/rolling-golden-holy-feat-ana%C3%AFs-mitchell-eric-d-johnson/1624495578",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/5d/aa/2e5daa11-8d14-34e6-57ab-3c0d7d0dde92/33617.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2022,
+    "n": "Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johnson & Josh Kaufman)",
+    "a": "Bonny Light Horseman"
+   }
+  },
+  {
+   "artist": "boygenius",
+   "album": "the record",
+   "am": {
+    "id": 1666138312,
+    "u": "https://music.apple.com/us/album/the-record/1666138312",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ad/fc/81/adfc819e-00b2-3cb5-deb2-931a5b6da3fa/22UM1IM44998.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "the record",
+    "a": "boygenius"
+   }
+  },
+  {
+   "artist": "Brian Dunne",
+   "album": "Clams Casino",
+   "am": {
+    "id": 1844901095,
+    "u": "https://music.apple.com/us/album/clams-casino/1844901095",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/74/1c/30741c68-fc94-24c8-e815-b103cab1dfeb/199806080818.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Clams Casino",
+    "a": "Brian Dunne"
+   }
+  },
+  {
+   "artist": "Bully",
+   "album": "Lucky for You",
+   "am": {
+    "id": 1672484233,
+    "u": "https://music.apple.com/us/album/lucky-for-you/1672484233",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/e4/bd/68e4bd8d-8171-f728-2c9d-ae8076be223e/098787156560.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Lucky for You",
+    "a": "Bully"
+   }
+  },
+  {
+   "artist": "Cameron Winter",
+   "album": "Heavy Metal",
+   "am": {
+    "id": 1766984761,
+    "u": "https://music.apple.com/us/album/heavy-metal/1766984761",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/74/90/267490c0-d04b-7268-76cc-c346cbbec1de/5400863168971_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Heavy Metal",
+    "a": "Cameron Winter"
+   }
+  },
+  {
+   "artist": "Car Seat Headrest",
+   "album": "The Scholars",
+   "am": {
+    "id": 1796212327,
+    "u": "https://music.apple.com/us/album/the-scholars/1796212327",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/22/a4/d122a466-7ed1-2fcf-5a9c-6acfb5a3c0aa/191401213271.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "The Scholars",
+    "a": "Car Seat Headrest"
+   }
+  },
+  {
+   "artist": "Charley Crockett",
+   "album": "The Man from Waco",
+   "am": {
+    "id": 1629479107,
+    "u": "https://music.apple.com/us/album/the-man-from-waco/1629479107",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a6/76/fe/a676feba-a23f-ed4c-39fc-2f8f51978182/196925073073.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2022,
+    "n": "The Man from Waco",
+    "a": "Charley Crockett"
+   }
+  },
+  {
+   "artist": "Christian Lee Hutson",
+   "album": "Beginners",
+   "am": {
+    "id": 1495641029,
+    "u": "https://music.apple.com/us/album/beginners/1495641029",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/10/c7/3710c7c6-7895-c9f1-e585-b709b1ea8f1d/0045778776467.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Beginners",
+    "a": "Christian Lee Hutson"
+   }
+  },
+  {
+   "artist": "CHVRCHES",
+   "album": "Screen Violence",
+   "am": {
+    "id": 1640552604,
+    "u": "https://music.apple.com/us/album/screen-violence/1640552604",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/27/55/222755ea-c652-807f-e95f-7a0812265dc9/5056167164074.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Screen Violence",
+    "a": "CHVRCHES"
+   }
+  },
+  {
+   "artist": "Claud",
+   "album": "Super Monster",
+   "am": {
+    "id": 1539093038,
+    "u": "https://music.apple.com/us/album/super-monster/1539093038",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/9e/91/0c9e9184-a8ca-8250-223d-a0d710c89953/656605372099.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Super Monster",
+    "a": "Claud"
+   }
+  },
+  {
+   "artist": "Cloud Cult",
+   "album": "Metamorphosis",
+   "am": {
+    "id": 1605183610,
+    "u": "https://music.apple.com/us/album/metamorphosis/1605183610",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/85/1b/dc851b15-0110-7969-07fd-d9557ded9040/artwork.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2022,
+    "n": "Metamorphosis",
+    "a": "Cloud Cult"
+   }
+  },
+  {
+   "artist": "Craig Finn",
+   "album": "All These Perfect Crosses",
+   "am": {
+    "id": 1783190412,
+    "u": "https://music.apple.com/us/album/all-these-perfect-crosses/1783190412",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/04/26/d4042654-3376-8b00-621e-241c18396606/0720841218302_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "All These Perfect Crosses",
+    "a": "Craig Finn"
+   }
+  },
+  {
+   "artist": "Craig Finn",
+   "album": "Always Been",
+   "am": {
+    "id": 1785690857,
+    "u": "https://music.apple.com/us/album/always-been/1785690857",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/88/1d/9c881d5a-23cb-a27d-1713-2cb7b7b2a446/199066266663.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2025,
+    "n": "Always Been",
+    "a": "Craig Finn"
+   }
+  },
+  {
+   "artist": "The Cure",
+   "album": "Songs Of A Lost World",
+   "am": {
+    "id": 1768728131,
+    "u": "https://music.apple.com/us/album/songs-of-a-lost-world/1768728131",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/25/d9/5b25d98e-3734-a7fd-c198-69ffd088d10f/24UMGIM94240.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Songs Of A Lost World",
+    "a": "The Cure"
+   }
+  },
+  {
+   "artist": "Death Cab for Cutie",
+   "album": "Asphalt Meadows",
+   "am": {
+    "id": 1621735243,
+    "u": "https://music.apple.com/us/album/asphalt-meadows/1621735243",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d7/0b/1d/d70b1d14-7f07-b976-d3a0-a91bbcff7f7c/075679751744.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Asphalt Meadows",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab for Cutie",
+   "album": "Asphalt Meadows (Acoustic)",
+   "am": {
+    "id": 1668869582,
+    "u": "https://music.apple.com/us/album/asphalt-meadows-acoustic/1668869582",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/c2/d4/59c2d41b-f050-e55a-8004-8e00d42b6f18/075679701664.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Asphalt Meadows (Acoustic)",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "The Decemberists",
+   "album": "As It Ever Was, So It Will Be Again",
+   "am": {
+    "id": 1733117575,
+    "u": "https://music.apple.com/us/album/as-it-ever-was-so-it-will-be-again/1733117575",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c7/26/96/c72696bc-a169-2d09-bac8-c3f2d95615c0/198391285974.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "As It Ever Was, So It Will Be Again",
+    "a": "The Decemberists"
+   }
+  },
+  {
+   "artist": "Deep Sea Diver",
+   "album": "Billboard Heart",
+   "am": {
+    "id": 1769587122,
+    "u": "https://music.apple.com/us/album/billboard-heart/1769587122",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/20/90/722090be-9b62-5bf5-05f6-b4158091a86e/098787166569.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Billboard Heart",
+    "a": "Deep Sea Diver"
+   }
+  },
+  {
+   "artist": "Deer Tick",
+   "album": "Emotional Contracts",
+   "am": {
+    "id": 1681864212,
+    "u": "https://music.apple.com/us/album/emotional-contracts/1681864212",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bc/be/29/bcbe297d-3002-816f-1cb1-6f06463483b5/1175.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Emotional Contracts",
+    "a": "Deer Tick"
+   }
+  },
+  {
+   "artist": "The Dirty Nil",
+   "album": "F*** Art",
+   "am": {
+    "id": 1529508272,
+    "u": "https://music.apple.com/us/album/f-art/1529508272",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/70/09/06700991-dc67-8a98-974b-93cf6e0e96eb/821826030435.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2021,
+    "n": "F*** Art",
+    "a": "The Dirty Nil"
+   }
+  },
+  {
+   "artist": "Dove Ellis",
+   "album": "Blizzard",
+   "am": {
+    "id": 1846713536,
+    "u": "https://music.apple.com/us/album/blizzard/1846713536",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/ff/8b/dfff8bcf-5769-d787-8dc4-01592c08e5ad/198704795954_Cover.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2025,
+    "n": "Blizzard",
+    "a": "Dove Ellis"
+   }
+  },
+  {
+   "artist": "Dry Cleaning",
+   "album": "New Long Leg",
+   "am": {
+    "id": 1549505079,
+    "u": "https://music.apple.com/us/album/new-long-leg/1549505079",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/88/77/978877e3-628d-3b5a-4108-e8112e3df12e/191400025479.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "New Long Leg",
+    "a": "Dry Cleaning"
+   }
+  },
+  {
+   "artist": "Fancy Gap",
+   "album": "Fancy Gap",
+   "am": {
+    "id": 1759649101,
+    "u": "https://music.apple.com/us/album/fancy-gap/1759649101",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/d4/04/ddd404bd-1cdc-c7cd-e596-f2ce32c8f439/artwork.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2024,
+    "n": "Fancy Gap",
+    "a": "Fancy Gap"
+   }
+  },
+  {
+   "artist": "Father John Misty",
+   "album": "Mahashmashana",
+   "am": {
+    "id": 1760456744,
+    "u": "https://music.apple.com/us/album/mahashmashana/1760456744",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/b9/94/e5b994a7-fc83-0c5e-89db-ba03e1681a92/098787166668.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Mahashmashana",
+    "a": "Father John Misty"
+   }
+  },
+  {
+   "artist": "Fiona Apple",
+   "album": "Fetch The Bolt Cutters",
+   "am": {
+    "id": 1507811635,
+    "u": "https://music.apple.com/us/album/fetch-the-bolt-cutters/1507811635",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/b8/12/55b81281-ec56-0bc5-5628-030e683ff7c9/886448398486.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Fetch The Bolt Cutters",
+    "a": "Fiona Apple"
+   }
+  },
+  {
+   "artist": "Fleet Foxes",
+   "album": "Shore",
+   "am": {
+    "id": 1531283696,
+    "u": "https://music.apple.com/us/album/shore/1531283696",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/1a/72/291a72d8-d951-2de7-eec4-1492f718c4e7/0045778844463.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Shore",
+    "a": "Fleet Foxes"
+   }
+  },
+  {
+   "artist": "Fontaines D.C.",
+   "album": "Skinty Fia go deo",
+   "am": {
+    "id": 1783176492,
+    "u": "https://music.apple.com/us/album/skinty-fia-go-deo/1783176492",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/0e/3c/a00e3ca0-6748-c6ef-dd55-572c613c9350/0720841301691_Cover.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2023,
+    "n": "Skinty Fia go deo",
+    "a": "Fontaines D.C."
+   }
+  },
+  {
+   "artist": "Friko",
+   "album": "Where we've been, Where we go from here",
+   "am": {
+    "id": 1713114490,
+    "u": "https://music.apple.com/us/album/where-weve-been-where-we-go-from-here/1713114490",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/bf/9041bf52-da75-8302-18aa-a2559cd37997/1266.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Where we've been, Where we go from here",
+    "a": "Friko"
+   }
+  },
+  {
+   "artist": "Fust",
+   "album": "Big Ugly",
+   "am": {
+    "id": 1782385716,
+    "u": "https://music.apple.com/us/album/big-ugly/1782385716",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/6a/8c/6a6a8cfb-7f8b-7d76-abac-75cba6f29ded/50741.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2025,
+    "n": "Big Ugly",
+    "a": "Fust"
+   }
+  },
+  {
+   "artist": "Futurebirds",
+   "album": "Easy Company",
+   "am": {
+    "id": 1751587872,
+    "u": "https://music.apple.com/us/album/easy-company/1751587872",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/ee/78/81ee785d-f0ad-d1ae-8deb-fddf019d0bf2/23348.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Easy Company",
+    "a": "Futurebirds"
+   }
+  },
+  {
+   "artist": "Geese",
+   "album": "Getting Killed",
+   "am": {
+    "id": 1818548779,
+    "u": "https://music.apple.com/us/album/getting-killed/1818548779",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b8/f1/0bb8f1d7-1df0-20c0-9539-51d08058eeb1/5400863191436_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Getting Killed",
+    "a": "Geese"
+   }
+  },
+  {
+   "artist": "girl in red",
+   "album": "if i could make it go quiet (Apple Music Edition)",
+   "am": {
+    "id": 1563888210,
+    "u": "https://music.apple.com/us/album/if-i-could-make-it-go-quiet-apple-music-edition/1563888210",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/b0/43/c2b04314-f52f-3ef2-bb96-f03c0c5d1e54/5056167163206_1.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "if i could make it go quiet (Apple Music Edition)",
+    "a": "girl in red"
+   }
+  },
+  {
+   "artist": "Goose",
+   "album": "Dripfield",
+   "am": {
+    "id": 1607520847,
+    "u": "https://music.apple.com/us/album/dripfield/1607520847",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b5/88/65/b5886545-7a55-5364-8016-55149b92bdf6/30205.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2022,
+    "n": "Dripfield",
+    "a": "Goose"
+   }
+  },
+  {
+   "artist": "Gully Boys",
+   "album": "Gully Boys",
+   "am": {
+    "id": 1824293709,
+    "u": "https://music.apple.com/us/album/gully-boys/1824293709",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/00/13/b6001341-a4b3-0a3c-24ed-674de0f424b4/8721215781592.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Gully Boys",
+    "a": "Gully Boys"
+   }
+  },
+  {
+   "artist": "HAIM",
+   "album": "Women In Music Pt. III",
+   "am": {
+    "id": 1500345235,
+    "u": "https://music.apple.com/us/album/women-in-music-pt-iii/1500345235",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/82/93/e6/8293e604-dae8-71e6-cd66-72e7308488f9/886448286899.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Women In Music Pt. III",
+    "a": "HAIM"
+   }
+  },
+  {
+   "artist": "Hayley Williams",
+   "album": "Ego Death At A Bachelorette Party",
+   "am": {
+    "id": 1850011909,
+    "u": "https://music.apple.com/us/album/ego-death-at-a-bachelorette-party/1850011909",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/2b/0b/142b0bf6-ef87-00f8-2dc1-6f207460b3c2/60016.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Ego Death At A Bachelorette Party",
+    "a": "Hayley Williams"
+   }
+  },
+  {
+   "artist": "Heart To Gold",
+   "album": "Free Help",
+   "am": {
+    "id": 1831890228,
+    "u": "https://music.apple.com/us/album/free-help/1831890228",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/f3/71/5ef37139-580a-68fc-82ce-baad7352affd/810097918177.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Free Help",
+    "a": "Heart To Gold"
+   }
+  },
+  {
+   "artist": "Hiss Golden Messenger",
+   "album": "Jump for Joy",
+   "am": {
+    "id": 1839192075,
+    "u": "https://music.apple.com/us/album/jump-for-joy/1839192075",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/d1/79/91d179ca-ca0b-7b66-54b1-4eab475b560d/57340.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2023,
+    "n": "Jump for Joy",
+    "a": "Hiss Golden Messenger"
+   }
+  },
+  {
+   "artist": "Hiss Golden Messenger",
+   "album": "Quietly Blowing It",
+   "am": {
+    "id": 1839150260,
+    "u": "https://music.apple.com/us/album/quietly-blowing-it/1839150260",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/55/92/b35592fe-93fe-7496-8419-9ecad69fee8b/57100.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2021,
+    "n": "Quietly Blowing It",
+    "a": "Hiss Golden Messenger"
+   }
+  },
+  {
+   "artist": "The Hold Steady",
+   "album": "Open Door Policy",
+   "am": {
+    "id": 1539020630,
+    "u": "https://music.apple.com/us/album/open-door-policy/1539020630",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/2d/d9/1b2dd91c-be6c-74bd-7e4e-09b23ccf56c2/195497562916.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Open Door Policy",
+    "a": "The Hold Steady"
+   }
+  },
+  {
+   "artist": "Horsegirl",
+   "album": "Phonetics On and On",
+   "am": {
+    "id": 1775962947,
+    "u": "https://music.apple.com/us/album/phonetics-on-and-on/1775962947",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/a4/47/47a4476a-6884-642c-ef94-8de52645467d/191401210072.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Phonetics On and On",
+    "a": "Horsegirl"
+   }
+  },
+  {
+   "artist": "Hotline TNT",
+   "album": "Cartwheel",
+   "am": {
+    "id": 1854823845,
+    "u": "https://music.apple.com/us/album/cartwheel/1854823845",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/2b/7d/132b7d9c-9738-a082-b1db-75ac75c495ed/60532.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2023,
+    "n": "Cartwheel",
+    "a": "Hotline TNT"
+   }
+  },
+  {
+   "artist": "Hotline TNT",
+   "album": "Raspberry Moon",
+   "am": {
+    "id": 1854824128,
+    "u": "https://music.apple.com/us/album/raspberry-moon/1854824128",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/db/cc/b0dbccda-fcc4-9d1d-2171-83857a0fe9ca/60526.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Raspberry Moon",
+    "a": "Hotline TNT"
+   }
+  },
+  {
+   "artist": "Hovvdy",
+   "album": "Hovvdy",
+   "am": {
+    "id": 1725499980,
+    "u": "https://music.apple.com/us/album/hovvdy/1725499980",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/ed/c5/22edc5c9-8284-cf04-0113-d23b329c5c7a/24UMGIM02822.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Hovvdy",
+    "a": "Hovvdy"
+   }
+  },
+  {
+   "artist": "Hum",
+   "album": "Inlet",
+   "am": {
+    "id": 1519572856,
+    "u": "https://music.apple.com/us/album/inlet/1519572856",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/48/5d/07/485d07a6-2e43-df19-d3f7-4a24b1b29b78/644110502780_cover.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2020,
+    "n": "Inlet",
+    "a": "Hum"
+   }
+  },
+  {
+   "artist": "Hurray for the Riff Raff",
+   "album": "The Past Is Still Alive",
+   "am": {
+    "id": 1739361797,
+    "u": "https://music.apple.com/us/album/the-past-is-still-alive/1739361797",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ea/8a/bcea8ae0-3347-a636-c5c2-e113d06130b6/075597898897.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "The Past Is Still Alive",
+    "a": "Hurray for the Riff Raff"
+   }
+  },
+  {
+   "artist": "Hurry",
+   "album": "Don't Look Back",
+   "am": {
+    "id": 1685302632,
+    "u": "https://music.apple.com/us/album/dont-look-back/1685302632",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/69/75/0869750b-0c44-3ecc-7a5b-be747a018ef4/39203.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2023,
+    "n": "Don't Look Back",
+    "a": "Hurry"
+   }
+  },
+  {
+   "artist": "Iron & Wine",
+   "album": "Light Verse",
+   "am": {
+    "id": 1726083469,
+    "u": "https://music.apple.com/us/album/light-verse/1726083469",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c4/9a/de/c49adeb9-c9e1-a7a0-3430-e0062675b1e2/098787161564.png/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2024,
+    "n": "Light Verse",
+    "a": "Iron & Wine"
+   }
+  },
+  {
+   "artist": "J. Cole",
+   "album": "The Off-Season",
+   "am": {
+    "id": 1567422396,
+    "u": "https://music.apple.com/us/album/the-off-season/1567422396",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/a5/25/66a52540-c0d2-f336-cbfb-8413e6f23beb/21UMGIM41233.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 2021,
+    "n": "The Off-Season",
+    "a": "J. Cole"
+   }
+  },
+  {
+   "artist": "Jake Blount",
+   "album": "The New Faith",
+   "am": {
+    "id": 1624742998,
+    "u": "https://music.apple.com/us/album/the-new-faith/1624742998",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/db/da/1fdbda6f-ed93-32f9-2dbe-408d3e76eee6/93074024751.jpg/300x300bb.jpg",
+    "g": "Contemporary Folk",
+    "y": 2022,
+    "n": "The New Faith",
+    "a": "Jake Blount"
+   }
+  },
+  {
+   "artist": "Jason Isbell and the 400 Unit",
+   "album": "Weathervanes",
+   "am": {
+    "id": 1668182705,
+    "u": "https://music.apple.com/us/album/weathervanes/1668182705",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/1b/ba/481bba93-af40-6384-3331-33a94a0285d4/197187946037.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2023,
+    "n": "Weathervanes",
+    "a": "Jason Isbell and the 400 Unit"
+   }
+  },
+  {
+   "artist": "Jeff Rosenstock",
+   "album": "Ska Dream",
+   "am": {
+    "id": 1651234878,
+    "u": "https://music.apple.com/us/album/ska-dream/1651234878",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c6/0c/83/c60c8301-1939-9d83-1b7b-3f3ff9df9df4/644110044198.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Ska Dream",
+    "a": "Jeff Rosenstock"
+   }
+  },
+  {
+   "artist": "Jeremy Messersmith",
+   "album": "The Summit Avenue Swingers Society Presents jeremy messersmith Live at the Bryant Lake Bowl",
+   "am": {
+    "id": 1739179309,
+    "u": "https://music.apple.com/us/album/the-summit-avenue-swingers-society-presents-jeremy/1739179309",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/28/ac/c228ac45-defd-c76c-3d45-aae99330d1df/artwork.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2024,
+    "n": "The Summit Avenue Swingers Society Presents jeremy messersmith Live at the Bryant Lake Bowl",
+    "a": "Jeremy Messersmith"
+   }
+  },
+  {
+   "artist": "Johnny Blue Skies",
+   "album": "Passage Du Desir",
+   "am": {
+    "id": 1888041684,
+    "u": "https://music.apple.com/us/album/passage-du-desir/1888041684",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/6a/3b/1f6a3b08-dcdb-2492-c73d-6062bcba64c1/198391947636.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2024,
+    "n": "Passage Du Desir",
+    "a": "Johnny Blue Skies & Sturgill Simpson"
+   }
+  },
+  {
+   "artist": "Julien Baker",
+   "album": "Little Oblivions",
+   "am": {
+    "id": 1586464816,
+    "u": "https://music.apple.com/us/album/little-oblivions/1586464816",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/ac/1c/4dac1c94-8327-c330-39b1-b9b0b62efa00/191401163255.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Little Oblivions",
+    "a": "Julien Baker"
+   }
+  },
+  {
+   "artist": "Kathleen Edwards",
+   "album": "Billionaire",
+   "am": {
+    "id": 1812455548,
+    "u": "https://music.apple.com/us/album/billionaire/1812455548",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/da/59/68da59e0-f199-e623-ed6e-eac54c6d3629/27718.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2025,
+    "n": "Billionaire",
+    "a": "Kathleen Edwards"
+   }
+  },
+  {
+   "artist": "Kevin Morby",
+   "album": "This Is a Photograph",
+   "am": {
+    "id": 1607541242,
+    "u": "https://music.apple.com/us/album/this-is-a-photograph/1607541242",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/1d/b7/cb1db723-9caf-1bca-d192-d01620e83b9b/30211.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "This Is a Photograph",
+    "a": "Kevin Morby"
+   }
+  },
+  {
+   "artist": "Laamar",
+   "album": "In The Light",
+   "am": {
+    "id": 1811828920,
+    "u": "https://music.apple.com/us/album/in-the-light/1811828920",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/e2/0f/00e20fe1-1f3d-ec60-6943-eb09793cdfdb/artwork.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2025,
+    "n": "In The Light",
+    "a": "Laamar"
+   }
+  },
+  {
+   "artist": "Laura Marling",
+   "album": "Song For Our Daughter",
+   "am": {
+    "id": 1876508740,
+    "u": "https://music.apple.com/us/album/song-for-our-daughter/1876508740",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/a1/d4/a7a1d44f-6e28-d270-a2bc-541ba9c7b5ef/5060516095261.png/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2020,
+    "n": "Song for Our Daughter",
+    "a": "Laura Marling"
+   }
+  },
+  {
+   "artist": "Lo Tom",
+   "album": "Lp2",
+   "am": {
+    "id": 1528692383,
+    "u": "https://music.apple.com/us/album/lp2/1528692383",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/21/e9/7421e9d6-9732-dd36-63e2-d9b9f8c3ab9d/859741530228_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Lp2",
+    "a": "Lo Tom"
+   }
+  },
+  {
+   "artist": "London Grammar",
+   "album": "Californian Soil",
+   "am": {
+    "id": 1533347002,
+    "u": "https://music.apple.com/us/album/californian-soil/1533347002",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/bb/48/cdbb48bc-f116-03c8-cd60-5f67046e4305/886448793243.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Californian Soil",
+    "a": "London Grammar"
+   }
+  },
+  {
+   "artist": "Low",
+   "album": "HEY WHAT",
+   "am": {
+    "id": 1568438773,
+    "u": "https://music.apple.com/us/album/hey-what/1568438773",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/2c/f0/c02cf0c5-d8c6-e9f7-0256-f743d38f19fc/098787143560.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "HEY WHAT",
+    "a": "Low"
+   }
+  },
+  {
+   "artist": "Lucy Dacus",
+   "album": "Home Video",
+   "am": {
+    "id": 1586471742,
+    "u": "https://music.apple.com/us/album/home-video/1586471742",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/cb/24/cbcb2433-3345-dfcb-9357-949bcb1cf883/191401173674.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Home Video",
+    "a": "Lucy Dacus"
+   }
+  },
+  {
+   "artist": "LUMP, Laura Marling & Mike Lindsay",
+   "album": "Animal",
+   "am": {
+    "id": 1565398489,
+    "u": "https://music.apple.com/us/album/animal/1565398489",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/59/dd/8859dd2f-de30-e023-8e17-8f0469c1541c/5060516095711_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Animal",
+    "a": "LUMP, Laura Marling & Mike Lindsay"
+   }
+  },
+  {
+   "artist": "Maggie Rogers",
+   "album": "Don't Forget Me",
+   "am": {
+    "id": 1727422029,
+    "u": "https://music.apple.com/us/album/dont-forget-me/1727422029",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/9c/8f/539c8f8d-01d0-a71a-46cf-e0be0d3d6604/23UMGIM96006.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Don't Forget Me",
+    "a": "Maggie Rogers"
+   }
+  },
+  {
+   "artist": "Medium Build",
+   "album": "Country",
+   "am": {
+    "id": 1731464507,
+    "u": "https://music.apple.com/us/album/country/1731464507",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5c/be/3b/5cbe3bbb-3195-d9c9-c40b-908f08fa5ab2/24UMGIM16374.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Country",
+    "a": "Medium Build"
+   }
+  },
+  {
+   "artist": "Michigander",
+   "album": "Everything Will Be Ok Eventually - EP",
+   "am": {
+    "id": 1549866661,
+    "u": "https://music.apple.com/us/album/everything-will-be-ok-eventually-ep/1549866661",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/25/86/c3258697-6497-03dd-78c4-bb5ae63384ec/859744248151_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "Everything Will Be Ok Eventually - EP",
+    "a": "Michigander"
+   }
+  },
+  {
+   "artist": "Michigander",
+   "album": "Michigander",
+   "am": {
+    "id": 1769452719,
+    "u": "https://music.apple.com/us/album/michigander/1769452719",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/70/9c/fd709c4f-ca70-02a4-82cb-534c160337b7/198846316765.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Michigander",
+    "a": "Michigander"
+   }
+  },
+  {
+   "artist": "MJ Lenderman",
+   "album": "Boat Songs",
+   "am": {
+    "id": 1754432024,
+    "u": "https://music.apple.com/us/album/boat-songs/1754432024",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/55/13/3a55131b-76c1-0028-ac4e-2b13c073511c/46987.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2022,
+    "n": "Boat Songs",
+    "a": "MJ Lenderman"
+   }
+  },
+  {
+   "artist": "MJ Lenderman",
+   "album": "Manning Fireworks",
+   "am": {
+    "id": 1749088991,
+    "u": "https://music.apple.com/us/album/manning-fireworks/1749088991",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/0e/e7/e00ee7a1-0629-7912-fdb2-579057bba619/0045778801367.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Manning Fireworks",
+    "a": "MJ Lenderman"
+   }
+  },
+  {
+   "artist": "Momma",
+   "album": "Welcome to My Blue Sky",
+   "am": {
+    "id": 1769090954,
+    "u": "https://music.apple.com/us/album/welcome-to-my-blue-sky/1769090954",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/cd/e3/cccde34b-e225-6e02-130e-7f199767c001/644110050397.png/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2025,
+    "n": "Welcome to My Blue Sky",
+    "a": "Momma"
+   }
+  },
+  {
+   "artist": "Morgan Wade",
+   "album": "Reckless",
+   "am": {
+    "id": 1578973602,
+    "u": "https://music.apple.com/us/album/reckless/1578973602",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/99/d2/4d99d230-f12f-b51b-df30-e75aea97e093/886449473410.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2021,
+    "n": "Reckless",
+    "a": "Morgan Wade"
+   }
+  },
+  {
+   "artist": "The New Pornographers",
+   "album": "Continue as a Guest",
+   "am": {
+    "id": 1844629546,
+    "u": "https://music.apple.com/us/album/continue-as-a-guest/1844629546",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/74/d3/6774d3c9-cd86-8c4d-e4ae-999c1144670c/59246.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2023,
+    "n": "Continue as a Guest",
+    "a": "The New Pornographers"
+   }
+  },
+  {
+   "artist": "Nur-D",
+   "album": "Chicago Avenue",
+   "am": {
+    "id": 1546644957,
+    "u": "https://music.apple.com/us/album/chicago-avenue/1546644957",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/e4/73/41e47334-353f-e1db-731a-5c259ebcb8ff/artwork.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 2020,
+    "n": "Chicago Avenue",
+    "a": "Nur-D"
+   }
+  },
+  {
+   "artist": "Oceanator",
+   "album": "Nothing's Ever Fine",
+   "am": {
+    "id": 1651270763,
+    "u": "https://music.apple.com/us/album/nothings-ever-fine/1651270763",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/07/08/19/070819ad-5dca-294e-8c91-639f6a34de93/644110045591.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Nothing's Ever Fine",
+    "a": "Oceanator"
+   }
+  },
+  {
+   "artist": "Olivia Rodrigo",
+   "album": "GUTS",
+   "am": {
+    "id": 1694767605,
+    "u": "https://music.apple.com/us/album/guts/1694767605",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/0d/17/9e0d17e0-c068-fbd9-fd85-610cc87c86aa/23UMGIM71511.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2023,
+    "n": "GUTS",
+    "a": "Olivia Rodrigo"
+   }
+  },
+  {
+   "artist": "Olivia Rodrigo",
+   "album": "SOUR",
+   "am": {
+    "id": 1560734944,
+    "u": "https://music.apple.com/us/album/sour/1560734944",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/ed/8c/02ed8cab-c089-2fdd-7ce6-ab334a9a4e19/21UMGIM26093.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2021,
+    "n": "SOUR",
+    "a": "Olivia Rodrigo"
+   }
+  },
+  {
+   "artist": "Panda Bear & Sonic Boom",
+   "album": "Reset",
+   "am": {
+    "id": 1630013836,
+    "u": "https://music.apple.com/us/album/reset/1630013836",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/d7/f5/ebd7f5d7-d0db-a9a8-1467-0efe45143a29/887828051366.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Reset",
+    "a": "Panda Bear & Sonic Boom"
+   }
+  },
+  {
+   "artist": "Phoebe Bridgers",
+   "album": "Punisher",
+   "am": {
+    "id": 1504699857,
+    "u": "https://music.apple.com/us/album/punisher/1504699857",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/91/4f/39914f60-e9aa-4ae9-3962-44b0a5e5d570/656605150062.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "Punisher",
+    "a": "Phoebe Bridgers"
+   }
+  },
+  {
+   "artist": "Phosphorescent",
+   "album": "Revelator",
+   "am": {
+    "id": 1725208264,
+    "u": "https://music.apple.com/us/album/revelator/1725208264",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/19/e6/c0/19e6c084-8898-1f39-2f29-2144a768909b/23UM1IM46831.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Revelator",
+    "a": "Phosphorescent"
+   }
+  },
+  {
+   "artist": "Pony Bradshaw",
+   "album": "North Georgia Rounder",
+   "am": {
+    "id": 1643828790,
+    "u": "https://music.apple.com/us/album/north-georgia-rounder/1643828790",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/71/a5/78/71a5780e-b66f-4d86-0700-11a63921cc39/196925280464.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2023,
+    "n": "North Georgia Rounder",
+    "a": "Pony Bradshaw"
+   }
+  },
+  {
+   "artist": "Porch Light",
+   "album": "Navy Blue - EP",
+   "am": {
+    "id": 1845170440,
+    "u": "https://music.apple.com/us/album/navy-blue-ep/1845170440",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/c3/0e/97c30ef0-41e7-c569-ba3e-acfc257e0ab6/810129969344.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Navy Blue - EP",
+    "a": "Porch Light"
+   }
+  },
+  {
+   "artist": "Ratboys",
+   "album": "The Window",
+   "am": {
+    "id": 1686488264,
+    "u": "https://music.apple.com/us/album/the-window/1686488264",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/4d/52/264d52a5-c273-1f8b-e6b4-0338c01cde5f/96981.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2023,
+    "n": "The Window",
+    "a": "Ratboys"
+   }
+  },
+  {
+   "artist": "Rigmor",
+   "album": "Glade blinde børn",
+   "am": {
+    "id": 1591223194,
+    "u": "https://music.apple.com/us/album/glade-blinde-b%C3%B8rn/1591223194",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/d7/a0/ecd7a003-6e8b-70e6-ee60-f70de386451b/196292510874.jpg/300x300bb.jpg",
+    "g": "Indie Pop",
+    "y": 2022,
+    "n": "Glade blinde børn",
+    "a": "Rigmor"
+   }
+  },
+  {
+   "artist": "Rosali",
+   "album": "Bite Down",
+   "am": {
+    "id": 1839196425,
+    "u": "https://music.apple.com/us/album/bite-down/1839196425",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/64/b8/2764b8c5-c597-fb20-26c7-3ec03c859e6e/57394.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2024,
+    "n": "Bite Down",
+    "a": "Rosali"
+   }
+  },
+  {
+   "artist": "ROSALÍA",
+   "album": "LUX",
+   "am": {
+    "id": 1848167516,
+    "u": "https://music.apple.com/us/album/lux/1848167516",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/ae/80/95ae8046-a6b9-e493-0def-5ae33d63f43a/196873722672.jpg/300x300bb.jpg",
+    "g": "Rock y Alternativo",
+    "y": 2025,
+    "n": "LUX",
+    "a": "ROSALÍA"
+   }
+  },
+  {
+   "artist": "Run The Jewels",
+   "album": "RTJ4 (Deluxe Edition)",
+   "am": {
+    "id": 1585790221,
+    "u": "https://music.apple.com/us/album/rtj4-deluxe-edition/1585790221",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/6f/d3/df6fd3a2-be2b-ed7c-bf2b-ca6229aec3e0/4050538719277.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 2021,
+    "n": "RTJ4 (Deluxe Edition)",
+    "a": "Run The Jewels"
+   }
+  },
+  {
+   "artist": "Ruston Kelly",
+   "album": "Pale, Through the Window",
+   "am": {
+    "id": 1812746301,
+    "u": "https://music.apple.com/us/album/pale-through-the-window/1812746301",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/28/02/8228027d-8888-275b-9f59-5a837620770d/25CRGIM49500.rgb.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2025,
+    "n": "Pale, Through the Window",
+    "a": "Ruston Kelly"
+   }
+  },
+  {
+   "artist": "Ruston Kelly",
+   "album": "Shape & Destroy",
+   "am": {
+    "id": 1514477867,
+    "u": "https://music.apple.com/us/album/shape-destroy/1514477867",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f2/5e/7c/f25e7cd1-aac9-2f16-e835-0f4124096ffd/20CRGIM20766.rgb.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2020,
+    "n": "Shape & Destroy",
+    "a": "Ruston Kelly"
+   }
+  },
+  {
+   "artist": "Ruston Kelly",
+   "album": "The Weakness",
+   "am": {
+    "id": 1662692280,
+    "u": "https://music.apple.com/us/album/the-weakness/1662692280",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b4/60/2f/b4602f35-de25-32b3-cda6-b3f719108bbc/22CRGIM34462.rgb.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2023,
+    "n": "The Weakness",
+    "a": "Ruston Kelly"
+   }
+  },
+  {
+   "artist": "S.G. Goodman",
+   "album": "Planting by the Signs",
+   "am": {
+    "id": 1799811094,
+    "u": "https://music.apple.com/us/album/planting-by-the-signs/1799811094",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/32/b9/7532b93e-0430-c0f7-266c-9b728c0909dc/889845965725.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Planting by the Signs",
+    "a": "S.G. Goodman"
+   }
+  },
+  {
+   "artist": "ScHoolboy Q",
+   "album": "BLUE LIPS",
+   "am": {
+    "id": 1733369224,
+    "u": "https://music.apple.com/us/album/blue-lips/1733369224",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/8f/87/ae8f872e-36cf-18de-26e0-2fd0730f7b69/24UMGIM14953.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 2024,
+    "n": "BLUE LIPS",
+    "a": "ScHoolboy Q"
+   }
+  },
+  {
+   "artist": "Sharon Van Etten",
+   "album": "Sharon Van Etten & The Attachment Theory",
+   "am": {
+    "id": 1770826874,
+    "u": "https://music.apple.com/us/album/sharon-van-etten-the-attachment-theory/1770826874",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/45/3a/95453a58-bbb3-31be-c4fa-97e94b0b4d0d/48684.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Sharon Van Etten & The Attachment Theory",
+    "a": "Sharon Van Etten"
+   }
+  },
+  {
+   "artist": "she's green",
+   "album": "wisteria - EP",
+   "am": {
+    "id": 6822417415,
+    "u": "https://music.apple.com/us/album/wisteria-ep/6822417415",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/a9/0c/e9a90c19-933f-ec2f-8543-49f92d4ed472/197901788592_cover.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2023,
+    "n": "wisteria - EP",
+    "a": "she's green"
+   }
+  },
+  {
+   "artist": "Slaughter Beach, Dog",
+   "album": "Crying, Laughing, Waving, Smiling",
+   "am": {
+    "id": 1691746968,
+    "u": "https://music.apple.com/us/album/crying-laughing-waving-smiling/1691746968",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/d3/84/cdd38465-8aae-1ae0-9010-ae5890dac82d/39855.jpg/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2023,
+    "n": "Crying, Laughing, Waving, Smiling",
+    "a": "Slaughter Beach, Dog"
+   }
+  },
+  {
+   "artist": "Snocaps",
+   "album": "Snocaps",
+   "am": {
+    "id": 1843397459,
+    "u": "https://music.apple.com/us/album/snocaps/1843397459",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/ac/5a/6fac5a14-fc04-78b5-8840-5a9b656a0c8f/0045778815364.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Snocaps",
+    "a": "Snocaps"
+   }
+  },
+  {
+   "artist": "Soccer Mommy",
+   "album": "color theory",
+   "am": {
+    "id": 1492157909,
+    "u": "https://music.apple.com/us/album/color-theory/1492157909",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/41/c1/f641c17a-ba93-7d25-f908-2811d1c22a2b/19CRGIM15802.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "color theory",
+    "a": "Soccer Mommy"
+   }
+  },
+  {
+   "artist": "Spoon",
+   "album": "Lucifer On the Sofa",
+   "am": {
+    "id": 1636344704,
+    "u": "https://music.apple.com/us/album/lucifer-on-the-sofa/1636344704",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/87/93/d4/8793d4c2-29e6-e904-7f07-f7de178122cd/191401177276.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Lucifer On the Sofa",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Still Woozy",
+   "album": "If This Isn’t Nice, I Don’t Know What Is",
+   "am": {
+    "id": 1580843107,
+    "u": "https://music.apple.com/us/album/if-this-isnt-nice-i-dont-know-what-is/1580843107",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/ff/50/b9ff501d-d2d5-1586-bc72-433b60f5b1dc/21UMGIM55278.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2021,
+    "n": "If This Isn’t Nice, I Don’t Know What Is",
+    "a": "Still Woozy"
+   }
+  },
+  {
+   "artist": "Strand of Oaks",
+   "album": "In Heaven",
+   "am": {
+    "id": 1568305968,
+    "u": "https://music.apple.com/us/album/in-heaven/1568305968",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/d0/0c/e5d00cad-7ea4-7195-2d92-84e63a96506d/195497784103.jpg/300x300bb.jpg",
+    "g": "Americana",
+    "y": 2021,
+    "n": "In Heaven",
+    "a": "Strand of Oaks"
+   }
+  },
+  {
+   "artist": "The Strokes",
+   "album": "The New Abnormal",
+   "am": {
+    "id": 1498121188,
+    "u": "https://music.apple.com/us/album/the-new-abnormal/1498121188",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2020,
+    "n": "The New Abnormal",
+    "a": "The Strokes"
+   }
+  },
+  {
+   "artist": "Sturgill Simpson",
+   "album": "Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions)",
+   "am": {
+    "id": 1889604627,
+    "u": "https://music.apple.com/us/album/cuttin-grass-vol-1-butcher-shoppe-sessions/1889604627",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/2f/e0/292fe074-0e8e-3c16-aa39-fdb8da233698/195497084135.jpg/300x300bb.jpg",
+    "g": "Bluegrass",
+    "y": 2020,
+    "n": "Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions)",
+    "a": "Sturgill Simpson"
+   }
+  },
+  {
+   "artist": "Sufjan Stevens",
+   "album": "Javelin",
+   "am": {
+    "id": 1700723922,
+    "u": "https://music.apple.com/us/album/javelin/1700723922",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/e9/61/80e96151-6e40-6daf-bdc6-33dbb65510e6/40697.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Javelin",
+    "a": "Sufjan Stevens"
+   }
+  },
+  {
+   "artist": "Superchunk",
+   "album": "Misfits & Mistakes: Singles, B-sides & Strays 2007–2023",
+   "am": {
+    "id": 1839204485,
+    "u": "https://music.apple.com/us/album/misfits-mistakes-singles-b-sides-strays-2007-2023/1839204485",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/64/ab/a764ab98-7724-7299-df28-a4f071f95242/57414.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2023,
+    "n": "Misfits & Mistakes: Singles, B-sides & Strays 2007–2023",
+    "a": "Superchunk"
+   }
+  },
+  {
+   "artist": "Superchunk",
+   "album": "Songs in the Key of Yikes",
+   "am": {
+    "id": 1841836828,
+    "u": "https://music.apple.com/us/album/songs-in-the-key-of-yikes/1841836828",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/ee/5b/7dee5b6c-e98c-1a1d-11d3-699c42b7e373/57490.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Songs in the Key of Yikes",
+    "a": "Superchunk"
+   }
+  },
+  {
+   "artist": "Taylor Swift",
+   "album": "Red (Taylor’s Version) [+ A Message from Taylor]",
+   "am": {
+    "id": 1590368448,
+    "u": "https://music.apple.com/us/album/red-taylors-version-a-message-from-taylor/1590368448",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2021,
+    "n": "Red (Taylor’s Version) [+ A Message from Taylor]",
+    "a": "Taylor Swift"
+   }
+  },
+  {
+   "artist": "This Is Lorelei",
+   "album": "Box for Buddy, Box for Star",
+   "am": {
+    "id": 1725718840,
+    "u": "https://music.apple.com/us/album/box-for-buddy-box-for-star/1725718840",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/4f/cb/8b4fcb0c-7e3d-490c-4591-5ee29a7dd289/101395.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2024,
+    "n": "Box for Buddy, Box for Star",
+    "a": "This Is Lorelei"
+   }
+  },
+  {
+   "artist": "This Is Lorelei",
+   "album": "Holo Boy",
+   "am": {
+    "id": 1829533864,
+    "u": "https://music.apple.com/us/album/holo-boy/1829533864",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/e9/24/e6e9248b-cb5e-235b-0645-da0d36cd1ba5/116623.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2025,
+    "n": "Holo Boy",
+    "a": "This Is Lorelei"
+   }
+  },
+  {
+   "artist": "The Tisburys",
+   "album": "Exile On Main Street",
+   "am": {
+    "id": 1639372115,
+    "u": "https://music.apple.com/us/album/exile-on-main-street/1639372115",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/31/f6/ac/31f6ac5b-7b80-bd5a-7957-d1de9a9b541e/709401398043_cover.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2022,
+    "n": "Exile On Main Street",
+    "a": "The Tisburys"
+   }
+  },
+  {
+   "artist": "Turnpike Troubadours",
+   "album": "The Price of Admission",
+   "am": {
+    "id": 1804389750,
+    "u": "https://music.apple.com/us/album/the-price-of-admission/1804389750",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/61/0d/1a610d53-611b-dbc8-dff6-40583a9923ce/199350022951.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2025,
+    "n": "The Price of Admission",
+    "a": "Turnpike Troubadours"
+   }
+  },
+  {
+   "artist": "Turnstile",
+   "album": "GLOW ON",
+   "am": {
+    "id": 1576430192,
+    "u": "https://music.apple.com/us/album/glow-on/1576430192",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/ed/05/bded05c9-3355-c885-3840-b9a4b427b118/075679792839.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 2021,
+    "n": "GLOW ON",
+    "a": "Turnstile"
+   }
+  },
+  {
+   "artist": "Turnstile",
+   "album": "NEVER ENOUGH",
+   "am": {
+    "id": 1805820903,
+    "u": "https://music.apple.com/us/album/never-enough/1805820903",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/1c/28/d11c28a8-0e83-41c3-afc7-b873dd7be188/075679614896.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2025,
+    "n": "NEVER ENOUGH",
+    "a": "Turnstile"
+   }
+  },
+  {
+   "artist": "Twisted Teens",
+   "album": "Blame The Clown",
+   "am": {
+    "id": 1866571109,
+    "u": "https://music.apple.com/us/album/blame-the-clown/1866571109",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/a7/2c/a7a72c6c-2935-29a5-1112-a0fa8ecbc736/199806801161.jpg/300x300bb.jpg",
+    "g": "Punk",
+    "y": 2026,
+    "n": "Blame The Clown",
+    "a": "Twisted Teens"
+   }
+  },
+  {
+   "artist": "Vampire Weekend",
+   "album": "Only God Was Above Us",
+   "am": {
+    "id": 1728945682,
+    "u": "https://music.apple.com/us/album/only-god-was-above-us/1728945682",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/9f/ed/f99fed7a-3b13-3531-3db6-fac34e1d1c7c/196871790307.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Only God Was Above Us",
+    "a": "Vampire Weekend"
+   }
+  },
+  {
+   "artist": "The War on Drugs",
+   "album": "I Don’t Live Here Anymore",
+   "am": {
+    "id": 1576851901,
+    "u": "https://music.apple.com/us/album/i-dont-live-here-anymore/1576851901",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/bb/db/d0bbdb88-33f5-1ead-5d18-a21985135ede/075679781666.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2021,
+    "n": "I Don’t Live Here Anymore",
+    "a": "The War on Drugs"
+   }
+  },
+  {
+   "artist": "The War on Drugs",
+   "album": "LIVE DRUGS",
+   "am": {
+    "id": 1531880099,
+    "u": "https://music.apple.com/us/album/live-drugs/1531880099",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/87/30/f5/8730f558-17d2-8860-a4a2-6bb739036a80/dj.lvsuxqlj.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2020,
+    "n": "LIVE DRUGS",
+    "a": "The War on Drugs"
+   }
+  },
+  {
+   "artist": "Waxahatchee",
+   "album": "Saint Cloud +3",
+   "am": {
+    "id": 1839161655,
+    "u": "https://music.apple.com/us/album/saint-cloud-3/1839161655",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/c9/5f/29c95f5d-f7d5-7c69-6d0a-7cc9f0dd026b/57133.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2021,
+    "n": "Saint Cloud +3",
+    "a": "Waxahatchee"
+   }
+  },
+  {
+   "artist": "Waxahatchee",
+   "album": "Tigers Blood",
+   "am": {
+    "id": 1721222332,
+    "u": "https://music.apple.com/us/album/tigers-blood/1721222332",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/95/97/dc9597a1-3479-f780-8c51-bfe91236fa09/0045778786060.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2024,
+    "n": "Tigers Blood",
+    "a": "Waxahatchee"
+   }
+  },
+  {
+   "artist": "The Weather Station",
+   "album": "Ignorance (Deluxe Version)",
+   "am": {
+    "id": 1571878888,
+    "u": "https://music.apple.com/us/album/ignorance-deluxe-version/1571878888",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/59/ba/26/59ba26bf-0e7c-6a88-bbe7-10ce4b8f7126/196006796693.jpg/300x300bb.jpg",
+    "g": "Indie Rock",
+    "y": 2021,
+    "n": "Ignorance (Deluxe Version)",
+    "a": "The Weather Station"
+   }
+  },
+  {
+   "artist": "Wednesday",
+   "album": "Bleeds",
+   "am": {
+    "id": 1807870796,
+    "u": "https://music.apple.com/us/album/bleeds/1807870796",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/01/f8/7401f87c-70d9-cffe-77ce-b7fd7e8c74ae/58658.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2025,
+    "n": "Bleeds",
+    "a": "Wednesday"
+   }
+  },
+  {
+   "artist": "Wednesday",
+   "album": "Rat Saw God",
+   "am": {
+    "id": 1660028568,
+    "u": "https://music.apple.com/us/album/rat-saw-god/1660028568",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bc/75/67/bc7567af-115a-ca47-4937-ce1695f7e2e3/37105.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "Rat Saw God",
+    "a": "Wednesday"
+   }
+  },
+  {
+   "artist": "Wet Leg",
+   "album": "Wet Leg",
+   "am": {
+    "id": 1594742869,
+    "u": "https://music.apple.com/us/album/wet-leg/1594742869",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/e9/53/2ce95363-f652-e1aa-de07-d52df30314fa/887828049660.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "Wet Leg",
+    "a": "Wet Leg"
+   }
+  },
+  {
+   "artist": "Wild Pink",
+   "album": "Dulling the Horns",
+   "am": {
+    "id": 1754242773,
+    "u": "https://music.apple.com/us/album/dulling-the-horns/1754242773",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/00/34/090034ec-5c97-e07b-a036-b7aa8dd870ad/103792.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2024,
+    "n": "Dulling the Horns",
+    "a": "Wild Pink"
+   }
+  },
+  {
+   "artist": "Zach Bryan",
+   "album": "American Heartbreak",
+   "am": {
+    "id": 1620257596,
+    "u": "https://music.apple.com/us/album/american-heartbreak/1620257596",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ee/cb/00/eecb00f1-05ea-b9ea-2a56-2c67957de43e/093624870487.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2022,
+    "n": "American Heartbreak",
+    "a": "Zach Bryan"
+   }
+  },
+  {
+   "artist": "Zach Bryan",
+   "album": "Boys Of Faith - EP",
+   "am": {
+    "id": 1708146424,
+    "u": "https://music.apple.com/us/album/boys-of-faith-ep/1708146424",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/42/d9/4242d9f7-f21d-76ab-3e21-1496aa3b3caa/093624848486.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2023,
+    "n": "Boys Of Faith - EP",
+    "a": "Zach Bryan"
+   }
+  },
+  {
+   "artist": "Zach Bryan",
+   "album": "Zach Bryan",
+   "am": {
+    "id": 1703216858,
+    "u": "https://music.apple.com/us/album/zach-bryan/1703216858",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/36/7f/ce367f3d-2a4f-46ee-1434-e3fbb52f1fc8/093624849797.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2023,
+    "n": "Zach Bryan",
+    "a": "Zach Bryan"
+   }
+  },
+  {
+   "artist": "100 gecs",
+   "album": "10,000 gecs",
+   "am": {
+    "id": 1655225317,
+    "u": "https://music.apple.com/us/album/10-000-gecs/1655225317",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7b/16/c9/7b16c9c2-a738-66c6-0476-65f020d5dc24/075679708069.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2023,
+    "n": "10,000 gecs",
+    "a": "100 gecs"
+   }
+  }
+ ]
+}

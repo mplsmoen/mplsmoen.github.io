@@ -41,3 +41,9 @@ Third project: https://mplsmoen.github.io/Music/2026/ (`Music/` redirects to the
 - In this cloud sandbox Node's fetch needs `NODE_USE_ENV_PROXY=1` to use the proxy.
 - `Music/2026/index.html` = whole app. Combined score = sum of max(1, 51 - rank) over the lists switched on; ties -> more lists, then best rank. Unranked lists (parser finds no numbers; source `ranked:false`) give every entry floor(51 - (n+1)/2) and show a ✓ tag. Toggle lists, view one list in its own order, search, genre filter (Apple genre). Light theme by default (dark toggle). Keys `music-theme`, `music-2026-off`, `music-2026-view`.
 - New year: copy `Music/2026/index.html` to `Music/<year>/` (change `YEAR` and the title), add `SOURCES[<year>]`, point `Music/index.html` at it.
+
+## Favorite Albums of the 2020s (`Music/FavoriteAlbums/`)
+https://mplsmoen.github.io/Music/FavoriteAlbums/ — the user's favorite albums (from an Apple Music playlist PDF export).
+- Source of truth: `Music/FavoriteAlbums/albums.txt` ("Artist | Album", optional "| <Apple album id>" to pin a match). Edit this to add/remove albums.
+- `Music/scripts/favorites.mjs` looks each up on the iTunes Search API (exact title preferred, originals over deluxe/expanded, never singles; previous matches reused) and writes `albums.json` (`albums: [{artist, album, am: {id, u, art, g, y, n, a}}]`; year `y` and genre `g` are Apple's). Don't hand-edit it. Run by `.github/workflows/favorites.yml` on changes to albums.txt or the script (music.yml excludes favorites.mjs).
+- `index.html` = whole app: Artists (A–Z by letter, "The" ignored) / Years / Genres tabs with jump pills, search, Random button; cards link to Apple Music. Keys `fav-view` (also `#artists|#years|#genres` hash), theme shared via `music-theme`. `GENRE` map in the page folds odd Apple genre labels.

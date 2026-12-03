@@ -29,36 +29,48 @@ const amOf = r => ({id: r.collectionId, u: r.collectionViewUrl.replace(/[?&]uo=\
   art: r.artworkUrl100.replace(/\/100x100bb\./, "/300x300bb."), g: r.primaryGenreName || "",
   y: +String(r.releaseDate).slice(0, 4), n: r.collectionName, a: r.artistName});
 
-// Same artist and title; the Music app's PDF cuts long titles off, so a title may match the start of Apple's
+// Same artist and title; the Music app's PDF cuts long titles off, so a title may match the start of Apple's.
+// Prefer the exact title, then the original release over deluxe/expanded reissues; never a single.
+const flat = s => String(s).toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, " ").trim();
+const REISSUE = /\b(deluxe|expanded|anniversary|remaster(ed)?|bonus)\b/i;
 function score(artist, album, r) {
   if (!r.collectionId || r.wrapperType !== "collection") return 0;
-  const a = sim(artist, r.artistName);
   const name = String(r.collectionName);
+  if (/ - Single$/.test(name)) return 0;
+  const a = sim(artist, r.artistName);
   const t = Math.max(sim(album, name), album.length >= 25 ? sim(album, name.slice(0, album.length)) : 0);
   if (a < 0.6 || t < 0.75) return 0;
   const y = +String(r.releaseDate).slice(0, 4);
-  return a + t + (y >= 2020 ? 0.2 : 0) - (/ - Single$/.test(name) ? 0.3 : 0);
+  return a + t + (y >= 2020 ? 0.2 : 0) + (flat(name) === flat(album) ? 0.5 : 0)
+    - (REISSUE.test(name) && !REISSUE.test(album) ? 0.3 : 0) - (y ? (y - 2020) / 1000 : 0);
 }
 function pick(artist, album, res) {
   let best = null, bs = 0;
   for (const r of res) { const s = score(artist, album, r); if (s > bs) { best = r; bs = s; } }
-  return best && amOf(best);
+  return best;
 }
 
+// Album search first, then the artist's whole catalog; stop early only on an exact title
 async function apple(artist, album) {
   const clean = s => s.replace(/[$*@#]/g, " ").replace(/\s*\((feat|with)\.?[^)]*\)?/i, "").replace(/\s+/g, " ").trim();
+  const found = [];
+  const done = () => { const b = pick(artist, album, found); return b && flat(b.collectionName) === flat(album); };
   for (const term of [`${artist} ${album}`, album, `${artist} ${album.split(/[:(\[-]/)[0]}`]) {
-    const hit = pick(artist, album, await itunes("search", "entity=album&limit=25&term=" + encodeURIComponent(clean(term))));
-    if (hit) return hit;
+    found.push(...await itunes("search", "entity=album&limit=25&term=" + encodeURIComponent(clean(term))));
+    if (done()) break;
   }
-  const main = artist.split(/\s+(?:&|and|with)\s+|,\s*/i)[0];
-  const artists = (await itunes("search", "entity=musicArtist&limit=5&term=" + encodeURIComponent(clean(main))))
-    .filter(r => sim(main, r.artistName) >= 0.8).slice(0, 2);
-  for (const ar of artists) {
-    const hit = pick(artist, album, await itunes("lookup", `entity=album&limit=200&id=${ar.artistId}`));
-    if (hit) return hit;
+  if (!done()) {
+    const names = [...new Set([artist, artist.split(/\s+(?:&|and|with)\s+|,\s*/i)[0]])];
+    const ids = new Set();
+    for (const n of names) {
+      for (const ar of (await itunes("search", "entity=musicArtist&limit=5&term=" + encodeURIComponent(clean(n))))
+        .filter(r => sim(n, r.artistName) >= 0.8).slice(0, 2)) ids.add(ar.artistId);
+      if (ids.size) break;
+    }
+    for (const id of ids) found.push(...await itunes("lookup", `entity=album&limit=200&id=${id}`));
   }
-  return null;
+  const best = pick(artist, album, found);
+  return best ? amOf(best) : null;
 }
 
 async function main() {
