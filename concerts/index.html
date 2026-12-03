@@ -66,6 +66,7 @@ section{margin:28px 0}
 .empty{color:var(--ink2);padding:6px 0;grid-column:1/-1;margin:0}
 .ac.up{border-left-color:var(--star)}
 .ac.up .ago{color:var(--star)}
+.ac .note{font:600 11px/1 Barlow,sans-serif;letter-spacing:.3px;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:1px;text-transform:none}
 
 /* stats */
 .grid3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
@@ -286,7 +287,7 @@ function renderUpcoming() {
     const x = parse(s.d), days = Math.round((x - today) / 864e5);
     const when = days === 0 ? "Tonight" : days === 1 ? "Tomorrow" : `In ${days} days · ${DOW[x.getDay()].slice(0, 3)}`;
     return `<div class="ac up">
-      <div class="ago">${when}</div>
+      <div class="ago">${when}${s.n ? ` <span class="note">${esc(s.n)}</span>` : ""}</div>
       <div class="hl">${band(s.a[0])}</div>
       ${s.a.length > 1 ? `<div class="op">with ${openers(s)}</div>` : ""}
       <div class="meta"><span>${s.v ? esc(s.v) + " · " : ""}${fmt(s.d)}${s.t ? " · " + esc(s.t) : ""}</span></div>

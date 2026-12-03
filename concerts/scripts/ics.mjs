@@ -69,6 +69,10 @@ export function parseICS(text) {
     const w = when(e.DTSTART);
     if (!w) continue;
     let summary = unescape(e.SUMMARY.value);
+    // "[Rescheduled] Band", "Band [Sold Out]": tags become a note, not part of the name
+    const tags = [...summary.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1].trim()).filter(Boolean);
+    if (tags.some((t) => /cancel/i.test(t))) continue;
+    summary = summary.replace(/\s*\[[^\]]*\]\s*/g, " ").trim();
     let venue = e.LOCATION ? unescape(e.LOCATION.value).split(",")[0].trim() : "";
     // "Band @ Venue" / "Band at Venue" when the venue is only in the title
     const at = summary.match(/^(.*?)\s+(?:@|at)\s+(.+)$/i);
@@ -78,7 +82,7 @@ export function parseICS(text) {
     }
     const a = splitBands(summary).map((n) => [n, 0]);
     if (!a.length) continue;
-    out.push({ d: w.d, ...(w.t ? { t: w.t } : {}), v: venue, a });
+    out.push({ d: w.d, ...(w.t ? { t: w.t } : {}), v: venue, a, ...(tags.length ? { n: tags.join(", ") } : {}) });
   }
   return out;
 }
