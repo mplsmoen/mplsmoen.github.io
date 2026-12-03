@@ -1,19 +1,37 @@
 {
- "updated": "2026-12-03T09:39:53.624Z",
+ "updated": "2026-12-03T12:11:27.218Z",
  "status": {
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "gophers|The Daily Gopher": "ok 10",
   "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
-  "gophers|The Daily Gopher": "ok 10"
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
+   "url": "https://www.nytimes.com/athletic/7833468/2026/12/03/bones-hyland-timberwolves-game-winner-clippers/",
+   "ts": "2026-12-03T11:57:24.000Z",
+   "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "'Last Thrasher standing': Zach Bogosian's path from Atlanta to Wild and 1,000 NHL games",
+   "url": "https://www.nytimes.com/athletic/7831597/2026/12/03/zach-bogosian-wild-thrashers-1000-games/",
+   "ts": "2026-12-03T11:06:36.000Z",
+   "desc": "Bogosian, drafted in 2008, is set to play his 1,000th game on Thursday against the Kings.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -331,15 +349,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26180243/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-scaled-e1795734271339.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL playoff tiers, buyers and sellers: Where each team stands at U.S. Thanksgiving",
-   "url": "https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/",
-   "ts": "2026-11-27T11:31:51.000Z",
-   "desc": "By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25212153/GettyImages-2304509775-scaled-e1795659747981.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
@@ -509,15 +518,6 @@
    "ts": "2026-11-20T05:01:51.000Z",
    "desc": "“It’s bittersweet to come back with a championship,\" Knicks center Karl-Anthony Towns said of Thursday's matchup in Minnesota.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19225536/GettyImages-2305975993-1.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Grizzlies or Wolves likely to move to Eastern Conference after NBA expansion: Sources",
-   "url": "https://www.nytimes.com/athletic/7795746/2026/11/19/nba-expansion-realignment-grizzlies-wolves/",
-   "ts": "2026-11-20T00:07:23.000Z",
-   "desc": "Both teams are interested in making the move, sources told The Athletic, because of reduced travel and an easier path to the finals.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19152115/GettyImages-2259321871-scaled.jpg"
   }
  ]
 }
