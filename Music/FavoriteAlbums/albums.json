@@ -1923,6 +1923,331 @@
     "n": "10,000 gecs",
     "a": "100 gecs"
    }
+  },
+  {
+   "artist": "Blanket",
+   "album": "True Blue",
+   "am": {
+    "id": 1851256751,
+    "u": "https://music.apple.com/us/album/true-blue/1851256751",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/ef/f0/7eeff039-f774-a284-7611-c3239b7d8479/0.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2026,
+    "n": "True Blue",
+    "a": "Blanket"
+   }
+  },
+  {
+   "artist": "Blondshell",
+   "album": "Violins",
+   "am": {
+    "id": 6775592761,
+    "u": "https://music.apple.com/us/album/violins/6775592761",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/68/f5/cb68f55a-cafb-0ba4-b9c4-e230638179e4/0720841307006_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Violins",
+    "a": "Blondshell"
+   }
+  },
+  {
+   "artist": "Charlie Parr",
+   "album": "Rooming House",
+   "am": {
+    "id": 6773435544,
+    "u": "https://music.apple.com/us/album/rooming-house/6773435544",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/37/25/c73725a2-11d9-7548-5bef-6ea76903e31f/093074027455.jpg/300x300bb.jpg",
+    "g": "Contemporary Folk",
+    "y": 2026,
+    "n": "Rooming House",
+    "a": "Charlie Parr"
+   }
+  },
+  {
+   "artist": "Crooked Fingers",
+   "album": "Swet Deth",
+   "am": {
+    "id": 1847911951,
+    "u": "https://music.apple.com/us/album/swet-deth/1847911951",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/f5/aa/1af5aa2d-1aaa-1189-de66-f74df2f2dd82/59485.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Swet Deth",
+    "a": "Crooked Fingers"
+   }
+  },
+  {
+   "artist": "Drayton Farley",
+   "album": "A Heavy Duty Heart",
+   "am": {
+    "id": 1855749639,
+    "u": "https://music.apple.com/us/album/a-heavy-duty-heart/1855749639",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/c6/47/53c6471f-1380-81be-d8d2-484661a3e3e6/198704869990_Cover.jpg/300x300bb.jpg",
+    "g": "Americana",
+    "y": 2026,
+    "n": "A Heavy Duty Heart",
+    "a": "Drayton Farley"
+   }
+  },
+  {
+   "artist": "The Droptines",
+   "album": "Drought Flower",
+   "am": {
+    "id": 1877034121,
+    "u": "https://music.apple.com/us/album/drought-flower/1877034121",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/0f/c6/940fc6ab-bd6d-66f8-6628-4532b972a8df/26UMGIM18569.rgb.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2026,
+    "n": "Drought Flower",
+    "a": "The Droptines"
+   }
+  },
+  {
+   "artist": "Dry Cleaning",
+   "album": "Secret Love",
+   "am": {
+    "id": 1839040855,
+    "u": "https://music.apple.com/us/album/secret-love/1839040855",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/25/dc/f725dccc-c05e-31e6-d5f4-60e57f919863/191400086852.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Secret Love",
+    "a": "Dry Cleaning"
+   }
+  },
+  {
+   "artist": "Failure",
+   "album": "Location Lost",
+   "am": {
+    "id": 1867015665,
+    "u": "https://music.apple.com/us/album/location-lost/1867015665",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/02/74/f802742c-f1b0-6de3-3d6a-841b1f519420/198704937330_Cover.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2026,
+    "n": "Location Lost",
+    "a": "Failure"
+   }
+  },
+  {
+   "artist": "Fantastic Cat",
+   "album": "Cat Out of Hell",
+   "am": {
+    "id": 1861861982,
+    "u": "https://music.apple.com/us/album/cat-out-of-hell/1861861982",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/1f/09/511f090d-1752-7480-b802-0ed051f3f535/199806719855.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Cat Out of Hell",
+    "a": "Fantastic Cat"
+   }
+  },
+  {
+   "artist": "Friko",
+   "album": "Something Worth Waiting For",
+   "am": {
+    "id": 1866639054,
+    "u": "https://music.apple.com/us/album/something-worth-waiting-for/1866639054",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/03/54/bc0354be-3b7e-69ff-2d35-b98e4926909a/00880882686550_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Something Worth Waiting For",
+    "a": "Friko"
+   }
+  },
+  {
+   "artist": "Futurebirds",
+   "album": "Far Out Country I",
+   "am": {
+    "id": 1895780504,
+    "u": "https://music.apple.com/us/album/far-out-country-i/1895780504",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/c8/ad/ddc8ad8c-3653-b320-bab7-d50e6c66860e/32544.jpg/300x300bb.jpg",
+    "g": "Americana",
+    "y": 2026,
+    "n": "Far Out Country I",
+    "a": "Futurebirds"
+   }
+  },
+  {
+   "artist": "Greg Freeman",
+   "album": "All Set The Bone",
+   "am": {
+    "id": 6784790284,
+    "u": "https://music.apple.com/us/album/all-set-the-bone/6784790284",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/7d/98/967d98f0-752c-b745-a24b-a266f4eff2f9/8721555628380.png/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2026,
+    "n": "All Set The Bone",
+    "a": "Greg Freeman"
+   }
+  },
+  {
+   "artist": "Greg Mendez",
+   "album": "Beauty Land",
+   "am": {
+    "id": 1880074230,
+    "u": "https://music.apple.com/us/album/beauty-land/1880074230",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/a3/41/75a341d8-5858-c0ea-3bd9-1a3f02bc202f/63326.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Beauty Land",
+    "a": "Greg Mendez"
+   }
+  },
+  {
+   "artist": "Hiss Golden Messenger",
+   "album": "I'm People",
+   "am": {
+    "id": 1862131785,
+    "u": "https://music.apple.com/us/album/im-people/1862131785",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/21/57/0f2157cd-4602-db72-efa5-40ea23b684cc/0840401722930.png/300x300bb.jpg",
+    "g": "Folk",
+    "y": 2026,
+    "n": "I'm People",
+    "a": "Hiss Golden Messenger"
+   }
+  },
+  {
+   "artist": "Jeremy Messersmith",
+   "album": "Fox/Coyote",
+   "am": {
+    "id": 1862319146,
+    "u": "https://music.apple.com/us/album/fox-coyote/1862319146",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/e5/16/c8e51638-d243-9da1-e3bc-f854818e3b95/artwork.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 2026,
+    "n": "Fox/Coyote",
+    "a": "Jeremy Messersmith"
+   }
+  },
+  {
+   "artist": "Kacey Musgraves",
+   "album": "Middle of Nowhere",
+   "am": {
+    "id": 6764160788,
+    "u": "https://music.apple.com/us/album/middle-of-nowhere/6764160788",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e9/ec/f4e9eca8-2919-ae12-f423-18b26cbb1cf4/26UMGIM51354.rgb.jpg/300x300bb.jpg",
+    "g": "Country",
+    "y": 2026,
+    "n": "Middle of Nowhere",
+    "a": "Kacey Musgraves"
+   }
+  },
+  {
+   "artist": "Kevin Morby",
+   "album": "Little Wide Open",
+   "am": {
+    "id": 1870715298,
+    "u": "https://music.apple.com/us/album/little-wide-open/1870715298",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ed/a5/d9eda5bd-06a0-af77-9f9e-74bda5ee061d/61710.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Little Wide Open",
+    "a": "Kevin Morby"
+   }
+  },
+  {
+   "artist": "Michigander",
+   "album": "Over Before You Know It",
+   "am": {
+    "id": 1894067897,
+    "u": "https://music.apple.com/us/album/over-before-you-know-it/1894067897",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/a5/31/68a53100-2867-679e-14d3-b61d251b690a/820233024891.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Over Before You Know It",
+    "a": "Michigander"
+   }
+  },
+  {
+   "artist": "Mike D",
+   "album": "Thank You",
+   "am": {
+    "id": 6801308856,
+    "u": "https://music.apple.com/us/album/thank-you/6801308856",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/e9/b9/bfe9b977-8259-a02c-ddee-5e9a045ebe35/26UMGIM70751.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Thank You",
+    "a": "Mike D"
+   }
+  },
+  {
+   "artist": "Olivia Rodrigo",
+   "album": "you seem pretty sad for a girl so in love",
+   "am": {
+    "id": 6779097512,
+    "u": "https://music.apple.com/us/album/you-seem-pretty-sad-for-a-girl-so-in-love/6779097512",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/92/51/b9925128-dac6-2cef-5674-d5ebbe1a4e83/26UMGIM75556.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 2026,
+    "n": "you seem pretty sad for a girl so in love",
+    "a": "Olivia Rodrigo"
+   }
+  },
+  {
+   "artist": "Phoebe Bridgers",
+   "album": "Lost Weekend",
+   "am": {
+    "id": 6781051268,
+    "u": "https://music.apple.com/us/album/lost-weekend/6781051268",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/9e/a6/aa9ea64a-bbf2-470e-b447-fa407b4645fa/66852.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Lost Weekend",
+    "a": "Phoebe Bridgers"
+   }
+  },
+  {
+   "artist": "Ratboys",
+   "album": "Singin’ to an Empty Chair",
+   "am": {
+    "id": 1844710034,
+    "u": "https://music.apple.com/us/album/singin-to-an-empty-chair/1844710034",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/5f/1a/f55f1a6e-fa52-d1c2-206e-93ab0d318268/3328.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "Singin’ to an Empty Chair",
+    "a": "Ratboys"
+   }
+  },
+  {
+   "artist": "Sluice",
+   "album": "Companion",
+   "am": {
+    "id": 1858354446,
+    "u": "https://music.apple.com/us/album/companion/1858354446",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/46/9e/c0469eb6-e44c-8848-6e57-e3a63f939c66/60882.jpg/300x300bb.jpg",
+    "g": "Alternative Folk",
+    "y": 2026,
+    "n": "Companion",
+    "a": "Sluice"
+   }
+  },
+  {
+   "artist": "This Is Lorelei",
+   "album": "The Singer in My Band",
+   "am": {
+    "id": 6774172428,
+    "u": "https://music.apple.com/us/album/the-singer-in-my-band/6774172428",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/86/37/438637b7-d063-02d4-e1bd-5b3c6be6f9aa/191401221771.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "The Singer in My Band",
+    "a": "This Is Lorelei"
+   }
+  },
+  {
+   "artist": "Westside Cowboy",
+   "album": "It Goes On",
+   "am": {
+    "id": 6768651964,
+    "u": "https://music.apple.com/us/album/it-goes-on/6768651964",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/38/5d/08385d46-5a7d-20c6-fb6d-eddd0fa1168a/26UMGIM54625.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "It Goes On",
+    "a": "Westside Cowboy"
+   }
   }
  ]
 }
