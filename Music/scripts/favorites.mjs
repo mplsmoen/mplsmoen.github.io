@@ -30,18 +30,18 @@ const amOf = r => ({id: r.collectionId, u: r.collectionViewUrl.replace(/[?&]uo=\
   y: +String(r.releaseDate).slice(0, 4), n: r.collectionName, a: r.artistName});
 
 // Same artist and title; the Music app's PDF cuts long titles off, so a title may match the start of Apple's.
-// Prefer the exact title, then the original release over deluxe/expanded reissues; never a single.
+// Prefer the exact title, then the original release over deluxe/expanded reissues; no singles unless the list says so.
 const flat = s => String(s).toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, " ").trim();
 const REISSUE = /\b(deluxe|expanded|anniversary|remaster(ed)?|bonus)\b/i;
 function score(artist, album, r) {
   if (!r.collectionId || r.wrapperType !== "collection") return 0;
   const name = String(r.collectionName);
-  if (/ - Single$/.test(name)) return 0;
+  if (/ - Single$/.test(name) && !/\bsingle\b/i.test(album)) return 0; // only when the list itself names a single
   const a = sim(artist, r.artistName);
   const t = Math.max(sim(album, name), album.length >= 25 ? sim(album, name.slice(0, album.length)) : 0);
   if (a < 0.6 || t < 0.75) return 0;
   const y = +String(r.releaseDate).slice(0, 4);
-  return a + t + (y >= 2020 ? 0.2 : 0) + (flat(name) === flat(album) ? 0.5 : 0)
+  return a + t + (y >= 2010 ? 0.2 : 0) + (flat(name) === flat(album) ? 0.5 : 0)
     - (REISSUE.test(name) && !REISSUE.test(album) ? 0.3 : 0) - (y ? (y - 2020) / 1000 : 0);
 }
 function pick(artist, album, res) {

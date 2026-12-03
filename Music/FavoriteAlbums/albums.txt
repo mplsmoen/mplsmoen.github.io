@@ -1,4 +1,4 @@
-# Favorite albums of the 2020s. One per line: Artist | Album
+# Favorite albums (2010s and 2020s). One per line: Artist | Album
 # Optional third field: Apple Music album id, to pin the match (the number at the end of the album's music.apple.com link).
 # Editing this file on main rebuilds albums.json (.github/workflows/favorites.yml).
 Abby Hamilton | #1 Zookeeper (of the San Diego Zoo)
@@ -174,3 +174,133 @@ Ratboys | Singin’ to an Empty Chair
 Sluice | Companion
 This Is Lorelei | The Singer in My Band
 Westside Cowboy | It Goes On
+Alvvays | Antisocialites
+Angel Olsen | MY WOMAN
+Apex Manor | Heartbreak City
+Arcade Fire | Reflektor
+Bad Bad Hats | Psychic Reader
+Beach House | Depression Cherry
+Beach House | Teen Dream
+Beach Slang | A Loud Bash of Teenage Feelings
+Beach Slang | The Things We Do To Find People Who Feel Like Us
+Better Oblivion Community Center | Better Oblivion Community Center
+Big Red Machine | Big Red Machine
+Big Thief | Capacity
+Bleached | Welcome the Worms
+Bloodnstuff | Bloodnstuff
+Bob Mould | Patch The Sky
+Bon Iver | Bon Iver
+Bon Iver | Bon Iver, Bon Iver
+Bon Iver | 22, A Million
+Boygenius | Boygenius - EP
+Brother Ali | All the Beauty In This Whole Life
+Bully | Feels Like
+Bully | Losing
+Car Seat Headrest | Teens of Denial
+Carly Rae Jepsen | E•MO•TION: Side B
+Carly Rae Jepsen | Emotion (10th Anniversary Edition)
+Chance the Rapper | Coloring Book
+Charly Bliss | Young Enough
+Cloud Nothings | Life Without Sound
+Courtney Barnett | Sometimes I Sit and Think, And Sometimes I Just
+The Courtneys | The Courtneys II
+Craig Finn | Blankets - Single
+Craig Finn | I Need a New War
+Craig Finn | Something to Hope For - Single
+Craig Finn | We All Want the Same Things
+Dan Auerbach | Waiting on a Song
+Dead Man Winter | Furnace
+The Decemberists | The King Is Dead
+Dirty Projectors | Dirty Projectors
+Dwynell Roland | Young Roland
+Elbow | Little Fictions
+Father John Misty | I Love You, Honeybear
+Father John Misty | Pure Comedy
+First Aid Kit | Ruins
+Fleet Foxes | Crack-Up
+Fleet Foxes | Helplessness Blues
+Fontaines D.C. | Dogrel
+Foxing | Nearer My God
+Frightened Rabbit | Painting of a Panic Attack (Deluxe)
+Frightened Rabbit | Pedestrian Verse
+Frightened Rabbit | The Winter Of Mixed Drinks
+Grandaddy | Last Place
+Gully Boys | Not So Brave (Demos)
+Haley Bonar | Impossible Dream
+Hallelujah the Hills | I'm You
+Hiss Golden Messenger | Hallelujah Anyhow
+Hiss Golden Messenger | Heart Like a Levee (Deluxe Version)
+Hiss Golden Messenger | Terms of Surrender
+The Hotelier | Goodness
+IDLES | Joy as an Act of Resistance.
+Iron & Wine | Beast Epic
+Japandroids | Celebration Rock
+Jason Isbell | Something More Than Free
+Jeremy Messersmith | The Reluctant Graveyard
+Jeremy Messersmith | 11 Obscenely Optimistic Songs For Ukulele: A Micr
+The Jet Stone Conspiracy | Tales of America
+Julien Baker | Sprained Ankle
+Kacey Musgraves | Golden Hour
+Kelly Lee Owens | Kelly Lee Owens (Extended Version)
+Kendrick Lamar | To Pimp a Butterfly
+Kevin Morby | City Music
+Kevin Morby | Oh My God
+Kurt Vile | Wakin On a Pretty Daze
+Lana Del Rey | Born to Die
+LCD Soundsystem | american dream
+LCD Soundsystem | This Is Happening
+Lizzo | Cuz I Love You
+LNZNDRF | LNZNDRF
+Low | Double Negative
+Low | Ones and Sixes
+Lucero | Among the Ghosts
+Lucy Dacus | Historian
+Lucy Dacus | No Burden
+Michael Kiwanuka | Love & Hate
+The National | High Violet
+The National | Sleep Well Beast
+The National | Trouble Will Find Me
+The New Pornographers | Brill Bruisers
+Nur-D | Songs About Stuff
+The Okee Dokee Brothers | Take It Outside
+The Okee Dokee Brothers | Through the Woods
+Paramore | After Laughter
+Parquet Courts | Sunbathing Animal
+Phoebe Bridgers | Stranger in the Alps
+Phosphorescent | C’est La Vie
+Phosphorescent | Muchacho
+Pkew Pkew Pkew | Optimal Lifestyles
+PKEW PKEW PKEW | PKEW PKEW PKEW
+Protomartyr | The Agent Intellect
+Radiohead | The King Of Limbs
+Radiohead | A Moon Shaped Pool
+Rainer Maria | S/T
+Run The Jewels | Run the Jewels 2
+Sam Cassidy | Running Blind
+Sampha | Process
+Shredders | Great Hits
+Sleater-Kinney | No Cities to Love
+Soccer Mommy | Clean
+St. Vincent | MASSEDUCTION
+St. Vincent | Strange Mercy
+Strand of Oaks | Eraserland
+Strand of Oaks | HEAL
+Sturgill Simpson | Metamodern Sounds In Country Music
+Sturgill Simpson | A Sailor's Guide to Earth
+Sufjan Stevens | Carrie & Lowell
+Superchunk | I Hate Music
+Superchunk | What a Time to Be Alive
+Taylor Swift | 1989
+Tongue Party | Looking For a Painful Death
+Toro y Moi | Outer Peace
+A Tribe Called Quest | We got it from Here... Thank You 4 Your service
+Vampire Weekend | Father of the Bride
+Vampire Weekend | Modern Vampires of the City
+Versing | Nirvana
+The War on Drugs | A Deeper Understanding
+The War on Drugs | Slave Ambient
+Waxahatchee | Ivy Tripp
+Whitney | Light Upon the Lake
+Wolf Alice | Visions of a Life
+The xx | Coexist
+The xx | I See You
