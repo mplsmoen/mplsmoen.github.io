@@ -32,11 +32,19 @@ for (const m of body.matchAll(/<dict>\s*<key>Track ID<\/key>([\s\S]*?)<\/dict>/g
 const albums = new Map();
 for (const t of tracks) {
   if (!t["Album Loved"] || !t.Album) continue;
-  const artist = (t["Album Artist"] || t.Artist || "").trim(), album = t.Album.trim();
+  const artist = (t["Album Artist"] || t.Artist || "").trim();
+  const album = t.Album.trim().replace(/\s*[([]dis[ck] \d+[)\]]$/i, ""); // "Album (Disc 2)" is the same album
   const key = artist + " | " + album;
   if (!artist || SKIP.has(key)) continue;
   if (!albums.has(key)) albums.set(key, {artist, album, years: new Map()});
   if (t.Year) { const y = albums.get(key).years; y.set(t.Year, (y.get(t.Year) || 0) + 1); }
+}
+
+// "Album (Expanded Edition)" when "Album" by the same artist is also favorited: keep just the original
+const EDITION = /\s*[([][^)\]]*\b(deluxe|expanded|edition|version|remaster(ed)?|anniversary)\b[^)\]]*[)\]]$/i;
+for (const [key, a] of albums) {
+  const base = a.album.replace(EDITION, "");
+  if (base !== a.album && albums.has(a.artist + " | " + base)) { albums.delete(key); console.log("skipping duplicate edition: " + key); }
 }
 
 const clean = s => s.replace(/\|/g, "/");

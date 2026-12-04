@@ -15,7 +15,7 @@ Air | Moon Safari | 1998
 Alan Sparhawk & Trampled By Turtles | Alan Sparhawk with Trampled by Turtles | 2025
 Alex G | God Save the Animals | 2022
 Alvvays | Antisocialites | 2017
-Andre 3000 | The Love Below - Andre 3000 | 2003
+Andre 3000 | The Love Below - Andre 3000 | 2003 | 1774798661
 Angel Olsen | MY WOMAN | 2016
 The Antlers | Hospice | 2009
 Apex Manor | Heartbreak City | 2019
@@ -35,7 +35,7 @@ Been Stellar | Scream from New York, NY | 2024
 Belle & Sebastian | Tigermilk | 1995
 Belle and Sebastian | If You're Feeling Sinister | 1996
 Belle and Sebastian | Late Developers | 2023
-Ben Folds | Ben Folds Five | 1995
+Ben Folds | Ben Folds Five | 1995 | 6801365186
 Ber | Halfway - EP | 2023
 The Beths | Expert in a Dying Field | 2022
 Better Oblivion Community Center | Better Oblivion Community Center | 2019
@@ -136,7 +136,6 @@ Frightened Rabbit | Pedestrian Verse | 2013
 Frightened Rabbit | The Midnight Organ Fight | 2008
 Frightened Rabbit | The Winter Of Mixed Drinks | 2010
 Friko | Something Worth Waiting For | 2026
-Friko | Something Worth Waiting For (Expanded Edition) | 2026
 Friko | Where we've been, Where we go from here | 2024
 Fust | Big Ugly | 2025
 Futurebirds | Easy Company | 2024
@@ -207,8 +206,7 @@ Laamar | In The Light | 2025
 Lana Del Rey | Born to Die | 2012
 Laura Marling | Song For Our Daughter | 2020
 LCD Soundsystem | american dream | 2017
-LCD Soundsystem | LCD Soundsystem (Disc 1) | 2005
-LCD Soundsystem | LCD Soundsystem (Disc 2) | 2005
+LCD Soundsystem | LCD Soundsystem | 2005
 LCD Soundsystem | This Is Happening | 2010
 Lifter Puller | The Entertainment And Arts | 1998
 Lizzo | Cuz I Love You | 2019
@@ -230,7 +228,7 @@ LUMP, Laura Marling & Mike Lindsay | Animal | 2021
 Maggie Rogers | Don't Forget Me | 2024
 Massive Attack | Mezzanine | 1998
 Medium Build | Country | 2024
-Metallica | Black Album | 1991
+Metallica | Black Album | 1991 | 1572046434
 Michael Kiwanuka | Love & Hate | 2016
 Michigander | Everything Will Be Ok Eventually - EP | 2021
 Michigander | Michigander | 2025
@@ -242,7 +240,6 @@ Modest Mouse | Good News For People Who Love Bad News | 2004
 Momma | Welcome to My Blue Sky | 2025
 Morgan Wade | Reckless | 2021
 The Mountain Goats | All Hail West Texas | 2002
-The Mountain Goats | All Hail West Texas (Remastered) | 2002
 The National | High Violet | 2010
 The National | Sleep Well Beast | 2017
 The National | Trouble Will Find Me | 2013
@@ -340,7 +337,7 @@ Sturgill Simpson | A Sailor's Guide to Earth | 2016
 Sturgill Simpson | Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions) | 2014
 Sturgill Simpson | Metamodern Sounds In Country Music | 2014
 Sufjan Stevens | Carrie & Lowell | 2015
-Sufjan Stevens | Come On Feel The Illinoise! | 2005
+Sufjan Stevens | Come On Feel The Illinoise! | 2005 | 328074546
 Sufjan Stevens | Greetings From Michigan: The Great Lakes State | 2003
 Sufjan Stevens | Javelin | 2023
 Sunny Day Real Estate | Diary | 1994
