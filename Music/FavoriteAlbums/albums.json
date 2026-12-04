@@ -407,6 +407,34 @@
    }
   },
   {
+   "artist": "Beastie Boys",
+   "album": "Licensed To Ill",
+   "y": 1986,
+   "am": {
+    "id": 1440912031,
+    "u": "https://music.apple.com/us/album/licensed-to-ill/1440912031",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e4/d7/81/e4d781e8-bd3f-486a-cd18-e9b3a7d12b34/00731452735126.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1986,
+    "n": "Licensed to Ill",
+    "a": "Beastie Boys"
+   }
+  },
+  {
+   "artist": "Beastie Boys",
+   "album": "Paul's Boutique",
+   "y": 1989,
+   "am": {
+    "id": 723654366,
+    "u": "https://music.apple.com/us/album/pauls-boutique/723654366",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/8c/46/638c461c-7bdd-5181-13c5-619b9c178a9f/13UABIM29394.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1989,
+    "n": "Paul's Boutique",
+    "a": "Beastie Boys"
+   }
+  },
+  {
    "artist": "Been Stellar",
    "album": "Scream from New York, NY",
    "y": 2024,
@@ -418,6 +446,62 @@
     "y": 2024,
     "n": "Scream from New York, NY",
     "a": "Been Stellar"
+   }
+  },
+  {
+   "artist": "Belle & Sebastian",
+   "album": "Dear Catastrophe Waitress",
+   "y": 2003,
+   "am": {
+    "id": 1589218697,
+    "u": "https://music.apple.com/us/album/dear-catastrophe-waitress/1589218697",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/63/9c/d1639c8e-d39b-5abc-b731-1c02a5060ea5/744861106562.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2003,
+    "n": "Dear Catastrophe Waitress",
+    "a": "Belle and Sebastian"
+   }
+  },
+  {
+   "artist": "Belle & Sebastian",
+   "album": "Fold Your Hands Child, You Walk Like A Peasant",
+   "y": 2000,
+   "am": {
+    "id": 1589231502,
+    "u": "https://music.apple.com/us/album/fold-your-hands-child-you-walk-like-a-peasant/1589231502",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/59/d5/2f59d522-13a0-c4f1-9978-8ed8e22ff212/744861042969.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2000,
+    "n": "Fold Your Hands Child You Walk Like a Peasant",
+    "a": "Belle and Sebastian"
+   }
+  },
+  {
+   "artist": "Belle & Sebastian",
+   "album": "If You're Feeling Sinister",
+   "y": 1996,
+   "am": {
+    "id": 1589190376,
+    "u": "https://music.apple.com/us/album/if-youre-feeling-sinister/1589190376",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/f9/11/30f91192-80ca-e62c-3824-d840ac52dd9b/744861029663.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1996,
+    "n": "If You're Feeling Sinister",
+    "a": "Belle and Sebastian"
+   }
+  },
+  {
+   "artist": "Belle & Sebastian",
+   "album": "The Boy With The Arab Strap",
+   "y": 1998,
+   "am": {
+    "id": 1589191937,
+    "u": "https://music.apple.com/us/album/the-boy-with-the-arab-strap/1589191937",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/98/b0/2f98b0a0-2c61-8f13-3f70-30a6fa602862/744861031161.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1998,
+    "n": "The Boy With the Arab Strap",
+    "a": "Belle and Sebastian"
    }
   },
   {
@@ -818,7 +902,7 @@
    }
   },
   {
-   "artist": "Boygenius",
+   "artist": "boygenius",
    "album": "Boygenius - EP",
    "y": 2018,
    "am": {
@@ -1336,7 +1420,7 @@
    }
   },
   {
-   "artist": "Death Cab for Cutie",
+   "artist": "Death Cab For Cutie",
    "album": "Asphalt Meadows",
    "y": 2022,
    "am": {
@@ -1350,7 +1434,7 @@
    }
   },
   {
-   "artist": "Death Cab for Cutie",
+   "artist": "Death Cab For Cutie",
    "album": "Asphalt Meadows (Acoustic)",
    "y": 2023,
    "am": {
@@ -1360,6 +1444,81 @@
     "g": "Alternative",
     "y": 2023,
     "n": "Asphalt Meadows (Acoustic)",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "I Built You A Tower",
+   "y": 2026,
+   "am": {
+    "id": 1878362451,
+    "u": "https://music.apple.com/us/album/i-built-you-a-tower/1878362451",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/89/87/c98987bd-3093-5826-7b2c-960df8c713ba/0045778817061.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2026,
+    "n": "I Built You A Tower",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "Narrow Stairs",
+   "y": 2008,
+   "am": {
+    "id": 967446215,
+    "u": "https://music.apple.com/us/album/narrow-stairs/967446215",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/a2/2b/6ea22b2f-ddb0-3653-6270-07372dc7142e/075679930484.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2008,
+    "n": "Narrow Stairs",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "Plans",
+   "y": 2005,
+   "am": {
+    "id": 966379289,
+    "u": "https://music.apple.com/us/album/plans/966379289",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/0d/0c/030d0c02-4186-a22a-ada6-a13348069d8d/075679930491.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2005,
+    "n": "Plans",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "The John Byrd EP",
+   "y": 2005
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "The Photo Album",
+   "y": 2001,
+   "am": {
+    "id": 718599824,
+    "u": "https://music.apple.com/us/album/the-photo-album/718599824",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/4f/b1/304fb16b-937c-7755-9179-5f4da9b6affe/655173102121.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2001,
+    "n": "The Photo Album",
+    "a": "Death Cab for Cutie"
+   }
+  },
+  {
+   "artist": "Death Cab For Cutie",
+   "album": "Transatlanticism",
+   "y": 2003,
+   "am": {
+    "id": 718938040,
+    "u": "https://music.apple.com/us/album/transatlanticism/718938040",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/94/56/15/94561549-e863-502d-db56-8c15c871f0f8/655173103227.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2003,
+    "n": "Transatlanticism",
     "a": "Death Cab for Cutie"
    }
   },
@@ -2974,6 +3133,20 @@
    }
   },
   {
+   "artist": "Love-Cars",
+   "album": "Thank You For Telling Me What I Already Know",
+   "y": 2002,
+   "am": {
+    "id": 1611197010,
+    "u": "https://music.apple.com/us/album/thank-you-for-telling-me-what-i-already-know/1611197010",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/13/75/d013751d-16c6-5034-7f1b-3c1b4e12796f/artwork.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2001,
+    "n": "Thank You For Telling Me What I Already Know",
+    "a": "Love-cars"
+   }
+  },
+  {
    "artist": "Low",
    "album": "Double Negative",
    "y": 2018,
@@ -3422,6 +3595,20 @@
    }
   },
   {
+   "artist": "Nirvana",
+   "album": "Nevermind",
+   "y": 1991,
+   "am": {
+    "id": 1440783617,
+    "u": "https://music.apple.com/us/album/nevermind/1440783617",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1991,
+    "n": "Nevermind",
+    "a": "Nirvana"
+   }
+  },
+  {
    "artist": "Nur-D",
    "album": "Chicago Avenue",
    "y": 2020,
@@ -3610,6 +3797,20 @@
   },
   {
    "artist": "Pavement",
+   "album": "Brighten The Corners",
+   "y": 1997,
+   "am": {
+    "id": 1589189406,
+    "u": "https://music.apple.com/us/album/brighten-the-corners/1589189406",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/bb/d4/0abbd464-aa08-f28b-760f-94963d6011df/744861019732.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1997,
+    "n": "Brighten the Corners",
+    "a": "Pavement"
+   }
+  },
+  {
+   "artist": "Pavement",
    "album": "Crooked Rain, Crooked Rain",
    "y": 1994,
    "am": {
@@ -3749,7 +3950,7 @@
    }
   },
   {
-   "artist": "PKEW PKEW PKEW",
+   "artist": "Pkew Pkew Pkew",
    "album": "PKEW PKEW PKEW",
    "y": 2016
   },
@@ -3844,6 +4045,34 @@
   },
   {
    "artist": "Radiohead",
+   "album": "Amnesiac",
+   "y": 2001,
+   "am": {
+    "id": 1097864180,
+    "u": "https://music.apple.com/us/album/amnesiac/1097864180",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/d8/ec/43d8ec17-0e96-dba9-21d9-4cdf9d98f2bf/634904078362.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2001,
+    "n": "Amnesiac",
+    "a": "Radiohead"
+   }
+  },
+  {
+   "artist": "Radiohead",
+   "album": "Hail To The Thief",
+   "y": 2003,
+   "am": {
+    "id": 1097863576,
+    "u": "https://music.apple.com/us/album/hail-to-the-thief/1097863576",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/95/1d/3c951d73-f6c6-12dd-34b4-cc95f63e210c/634904078560.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2003,
+    "n": "Hail to the Thief",
+    "a": "Radiohead"
+   }
+  },
+  {
+   "artist": "Radiohead",
    "album": "Kid A",
    "y": 2000,
    "am": {
@@ -3872,6 +4101,20 @@
     "g": "Alternative",
     "y": 1997,
     "n": "OK Computer",
+    "a": "Radiohead"
+   }
+  },
+  {
+   "artist": "Radiohead",
+   "album": "Pablo Honey",
+   "y": 1993,
+   "am": {
+    "id": 1097862062,
+    "u": "https://music.apple.com/us/album/pablo-honey/1097862062",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/a4/ec/78a4ec7b-c6d6-c9c8-441b-660486e56a89/634904077969.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1993,
+    "n": "Pablo Honey",
     "a": "Radiohead"
    }
   },
@@ -5022,6 +5265,11 @@
     "n": "Vampire Weekend",
     "a": "Vampire Weekend"
    }
+  },
+  {
+   "artist": "Various Artists",
+   "album": "Live Current Volume Four",
+   "y": 2008
   },
   {
    "artist": "Various Artists",
