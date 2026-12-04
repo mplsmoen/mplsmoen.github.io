@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-04T11:26:26.465Z",
+ "updated": "2026-12-04T12:32:52.819Z",
  "status": {
+  "vikings|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
   "twins|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "A one-on-one with Bill Guerin on Wild's start, Quinn Hughes and deadline additions",
+   "url": "https://www.nytimes.com/athletic/7835300/2026/12/04/bill-guerin-exclusive-minnesota-wild-quinn-hughes/",
+   "ts": "2026-12-04T11:30:16.000Z",
+   "desc": "Guerin gives The Athletic his thoughts on Wild superstar Hughes' contract, potential deadline additions and the Wild's torrid start.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04005431/GettyImages-2298152260-scaled-e1796363775390.jpg"
+  },
   {
    "team": "timberwolves",
    "src": "The Athletic",
@@ -356,15 +365,6 @@
    "ts": "2026-11-29T04:39:10.000Z",
    "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28233449/2026-09-30T210208Z_875578704_MT1USATODAY29960999_RTRMADP_3_MLB-WILDCARD-PHILADELPHIA-PHILLIES-AT-ATLANTA-BRAVES-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "'You end the game’: John Hynes delivers 15-minute video tutorial to Wild after blowing 3-0 lead",
-   "url": "https://www.nytimes.com/athletic/7819219/2026/11/28/wild-john-hynes-video-avalanche/",
-   "ts": "2026-11-28T19:27:49.000Z",
-   "desc": "Hynes wants to see is how the Wild handle the frustration still lingering after Friday’s loss: “You’re not going to win every game.”",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28135903/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-1-scaled.jpg"
   },
   {
    "team": "timberwolves",
