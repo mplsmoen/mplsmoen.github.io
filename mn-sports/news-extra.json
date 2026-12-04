@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T07:03:39.840Z",
+ "updated": "2026-12-04T08:46:28.950Z",
  "status": {
   "vikings|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
