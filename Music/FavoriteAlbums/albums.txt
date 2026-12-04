@@ -31,7 +31,13 @@ Beach House | Depression Cherry | 2015
 Beach House | Teen Dream | 2010
 Beach Slang | A Loud Bash of Teenage Feelings | 2016
 Beach Slang | The Things We Do To Find People Who Feel Like Us | 2015
+Beastie Boys | Licensed To Ill | 1986
+Beastie Boys | Paul's Boutique | 1989
 Been Stellar | Scream from New York, NY | 2024
+Belle & Sebastian | Dear Catastrophe Waitress | 2003
+Belle & Sebastian | Fold Your Hands Child, You Walk Like A Peasant | 2000
+Belle & Sebastian | If You're Feeling Sinister | 1996
+Belle & Sebastian | The Boy With The Arab Strap | 1998
 Belle & Sebastian | Tigermilk | 1995
 Belle and Sebastian | If You're Feeling Sinister | 1996
 Belle and Sebastian | Late Developers | 2023
@@ -61,7 +67,7 @@ Bon Iver | SABLE, fABLE | 2025
 Bonny Light Horseman | Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell) | 2020
 Bonny Light Horseman | Keep Me on Your Mind/See You Free | 2024
 Bonny Light Horseman | Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johnson & Josh Kaufman) | 2022
-Boygenius | Boygenius - EP | 2018
+boygenius | Boygenius - EP | 2018
 boygenius | the record | 2023
 Brian Dunne | Clams Casino | 2025
 Brother Ali | All the Beauty In This Whole Life | 2017
@@ -98,8 +104,14 @@ The Cure | Songs Of A Lost World | 2024
 Daft Punk | Homework | 1996
 Dan Auerbach | Waiting on a Song | 2017
 Dead Man Winter | Furnace | 2017
-Death Cab for Cutie | Asphalt Meadows | 2022
-Death Cab for Cutie | Asphalt Meadows (Acoustic) | 2023
+Death Cab For Cutie | Asphalt Meadows | 2022
+Death Cab For Cutie | Asphalt Meadows (Acoustic) | 2023
+Death Cab For Cutie | I Built You A Tower | 2026
+Death Cab For Cutie | Narrow Stairs | 2008
+Death Cab For Cutie | Plans | 2005
+Death Cab For Cutie | The John Byrd EP | 2005
+Death Cab For Cutie | The Photo Album | 2001
+Death Cab For Cutie | Transatlanticism | 2003
 The Decemberists | As It Ever Was, So It Will Be Again | 2024
 The Decemberists | The King Is Dead | 2011
 Deep Sea Diver | Billboard Heart | 2025
@@ -215,6 +227,7 @@ Lo Tom | Lp2 | 2020
 London Grammar | Californian Soil | 2021
 Love-Cars | Chump Lessons | 1998
 Love-Cars | I'm Friends With All Stars | 1999
+Love-Cars | Thank You For Telling Me What I Already Know | 2002
 Low | Double Negative | 2018
 Low | HEY WHAT | 2021
 Low | Long Division | 1995
@@ -247,6 +260,7 @@ Neutral Milk Hotel | In The Aeroplane Over The Sea | 1998
 The New Pornographers | Brill Bruisers | 2014
 The New Pornographers | Continue as a Guest | 2023
 Nirvana | In Utero | 1993
+Nirvana | Nevermind | 1991
 Nur-D | Chicago Avenue | 2020
 Nur-D | Songs About Stuff | 2019
 Oasis | (What's the Story) Morning Glory? | 1995
@@ -261,6 +275,7 @@ Panda Bear & Sonic Boom | Reset | 2022
 Papas Fritas | Helioself | 1997
 Paramore | After Laughter | 2017
 Parquet Courts | Sunbathing Animal | 2014
+Pavement | Brighten The Corners | 1997
 Pavement | Crooked Rain, Crooked Rain | 1994
 Pavement | Slanted & Enchanted | 1992
 Phoebe Bridgers | Lost Weekend | 2026
@@ -271,7 +286,7 @@ Phosphorescent | Muchacho | 2014
 Phosphorescent | Revelator | 2024
 Pixies | Surfer Rosa | 1998
 Pkew Pkew Pkew | Optimal Lifestyles | 2019
-PKEW PKEW PKEW | PKEW PKEW PKEW | 2016
+Pkew Pkew Pkew | PKEW PKEW PKEW | 2016
 Pony Bradshaw | North Georgia Rounder | 2023
 Porch Light | Navy Blue - EP | 2025
 The Promise Ring | Nothing Feels Good | 1997
@@ -279,9 +294,12 @@ Protomartyr | The Agent Intellect | 2015
 Queens Of The Stone Age | Songs For The Deaf | 2002
 Radiohead | A Moon Shaped Pool | 2016
 Radiohead | Airbag/How Am I Driving? [EP] | 1997
+Radiohead | Amnesiac | 2001
+Radiohead | Hail To The Thief | 2003
 Radiohead | Kid A | 2000
 Radiohead | Live - Glastonbury | 2003
 Radiohead | OK Computer | 1997
+Radiohead | Pablo Honey | 1993
 Radiohead | The Bends | 1995
 Radiohead | The King Of Limbs | 2011
 Rainer Maria | A Better Version of Me | 2000
@@ -364,6 +382,7 @@ Vampire Weekend | Father of the Bride | 2019
 Vampire Weekend | Modern Vampires of the City | 2013
 Vampire Weekend | Only God Was Above Us | 2024
 Vampire Weekend | Vampire Weekend | 2008
+Various Artists | Live Current Volume Four | 2008
 Various Artists | Strength In Weakness - EP | 2015
 Versing | Nirvana | 2017
 The War on Drugs | A Deeper Understanding | 2017

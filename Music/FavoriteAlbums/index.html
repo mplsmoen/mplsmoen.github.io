@@ -49,6 +49,24 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .btn:hover{background:var(--panel2)}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
+/* albums + "most-favorited artists" sidebar (stacked, list first, on narrow screens) */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:start}
+.side{position:sticky;top:84px;margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.side h3{font:italic 800 19px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.3px;margin:0 0 10px;color:var(--ink)}
+.side .sub2{color:var(--ink3);font-size:12px;margin:-4px 0 8px}
+.top{list-style:none;margin:0;padding:0}
+.top li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line);font-size:14px}
+.top li:first-child{border-top:0}
+.top .r{font:700 16px/1 "Barlow Condensed",sans-serif;color:var(--accent);text-align:right}
+.top a{text-decoration:none;font-weight:600;min-width:0}
+.top a:hover{color:var(--accent);text-decoration:underline}
+.top .c{color:var(--ink2);font-weight:600;font-size:14px;white-space:nowrap}
+@media (max-width:999px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:0}
+  .side{position:static;order:-1;margin-top:16px}
+  .top{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:20px}
+  .top li:nth-child(-n+2){border-top:0}
+}
 section.grp{margin:22px 0 8px}
 section.grp h2{font:italic 800 28px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.4px;margin:0 0 12px;display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);padding-bottom:6px}
 section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transform:none;letter-spacing:0}
@@ -96,9 +114,16 @@ footer a{color:var(--ink2)}
   </div>
 </div>
 
-<main class="wrap">
-  <div class="summary" id="sum"></div>
-  <div id="out"><p class="empty">Loading…</p></div>
+<main class="wrap layout">
+  <div class="albums">
+    <div class="summary" id="sum"></div>
+    <div id="out"><p class="empty">Loading…</p></div>
+  </div>
+  <aside class="side" id="side" hidden>
+    <h3>Most-favorited artists</h3>
+    <div class="sub2">Favorited albums per artist</div>
+    <ol class="top" id="top"></ol>
+  </aside>
 </main>
 
 <footer>
@@ -155,9 +180,32 @@ function groups(list) {
   return [...m].map(([k, v]) => ({k: String(k), items: v.sort(byArtist)})).sort((x, y) => (+y.k || 0) - (+x.k || 0));
 }
 
+// Most-favorited artists: "Belle & Sebastian" = "Belle and Sebastian", "The" and case ignored; compilations left out
+const artistKey = s => sortKey(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " ");
+function renderTop() {
+  const m = new Map();
+  for (const a of albums) {
+    if (/^various artists$/i.test(a.artist)) continue;
+    const k = artistKey(a.artist);
+    if (!m.has(k)) m.set(k, {n: 0, names: new Map()});
+    const e = m.get(k); e.n++; e.names.set(a.artist, (e.names.get(a.artist) || 0) + 1);
+  }
+  const all = [...m.values()].map(e => ({n: e.n, name: [...e.names].sort((x, y) => y[1] - x[1])[0][0]}))
+    .sort((x, y) => y.n - x.n || cmp(sortKey(x.name), sortKey(y.name)));
+  // top 10; artists tied with the 10th are kept too (up to 15 rows)
+  const cut = all[9] ? all[9].n : 0;
+  let top = all.filter((e, i) => i < 10 || e.n === cut);
+  if (top.length > 15) top = all.slice(0, 10);
+  if (!top.length) return;
+  $("top").innerHTML = top.map(e => `<li><span class="r">${all.findIndex(x => x.n === e.n) + 1}</span>
+    <a href="#" data-q="${esc(e.name)}" title="Search for ${esc(e.name)}">${esc(e.name)}</a><span class="c" title="${e.n} favorited albums">${e.n}</span></li>`).join("");
+  $("side").hidden = false;
+}
+
 function render() {
-  const q = fold($("q").value.trim());
-  const list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
+  const sq = s => fold(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " "); // "&" finds "and" and back
+  const q = sq($("q").value.trim());
+  const list = q ? albums.filter(a => sq(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
   const gs = groups(list);
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
@@ -169,7 +217,7 @@ function render() {
 }
 
 $("q").oninput = render;
-$("out").addEventListener("click", e => {
+document.addEventListener("click", e => {
   const a = e.target.closest("[data-q]"); if (!a) return;
   e.preventDefault();
   $("q").value = a.dataset.q; render(); window.scrollTo({top: 0});
@@ -188,6 +236,7 @@ fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
   const ys = albums.map(yearOf).filter(Boolean);
   $("sub").textContent = ys.length ? `${albums.length} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
+  renderTop();
   render();
 }).catch(e => { console.error(e); $("out").innerHTML = `<p class="empty">Couldn’t load the album list.</p>`; });
 </script>

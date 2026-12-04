@@ -29,22 +29,45 @@ for (const m of body.matchAll(/<dict>\s*<key>Track ID<\/key>([\s\S]*?)<\/dict>/g
   tracks.push(t);
 }
 
+// a compilation without an album artist is one album, not one per track artist,
+// but only if its tracks really are by several artists (some single-artist albums carry the flag)
+const compArtists = new Map();
+for (const t of tracks) if (t["Album Loved"] && t.Album && t.Compilation && !t["Album Artist"]) {
+  const k = t.Album.trim().toLowerCase();
+  if (!compArtists.has(k)) compArtists.set(k, new Set());
+  compArtists.get(k).add((t.Artist || "").trim().toLowerCase());
+}
+// one spelling per artist across the list: the one most tracks use ("Death Cab For Cutie" / "for")
+const spell = new Map();
+for (const t of tracks) {
+  const n = (t["Album Artist"] || t.Artist || "").trim(); if (!n) continue;
+  const k = n.toLowerCase(); if (!spell.has(k)) spell.set(k, new Map());
+  spell.get(k).set(n, (spell.get(k).get(n) || 0) + 1);
+}
+const spelled = n => { const m = spell.get(n.toLowerCase()); return m ? [...m].sort((x, y) => y[1] - x[1])[0][0] : n; };
+
 const albums = new Map();
 for (const t of tracks) {
   if (!t["Album Loved"] || !t.Album) continue;
-  const artist = (t["Album Artist"] || t.Artist || "").trim();
+  const comp = t.Compilation && !t["Album Artist"] && compArtists.get(t.Album.trim().toLowerCase())?.size > 1;
+  const artist = spelled((t["Album Artist"] || (comp ? "Various Artists" : t.Artist) || "").trim());
   const album = t.Album.trim().replace(/\s*[([]dis[ck] \d+[)\]]$/i, ""); // "Album (Disc 2)" is the same album
-  const key = artist + " | " + album;
-  if (!artist || SKIP.has(key)) continue;
-  if (!albums.has(key)) albums.set(key, {artist, album, years: new Map()});
-  if (t.Year) { const y = albums.get(key).years; y.set(t.Year, (y.get(t.Year) || 0) + 1); }
+  // the library spells some artists two ways ("Death Cab For Cutie" / "for"): same album, any case
+  const key = (artist + " | " + album).toLowerCase();
+  if (!artist || SKIP.has(artist + " | " + album)) continue;
+  if (!albums.has(key)) albums.set(key, {spellings: new Map(), years: new Map()});
+  const a = albums.get(key), sp = artist + "\u0000" + album;
+  a.spellings.set(sp, (a.spellings.get(sp) || 0) + 1);
+  if (t.Year) a.years.set(t.Year, (a.years.get(t.Year) || 0) + 1);
 }
+// each album takes the spelling most of its tracks use
+for (const a of albums.values()) [a.artist, a.album] = [...a.spellings].sort((x, y) => y[1] - x[1])[0][0].split("\u0000");
 
 // "Album (Expanded Edition)" when "Album" by the same artist is also favorited: keep just the original
 const EDITION = /\s*[([][^)\]]*\b(deluxe|expanded|edition|version|remaster(ed)?|anniversary)\b[^)\]]*[)\]]$/i;
 for (const [key, a] of albums) {
   const base = a.album.replace(EDITION, "");
-  if (base !== a.album && albums.has(a.artist + " | " + base)) { albums.delete(key); console.log("skipping duplicate edition: " + key); }
+  if (base !== a.album && albums.has((a.artist + " | " + base).toLowerCase())) { albums.delete(key); console.log("skipping duplicate edition: " + a.artist + " | " + a.album); }
 }
 
 const clean = s => s.replace(/\|/g, "/");
