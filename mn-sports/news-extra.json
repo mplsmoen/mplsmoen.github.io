@@ -1,19 +1,46 @@
 {
- "updated": "2026-12-04T10:00:24.283Z",
+ "updated": "2026-12-04T11:26:26.465Z",
  "status": {
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "NBA teams suffer when their superstars get hurt. The Timberwolves are thriving",
+   "url": "https://www.nytimes.com/athletic/7834253/2026/12/04/wolves-nba-anthony-edwards-lamelo-ball-injuries-winning/",
+   "ts": "2026-12-04T11:00:41.000Z",
+   "desc": "Wolves coach Chris Finch and players Rudy Gobert and Ayo Dosunmu discuss how the team has remained competitive without Anthony Edwards.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03115916/GettyImages-2307984876-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "MLB Purgatory Power Rankings: How all 30 teams currently stack up until ... who knows when",
+   "url": "https://www.nytimes.com/athletic/7825624/2026/12/04/mlb-power-rankings-lockout-free-agency/",
+   "ts": "2026-12-04T10:30:29.000Z",
+   "desc": "This time around, we're factoring in offseason additions and what each team has left to do when the lockout ends.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03194900/GettyImages-2297982222-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Multiple milestones, including Jesper Wallstedt's goalie goal, spark 5-3 Wild victory: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7835930/2026/12/04/wild-jesper-wallstedt-goalie-goal-kings/",
+   "ts": "2026-12-04T10:00:30.000Z",
+   "desc": "Wallstedt sealed the game with his empty-netter with 90 seconds to go as Zach Bogosian played his 1,000th game.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04023302/2026-12-04T024529Z_1369824005_MT1USATODAY30507128_RTRMADP_3_NHL-MINNESOTA-WILD-AT-LOS-ANGELES-KINGS-scaled.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -340,15 +367,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28135903/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-1-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild stunningly blow 3-0 late lead to Avalanche: 'Don't know what happened'",
-   "url": "https://www.nytimes.com/athletic/7817469/2026/11/27/wild-avalanche-blown-lead-nhl/",
-   "ts": "2026-11-28T02:29:29.000Z",
-   "desc": "The Avalanche pulled their goalie three times, scoring on each, to come back and win 4-3 in shootout against the Wild.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27211826/2026-11-27T225131Z_876684082_MT1USATODAY30458478_RTRMADP_3_NHL-COLORADO-AVALANCHE-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
@@ -493,15 +511,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20221752/GettyImages-2296003169-scaled.jpg"
   },
   {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Bailey Ober, Nolan Gorman and other intriguing non-tendered players",
-   "url": "https://www.nytimes.com/athletic/7799492/2026/11/20/mlb-non-tendered-players-bailey-ober-nolan-gorman/",
-   "ts": "2026-11-21T03:10:04.000Z",
-   "desc": "These four players were non-tendered, and could be intriguing free-agent targets.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2025/06/27190944/bailey_ober_USATSI_26518083-1-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "The similarities between Karl-Anthony Towns and LaMelo Ball are uncanny",
@@ -509,15 +518,6 @@
    "ts": "2026-11-20T13:45:43.000Z",
    "desc": "KAT and Melo are two easy-to-dismiss stars at first glance. Look closer, and the outlines of a winning player come into stark relief.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20034217/AP26324081120136-scaled-e1795164175873.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Karl-Anthony Towns extends double-double streak in 'bittersweet' return to Minnesota",
-   "url": "https://www.nytimes.com/athletic/7796867/2026/11/20/karl-anthony-towns-minnesota-timberwolves-knicks-nba-return/",
-   "ts": "2026-11-20T05:01:51.000Z",
-   "desc": "“It’s bittersweet to come back with a championship,\" Knicks center Karl-Anthony Towns said of Thursday's matchup in Minnesota.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/19225536/GettyImages-2305975993-1.jpg"
   }
  ]
 }
