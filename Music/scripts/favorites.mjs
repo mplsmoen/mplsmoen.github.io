@@ -33,7 +33,7 @@ const amOf = r => ({id: r.collectionId, u: r.collectionViewUrl.replace(/[?&]uo=\
 // Prefer the exact title, then the original release over deluxe/expanded reissues; no singles unless the list says so.
 const flat = s => String(s).toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, " ").trim();
 const REISSUE = /\b(deluxe|expanded|anniversary|remaster(ed)?|bonus)\b/i;
-function score(artist, album, r) {
+function score(artist, album, r, want) {
   if (!r.collectionId || r.wrapperType !== "collection") return 0;
   const name = String(r.collectionName);
   if (/ - Single$/.test(name) && !/\bsingle\b/i.test(album)) return 0; // only when the list itself names a single
@@ -41,20 +41,21 @@ function score(artist, album, r) {
   const t = Math.max(sim(album, name), album.length >= 25 ? sim(album, name.slice(0, album.length)) : 0);
   if (a < 0.6 || t < 0.75) return 0;
   const y = +String(r.releaseDate).slice(0, 4);
-  return a + t + (y >= 2010 ? 0.2 : 0) + (flat(name) === flat(album) ? 0.5 : 0)
+  return a + t + (want ? (y === want ? 0.3 : Math.abs(y - want) <= 1 ? 0.15 : 0) : 0) + (flat(name) === flat(album) ? 0.5 : 0)
     - (REISSUE.test(name) && !REISSUE.test(album) ? 0.3 : 0) - (y ? (y - 2020) / 1000 : 0);
 }
-function pick(artist, album, res) {
+function pick(artist, album, res, want) {
   let best = null, bs = 0;
-  for (const r of res) { const s = score(artist, album, r); if (s > bs) { best = r; bs = s; } }
+  for (const r of res) { const s = score(artist, album, r, want); if (s > bs) { best = r; bs = s; } }
   return best;
 }
 
 // Album search first, then the artist's whole catalog; stop early only on an exact title
-async function apple(artist, album) {
+// want: the year the list gives, so a 1995 album matches the 1995 release, not a later remaster
+async function apple(artist, album, want) {
   const clean = s => s.replace(/[$*@#]/g, " ").replace(/\s*\((feat|with)\.?[^)]*\)?/i, "").replace(/\s+/g, " ").trim();
   const found = [];
-  const done = () => { const b = pick(artist, album, found); return b && flat(b.collectionName) === flat(album); };
+  const done = () => { const b = pick(artist, album, found, want); return b && flat(b.collectionName) === flat(album); };
   for (const term of [`${artist} ${album}`, album, `${artist} ${album.split(/[:(\[-]/)[0]}`]) {
     found.push(...await itunes("search", "entity=album&limit=25&term=" + encodeURIComponent(clean(term))));
     if (done()) break;
@@ -69,7 +70,7 @@ async function apple(artist, album) {
     }
     for (const id of ids) found.push(...await itunes("lookup", `entity=album&limit=200&id=${id}`));
   }
-  const best = pick(artist, album, found);
+  const best = pick(artist, album, found, want);
   return best ? amOf(best) : null;
 }
 
@@ -123,7 +124,7 @@ async function main() {
     if (!am) {
       try {
         if (pin) { const r = (await itunes("lookup", "id=" + pin)).find(r => r.collectionId); am = r ? amOf(r) : null; }
-        else am = await apple(artist, album);
+        else am = await apple(artist, album, year ? +year : 0);
       } catch (e) { console.warn(`  lookup failed for ${artist} / ${album}: ${e.message}`); am = old && old.am; }
       console.log(`${am ? "✓" : "✗"} ${artist} — ${album}${am ? `  →  ${am.a} — ${am.n} (${am.y}, ${am.g})` : ""}`);
     }

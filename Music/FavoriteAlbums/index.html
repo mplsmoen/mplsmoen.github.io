@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Favorite Albums</title>
-<meta name="description" content="Favorite albums of the 2010s and 2020s, by artist, year and genre, with Apple Music links.">
+<meta name="description" content="Favorite albums, by year, with Apple Music links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&display=swap" rel="stylesheet">
@@ -43,19 +43,14 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:grid;gap:10px;padding-top:12px;padding-bottom:10px}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.tabs{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
-.tabs button{border:0;background:none;padding:7px 16px;cursor:pointer;font-weight:600}
-.tabs button+button{border-left:1px solid var(--line)}
-.tabs button.on{background:var(--accent);color:#fff}
 .search{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
 .search:focus{outline:2px solid var(--accent);outline-offset:-1px}
 .btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 12px;cursor:pointer}
 .btn:hover{background:var(--panel2)}
 .jump{display:flex;flex-wrap:wrap;gap:4px}
-.jump a{font-size:13px;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--panel);white-space:nowrap}
+.jump a{font-size:13px;text-decoration:none;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:var(--panel);white-space:nowrap}
 .jump a:hover{border-color:var(--accent)}
 .jump a .n{color:var(--ink3);font-size:11px;margin-left:4px}
-.jump.letters a{min-width:28px;text-align:center;padding:3px 6px}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
 section.grp{margin:22px 0 8px}
@@ -76,10 +71,6 @@ section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transfo
 .card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
 .card .info{position:absolute;left:8px;bottom:8px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font:700 15px/1 Georgia,serif;cursor:pointer;display:none;place-items:center}
 @media (hover:none){.card .info{display:grid}}
-.focus{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 0;font-size:15px}
-.focus b{font-weight:700}
-.focus a{font-size:13px;text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
-.focus a:hover{border-color:var(--accent)}
 #pop{position:fixed;z-index:20;width:340px;max-width:calc(100vw - 24px);max-height:min(420px,70vh);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px;font-size:14px;line-height:1.5;display:none}
 #pop.on{display:block}
 #pop .pt{font-weight:700;font-size:16px;line-height:1.2}
@@ -112,10 +103,7 @@ footer a{color:var(--ink2)}
 <div class="bar">
   <div class="wrap">
     <div class="row">
-      <div class="tabs" id="tabs" role="tablist">
-        <button data-v="artists">Artists</button><button data-v="years">Years</button><button data-v="genres">Genres</button>
-      </div>
-      <input class="search" id="q" type="search" placeholder="Search artist or album" aria-label="Search artist or album">
+      <input class="search" id="q" type="search" placeholder="Search artist, album, genre or year" aria-label="Search artist, album, genre or year">
       <button class="btn" id="rand" title="Pick a random album">🎲 Random</button>
     </div>
     <div class="jump" id="jump"></div>
@@ -123,7 +111,6 @@ footer a{color:var(--ink2)}
 </div>
 
 <main class="wrap">
-  <div class="focus" id="focus" hidden></div>
   <div class="summary" id="sum"></div>
   <div id="out"><p class="empty">Loading…</p></div>
 </main>
@@ -131,7 +118,7 @@ footer a{color:var(--ink2)}
 
 <footer>
   <div class="wrap">
-    Years and genres come from Apple Music. Click a cover to open the album in Apple Music; click an artist or genre to see just those albums. Album notes are Apple Music’s.
+    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Album notes and genres are Apple Music’s.
     · <a href="../">Best albums of the year</a>
   </div>
 </footer>
@@ -156,102 +143,55 @@ $("theme").onclick = () => {
   applyTheme(t); store.set("music-theme", t);
 };
 
-const VIEWS = ["artists", "years", "genres"];
-let view = store.get("fav-view", "artists");
-let focus = null; // {t: "artist"|"genre", v} — just one artist's or genre's albums
 let albums = [];
-// #artists | #years | #genres | #artist/<name> | #genre/<name>
-function fromHash() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  const m = h.match(/^(artist|genre)\/(.+)$/);
-  if (m) { focus = {t: m[1], v: m[2]}; view = m[1] + "s"; }
-  else { focus = null; if (VIEWS.includes(h)) view = h; }
-}
-fromHash();
-const route = (t, v) => "#" + t + "/" + encodeURIComponent(v);
 
-const yearOf = a => a.y || a.am && a.am.y || 0; // a.y: year set by hand in albums.txt
+const yearOf = a => a.y || a.am && a.am.y || 0; // a.y: the year from the library export (albums.txt)
 const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
 const genreOf = a => { const g = a.am && a.am.g || "Unknown"; return GENRE[g] || g; };
 const link = a => a.am ? a.am.u : "https://music.apple.com/us/search?term=" + encodeURIComponent(a.artist + " " + a.album);
 
-// meta: which of year/genre to show under the artist
-function card(a, meta) {
+// Albums are shown by year only; clicking an artist or genre searches for it
+function card(a) {
   const cover = a.am && a.am.art
     ? `<img loading="lazy" src="${esc(a.am.art)}" alt="">`
     : `<div class="ph">${esc(letter(a.artist))}</div>`;
-  const y = yearOf(a), g = genreOf(a);
-  const bits = [];
-  if (meta.includes("y") && y) bits.push(esc(y));
-  if (meta.includes("g") && g !== "Unknown") bits.push(`<a href="${route("genre", g)}" title="All ${esc(g)} albums">${esc(g)}</a>`);
+  const g = genreOf(a);
   const info = a.am && a.am.d ? `<button class="info" data-i="${a.i}" aria-label="About this album">i</button>` : "";
   return `<div class="card" id="al-${a.i}" data-i="${a.i}">
     <a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>${info}</a>
     <div class="t">${esc(a.album)}</div>
-    <div class="a"><a href="${route("artist", a.artist)}" title="All albums by ${esc(a.artist)}">${esc(a.artist)}</a></div>
-    <div class="m">${bits.join(" · ")}</div></div>`;
+    <div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a></div>
+    <div class="m">${g !== "Unknown" ? `<a href="#" data-q="${esc(g)}" title="Search for ${esc(g)}">${esc(g)}</a>` : ""}</div></div>`;
 }
 
-const artistKey = s => sortKey(s).replace(/\s*\([^)]*\)/g, "");
 function groups(list) {
-  if (focus) {
-    const items = [...list].sort((a, b) => yearOf(b) - yearOf(a) || cmp(sortKey(a.artist), sortKey(b.artist)));
-    return items.length ? [{k: focus.v, label: focus.v, items, meta: focus.t === "artist" ? "yg" : "y"}] : [];
-  }
-  if (view === "artists") {
-    const s = [...list].sort((a, b) => cmp(sortKey(a.artist), sortKey(b.artist)) || yearOf(a) - yearOf(b) || cmp(fold(a.album), fold(b.album)));
-    const m = new Map();
-    for (const a of s) { const k = letter(a.artist); if (!m.has(k)) m.set(k, []); m.get(k).push(a); }
-    return [...m].sort(([x], [y]) => x === "#" ? 1 : y === "#" ? -1 : cmp(x, y))
-      .map(([k, v]) => ({k, label: k, items: v, meta: "yg"}));
-  }
-  const key = view === "years" ? a => yearOf(a) || "Unknown" : genreOf;
   const m = new Map();
-  for (const a of list) { const k = key(a); if (!m.has(k)) m.set(k, []); m.get(k).push(a); }
-  const byArtist = (a, b) => cmp(sortKey(a.artist), sortKey(b.artist)) || yearOf(a) - yearOf(b);
-  const out = [...m].map(([k, v]) => ({k: String(k), label: String(k), items: v.sort(byArtist)}));
-  if (view === "years") {
-    out.sort((x, y) => (+y.k || 0) - (+x.k || 0));
-    out.forEach(g => g.meta = "g");
-  } else {
-    out.sort((x, y) => (x.k === "Unknown") - (y.k === "Unknown") || y.items.length - x.items.length || cmp(x.k, y.k));
-    out.forEach(g => g.meta = "y");
-  }
-  return out;
+  for (const a of list) { const k = yearOf(a) || "Unknown"; if (!m.has(k)) m.set(k, []); m.get(k).push(a); }
+  const byArtist = (a, b) => cmp(sortKey(a.artist), sortKey(b.artist)) || cmp(fold(a.album), fold(b.album));
+  return [...m].map(([k, v]) => ({k: String(k), items: v.sort(byArtist)})).sort((x, y) => (+y.k || 0) - (+x.k || 0));
 }
 
-const slug = s => "g-" + fold(s).replace(/[^a-z0-9]+/g, "-");
+const slug = s => "y-" + fold(s).replace(/[^a-z0-9]+/g, "-");
 
 function render() {
-  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === view));
   const q = fold($("q").value.trim());
-  let list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
-  if (focus) list = list.filter(a => focus.t === "artist" ? artistKey(a.artist) === artistKey(focus.v) : genreOf(a) === focus.v);
-  $("focus").hidden = !focus;
-  if (focus) $("focus").innerHTML = `<span>${focus.t === "artist" ? "Albums by" : "Genre:"} <b>${esc(focus.v)}</b></span><a href="#${focus.t}s">✕ All ${focus.t}s</a>`;
-  $("jump").hidden = !!focus;
+  const list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
   const gs = groups(list);
-  $("jump").className = "jump" + (view === "artists" ? " letters" : "");
-  $("jump").innerHTML = gs.map(g => `<a href="#${slug(g.k)}">${esc(g.label)}${view === "artists" ? "" : `<span class="n">${g.items.length}</span>`}</a>`).join("");
+  $("jump").innerHTML = gs.map(g => `<a href="#${slug(g.k)}" title="${g.items.length} album${g.items.length === 1 ? "" : "s"}">${esc(g.k)}</a>`).join("");
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
     ? `${list.length} of ${albums.length} albums match`
-    : focus ? `${list.length} album${list.length === 1 ? "" : "s"}${focus.t === "genre" ? ` by ${artists} artist${artists === 1 ? "" : "s"}` : ""}`
     : `${albums.length} albums by ${artists} artists`;
-  $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp" id="${slug(g.k)}"><h2>${esc(g.label)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
-    <div class="grid">${g.items.map(a => card(a, g.meta)).join("")}</div></section>`).join("")
+  $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp" id="${slug(g.k)}"><h2>${esc(g.k)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
+    <div class="grid">${g.items.map(card).join("")}</div></section>`).join("")
     : `<p class="empty">No albums match “${esc($("q").value)}”.</p>`;
 }
 
-$("tabs").onclick = e => {
-  const v = e.target.dataset && e.target.dataset.v;
-  if (!v || (v === view && !focus)) return;
-  location.hash = v;
-};
 $("q").oninput = render;
-window.addEventListener("hashchange", () => {
-  if (location.hash.startsWith("#g-")) return;
-  fromHash(); store.set("fav-view", view); hidePop(); render(); window.scrollTo({top: 0});
+$("out").addEventListener("click", e => {
+  const a = e.target.closest("[data-q]"); if (!a) return;
+  e.preventDefault(); hidePop();
+  $("q").value = a.dataset.q; render(); window.scrollTo({top: 0});
 });
 $("jump").onclick = e => {
   const a = e.target.closest("a"); if (!a) return;
@@ -265,8 +205,7 @@ $("rand").onclick = () => {
   const c = cards[Math.floor(Math.random() * cards.length)];
   c.classList.add("hl");
   c.scrollIntoView({behavior: "smooth", block: "center"});
-  c.querySelector(".cv").focus({preventScroll: true});
-};
+  c.querySelector(".cv")};
 
 // Apple Music's album notes, on hovering a cover (or the ⓘ button on touch screens)
 const pop = $("pop");

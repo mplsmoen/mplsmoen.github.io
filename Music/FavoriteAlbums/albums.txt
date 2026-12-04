@@ -1,306 +1,394 @@
-# Favorite albums (2010s and 2020s). One per line: Artist | Album
-# Optional extra fields, in any order: a year (e.g. 2015) to file the album under instead of Apple's release year,
-# and/or the Apple Music album id to pin the match (the number at the end of the album's music.apple.com link).
-# Editing this file on main rebuilds albums.json (.github/workflows/favorites.yml).
-Abby Hamilton | #1 Zookeeper (of the San Diego Zoo)
-Adrianne Lenker | Bright Future
-Adrianne Lenker | songs
-Aeon Station | Observatory
-Alan Sparhawk & Trampled By Turtles | Alan Sparhawk with Trampled by Turtles
-Alex G | God Save the Animals
-Beach Bunny | Honeymoon
-Beach Bunny | Tunnel Vision
-Been Stellar | Scream from New York, NY
-Belle and Sebastian | Late Developers
-Ber | Halfway - EP
-The Beths | Expert in a Dying Field
-Big Red Machine | How Long Do You Think It's Gonna Last?
-Big Thief | Double Infinity
-Big Thief | Dragon New Warm Mountain I Believe In You
-Bleachers | Take the Sadness Out of Saturday Night
-Blondshell | Blondshell (Deluxe Edition)
-Blondshell | If You Asked For A Picture
-Bon Iver | SABLE, fABLE
-Bonny Light Horseman | Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell)
-Bonny Light Horseman | Keep Me on Your Mind/See You Free
-Bonny Light Horseman | Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johnson & Josh Kaufman)
-boygenius | the record
-Brian Dunne | Clams Casino
-Bully | Lucky for You
-Cameron Winter | Heavy Metal
-Car Seat Headrest | The Scholars
-Charley Crockett | The Man from Waco
-Christian Lee Hutson | Beginners
-CHVRCHES | Screen Violence
-Claud | Super Monster
-Cloud Cult | Metamorphosis
-Craig Finn | All These Perfect Crosses
-Craig Finn | Always Been
-The Cure | Songs Of A Lost World
-Death Cab for Cutie | Asphalt Meadows
-Death Cab for Cutie | Asphalt Meadows (Acoustic)
-The Decemberists | As It Ever Was, So It Will Be Again
-Deep Sea Diver | Billboard Heart
-Deer Tick | Emotional Contracts
-The Dirty Nil | F*** Art
-Dove Ellis | Blizzard
-Dry Cleaning | New Long Leg
-Fancy Gap | Fancy Gap
-Father John Misty | Mahashmashana
-Fiona Apple | Fetch The Bolt Cutters
-Fleet Foxes | Shore
-Fontaines D.C. | Skinty Fia go deo
-Friko | Where we've been, Where we go from here
-Fust | Big Ugly
-Futurebirds | Easy Company
-Geese | Getting Killed
-girl in red | if i could make it go quiet (Apple Music Edition)
-Goose | Dripfield
-Gully Boys | Gully Boys
-HAIM | Women In Music Pt. III
-Hayley Williams | Ego Death At A Bachelorette Party
-Heart To Gold | Free Help
-Hiss Golden Messenger | Jump for Joy
-Hiss Golden Messenger | Quietly Blowing It
-The Hold Steady | Open Door Policy
-Horsegirl | Phonetics On and On
-Hotline TNT | Cartwheel
-Hotline TNT | Raspberry Moon
-Hovvdy | Hovvdy
-Hum | Inlet
-Hurray for the Riff Raff | The Past Is Still Alive
-Hurry | Don't Look Back
-Iron & Wine | Light Verse
-J. Cole | The Off-Season
-Jake Blount | The New Faith
-Jason Isbell and the 400 Unit | Weathervanes
-Jeff Rosenstock | Ska Dream
-Jeremy Messersmith | The Summit Avenue Swingers Society Presents jeremy messersmith Live at the Bryant Lake Bowl
-Johnny Blue Skies | Passage Du Desir
-Julien Baker | Little Oblivions
-Kathleen Edwards | Billionaire
-Kevin Morby | This Is a Photograph
-Laamar | In The Light
-Laura Marling | Song For Our Daughter
-Lo Tom | Lp2
-London Grammar | Californian Soil
-Low | HEY WHAT
-Lucy Dacus | Home Video
-LUMP, Laura Marling & Mike Lindsay | Animal
-Maggie Rogers | Don't Forget Me
-Medium Build | Country
-Michigander | Everything Will Be Ok Eventually - EP
-Michigander | Michigander
-MJ Lenderman | Boat Songs
-MJ Lenderman | Manning Fireworks
-Momma | Welcome to My Blue Sky
-Morgan Wade | Reckless
-The New Pornographers | Continue as a Guest
-Nur-D | Chicago Avenue
-Oceanator | Nothing's Ever Fine
-Olivia Rodrigo | GUTS
-Olivia Rodrigo | SOUR
-Panda Bear & Sonic Boom | Reset
-Phoebe Bridgers | Punisher
-Phosphorescent | Revelator
-Pony Bradshaw | North Georgia Rounder
-Porch Light | Navy Blue - EP
-Ratboys | The Window
-Rigmor | Glade blinde børn
-Rosali | Bite Down
-ROSALÍA | LUX
-Run The Jewels | RTJ4 (Deluxe Edition)
-Ruston Kelly | Pale, Through the Window
-Ruston Kelly | Shape & Destroy
-Ruston Kelly | The Weakness
-S.G. Goodman | Planting by the Signs
-ScHoolboy Q | BLUE LIPS
-Sharon Van Etten | Sharon Van Etten & The Attachment Theory
-she's green | wisteria - EP
-Slaughter Beach, Dog | Crying, Laughing, Waving, Smiling
-Snocaps | Snocaps
-Soccer Mommy | color theory
-Spoon | Lucifer On the Sofa
-Still Woozy | If This Isn’t Nice, I Don’t Know What Is
-Strand of Oaks | In Heaven
-The Strokes | The New Abnormal
-Sturgill Simpson | Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions)
-Sufjan Stevens | Javelin
-Superchunk | Misfits & Mistakes: Singles, B-sides & Strays 2007–2023
-Superchunk | Songs in the Key of Yikes
-Taylor Swift | Red (Taylor’s Version) [+ A Message from Taylor]
-This Is Lorelei | Box for Buddy, Box for Star
-This Is Lorelei | Holo Boy
-The Tisburys | Exile On Main Street
-Turnpike Troubadours | The Price of Admission
-Turnstile | GLOW ON
-Turnstile | NEVER ENOUGH
-Twisted Teens | Blame The Clown
-Vampire Weekend | Only God Was Above Us
-The War on Drugs | I Don’t Live Here Anymore
-The War on Drugs | LIVE DRUGS
-Waxahatchee | Saint Cloud +3
-Waxahatchee | Tigers Blood
-The Weather Station | Ignorance (Deluxe Version)
-Wednesday | Bleeds
-Wednesday | Rat Saw God
-Wet Leg | Wet Leg
-Wild Pink | Dulling the Horns
-Zach Bryan | American Heartbreak
-Zach Bryan | Boys Of Faith - EP
-Zach Bryan | Zach Bryan
-100 gecs | 10,000 gecs
-Blanket | True Blue
-Blondshell | Violins
-Charlie Parr | Rooming House
-Crooked Fingers | Swet Deth
-Drayton Farley | A Heavy Duty Heart
-The Droptines | Drought Flower
-Dry Cleaning | Secret Love
-Failure | Location Lost
-Fantastic Cat | Cat Out of Hell
-Friko | Something Worth Waiting For
-Futurebirds | Far Out Country I
-Greg Freeman | All Set The Bone
-Greg Mendez | Beauty Land
-Hiss Golden Messenger | I'm People
-Jeremy Messersmith | Fox/Coyote
-Kacey Musgraves | Middle of Nowhere
-Kevin Morby | Little Wide Open
-Michigander | Over Before You Know It
-Mike D | Thank You
-Olivia Rodrigo | you seem pretty sad for a girl so in love
-Phoebe Bridgers | Lost Weekend
-Ratboys | Singin’ to an Empty Chair
-Sluice | Companion
-This Is Lorelei | The Singer in My Band
-Westside Cowboy | It Goes On
-Alvvays | Antisocialites
-Angel Olsen | MY WOMAN
-Apex Manor | Heartbreak City
-Arcade Fire | Reflektor
-Bad Bad Hats | Psychic Reader
-Beach House | Depression Cherry
-Beach House | Teen Dream
-Beach Slang | A Loud Bash of Teenage Feelings
-Beach Slang | The Things We Do To Find People Who Feel Like Us
-Better Oblivion Community Center | Better Oblivion Community Center
-Big Red Machine | Big Red Machine
-Big Thief | Capacity
-Bleached | Welcome the Worms
-Bloodnstuff | Bloodnstuff
-Bob Mould | Patch The Sky
-Bon Iver | Bon Iver, Bon Iver
-Bon Iver | 22, A Million
-Boygenius | Boygenius - EP
-Brother Ali | All the Beauty In This Whole Life
-Bully | Feels Like
-Bully | Losing
-Car Seat Headrest | Teens of Denial
-Carly Rae Jepsen | E•MO•TION: Side B
+# Favorite albums: every album favorited in Apple Music ("Album Loved").
+# Generated by Music/scripts/import-library.mjs from a Music app export; re-run it with a new export to update.
+# One per line: Artist | Album | Year (the library's year). An extra field with an Apple Music album id
+# (the number at the end of the album's music.apple.com link) pins the match; pins survive re-imports.
+100 gecs | 10,000 gecs | 2023
+12 Rods | Split Personalities | 1998
+A Tribe Called Quest | People's Instinctive Travels And Paths Of Rhythm | 1990
+A Tribe Called Quest | The Low End Theory | 1991
+A Tribe Called Quest | We got it from Here... Thank You 4 Your service | 2016
+Abby Hamilton | #1 Zookeeper (of the San Diego Zoo) | 2023
+Adrianne Lenker | Bright Future | 2024
+Adrianne Lenker | songs | 2020
+Aeon Station | Observatory | 2021
+Air | Moon Safari | 1998
+Alan Sparhawk & Trampled By Turtles | Alan Sparhawk with Trampled by Turtles | 2025
+Alex G | God Save the Animals | 2022
+Alvvays | Antisocialites | 2017
+Andre 3000 | The Love Below - Andre 3000 | 2003
+Angel Olsen | MY WOMAN | 2016
+The Antlers | Hospice | 2009
+Apex Manor | Heartbreak City | 2019
+Arcade Fire | Funeral | 2004
+Arcade Fire | Neon Bible | 2007
+Arcade Fire | Reflektor | 2013
+Atmosphere | God Loves Ugly | 2002
+Bad Bad Hats | Psychic Reader | 2015
+Band of Horses | Everything All The Time | 2006
+Beach Bunny | Honeymoon | 2020
+Beach Bunny | Tunnel Vision | 2025
+Beach House | Depression Cherry | 2015
+Beach House | Teen Dream | 2010
+Beach Slang | A Loud Bash of Teenage Feelings | 2016
+Beach Slang | The Things We Do To Find People Who Feel Like Us | 2015
+Been Stellar | Scream from New York, NY | 2024
+Belle & Sebastian | Tigermilk | 1995
+Belle and Sebastian | If You're Feeling Sinister | 1996
+Belle and Sebastian | Late Developers | 2023
+Ben Folds | Ben Folds Five | 1995
+Ber | Halfway - EP | 2023
+The Beths | Expert in a Dying Field | 2022
+Better Oblivion Community Center | Better Oblivion Community Center | 2019
+Big Red Machine | Big Red Machine | 2018
+Big Red Machine | How Long Do You Think It's Gonna Last? | 2021
+Big Thief | Capacity | 2017
+Big Thief | Double Infinity | 2025
+Big Thief | Dragon New Warm Mountain I Believe In You | 2022
+Bjork | Debut | 1993
+Bjork | Post | 1995
+Blanket | True Blue | 2026
+Bleached | Welcome the Worms | 2016
+Bleachers | Take the Sadness Out of Saturday Night | 2021
+Blondshell | Blondshell (Deluxe Edition) | 2023
+Blondshell | If You Asked For A Picture | 2025
+Blondshell | Violins | 2026
+Bloodnstuff | Bloodnstuff | 2012
+Blur | Parklife | 1994
+Bob Mould | Patch The Sky | 2016
+Bon Iver | 22, A Million | 2016
+Bon Iver | Bon Iver, Bon Iver | 2011
+Bon Iver | SABLE, fABLE | 2025
+Bonny Light Horseman | Bonny Light Horseman (feat. Eric D. Johnson, Josh Kaufman & Anais Mitchell) | 2020
+Bonny Light Horseman | Keep Me on Your Mind/See You Free | 2024
+Bonny Light Horseman | Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johnson & Josh Kaufman) | 2022
+Boygenius | Boygenius - EP | 2018
+boygenius | the record | 2023
+Brian Dunne | Clams Casino | 2025
+Brother Ali | All the Beauty In This Whole Life | 2017
+Built To Spill | Perfect From Now On | 1997
+Bully | Feels Like | 2015
+Bully | Losing | 2017
+Bully | Lucky for You | 2023
+Cameron Winter | Heavy Metal | 2024
+Car Seat Headrest | Teens of Denial | 2016
+Car Seat Headrest | The Scholars | 2025
+Carly Rae Jepsen | E•MO•TION: Side B | 2016
 Carly Rae Jepsen | Emotion (10th Anniversary Edition) | 2015
-Chance the Rapper | Coloring Book
-Charly Bliss | Young Enough
-Cloud Nothings | Life Without Sound
-Courtney Barnett | Sometimes I Sit and Think, And Sometimes I Just
-The Courtneys | The Courtneys II
-Craig Finn | Blankets - Single
-Craig Finn | I Need a New War
-Craig Finn | Something to Hope For - Single
-Craig Finn | We All Want the Same Things
-Dan Auerbach | Waiting on a Song
-Dead Man Winter | Furnace
-The Decemberists | The King Is Dead
-Dirty Projectors | Dirty Projectors
-Dwynell Roland | Young Roland
-Elbow | Little Fictions
-Father John Misty | I Love You, Honeybear
-Father John Misty | Pure Comedy
-First Aid Kit | Ruins
-Fleet Foxes | Crack-Up
-Fleet Foxes | Helplessness Blues
-Fontaines D.C. | Dogrel
-Foxing | Nearer My God
-Frightened Rabbit | Painting of a Panic Attack (Deluxe)
-Frightened Rabbit | Pedestrian Verse
-Frightened Rabbit | The Winter Of Mixed Drinks
-Grandaddy | Last Place
-Gully Boys | Not So Brave (Demos)
-Haley Bonar | Impossible Dream
-Hallelujah the Hills | I'm You
-Hiss Golden Messenger | Hallelujah Anyhow
-Hiss Golden Messenger | Heart Like a Levee (Deluxe Version)
-Hiss Golden Messenger | Terms of Surrender
-The Hotelier | Goodness
-IDLES | Joy as an Act of Resistance.
-Iron & Wine | Beast Epic
-Japandroids | Celebration Rock
-Jason Isbell | Something More Than Free
-Jeremy Messersmith | The Reluctant Graveyard
-Jeremy Messersmith | 11 Obscenely Optimistic Songs For Ukulele: A Micr
-The Jet Stone Conspiracy | Tales of America
-Julien Baker | Sprained Ankle
-Kacey Musgraves | Golden Hour
-Kelly Lee Owens | Kelly Lee Owens (Extended Version)
-Kendrick Lamar | To Pimp a Butterfly
-Kevin Morby | City Music
-Kevin Morby | Oh My God
-Kurt Vile | Wakin On a Pretty Daze
-Lana Del Rey | Born to Die
-LCD Soundsystem | american dream
-LCD Soundsystem | This Is Happening
-Lizzo | Cuz I Love You
-LNZNDRF | LNZNDRF
-Low | Double Negative
-Low | Ones and Sixes
-Lucero | Among the Ghosts
-Lucy Dacus | Historian
-Lucy Dacus | No Burden
-Michael Kiwanuka | Love & Hate
-The National | High Violet
-The National | Sleep Well Beast
-The National | Trouble Will Find Me
-The New Pornographers | Brill Bruisers
-Nur-D | Songs About Stuff
-The Okee Dokee Brothers | Take It Outside
-The Okee Dokee Brothers | Through the Woods
-Paramore | After Laughter
-Parquet Courts | Sunbathing Animal
-Phoebe Bridgers | Stranger in the Alps
-Phosphorescent | C’est La Vie
-Phosphorescent | Muchacho
-Pkew Pkew Pkew | Optimal Lifestyles
-PKEW PKEW PKEW | PKEW PKEW PKEW
-Protomartyr | The Agent Intellect
-Radiohead | The King Of Limbs
-Radiohead | A Moon Shaped Pool
-Rainer Maria | S/T
-Run The Jewels | Run the Jewels 2
-Sam Cassidy | Running Blind
-Sampha | Process
-Shredders | Great Hits
-Sleater-Kinney | No Cities to Love
-Soccer Mommy | Clean
-St. Vincent | MASSEDUCTION
-St. Vincent | Strange Mercy
-Strand of Oaks | Eraserland
-Strand of Oaks | HEAL
-Sturgill Simpson | Metamodern Sounds In Country Music
-Sturgill Simpson | A Sailor's Guide to Earth
-Sufjan Stevens | Carrie & Lowell
-Superchunk | I Hate Music
-Superchunk | What a Time to Be Alive
-Taylor Swift | 1989
-Tongue Party | Looking For a Painful Death
-Toro y Moi | Outer Peace
-A Tribe Called Quest | We got it from Here... Thank You 4 Your service
-Vampire Weekend | Father of the Bride
-Vampire Weekend | Modern Vampires of the City
-Versing | Nirvana
-The War on Drugs | A Deeper Understanding
-The War on Drugs | Slave Ambient
-Waxahatchee | Ivy Tripp
-Whitney | Light Upon the Lake
-Wolf Alice | Visions of a Life
-The xx | Coexist
-The xx | I See You
+Chance the Rapper | Coloring Book | 2016
+Charley Crockett | The Man from Waco | 2022
+Charlie Parr | Rooming House | 2026
+Charly Bliss | Young Enough | 2019
+The Chemical Brothers | Dig Your Own Hole (25th Anniversary Edition) | 1997
+Christian Lee Hutson | Beginners | 2020
+CHVRCHES | Screen Violence | 2021
+Claud | Super Monster | 2021
+Cloud Cult | Metamorphosis | 2022
+Cloud Nothings | Life Without Sound | 2017
+Counting Crows | August and Everything After | 1993
+Courtney Barnett | Sometimes I Sit and Think, And Sometimes I Just Sit (Special Edition) | 2015
+The Courtneys | The Courtneys II | 2017
+Craig Finn | All These Perfect Crosses | 2021
+Craig Finn | Always Been | 2025
+Craig Finn | Blankets - Single | 2019
+Craig Finn | I Need a New War | 2019
+Craig Finn | Something to Hope For - Single | 2019
+Craig Finn | We All Want the Same Things | 2017
+Crooked Fingers | Swet Deth | 2026
+The Cure | Songs Of A Lost World | 2024
+Daft Punk | Homework | 1996
+Dan Auerbach | Waiting on a Song | 2017
+Dead Man Winter | Furnace | 2017
+Death Cab for Cutie | Asphalt Meadows | 2022
+Death Cab for Cutie | Asphalt Meadows (Acoustic) | 2023
+The Decemberists | As It Ever Was, So It Will Be Again | 2024
+The Decemberists | The King Is Dead | 2011
+Deep Sea Diver | Billboard Heart | 2025
+Deer Tick | Emotional Contracts | 2023
+Dinosaur Jr. | Without a Sound | 1994
+The Dirty Nil | F*** Art | 2021
+Dirty Projectors | Dirty Projectors | 2017
+Dismemberment Plan | Emergency & I | 1999
+Dove Ellis | Blizzard | 2025
+Drayton Farley | A Heavy Duty Heart | 2026
+The Droptines | Drought Flower | 2026
+Dry Cleaning | New Long Leg | 2021
+Dry Cleaning | Secret Love | 2026
+Dwynell Roland | Young Roland | 2018
+Elbow | Little Fictions | 2017
+Elliott Smith | Either/Or | 1997
+Elliott Smith | XO | 1998
+Failure | Location Lost | 2026
+Fancy Gap | Fancy Gap | 2024
+Fantastic Cat | Cat Out of Hell | 2026
+Father John Misty | I Love You, Honeybear | 2015
+Father John Misty | Mahashmashana | 2024
+Father John Misty | Pure Comedy | 2017
+Fiona Apple | Fetch The Bolt Cutters | 2020
+First Aid Kit | Ruins | 2018
+Fleet Foxes | Crack-Up | 2017
+Fleet Foxes | Helplessness Blues | 2011
+Fleet Foxes | Shore | 2020
+Fontaines D.C. | Dogrel | 2019
+Fontaines D.C. | Skinty Fia go deo | 2022
+Foxing | Nearer My God | 2018
+Frightened Rabbit | Painting of a Panic Attack (Deluxe) | 2016
+Frightened Rabbit | Pedestrian Verse | 2013
+Frightened Rabbit | The Midnight Organ Fight | 2008
+Frightened Rabbit | The Winter Of Mixed Drinks | 2010
+Friko | Something Worth Waiting For | 2026
+Friko | Something Worth Waiting For (Expanded Edition) | 2026
+Friko | Where we've been, Where we go from here | 2024
+Fust | Big Ugly | 2025
+Futurebirds | Easy Company | 2024
+Futurebirds | Far Out Country I | 2026
+Geese | Getting Killed | 2025
+The Get Up Kids | Something To Write Home About | 1999
+girl in red | if i could make it go quiet (Apple Music Edition) | 2021
+Goose | Dripfield | 2022
+Grandaddy | Last Place | 2017
+Greg Freeman | All Set The Bone | 2026
+Greg Mendez | Beauty Land | 2026
+Gully Boys | Gully Boys | 2025
+Gully Boys | Not So Brave (Demos) | 2018
+HAIM | Women In Music Pt. III | 2020
+Haley Bonar | Impossible Dream | 2016
+Hallelujah the Hills | I'm You | 2019
+Hayley Williams | Ego Death At A Bachelorette Party | 2025
+Heart To Gold | Free Help | 2024
+Hiss Golden Messenger | Hallelujah Anyhow | 2017
+Hiss Golden Messenger | Heart Like a Levee (Deluxe Version) | 2016
+Hiss Golden Messenger | I'm People | 2026
+Hiss Golden Messenger | Jump for Joy | 2023
+Hiss Golden Messenger | Quietly Blowing It | 2021
+Hiss Golden Messenger | Terms of Surrender | 2019
+The Hives | Veni Vidi Vicious | 2000
+The Hold Steady | Boys and Girls In America | 2006
+The Hold Steady | Open Door Policy | 2021
+Horsegirl | Phonetics On and On | 2025
+The Hotelier | Goodness | 2016
+Hotline TNT | Cartwheel | 2023
+Hotline TNT | Raspberry Moon | 2025
+Hovvdy | Hovvdy | 2024
+Hum | Downward Is Heavenward | 1997
+Hum | Inlet | 2020
+Hum | You'd Prefer An Astronaut | 1995
+Hurray for the Riff Raff | The Past Is Still Alive | 2024
+Hurry | Don't Look Back | 2023
+IDLES | Joy as an Act of Resistance. | 2018
+Iron & Wine | Beast Epic | 2017
+Iron & Wine | Light Verse | 2024
+J. Cole | The Off-Season | 2021
+Jake Blount | The New Faith | 2022
+Japandroids | Celebration Rock | 2012
+Japandroids | Post - Nothing | 2009
+Jason Isbell | Something More Than Free | 2015
+Jason Isbell and the 400 Unit | Weathervanes | 2023
+Jeff Rosenstock | Ska Dream | 2021
+Jeremy Enigk | Return of the Frog Queen | 1996
+Jeremy Messersmith | 11 Obscenely Optimistic Songs For Ukulele: A Micro Folk Record For the 21st Century and Beyond | 2017
+Jeremy Messersmith | Fox/Coyote | 2026
+Jeremy Messersmith | The Reluctant Graveyard | 2010
+Jeremy Messersmith | The Summit Avenue Swingers Society Presents jeremy messersmith Live at the Bryant Lake Bowl | 2024
+The Jet Stone Conspiracy | Tales of America | 2019
+Johnny Blue Skies | Passage Du Desir | 2024
+Julien Baker | Little Oblivions | 2021
+Julien Baker | Sprained Ankle | 2015
+Kacey Musgraves | Golden Hour | 2018
+Kacey Musgraves | Middle of Nowhere | 2026
+Kathleen Edwards | Billionaire | 2025
+Kelly Lee Owens | Kelly Lee Owens (Extended Version) | 2017
+Kendrick Lamar | To Pimp a Butterfly | 2015
+Kevin Morby | City Music | 2017
+Kevin Morby | Little Wide Open | 2026
+Kevin Morby | Oh My God | 2019
+Kevin Morby | This Is a Photograph | 2022
+Kurt Vile | Wakin On a Pretty Daze | 2013
+Laamar | In The Light | 2025
+Lana Del Rey | Born to Die | 2012
+Laura Marling | Song For Our Daughter | 2020
+LCD Soundsystem | american dream | 2017
+LCD Soundsystem | LCD Soundsystem (Disc 1) | 2005
+LCD Soundsystem | LCD Soundsystem (Disc 2) | 2005
+LCD Soundsystem | This Is Happening | 2010
+Lifter Puller | The Entertainment And Arts | 1998
+Lizzo | Cuz I Love You | 2019
+LNZNDRF | LNZNDRF | 2016
+Lo Tom | Lp2 | 2020
+London Grammar | Californian Soil | 2021
+Love-Cars | Chump Lessons | 1998
+Love-Cars | I'm Friends With All Stars | 1999
+Low | Double Negative | 2018
+Low | HEY WHAT | 2021
+Low | Long Division | 1995
+Low | Low-Secret Name | 1999
+Low | Ones and Sixes | 2015
+Lucero | Among the Ghosts | 2018
+Lucy Dacus | Historian | 2018
+Lucy Dacus | Home Video | 2021
+Lucy Dacus | No Burden | 2016
+LUMP, Laura Marling & Mike Lindsay | Animal | 2021
+Maggie Rogers | Don't Forget Me | 2024
+Massive Attack | Mezzanine | 1998
+Medium Build | Country | 2024
+Metallica | Black Album | 1991
+Michael Kiwanuka | Love & Hate | 2016
+Michigander | Everything Will Be Ok Eventually - EP | 2021
+Michigander | Michigander | 2025
+Michigander | Over Before You Know It | 2026
+Mike D | Thank You | 2026
+MJ Lenderman | Boat Songs | 2022
+MJ Lenderman | Manning Fireworks | 2024
+Modest Mouse | Good News For People Who Love Bad News | 2004
+Momma | Welcome to My Blue Sky | 2025
+Morgan Wade | Reckless | 2021
+The Mountain Goats | All Hail West Texas | 2002
+The Mountain Goats | All Hail West Texas (Remastered) | 2002
+The National | High Violet | 2010
+The National | Sleep Well Beast | 2017
+The National | Trouble Will Find Me | 2013
+Neutral Milk Hotel | In The Aeroplane Over The Sea | 1998
+The New Pornographers | Brill Bruisers | 2014
+The New Pornographers | Continue as a Guest | 2023
+Nirvana | In Utero | 1993
+Nur-D | Chicago Avenue | 2020
+Nur-D | Songs About Stuff | 2019
+Oasis | (What's the Story) Morning Glory? | 1995
+Oasis | Definitely Maybe | 1994
+Oceanator | Nothing's Ever Fine | 2022
+The Okee Dokee Brothers | Take It Outside | 2010
+The Okee Dokee Brothers | Through the Woods | 2014
+Olivia Rodrigo | GUTS | 2023
+Olivia Rodrigo | SOUR | 2021
+Olivia Rodrigo | you seem pretty sad for a girl so in love | 2026
+Panda Bear & Sonic Boom | Reset | 2022
+Papas Fritas | Helioself | 1997
+Paramore | After Laughter | 2017
+Parquet Courts | Sunbathing Animal | 2014
+Pavement | Crooked Rain, Crooked Rain | 1994
+Pavement | Slanted & Enchanted | 1992
+Phoebe Bridgers | Lost Weekend | 2026
+Phoebe Bridgers | Punisher | 2020
+Phoebe Bridgers | Stranger in the Alps | 2017
+Phosphorescent | C’est La Vie | 2018
+Phosphorescent | Muchacho | 2014
+Phosphorescent | Revelator | 2024
+Pixies | Surfer Rosa | 1998
+Pkew Pkew Pkew | Optimal Lifestyles | 2019
+PKEW PKEW PKEW | PKEW PKEW PKEW | 2016
+Pony Bradshaw | North Georgia Rounder | 2023
+Porch Light | Navy Blue - EP | 2025
+The Promise Ring | Nothing Feels Good | 1997
+Protomartyr | The Agent Intellect | 2015
+Queens Of The Stone Age | Songs For The Deaf | 2002
+Radiohead | A Moon Shaped Pool | 2016
+Radiohead | Airbag/How Am I Driving? [EP] | 1997
+Radiohead | Kid A | 2000
+Radiohead | Live - Glastonbury | 2003
+Radiohead | OK Computer | 1997
+Radiohead | The Bends | 1995
+Radiohead | The King Of Limbs | 2011
+Rainer Maria | A Better Version of Me | 2000
+Rainer Maria | Long Knives Drawn | 2002
+Rainer Maria | Look Now Look Again | 1999
+Rainer Maria | Past Worn Searching | 1997
+Rainer Maria | S / T | 2017
+Ratboys | Singin’ to an Empty Chair | 2026
+Ratboys | The Window | 2023
+Rigmor | Glade blinde børn | 2022
+Rosali | Bite Down | 2024
+ROSALÍA | LUX | 2025
+Run The Jewels | RTJ4 (Deluxe Edition) | 2020
+Run The Jewels | Run the Jewels 2 | 2014
+Ruston Kelly | Pale, Through the Window | 2025
+Ruston Kelly | Shape & Destroy | 2020
+Ruston Kelly | The Weakness | 2023
+S.G. Goodman | Planting by the Signs | 2025
+Sam Cassidy | Running Blind | 2019
+Sampha | Process | 2017
+ScHoolboy Q | BLUE LIPS | 2024
+Sebadoh | Harmacy | 1996
+Sharon Van Etten | Sharon Van Etten & The Attachment Theory | 2025
+she's green | wisteria - EP | 2023
+Shredders | Great Hits | 2019
+Slaughter Beach, Dog | Crying, Laughing, Waving, Smiling | 2023
+Sleater-Kinney | No Cities to Love | 2015
+Sleater-Kinney | The Hot Rock | 1999
+Sluice | Companion | 2026
+The Smashing Pumpkins | Mellon Collie And The Infinite Sadness (2012 Remastered) | 1995
+Smashing Pumpkins | Siamese Dream | 1993
+Snocaps | Snocaps | 2025
+Soccer Mommy | Clean | 2018
+Soccer Mommy | color theory | 2020
+Son Volt | Trace | 1995
+Sonic Youth | Daydream Nation | 1988
+Soul Asylum | Black Gold: The Best Of Soul Asylum | 2000
+Soul Asylum | Grave Dancers Union (2022 Remaster) | 1992
+Soul Coughing | Irresistable Bliss | 1996
+Soul Coughing | Ruby Vroom | 1994
+Spoon | Lucifer On the Sofa | 2022
+St. Vincent | MASSEDUCTION | 2017
+St. Vincent | Strange Mercy | 2011
+Stereolab | Emperor Tomato Ketchup | 1996
+Still Woozy | If This Isn’t Nice, I Don’t Know What Is | 2021
+Strand of Oaks | Eraserland | 2019
+Strand of Oaks | HEAL | 2014
+Strand of Oaks | In Heaven | 2021
+The Strokes | Is This It | 2001
+The Strokes | Is This It? | 2000
+The Strokes | The New Abnormal | 2020
+Sturgill Simpson | A Sailor's Guide to Earth | 2016
+Sturgill Simpson | Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions) | 2014
+Sturgill Simpson | Metamodern Sounds In Country Music | 2014
+Sufjan Stevens | Carrie & Lowell | 2015
+Sufjan Stevens | Come On Feel The Illinoise! | 2005
+Sufjan Stevens | Greetings From Michigan: The Great Lakes State | 2003
+Sufjan Stevens | Javelin | 2023
+Sunny Day Real Estate | Diary | 1994
+Sunny Day Real Estate | How It Feels To Be Something On | 1998
+Sunny Day Real Estate | LP2 | 1995
+Superchunk | Foolish | 1994
+Superchunk | I Hate Music | 2013
+Superchunk | Misfits & Mistakes: Singles, B-sides & Strays 2007–2023 | 2023
+Superchunk | Songs in the Key of Yikes | 2025
+Superchunk | What a Time to Be Alive | 2018
+Taylor Swift | 1989 | 2014
+Taylor Swift | Red (Taylor’s Version) [+ A Message from Taylor] | 2021
+This Is Lorelei | Box for Buddy, Box for Star | 2024
+This Is Lorelei | Holo Boy | 2025
+This Is Lorelei | The Singer in My Band | 2026
+The Tisburys | Exile On Main Street | 2022
+Tongue Party | Looking For a Painful Death | 2018
+Toro y Moi | Outer Peace | 2019
+Turnpike Troubadours | The Price of Admission | 2025
+Turnstile | GLOW ON | 2021
+Turnstile | NEVER ENOUGH | 2025
+Twisted Teens | Blame The Clown | 2026
+Vampire Weekend | Father of the Bride | 2019
+Vampire Weekend | Modern Vampires of the City | 2013
+Vampire Weekend | Only God Was Above Us | 2024
+Vampire Weekend | Vampire Weekend | 2008
+Various Artists | Strength In Weakness - EP | 2015
+Versing | Nirvana | 2017
+The War on Drugs | A Deeper Understanding | 2017
+The War on Drugs | I Don’t Live Here Anymore | 2021
+The War on Drugs | LIVE DRUGS | 2020
+The War on Drugs | Slave Ambient | 2011
+Waxahatchee | Ivy Tripp | 2015
+Waxahatchee | Saint Cloud +3 | 2020
+Waxahatchee | Tigers Blood | 2024
+The Weather Station | Ignorance (Deluxe Version) | 2021
+Wednesday | Bleeds | 2025
+Wednesday | Rat Saw God | 2023
+Westside Cowboy | It Goes On | 2026
+Wet Leg | Wet Leg | 2022
+Whitney | Light Upon the Lake | 2016
+Wilco | A.M. | 1995
+Wilco | What's Your 20? Essential Tracks 1994-2014 | 1998
+Wild Pink | Dulling the Horns | 2024
+Wolf Alice | Visions of a Life | 2017
+The xx | Coexist | 2012
+The xx | I See You | 2017
+Yo La Tengo | I Can Hear The Heart Beating As One | 1997
+Zach Bryan | American Heartbreak | 2022
+Zach Bryan | Boys Of Faith - EP | 2023
+Zach Bryan | Zach Bryan | 2023
