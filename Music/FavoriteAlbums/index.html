@@ -27,7 +27,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{margin:0}
-html{scroll-padding-top:110px}
+html{scroll-padding-top:80px}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button,input{font:inherit;color:inherit}
@@ -47,10 +47,6 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .search:focus{outline:2px solid var(--accent);outline-offset:-1px}
 .btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 12px;cursor:pointer}
 .btn:hover{background:var(--panel2)}
-.jump{display:flex;flex-wrap:wrap;gap:4px}
-.jump a{font-size:13px;text-decoration:none;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:var(--panel);white-space:nowrap}
-.jump a:hover{border-color:var(--accent)}
-.jump a .n{color:var(--ink3);font-size:11px;margin-left:4px}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
 section.grp{margin:22px 0 8px}
@@ -69,14 +65,6 @@ section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transfo
 .card .a{color:var(--ink2);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .a a,.card .m a{text-decoration:none}
 .card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
-.card .info{position:absolute;left:8px;bottom:8px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font:700 15px/1 Georgia,serif;cursor:pointer;display:none;place-items:center}
-@media (hover:none){.card .info{display:grid}}
-#pop{position:fixed;z-index:20;width:340px;max-width:calc(100vw - 24px);max-height:min(420px,70vh);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px;font-size:14px;line-height:1.5;display:none}
-#pop.on{display:block}
-#pop .pt{font-weight:700;font-size:16px;line-height:1.2}
-#pop .pa{color:var(--ink2);margin-bottom:8px}
-#pop .pd{white-space:pre-line;color:var(--ink)}
-@media (hover:hover){#pop{pointer-events:none}}
 .card .m{color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card.hl .cv{outline:3px solid var(--accent);outline-offset:2px}
 .empty{color:var(--ink2);padding:24px 0}
@@ -86,8 +74,7 @@ footer a{color:var(--ink2)}
   .sub{display:none}
   .logo{font-size:clamp(18px,6.2vw,26px);white-space:normal}
   .grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px 12px}
-  .jump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
-  html{scroll-padding-top:150px}
+  html{scroll-padding-top:120px}
 }
 </style>
 </head>
@@ -106,7 +93,6 @@ footer a{color:var(--ink2)}
       <input class="search" id="q" type="search" placeholder="Search artist, album, genre or year" aria-label="Search artist, album, genre or year">
       <button class="btn" id="rand" title="Pick a random album">🎲 Random</button>
     </div>
-    <div class="jump" id="jump"></div>
   </div>
 </div>
 
@@ -114,11 +100,10 @@ footer a{color:var(--ink2)}
   <div class="summary" id="sum"></div>
   <div id="out"><p class="empty">Loading…</p></div>
 </main>
-<div id="pop" role="tooltip"></div>
 
 <footer>
   <div class="wrap">
-    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Album notes and genres are Apple Music’s.
+    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Genres are Apple Music’s.
     · <a href="../">Best albums of the year</a>
   </div>
 </footer>
@@ -156,9 +141,8 @@ function card(a) {
     ? `<img loading="lazy" src="${esc(a.am.art)}" alt="">`
     : `<div class="ph">${esc(letter(a.artist))}</div>`;
   const g = genreOf(a);
-  const info = a.am && a.am.d ? `<button class="info" data-i="${a.i}" aria-label="About this album">i</button>` : "";
   return `<div class="card" id="al-${a.i}" data-i="${a.i}">
-    <a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>${info}</a>
+    <a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></a>
     <div class="t">${esc(a.album)}</div>
     <div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a></div>
     <div class="m">${g !== "Unknown" ? `<a href="#" data-q="${esc(g)}" title="Search for ${esc(g)}">${esc(g)}</a>` : ""}</div></div>`;
@@ -171,18 +155,15 @@ function groups(list) {
   return [...m].map(([k, v]) => ({k: String(k), items: v.sort(byArtist)})).sort((x, y) => (+y.k || 0) - (+x.k || 0));
 }
 
-const slug = s => "y-" + fold(s).replace(/[^a-z0-9]+/g, "-");
-
 function render() {
   const q = fold($("q").value.trim());
   const list = q ? albums.filter(a => fold(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
   const gs = groups(list);
-  $("jump").innerHTML = gs.map(g => `<a href="#${slug(g.k)}" title="${g.items.length} album${g.items.length === 1 ? "" : "s"}">${esc(g.k)}</a>`).join("");
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
     ? `${list.length} of ${albums.length} albums match`
     : `${albums.length} albums by ${artists} artists`;
-  $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp" id="${slug(g.k)}"><h2>${esc(g.k)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
+  $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp"><h2>${esc(g.k)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
     <div class="grid">${g.items.map(card).join("")}</div></section>`).join("")
     : `<p class="empty">No albums match “${esc($("q").value)}”.</p>`;
 }
@@ -190,14 +171,9 @@ function render() {
 $("q").oninput = render;
 $("out").addEventListener("click", e => {
   const a = e.target.closest("[data-q]"); if (!a) return;
-  e.preventDefault(); hidePop();
+  e.preventDefault();
   $("q").value = a.dataset.q; render(); window.scrollTo({top: 0});
 });
-$("jump").onclick = e => {
-  const a = e.target.closest("a"); if (!a) return;
-  e.preventDefault();
-  document.getElementById(a.getAttribute("href").slice(1))?.scrollIntoView({behavior: "smooth"});
-};
 $("rand").onclick = () => {
   const cards = [...document.querySelectorAll(".card")];
   if (!cards.length) return;
@@ -205,49 +181,8 @@ $("rand").onclick = () => {
   const c = cards[Math.floor(Math.random() * cards.length)];
   c.classList.add("hl");
   c.scrollIntoView({behavior: "smooth", block: "center"});
-  c.querySelector(".cv")};
-
-// Apple Music's album notes, on hovering a cover (or the ⓘ button on touch screens)
-const pop = $("pop");
-let popTimer, popFor = null;
-// some notes are whole track-by-track interviews: show about 700 characters, ending on a sentence
-function trimNote(d) {
-  if (d.length <= 800) return d;
-  const cut = d.slice(0, 700), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(".”"), cut.lastIndexOf("\n"));
-  return (end > 300 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, "")).trim() + " … more on Apple Music";
-}
-function showPop(cardEl) {
-  const a = albums[+cardEl.dataset.i];
-  if (!a || !a.am || !a.am.d) return;
-  popFor = cardEl;
-  pop.innerHTML = `<div class="pt">${esc(a.album)}</div><div class="pa">${esc(a.artist)}${yearOf(a) ? " · " + yearOf(a) : ""}</div><div class="pd">${esc(trimNote(a.am.d))}</div>`;
-  pop.classList.add("on");
-  const r = cardEl.querySelector(".cv").getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
-  const innerWidth = document.documentElement.clientWidth;
-  let x, y = Math.min(r.top, innerHeight - h - 8);
-  if (r.right + 12 + w <= innerWidth - 8) x = r.right + 12;          // right of the cover
-  else if (r.left - 12 - w >= 8) x = r.left - 12 - w;               // left of it
-  else { x = Math.min(Math.max(8, r.left), innerWidth - w - 8);      // below it (phones)
-    y = r.bottom + 8 + h <= innerHeight - 8 ? r.bottom + 8 : Math.max(8, r.top - 8 - h); }
-  pop.style.left = x + "px"; pop.style.top = Math.max(8, y) + "px";
-}
-function hidePop() { clearTimeout(popTimer); pop.classList.remove("on"); popFor = null; }
-$("out").addEventListener("mouseover", e => {
-  const cv = e.target.closest(".cv"); if (!cv || matchMedia("(hover:none)").matches) return;
-  const c = cv.closest(".card"); if (c === popFor) return;
-  clearTimeout(popTimer); popTimer = setTimeout(() => showPop(c), 250);
-});
-$("out").addEventListener("mouseout", e => {
-  if (matchMedia("(hover:none)").matches) return; // touch screens send a mouseout right after a tap
-  const cv = e.target.closest(".cv"); if (cv && !cv.contains(e.relatedTarget)) hidePop();
-});
-$("out").addEventListener("click", e => {
-  const b = e.target.closest(".info"); if (!b) return;
-  e.preventDefault(); e.stopPropagation();
-  const c = b.closest(".card"); c === popFor ? hidePop() : showPop(c);
-});
-document.addEventListener("click", e => { if (popFor && !pop.contains(e.target) && !e.target.closest(".info")) hidePop(); });
-addEventListener("scroll", () => { if (popFor && matchMedia("(hover:hover)").matches) hidePop(); }, {passive: true});
+  c.querySelector(".cv").focus({preventScroll: true});
+};
 
 fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
