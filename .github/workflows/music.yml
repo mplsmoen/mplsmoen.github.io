@@ -11,6 +11,7 @@ on:
     paths:
       - "Music/scripts/**"
       - "!Music/scripts/favorites.mjs"
+      - "!Music/scripts/import-library.mjs"
       - ".github/workflows/music.yml"
 permissions:
   contents: write

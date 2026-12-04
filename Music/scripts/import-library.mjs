@@ -56,11 +56,13 @@ const lines = [...albums.values()]
     return [clean(a.artist), clean(a.album), year].filter(Boolean).join(" | ");
   });
 
-// keep hand-added Apple id pins from the current file
-let pins = new Map();
+// keep hand-added Apple id pins from the current file, and note what it had for the change report
+let pins = new Map(), before = new Set();
 try {
   for (const l of readFileSync(OUT, "utf8").split("\n")) {
+    if (!l.includes("|") || l.startsWith("#")) continue;
     const f = l.split("|").map(s => s.trim()), id = f.slice(2).find(x => /^\d{5,}$/.test(x));
+    before.add(f[0] + " | " + f[1]);
     if (id) pins.set(f[0] + " | " + f[1], id);
   }
 } catch {}
@@ -72,3 +74,9 @@ const header = `# Favorite albums: every album favorited in Apple Music ("Album 
 `;
 writeFileSync(OUT, header + lines.map(l => { const k = l.split(" | ").slice(0, 2).join(" | "); return pins.has(k) ? l + " | " + pins.get(k) : l; }).join("\n") + "\n");
 console.log(`${tracks.length} tracks → ${lines.length} favorited albums → ${OUT}`);
+const after = new Set(lines.map(l => l.split(" | ").slice(0, 2).join(" | ")));
+const added = [...after].filter(k => !before.has(k)), removed = [...before].filter(k => !after.has(k));
+if (before.size) {
+  console.log(`\nAdded (${added.length}):` + (added.length ? "\n  + " + added.join("\n  + ") : " none"));
+  console.log(`Removed (${removed.length}):` + (removed.length ? "\n  - " + removed.join("\n  - ") : " none"));
+}
