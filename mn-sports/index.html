@@ -25,6 +25,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Barlow,system-
 header{padding:20px 20px 4px;max-width:760px;margin:0 auto}
 h1{font:700 44px/1 "Barlow Condensed",Impact,sans-serif;margin:0;letter-spacing:.01em}
 .logo{--l1:#c23a55;--l2:#ffcc33;font:italic 700 76px/.9 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:4px 0 8px;white-space:nowrap}
+.logo a{text-decoration:none;color:inherit}
 .logo span{transition:color .4s}
 .logo .l1{color:var(--l1)}.logo .l2{color:var(--l2)}
 :root[data-theme="light"] .logo{--l1:#7a0019;--l2:#b8860b}
@@ -202,7 +203,7 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-
 </div>
 <div class="col">
 <header>
-  <h1 class="logo" id="logo" aria-label="MN Sports"><span class="l1">MN</span> <span class="l2">Sports</span></h1>
+  <h1 class="logo" id="logo"><a href="./" aria-label="MN Sports home"><span class="l1">MN</span> <span class="l2">Sports</span></a></h1>
 </header>
 <section class="newsblk"><div id="mag"><div class="msg">Loading headlines…</div></div><div id="newslist"><div class="msg">Loading headlines…</div></div><div class="nfoot"><button class="pill-btn" id="sortBtn">Sort: my order</button> <button class="pill-btn" id="reorderBtn">Reorder teams</button></div></section>
 <div class="sheet" id="picksheet" hidden><div class="sheetp" id="picksp"></div></div>
@@ -579,7 +580,8 @@ function card(g,mode){
     <div class="opp"><em>${g.home?"vs":"at"}</em>${nameRec(g.opp,recFor(g,"o"))}</div>
     <div class="sub">${extra}${pk.pill}</div>${pk.row}</div></div>`;
 }
-let recapShow=false;
+// Last night's scores show until noon local time, then start hidden
+let recapShow=new Date().getHours()<12;
 function render(){
   const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
   const cap=new Date();cap.setHours(0,0,0,0);cap.setDate(cap.getDate()+15);
@@ -712,6 +714,19 @@ document.getElementById("reorderBtn").onclick=()=>{reorder=!reorder;renderNews()
 document.getElementById("sortBtn").onclick=()=>{SORTNEW=!SORTNEW;reorder=false;try{localStorage.setItem("mn-sortnew",SORTNEW?"1":"0")}catch(e){}renderNews()};
 initAuth();
 buildChips();load();loadNews();setInterval(loadNews,15*6e4);
+// Reload the whole page about once an hour so scores and schedules stay current.
+// Keeps the scroll position; waits while a picks sheet is open or the user was active in the last minute.
+const LOADED=Date.now();let lastAct=Date.now();
+["pointerdown","keydown","scroll","touchstart"].forEach(e=>addEventListener(e,()=>{lastAct=Date.now()},{passive:true}));
+try{const y=sessionStorage.getItem("mn-scroll");if(y){sessionStorage.removeItem("mn-scroll");addEventListener("load",()=>setTimeout(()=>scrollTo(0,+y),1500))}}catch(e){}
+function maybeReload(){
+  if(Date.now()-LOADED<36e5)return;
+  const sheet=document.getElementById("picksheet");
+  if(!document.hidden&&(Date.now()-lastAct<6e4||(sheet&&!sheet.hidden)))return;
+  try{sessionStorage.setItem("mn-scroll",String(scrollY))}catch(e){}
+  location.reload();
+}
+setInterval(maybeReload,6e4);document.addEventListener("visibilitychange",maybeReload);
 </script>
 </body>
 </html>
