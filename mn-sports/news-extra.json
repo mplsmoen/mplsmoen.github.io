@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-04T05:54:42.881Z",
+ "updated": "2026-12-04T07:03:39.840Z",
  "status": {
-  "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "gophers|The Daily Gopher": "ok 10",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Minnesota Wild goalie Jesper Wallstedt scores goal vs. L.A. Kings",
+   "url": "https://www.nytimes.com/athletic/7835839/2026/12/04/goalie-goal-wild-wallstedt-kings/",
+   "ts": "2026-12-04T06:26:24.000Z",
+   "desc": "Wallstedt previously scored empty net goals in Sweden and for the Iowa Wild of the AHL.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -338,15 +347,6 @@
    "ts": "2026-11-28T02:29:29.000Z",
    "desc": "The Avalanche pulled their goalie three times, scoring on each, to come back and win 4-3 in shootout against the Wild.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/27211826/2026-11-27T225131Z_876684082_MT1USATODAY30458478_RTRMADP_3_NHL-COLORADO-AVALANCHE-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "How Wild coach John Hynes has evolved, Quinn Hughes and Stanley Cup conversation",
-   "url": "https://www.nytimes.com/athletic/7814753/2026/11/27/wild-coach-john-hynes-quinn-hughes-cup/",
-   "ts": "2026-11-27T12:13:18.000Z",
-   "desc": "In an interview to mark his third anniversary, Hynes discussed Hughes' contract situation and whether he believes Minnesota is a contender.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26180243/2026-10-16T021026Z_897883726_MT1USATODAY30093461_RTRMADP_3_NHL-ST-LOUIS-BLUES-AT-MINNESOTA-WILD-scaled-e1795734271339.jpg"
   },
   {
    "team": "timberwolves",
