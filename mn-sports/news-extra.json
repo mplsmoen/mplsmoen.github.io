@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-05T19:49:07.922Z",
+ "updated": "2026-12-05T20:42:44.478Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "twins|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "With a borrowed curve and buzzing phone, Wild's Jesper Wallstedt savors goalie goal",
+   "url": "https://www.nytimes.com/athletic/7838680/2026/12/05/jesper-wallstedt-cloud-nine-goalie-goal/",
+   "ts": "2026-12-05T20:29:14.000Z",
+   "desc": "Wallstedt is still coming down less than 48 hours after becoming the 19th NHL goalie ever to score a goal.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05142729/AP26338216571566-scaled-e1796501812159.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -347,15 +356,6 @@
    "ts": "2026-11-30T12:01:09.000Z",
    "desc": "The Wild are off to a roaring start in the standings, but this latest funk is the first real test of a season they hope is special.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29235618/GettyImages-2307414112-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "A chicken, a farmer and Clifford: The stories behind Filip Gustavsson’s new Wild mask",
-   "url": "https://www.nytimes.com/athletic/7820992/2026/11/30/wild-filip-gustavsson-mask/",
-   "ts": "2026-11-30T11:30:14.000Z",
-   "desc": "Filip Gustavsson is once again playing games for the Wild, and this season's road mask had a specific inspiration behind the design.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29092046/IMG_9497-scaled.jpg"
   },
   {
    "team": "twins",
