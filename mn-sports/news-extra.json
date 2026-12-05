@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-05T11:25:04.391Z",
+ "updated": "2026-12-05T12:23:14.818Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "One player for every NHL team to target as a potential trade candidate",
+   "url": "https://www.nytimes.com/athletic/7835550/2026/12/05/nhl-trade-candidates-players-targets/",
+   "ts": "2026-12-05T11:31:34.000Z",
+   "desc": "With the trade deadline just over three months away, it’s a good time to start thinking about which players make sense for different teams.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04172208/2026-11-08T011022Z_334272322_MT1USATODAY30309391_RTRMADP_3_NHL-CHICAGO-BLACKHAWKS-AT-CAROLINA-HURRICANES.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -347,15 +356,6 @@
    "ts": "2026-11-30T11:30:14.000Z",
    "desc": "Filip Gustavsson is once again playing games for the Wild, and this season's road mask had a specific inspiration behind the design.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29092046/IMG_9497-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest bracket projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/",
-   "ts": "2026-11-30T10:30:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161706/NHL_PlayoffProj_BracketPromo.jpg"
   },
   {
    "team": "twins",
