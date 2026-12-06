@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-06T04:32:24.255Z",
+ "updated": "2026-12-06T05:52:19.672Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
+  "united|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild's Bobby Brink gets revenge against former team in win over Flyers: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7839369/2026/12/06/wild-flyers-bobby-brink-takeaways/",
+   "ts": "2026-12-06T05:05:29.000Z",
+   "desc": "Brink scored the game-winning goal in the third period to lift the Wild to a 2-1 victory against his old Flyers on Saturday night.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06000018/2026-12-06T031646Z_579703866_MT1USATODAY30524123_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-MINNESOTA-WILD-scaled-e1796533245265.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -347,15 +356,6 @@
    "ts": "2026-11-30T12:58:43.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild hit 'look in the mirror time' during their toughest stretch of the season",
-   "url": "https://www.nytimes.com/athletic/7823958/2026/11/30/wild-slump-secondary-scoring-special-teams/",
-   "ts": "2026-11-30T12:01:09.000Z",
-   "desc": "The Wild are off to a roaring start in the standings, but this latest funk is the first real test of a season they hope is special.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29235618/GettyImages-2307414112-scaled.jpg"
   },
   {
    "team": "twins",
