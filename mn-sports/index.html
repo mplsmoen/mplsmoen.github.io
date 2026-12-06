@@ -26,6 +26,23 @@ header{padding:20px 20px 4px;max-width:760px;margin:0 auto}
 h1{font:700 44px/1 "Barlow Condensed",Impact,sans-serif;margin:0;letter-spacing:.01em}
 .logo{--l1:#c23a55;--l2:#ffcc33;font:italic 700 76px/.9 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:4px 0 8px;white-space:nowrap}
 .logo a{text-decoration:none;color:inherit}
+.strip{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 24px 6px 0;margin:0 0 4px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+.strip::-webkit-scrollbar{display:none}
+.stlab{flex:none;writing-mode:vertical-rl;transform:rotate(180deg);font:700 10px/1 Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:center;padding:0 2px}
+.stsep{flex:none;width:1px;background:var(--line);margin:4px 6px}
+.stg{--tc:color-mix(in srgb,var(--c),var(--ink) var(--lift));flex:none;width:130px;display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--tc);border-radius:10px;padding:6px 9px 7px}
+.stg:hover{border-color:var(--mute);border-top-color:var(--tc)}
+.sth{display:flex;justify-content:space-between;gap:6px;font:600 11px/1.2 Barlow,sans-serif;color:var(--mute);margin-bottom:4px;white-space:nowrap;overflow:hidden}
+.sth .lv{color:var(--live)}
+.str{display:flex;align-items:center;gap:6px;font:500 14px/1.45 Barlow,sans-serif}
+.str i{flex:none;width:18px;height:18px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden}
+.str i img{width:14px;height:14px;object-fit:contain}
+.str span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.str b{font:700 15px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.str.lo{color:var(--mute)}
+.str.w span,.str.w b{font-weight:700}
+.str.mn span{font-weight:600}
+
 .logo span{transition:color .4s}
 .logo .l1{color:var(--l1)}.logo .l2{color:var(--l2)}
 :root[data-theme="light"] .logo{--l1:#7a0019;--l2:#b8860b}
@@ -204,6 +221,7 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-
 <div class="col">
 <header>
   <h1 class="logo" id="logo"><a href="./" aria-label="MN Sports home"><span class="l1">MN</span> <span class="l2">Sports</span></a></h1>
+  <div class="strip" id="strip" hidden></div>
 </header>
 <section class="newsblk"><div id="mag"><div class="msg">Loading headlines…</div></div><div id="newslist"><div class="msg">Loading headlines…</div></div><div class="nfoot"><button class="pill-btn" id="sortBtn">Sort: my order</button> <button class="pill-btn" id="reorderBtn">Reorder teams</button></div></section>
 <div class="sheet" id="picksheet" hidden><div class="sheetp" id="picksp"></div></div>
@@ -244,7 +262,8 @@ function parse(t,ev){
   const st=(comp.status||ev.status||{}).type||{};
   const L=ev.links||[],pick=r=>(L.find(l=>(l.rel||[]).includes(r))||{}).href,base="https://www.espn.com/"+(t.s==="soccer"?"soccer":t.l);
   return {t,date:new Date(ev.date),home:me.homeAway==="home",
-    opp:opp?(opp.team.displayName||opp.team.name):"TBD",
+    opp:opp?(opp.team.displayName||opp.team.name):"TBD",oshort:opp?(opp.team.shortDisplayName||opp.team.name||""):"",
+    ologo:opp?(opp.team.logo||(opp.team.logos&&opp.team.logos[0]&&opp.team.logos[0].href)||""):"",
     state:st.state,detail:st.shortDetail,win:me.winner,
     my:sc(me),their:sc(opp),
     eid:String(ev.id),mid:String(me.team.id),oid:opp?String(opp.team.id):null,mrec:recOf(me),orec:recOf(opp),
@@ -582,6 +601,27 @@ function card(g,mode){
 }
 // Last night's scores show until noon local time, then start hidden
 let recapShow=new Date().getHours()<12;
+// Compact score strip under the logo: last night's finals and today's games
+function renderStrip(){
+  const el=document.getElementById("strip");if(!el)return;
+  const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
+  const e=new Date();e.setHours(0,0,0,0);e.setDate(e.getDate()+1);
+  const last=recent.filter(ok),today=games.filter(g=>ok(g)&&g.date<e);
+  const one=g=>{
+    const fin=g.state==="post",live=g.state==="in",has=fin||live,[tm,ap]=tparts(g.date);
+    const head=live?`<span class="lv">LIVE</span><span>${esc(g.detail||"")}</span>`
+      :fin?`<span>Final</span><span>${g.detail&&/\//.test(g.detail)?esc(g.detail.split("/").pop()):""}</span>`
+      :`<span>${g.tbd?"TBD":tm+" "+ap}</span><span>${esc((g.tv||"").split(",")[0])}</span>`;
+    const me={n:shortName(g.t.n).replace("Timberwolves","Wolves"),s:g.my,l:logoFor(g.t),mn:1},op={n:g.oshort||g.opp,s:g.their,l:g.ologo};
+    const row=x=>{const won=fin&&g.win!=null&&(x.mn?g.win:!g.win),lost=fin&&g.win!=null&&!won;
+      return `<div class="str${x.mn?" mn":""}${won?" w":""}${lost?" lo":""}"><i>${x.l?`<img src="${esc(x.l)}" alt="" loading="lazy" onerror="this.parentNode.style.visibility='hidden'">`:""}</i><span>${esc(x.n)}</span>${has?`<b>${esc(x.s??"")}</b>`:""}</div>`};
+    return `<a class="stg" style="--c:${g.t.c};--c2:${g.t.c2}" href="${esc(g.prev||"#")}" target="_blank" rel="noopener"><div class="sth">${head}</div>${(g.home?[op,me]:[me,op]).map(row).join("")}</a>`;
+  };
+  let h="";
+  if(last.length)h+=`<div class="stlab">Last night</div>`+last.map(one).join("");
+  if(today.length)h+=(last.length?`<div class="stsep"></div>`:"")+`<div class="stlab">Today</div>`+today.map(one).join("");
+  el.innerHTML=h;el.hidden=!h;
+}
 function render(){
   const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
   const cap=new Date();cap.setHours(0,0,0,0);cap.setDate(cap.getDate()+15);
@@ -608,7 +648,7 @@ function render(){
   const m=document.getElementById("more");if(m)m.onclick=()=>{days=nextDays;render()};
   loadRecords(rec.concat(list));
   updateBadge();
-  renderNews();
+  renderNews();renderStrip();
 }
 out.addEventListener("click",e=>{
   const a=e.target.closest("#recapToggle");if(!a)return;

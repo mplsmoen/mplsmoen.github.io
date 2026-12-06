@@ -13,6 +13,7 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 - `mn-sports/team.html` — per-team page (`?team=vikings|timberwolves|twins|wild|united|lynx`): news, division standings, last 5/next 3, stat leaders.
 - `mn-sports/scripts/fetch-news.mjs` — RSS/Atom fetcher (Athletic, Daily Gopher, Pioneer Press; Twins Daily was removed; `authors` option can filter a feed by writer via the article byline) -> `news-extra.json` (`OUT` env). Run by `.github/workflows/news.yml`.
 - Header logo is text ("MN SPORTS", Barlow Condensed italic) colored by `paintLogo()` with the c/c2 colors of the team leading the news (top magazine story); maroon/gold default.
+- Score strip under the logo (`renderStrip()`, `#strip`): small cards for last night's finals and today's games (Final/LIVE/time+TV, away over home, ESPN logos in white circles; opponent `oshort`/`ologo` from `parse()`). Follows the team filter. The right-hand scores column is unchanged.
 - `mn-sports/favicon.png`, `apple-touch-icon.png` — maroon square, gold "MN".
 
 ## Architecture notes
