@@ -14,6 +14,7 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 - `mn-sports/scripts/fetch-news.mjs` — RSS/Atom fetcher (Athletic, Daily Gopher, Pioneer Press; Twins Daily was removed; `authors` option can filter a feed by writer via the article byline) -> `news-extra.json` (`OUT` env). Run by `.github/workflows/news.yml`.
 - Header logo is text ("MN SPORTS", Barlow Condensed italic) colored by `paintLogo()` with the c/c2 colors of the team leading the news (top magazine story); maroon/gold default.
 - `mn-sports/favicon.png`, `apple-touch-icon.png` — maroon square, gold "MN".
+- An ESPN-style score strip under the logo (last night + today, small cards) was built and then removed at the user's request (Dec 2026).
 
 ## Architecture notes
 - Data: ESPN public JSON endpoints called from the browser (no key). Other sites can't be read from the browser (CORS), hence the Action. Decided to stay with ESPN rather than API-Sports.
