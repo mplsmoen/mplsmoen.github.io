@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T13:00:16.692Z",
+ "updated": "2026-12-07T14:41:42.466Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
+  "wild|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15"
  },
  "items": [
@@ -26,38 +26,20 @@
   {
    "team": "twins",
    "src": "The Athletic",
-   "title": "Twins roster projection: Making sense of the team's makeup after a flurry of moves",
+   "title": "Twins roster projection 1.0: Only one big vacancy in lineup after a flurry of moves",
    "url": "https://www.nytimes.com/athletic/7843021/2026/12/07/minnesota-twins-roster-projection-mlb/",
    "ts": "2026-12-07T12:00:08.000Z",
    "desc": "The Athletic's Dan Hayes offers an early look at how the Twins' 26-man roster may look whenever the lockout ends.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06210404/GettyImages-2296158985-scaled.jpeg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL weekend rankings: A break from the drama, but we all learned a new rule",
-   "url": "https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/",
-   "ts": "2026-12-07T11:05:14.000Z",
-   "desc": "GMs of the NHL got a bit of a break this weekend, but then Capitals coach Spencer Carbery got himself ejected in a 10-3 rout of the Ducks.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06230415/GettyImages-2308612532-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
-   "title": "Rudy Gobert finally comes through on offense for surging Timberwolves: 'Completing plays'",
+   "title": "Rudy Gobert is dared to meet the moment. This time he comes through for surging Timberwolves",
    "url": "https://www.nytimes.com/athletic/7844202/2026/12/07/rudy-gobert-timberwolves-offense-nba-win-streak-stats/",
    "ts": "2026-12-07T11:00:35.000Z",
    "desc": "Gobert played all 12 minutes in the fourth quarter and came up with three clutch plays down the stretch, including the game-winning assist.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL player poll shows Austin as top pick for expansion, Winnipeg as choice to relocate or contract",
-   "url": "https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/",
-   "ts": "2026-12-07T10:05:24.000Z",
-   "desc": "Atlanta may seem like a shoo-in for an NHL return, and Houston's size may be hard to resist, but neither is players' favorite for expansion.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06192504/nhl-poll-cities-1.png"
   },
   {
    "team": "gophers",
@@ -313,6 +295,15 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
   },
   {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
+   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
+   "ts": "2026-12-02T12:01:52.000Z",
+   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "How Taj Bradley found a home with the Minnesota Twins: 'They get my jokes'",
@@ -320,6 +311,15 @@
    "ts": "2026-12-02T12:00:39.000Z",
    "desc": "The 25-year-old right-hander said he's never felt more comfortable in his own jersey than he does with the Twins.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01185614/GettyImages-2296661824-scaled-e1796169405725.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild snap recent funk with 'greasy' 5-4 overtime win over Ducks: 'We just kept coming back'",
+   "url": "https://www.nytimes.com/athletic/7830281/2026/12/02/wild-kaprizov-brink-ducks-takeaways/",
+   "ts": "2026-12-02T11:01:22.000Z",
+   "desc": "Minnesota snapped a three-game losing streak with a much-needed victory on Tuesday night.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02025341/2026-12-02T024155Z_1210259381_MT1USATODAY30492823_RTRMADP_3_NHL-MINNESOTA-WILD-AT-ANAHEIM-DUCKS-scaled.jpg"
   },
   {
    "team": "twins",
