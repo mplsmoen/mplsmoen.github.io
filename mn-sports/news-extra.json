@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-07T08:35:18.942Z",
+ "updated": "2026-12-07T10:08:21.563Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL player poll shows Austin as top pick for expansion, Winnipeg as choice to relocate or contract",
+   "url": "https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/",
+   "ts": "2026-12-07T10:05:24.000Z",
+   "desc": "Atlanta may seem like a shoo-in for an NHL return, and Houston's size may be hard to resist, but neither is players' favorite for expansion.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06192504/nhl-poll-cities-1.png"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -311,15 +320,6 @@
    "ts": "2026-12-02T10:30:51.000Z",
    "desc": "Which teams took care of business in this rushed free agency period, and which teams flopped?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02030644/GettyImages-2307746792-1-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL arena attendance check-in: Mammoth, Sabres surge while Senators, Canucks dip",
-   "url": "https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/",
-   "ts": "2026-12-02T10:30:11.000Z",
-   "desc": "An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01161243/2026-11-22T003114Z_393771309_MT1USATODAY30420498_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-UTAH-MAMMOTH-scaled.jpg"
   },
   {
    "team": "twins",
