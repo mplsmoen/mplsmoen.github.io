@@ -1,19 +1,29 @@
 {
- "updated": "2026-12-07T02:14:39.472Z",
+ "updated": "2026-12-07T03:32:36.319Z",
  "status": {
-  "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "gophers|The Daily Gopher": "ok 10",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: The Gophers are headed to the Cactus Bowl",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42119/minnesota-football-the-gophers-are-headed-to-the-cactus-bowl",
+   "ts": "2026-12-06T23:41:40.000Z",
+   "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -245,16 +255,6 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42037/minnesota-football-recruiting-db-maxwell-miles-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T15:07:35.000Z",
    "desc": "Maxwell Miles Position: SafetyHeight: 6’1”Weight: 190 Hometown: Las Vegas, NV Power 4 Scholarship Offers: Cal, Michigan, Vanderbilt, and Wake Forest 247 Sports Composite Rating: .8800 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Miles recorded 77 total tackles, six tackles for loss, six interceptions, and 10 pass breakups last season. He possesses plus ball skills […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: OL Joseph Hamer signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42003/minnesota-football-recruiting-ol-joseph-hamer-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T14:26:22.000Z",
-   "desc": "Joseph Hamer Position: Offensive LineHeight: 6’6”Weight: 295 Hometown: Lakeville, MN Power 4 Scholarship Offers: Arkansas and Kansas State 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Hamer is a high-ceiling offensive tackle prospect. Even at 6’7” and weighing in at 315 lbs., he looks lean for his size and could easily […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
