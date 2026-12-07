@@ -1,19 +1,37 @@
 {
- "updated": "2026-12-07T11:32:09.662Z",
+ "updated": "2026-12-07T13:00:16.692Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "After thriving on the road, Wild welcome an extended stretch at home",
+   "url": "https://www.nytimes.com/athletic/7841273/2026/12/07/minnesota-wild-homestand-travel-recovery/",
+   "ts": "2026-12-07T12:01:16.000Z",
+   "desc": "The Wild have already played half of their road games for the season. Now they need to prepare for a different kind of challenge.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06181422/2026-12-06T031646Z_579703866_MT1USATODAY30524123_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-MINNESOTA-WILD-1-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Twins roster projection: Making sense of the team's makeup after a flurry of moves",
+   "url": "https://www.nytimes.com/athletic/7843021/2026/12/07/minnesota-twins-roster-projection-mlb/",
+   "ts": "2026-12-07T12:00:08.000Z",
+   "desc": "The Athletic's Dan Hayes offers an early look at how the Twins' 26-man roster may look whenever the lockout ends.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06210404/GettyImages-2296158985-scaled.jpeg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -295,15 +313,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
-   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
-   "ts": "2026-12-02T12:01:52.000Z",
-   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "How Taj Bradley found a home with the Minnesota Twins: 'They get my jokes'",
@@ -509,15 +518,6 @@
    "ts": "2026-11-22T08:00:21.000Z",
    "desc": "Irving signed a jersey and took a photo with the brothers that has gone viral over several Palestinian and Muslim basketball accounts.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155259/Screenshot-2026-11-20-at-3.52.40%E2%80%AFPM.png"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Confident in youth movement, Twins move on from valued members of their former core",
-   "url": "https://www.nytimes.com/athletic/7799534/2026/11/21/twins-royce-lewis-trade-confident-future-young-core/",
-   "ts": "2026-11-21T12:00:22.000Z",
-   "desc": "The Twins will try to return to the playoffs without Royce Lewis and others who were part of the 2023 team that snapped a miserable streak.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20221752/GettyImages-2296003169-scaled.jpg"
   }
  ]
 }
