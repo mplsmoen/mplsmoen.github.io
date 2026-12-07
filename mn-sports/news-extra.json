@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T23:36:27.779Z",
+ "updated": "2026-12-07T00:51:23.270Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15"
  },
  "items": [
@@ -67,16 +67,6 @@
    "ts": "2026-12-05T11:31:34.000Z",
    "desc": "With the trade deadline just over three months away, it’s a good time to start thinking about which players make sense for different teams.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04172208/2026-11-08T011022Z_334272322_MT1USATODAY30309391_RTRMADP_3_NHL-CHICAGO-BLACKHAWKS-AT-CAROLINA-HURRICANES.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gopher Volleyball Faces Georgia in First Round of NCAA Tournament",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-volleyball/42115/minnesota-gophers-volleyball-georgia-bulldogs-ncaa-tournament",
-   "ts": "2026-12-04T15:57:47.000Z",
-   "desc": "The Minnesota Golden Gophers volleyball team will open the NCAA Tournament as the #5 seed in the Pittsburgh Regional on Friday afternoon when they face unseeded Georgia at 4PM in Lawrence, Kansas. The Gophers will look to continue their streak of advancing past the First Round of the NCAA Tournament every season since they missed […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-04T095659.223.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "wild",
@@ -255,6 +245,16 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42003/minnesota-football-recruiting-ol-joseph-hamer-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T14:26:22.000Z",
    "desc": "Joseph Hamer Position: Offensive LineHeight: 6’6”Weight: 295 Hometown: Lakeville, MN Power 4 Scholarship Offers: Arkansas and Kansas State 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Hamer is a high-ceiling offensive tackle prospect. Even at 6’7” and weighing in at 315 lbs., he looks lean for his size and could easily […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: CB Zak Walker signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41994/minnesota-football-recruiting-cb-zak-walker-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T14:21:21.000Z",
+   "desc": "Zak Walker Position: CornerbackHeight: 5’11”Weight: 175 Hometown: Moorhead, MN Power 4 Scholarship Offers: None 247 Sports Composite Rating: .8811 TDG Commitment Profile Spring Enrollee: No Scouting Report Walker is a clear cut developmental prospect. Don’t expect him to see the field early in his career, as he needs to continue to add strength and refine […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
