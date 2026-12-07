@@ -1,19 +1,37 @@
 {
- "updated": "2026-12-07T10:08:21.563Z",
+ "updated": "2026-12-07T11:32:09.662Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL weekend rankings: A break from the drama, but we all learned a new rule",
+   "url": "https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/",
+   "ts": "2026-12-07T11:05:14.000Z",
+   "desc": "GMs of the NHL got a bit of a break this weekend, but then Capitals coach Spencer Carbery got himself ejected in a 10-3 rout of the Ducks.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06230415/GettyImages-2308612532-scaled.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Rudy Gobert finally comes through on offense for surging Timberwolves: 'Completing plays'",
+   "url": "https://www.nytimes.com/athletic/7844202/2026/12/07/rudy-gobert-timberwolves-offense-nba-win-streak-stats/",
+   "ts": "2026-12-07T11:00:35.000Z",
+   "desc": "Gobert played all 12 minutes in the fourth quarter and came up with three clutch plays down the stretch, including the game-winning assist.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -295,15 +313,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01185614/GettyImages-2296661824-scaled-e1796169405725.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild snap recent funk with 'greasy' 5-4 overtime win over Ducks: 'We just kept coming back'",
-   "url": "https://www.nytimes.com/athletic/7830281/2026/12/02/wild-kaprizov-brink-ducks-takeaways/",
-   "ts": "2026-12-02T11:01:22.000Z",
-   "desc": "Minnesota snapped a three-game losing streak with a much-needed victory on Tuesday night.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02025341/2026-12-02T024155Z_1210259381_MT1USATODAY30492823_RTRMADP_3_NHL-MINNESOTA-WILD-AT-ANAHEIM-DUCKS-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Grading every MLB team’s offseason as baseball officially enters the lockout",
@@ -509,15 +518,6 @@
    "ts": "2026-11-21T12:00:22.000Z",
    "desc": "The Twins will try to return to the playoffs without Royce Lewis and others who were part of the 2023 team that snapped a miserable streak.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20221752/GettyImages-2296003169-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "The similarities between Karl-Anthony Towns and LaMelo Ball are uncanny",
-   "url": "https://www.nytimes.com/athletic/7796983/2026/11/20/karl-anthony-towns-lamelo-ball-timberwolves-knicks/",
-   "ts": "2026-11-20T13:45:43.000Z",
-   "desc": "KAT and Melo are two easy-to-dismiss stars at first glance. Look closer, and the outlines of a winning player come into stark relief.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20034217/AP26324081120136-scaled-e1795164175873.jpg"
   }
  ]
 }
