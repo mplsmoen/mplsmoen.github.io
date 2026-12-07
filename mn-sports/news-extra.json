@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-07T16:59:26.166Z",
+ "updated": "2026-12-07T18:02:17.706Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "NBA Power Rankings: Rockets, Spurs and Lakers get our top first-quarter grades",
+   "url": "https://www.nytimes.com/athletic/7844869/2026/12/07/nba-power-rankings-rockets-spurs-lakers/",
+   "ts": "2026-12-07T16:59:17.000Z",
+   "desc": "Every team has passed the 20-games played milestone this season. That means it's time for us to hand out our marks for the first quarter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07103401/261207-Kevin-Durant-scaled-e1796657728710.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -509,15 +518,6 @@
    "ts": "2026-11-22T11:00:35.000Z",
    "desc": "Royce Lewis and Bobby Miller are too good and too young to ignore, despite the lack of consistent production from either.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21203929/GettyImages-2295837066-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Inside the viral moment between Kyrie Irving and a Palestinian teenager",
-   "url": "https://www.nytimes.com/athletic/7797295/2026/11/22/kyrie-irving-palestinian-teenager-jersey/",
-   "ts": "2026-11-22T08:00:21.000Z",
-   "desc": "Irving signed a jersey and took a photo with the brothers that has gone viral over several Palestinian and Muslim basketball accounts.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155259/Screenshot-2026-11-20-at-3.52.40%E2%80%AFPM.png"
   }
  ]
 }
