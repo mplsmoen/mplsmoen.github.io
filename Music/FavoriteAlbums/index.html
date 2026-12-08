@@ -45,8 +45,6 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .search{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
 .search:focus{outline:2px solid var(--accent);outline-offset:-1px}
-.btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 12px;cursor:pointer}
-.btn:hover{background:var(--panel2)}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
 /* albums + sidebar (random albums, most-favorited artists); stacked above the albums on narrow screens */
@@ -109,7 +107,6 @@ section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transfo
 .card .a a,.card .m a{text-decoration:none}
 .card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
 .card .m{color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card.hl > .cv{outline:3px solid var(--accent);outline-offset:2px}
 .empty{color:var(--ink2);padding:24px 0}
 footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding:18px 0 40px;margin-top:30px}
 footer a{color:var(--ink2)}
@@ -134,7 +131,6 @@ footer a{color:var(--ink2)}
   <div class="wrap">
     <div class="row">
       <input class="search" id="q" type="search" placeholder="Search artist, album, genre or year" aria-label="Search artist, album, genre or year">
-      <button class="btn" id="rand" title="Pick a random album">🎲 Random</button>
     </div>
   </div>
 </div>
@@ -277,15 +273,6 @@ document.addEventListener("click", e => {
   e.preventDefault();
   $("q").value = a.dataset.q; render(); window.scrollTo({top: 0});
 });
-$("rand").onclick = () => {
-  const cards = [...document.querySelectorAll(".card")];
-  if (!cards.length) return;
-  document.querySelectorAll(".card.hl").forEach(c => c.classList.remove("hl"));
-  const c = cards[Math.floor(Math.random() * cards.length)];
-  c.classList.add("hl");
-  c.scrollIntoView({behavior: "smooth", block: "center"});
-  c.querySelector(".cv").focus({preventScroll: true});
-};
 
 fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
