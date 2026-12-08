@@ -226,10 +226,10 @@ function renderTop() {
   }
   const all = [...m.values()].map(e => ({n: e.n, name: [...e.names].sort((x, y) => y[1] - x[1])[0][0]}))
     .sort((x, y) => y.n - x.n || cmp(sortKey(x.name), sortKey(y.name)));
-  // top 10; artists tied with the 10th are kept too (up to 15 rows)
-  const cut = all[9] ? all[9].n : 0;
-  let top = all.filter((e, i) => i < 10 || e.n === cut);
-  if (top.length > 15) top = all.slice(0, 10);
+  // top 5; artists tied with the 5th are kept too (up to 8 rows)
+  const TOP = 5, cut = all[TOP - 1] ? all[TOP - 1].n : 0;
+  let top = all.filter((e, i) => i < TOP || e.n === cut);
+  if (top.length > TOP + 3) top = all.slice(0, TOP);
   if (!top.length) return;
   $("top").innerHTML = top.map(e => `<li><span class="r">${all.findIndex(x => x.n === e.n) + 1}</span>
     <a href="#" data-q="${esc(e.name)}" title="Search for ${esc(e.name)}">${esc(e.name)}</a><span class="c" title="${e.n} favorited albums">${e.n}</span></li>`).join("");
