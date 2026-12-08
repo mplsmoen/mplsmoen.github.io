@@ -1,19 +1,29 @@
 {
- "updated": "2026-12-08T04:58:46.917Z",
+ "updated": "2026-12-08T06:00:05.763Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "twins|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Keegan Cook Fired as Gopher Volleyball Coach",
+   "url": "https://www.thedailygopher.com/womens-volleyball/42136/keegan-cook-fired-as-minnesota-gopher-volleyball-coach",
+   "ts": "2026-12-08T03:21:12.000Z",
+   "desc": "Minnesota Athletic Director dropped a surprise announcement on Monday morning when a press release stating that Golden Gopher volleyball coach Keegan Cook had been relieved of his duties was released. Cook had been the head coach of the Minnesota volleyball team the past four seasons and ends his tenure with the Gophers with an 81-44 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/cook.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
   {
    "team": "twins",
    "src": "The Athletic",
@@ -22,6 +32,16 @@
    "ts": "2026-12-07T22:41:18.000Z",
    "desc": "Steven Okert witnessed the Minnesota Twins' 2024 collapse but now rejoins a team that \"looks like a lot of fun.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07163002/GettyImages-2291454484.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "In defense of bowl games",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42127/in-defense-of-bowl-games",
+   "ts": "2026-12-07T21:25:49.000Z",
+   "desc": "In a few weeks, a life-size Pop-Tart will commit a public act of self-immolation, descending into a giant toaster and emerging ready to be devoured by a team of college football players and their head coach. Days before that, a head football coach will voluntarily submit to having a cooler of mayonnaise (or a watered-down, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2192340719.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -58,6 +78,16 @@
    "ts": "2026-12-07T11:00:35.000Z",
    "desc": "Gobert played all 12 minutes in the fourth quarter and came up with three clutch plays down the stretch, including the game-winning assist.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: The Gophers are headed to the Cactus Bowl",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42119/minnesota-football-the-gophers-are-headed-to-the-cactus-bowl",
+   "ts": "2026-12-06T23:41:40.000Z",
+   "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "wild",
@@ -270,36 +300,6 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42046/minnesota-football-recruiting-dt-lemani-fehoko-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T15:18:22.000Z",
    "desc": "Lemani Fehoko Position: Defensive TackleHeight: 6’1”Weight: 275 Hometown: San Mateo, CA Power 4 Scholarship Offers: Arizona, Arizona State, Boston College, Cal, Duke, Michigan State, Tennessee, and Washington 247 Sports Composite Rating: .8611 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Fehoko logged 29 total tackles, 12 tackles for loss, three sacks, and one forced fumble […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DE Cameron Saunders signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42052/minnesota-football-recruiting-de-cameron-saunders-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T15:11:21.000Z",
-   "desc": "Cameron Saunders Position: Defensive EndHeight: 6’4”Weight: 245 Hometown: San Jose, CA Power 4 Scholarship Offers: Arizona State, Boston College, Cal, UCLA, and Utah 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Saunders recorded 64 total tackles, eight tackles for loss, 7.5 sacks, and five fumble recoveries last season. He has […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DB Maxwell Miles signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42037/minnesota-football-recruiting-db-maxwell-miles-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T15:07:35.000Z",
-   "desc": "Maxwell Miles Position: SafetyHeight: 6’1”Weight: 190 Hometown: Las Vegas, NV Power 4 Scholarship Offers: Cal, Michigan, Vanderbilt, and Wake Forest 247 Sports Composite Rating: .8800 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Miles recorded 77 total tackles, six tackles for loss, six interceptions, and 10 pass breakups last season. He possesses plus ball skills […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: OL Joseph Hamer signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42003/minnesota-football-recruiting-ol-joseph-hamer-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T14:26:22.000Z",
-   "desc": "Joseph Hamer Position: Offensive LineHeight: 6’6”Weight: 295 Hometown: Lakeville, MN Power 4 Scholarship Offers: Arkansas and Kansas State 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Hamer is a high-ceiling offensive tackle prospect. Even at 6’7” and weighing in at 315 lbs., he looks lean for his size and could easily […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
