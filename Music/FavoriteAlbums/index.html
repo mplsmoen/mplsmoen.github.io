@@ -49,9 +49,24 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .btn:hover{background:var(--panel2)}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
-/* albums + "most-favorited artists" sidebar (stacked, list first, on narrow screens) */
+/* albums + sidebar (random albums, most-favorited artists); stacked above the albums on narrow screens */
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:start}
-.side{position:sticky;top:84px;margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.side{position:sticky;top:84px;margin-top:22px;display:grid;gap:16px;max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.bh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bh h3{margin:0}
+.shuf{border:1px solid var(--line);background:none;border-radius:7px;width:28px;height:28px;cursor:pointer;font-size:15px;line-height:1;display:grid;place-items:center}
+.shuf:hover{border-color:var(--accent);color:var(--accent)}
+.rnd{list-style:none;margin:0;padding:0}
+.rnd li{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;padding:5px 0}
+.rnd .cv{position:relative;width:48px;height:48px;border-radius:5px;overflow:hidden;background:var(--panel2);display:block}
+.rnd img{width:100%;height:100%;object-fit:cover;display:block}
+.rnd .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);font:700 20px "Barlow Condensed",sans-serif}
+.rnd .t{font-weight:700;font-size:14px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rnd .a{font-size:13px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rnd .a a{text-decoration:none}
+.rnd .a a:hover{color:var(--accent);text-decoration:underline}
+.rnd .y{color:var(--ink3)}
 .side h3{font:italic 800 19px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.3px;margin:0 0 10px;color:var(--ink)}
 .side .sub2{color:var(--ink3);font-size:12px;margin:-4px 0 8px}
 .top{list-style:none;margin:0;padding:0}
@@ -63,7 +78,8 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .top .c{color:var(--ink2);font-weight:600;font-size:14px;white-space:nowrap}
 @media (max-width:999px){
   .layout{grid-template-columns:minmax(0,1fr);gap:0}
-  .side{position:static;order:-1;margin-top:16px}
+  .side{position:static;order:-1;margin-top:16px;max-height:none;overflow:visible}
+  .rnd{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:20px}
   .top{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:20px}
   .top li:nth-child(-n+2){border-top:0}
 }
@@ -120,9 +136,15 @@ footer a{color:var(--ink2)}
     <div id="out"><p class="empty">Loading…</p></div>
   </div>
   <aside class="side" id="side" hidden>
-    <h3>Most-favorited artists</h3>
-    <div class="sub2">Favorited albums per artist</div>
-    <ol class="top" id="top"></ol>
+    <section class="box">
+      <div class="bh"><h3>Random albums</h3><button class="shuf" id="shuf" title="Pick 5 more" aria-label="Pick 5 more random albums">↻</button></div>
+      <ul class="rnd" id="rnd"></ul>
+    </section>
+    <section class="box">
+      <h3>Most-favorited artists</h3>
+      <div class="sub2">Favorited albums per artist</div>
+      <ol class="top" id="top"></ol>
+    </section>
   </aside>
 </main>
 
@@ -182,6 +204,18 @@ function groups(list) {
 
 // Most-favorited artists: "Belle & Sebastian" = "Belle and Sebastian", "The" and case ignored; compilations left out
 const artistKey = s => sortKey(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " ");
+// Random albums: 5 different albums from the full list (↻ picks again)
+function renderRandom() {
+  const pool = [...albums];
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  $("rnd").innerHTML = pool.slice(0, 5).map(a => {
+    const cover = a.am && a.am.art ? `<img loading="lazy" src="${esc(a.am.art.replace("/300x300bb.", "/100x100bb."))}" alt="">` : `<span class="ph">${esc(letter(a.artist))}</span>`;
+    return `<li><a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}</a>
+      <div><div class="t">${esc(a.album)}</div><div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a>${yearOf(a) ? ` <span class="y">· ${yearOf(a)}</span>` : ""}</div></div></li>`;
+  }).join("");
+}
+$("shuf").onclick = renderRandom;
+
 function renderTop() {
   const m = new Map();
   for (const a of albums) {
@@ -236,6 +270,7 @@ fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
   const ys = albums.map(yearOf).filter(Boolean);
   $("sub").textContent = ys.length ? `${albums.length} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
+  renderRandom();
   renderTop();
   render();
 }).catch(e => { console.error(e); $("out").innerHTML = `<p class="empty">Couldn’t load the album list.</p>`; });
