@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-07T23:51:25.023Z",
+ "updated": "2026-12-08T00:56:30.929Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
@@ -22,16 +22,6 @@
    "ts": "2026-12-07T22:41:18.000Z",
    "desc": "Steven Okert witnessed the Minnesota Twins' 2024 collapse but now rejoins a team that \"looks like a lot of fun.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07163002/GettyImages-2291454484.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "In defense of bowl games",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42127/in-defense-of-bowl-games",
-   "ts": "2026-12-07T21:25:49.000Z",
-   "desc": "In a few weeks, a life-size Pop-Tart will commit a public act of self-immolation, descending into a giant toaster and emerging ready to be devoured by a team of college football players and their head coach. Days before that, a head football coach will voluntarily submit to having a cooler of mayonnaise (or a watered-down, […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2192340719.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -300,6 +290,16 @@
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42052/minnesota-football-recruiting-de-cameron-saunders-signs-letter-of-intent-on-early-national-signing-day-2026",
    "ts": "2026-12-02T15:11:21.000Z",
    "desc": "Cameron Saunders Position: Defensive EndHeight: 6’4”Weight: 245 Hometown: San Jose, CA Power 4 Scholarship Offers: Arizona State, Boston College, Cal, UCLA, and Utah 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Saunders recorded 64 total tackles, eight tackles for loss, 7.5 sacks, and five fumble recoveries last season. He has […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football Recruiting: DB Maxwell Miles signs letter of intent on Early National Signing Day 2026",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42037/minnesota-football-recruiting-db-maxwell-miles-signs-letter-of-intent-on-early-national-signing-day-2026",
+   "ts": "2026-12-02T15:07:35.000Z",
+   "desc": "Maxwell Miles Position: SafetyHeight: 6’1”Weight: 190 Hometown: Las Vegas, NV Power 4 Scholarship Offers: Cal, Michigan, Vanderbilt, and Wake Forest 247 Sports Composite Rating: .8800 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Miles recorded 77 total tackles, six tackles for loss, six interceptions, and 10 pass breakups last season. He possesses plus ball skills […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
   },
