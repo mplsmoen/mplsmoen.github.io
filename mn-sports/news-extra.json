@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09T17:56:45.553Z",
+ "updated": "2026-12-09T18:54:48.190Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15"
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15"
  },
  "items": [
   {
@@ -22,6 +22,26 @@
    "ts": "2026-12-09T16:30:52.000Z",
    "desc": "The Wild are holding pro scouting meetings this week to prepare Bill Guerin's trade-deadline shopping list.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09112932/2025-12-13T185300Z_1747392164_MT1USATODAY27808211_RTRMADP_3_NHL-OTTAWA-SENATORS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gopher Women Return Home for Final Non-Conference Run",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42166/gopher-womensbasketball-northern-iowa-the-barn",
+   "ts": "2026-12-09T16:30:00.000Z",
+   "desc": "The Minnesota Golden Gophers return home for the next two weeks to close out the remainder of their non-conference season having taken down all comers so far in 2026-27. Minnesota is 10-0 so far this season and the polls are noticing as Minnesota moved up to #14 in the AP poll this week and #12 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-08T173536.576.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 13",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42163/2026-minnesota-golden-gophers-in-the-nfl-week-13",
+   "ts": "2026-12-09T13:30:00.000Z",
+   "desc": "Week 13 was full of injuries and bye weeks. Between the two only about half of the Gophers in the NFL actually saw action this week. Boye Mafe added another sack to tie for the NFL season lead, and Daniel Faalele started his first game in over a season in Jacksonville. Here is a full […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308751344.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "wild",
@@ -275,16 +295,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Who could be the Gophers’ next offensive coordinator?",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41760/minnesota-football-who-could-be-the-gophers-next-offensive-coordinator",
-   "ts": "2026-12-03T15:15:00.000Z",
-   "desc": "Who will be the next offensive coordinator at Minnesota? Only head coach P.J. Fleck knows (and even he may not know for sure yet). We can only speculate… so that’s what we’re going to do. With no inside knowledge — Fleck has generally kept a tight lid on coordinator search processes during his tenure at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2239222582.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
@@ -301,16 +311,6 @@
    "ts": "2026-12-03T11:06:36.000Z",
    "desc": "Bogosian, drafted in 2008, is set to play his 1,000th game on Thursday against the Kings.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers fall 81-67 at Michigan State",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
-   "ts": "2026-12-03T03:22:30.000Z",
-   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
-   "by": "gophernation"
   },
   {
    "team": "twins",
