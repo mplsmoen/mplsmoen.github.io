@@ -11,12 +11,8 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
-  // Yahoo Sports MNUFC (https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest). Yahoo doesn't list its feed addresses,
-  // so these are tried in order (first that works wins; the status line says which). The general soccer feeds are filtered by "match".
-  {team: "united", src: "Yahoo Probe", probe: 1, urls: ["https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", "https://sports.yahoo.com/soccer/mls/rss/", "https://sports.yahoo.com/soccer/rss/"]},
-  {team: "united", src: "Yahoo Sports", match: /\b(minnesota|mnufc|loons)\b/i, urls: [
-    "https://sports.yahoo.com/soccer/teams/minnesota/rss.xml", "https://sports.yahoo.com/soccer/teams/minnesota/rss", "https://sports.yahoo.com/soccer/mls/teams/minnesota/rss/",
-    "https://sports.yahoo.com/mls/teams/minnesota/rss/", "https://sports.yahoo.com/soccer/teams/minnesota-united/rss/", "https://sports.yahoo.com/soccer/mls/rss/", "https://sports.yahoo.com/soccer/rss/"]},
+  // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
+  {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -46,6 +42,32 @@ export function pageAuthor(html) {
   return m ? m[1] : "";
 }
 
+// Reads a Yahoo Sports team page: article links from the page, then headline/date/photo/summary from each article's meta tags.
+// Articles already in the previous news-extra.json are reused instead of fetched again.
+export function articleMeta(html) {
+  const meta = k => { const m = html.match(new RegExp(`<meta[^>]+(?:property|name|itemprop)=["']${k}["'][^>]*>`, "i")); const c = m && m[0].match(/content=["']([^"']*)["']/i); return c ? unesc(c[1]).trim() : ""; };
+  const ld = (html.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || "";
+  const tm = (html.match(/<time[^>]+datetime=["']([^"']+)["']/i) || [])[1] || "";
+  const d = new Date(meta("article:published_time") || meta("og:article:published_time") || ld || meta("pubdate") || tm);
+  const title = (meta("og:title") || (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").replace(/\s*[-|]\s*Yahoo Sports\s*$/i, "").trim();
+  const img = meta("og:image"), desc = meta("og:description") || meta("description");
+  return {title: dec(title), ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(/^https:\/\//.test(img) ? {img} : {})};
+}
+async function yahooTeamPage(html, prev) {
+  const links = [...new Set([...html.matchAll(/href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi)]
+    .map(m => m[1].startsWith("/") ? "https://sports.yahoo.com" + m[1] : m[1]))].slice(0, 20);
+  const old = new Map((prev.items || []).filter(i => i.src === "Yahoo Sports").map(i => [i.url, i]));
+  const out = await Promise.all(links.map(async url => {
+    if (old.has(url)) { const {team, src, ...i} = old.get(url); return i; }
+    try {
+      const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+      if (!r.ok) return null;
+      return {url, ...articleMeta(await r.text())};
+    } catch { return null; }
+  }));
+  return out.filter(i => i && i.title && i.ts);
+}
+
 export function parseFeed(xml) {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) || [];
   return blocks.map(b => {
@@ -72,14 +94,8 @@ async function main() {
           const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
           if (!r.ok) throw new Error("HTTP " + r.status);
           const txt = await r.text();
-          list = parseFeed(txt);
-          const n0 = list.length;
-          if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc));
-          if (f.probe) { // temporary: describe what came back
-            const hrefs = [...new Set([...txt.matchAll(/href="([^"]*(?:articles|news)\/[^"]+\.html)"/g)].map(m => m[1]))];
-            errs.push(`${url.replace(/^https:\/\/[^/]+/, "")} ${r.headers.get("content-type")} ${txt.length}b items=${n0} kept=${list.length} articleLinks=${hrefs.length} [${hrefs.slice(0, 4).join(" ")}] dates=${(txt.match(/"(?:datePublished|pubtime|published_time|publishedAt)"\s*:\s*"?[^",}]{0,30}/g) || []).slice(0, 3).join(" ")}`);
-            list = []; continue;
-          }
+          list = f.page ? await f.page(txt, prev) : parseFeed(txt);
+          if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
           if (!list.length) throw new Error("no items found");
           if (f.urls) note = " from " + url;
           break;
