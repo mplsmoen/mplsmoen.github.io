@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "Music/FavoriteAlbums/albums.txt"
+      - "Music/FavoriteAlbums/p4k-90s.txt"
       - "Music/scripts/favorites.mjs"
       - ".github/workflows/favorites.yml"
 permissions:

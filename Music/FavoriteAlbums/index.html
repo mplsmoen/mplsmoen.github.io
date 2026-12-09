@@ -45,13 +45,26 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .search{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
 .search:focus{outline:2px solid var(--accent);outline-offset:-1px}
-.btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 12px;cursor:pointer}
-.btn:hover{background:var(--panel2)}
 
 .summary{color:var(--ink2);font-size:14px;margin:18px 0 4px}
-/* albums + "most-favorited artists" sidebar (stacked, list first, on narrow screens) */
+/* albums + sidebar (random albums, most-favorited artists); stacked above the albums on narrow screens */
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:start}
-.side{position:sticky;top:84px;margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.side{position:sticky;top:84px;margin-top:22px;display:grid;gap:16px;max-height:calc(100vh - 100px);overflow-y:auto;scrollbar-width:thin}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.bh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bh h3{margin:0}
+.shuf{border:1px solid var(--line);background:none;border-radius:7px;width:28px;height:28px;cursor:pointer;font-size:15px;line-height:1;display:grid;place-items:center}
+.shuf:hover{border-color:var(--accent);color:var(--accent)}
+.rnd{list-style:none;margin:0;padding:0}
+.rnd li{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;padding:5px 0}
+.rnd .cv{position:relative;width:48px;height:48px;border-radius:5px;overflow:hidden;background:var(--panel2);display:block}
+.rnd img{width:100%;height:100%;object-fit:cover;display:block}
+.rnd .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);font:700 20px "Barlow Condensed",sans-serif}
+.rnd .t{font-weight:700;font-size:14px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rnd .a{font-size:13px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rnd .a a{text-decoration:none}
+.rnd .a a:hover{color:var(--accent);text-decoration:underline}
+.rnd .y{color:var(--ink3)}
 .side h3{font:italic 800 19px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.3px;margin:0 0 10px;color:var(--ink)}
 .side .sub2{color:var(--ink3);font-size:12px;margin:-4px 0 8px}
 .top{list-style:none;margin:0;padding:0}
@@ -63,35 +76,50 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .top .c{color:var(--ink2);font-weight:600;font-size:14px;white-space:nowrap}
 @media (max-width:999px){
   .layout{grid-template-columns:minmax(0,1fr);gap:0}
-  .side{position:static;order:-1;margin-top:16px}
+  .side{position:static;order:-1;margin-top:16px;max-height:none;overflow:visible}
+  .rnd{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:20px}
   .top{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:20px}
   .top li:nth-child(-n+2){border-top:0}
 }
 section.grp{margin:22px 0 8px}
 section.grp h2{font:italic 800 28px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.4px;margin:0 0 12px;display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent);padding-bottom:6px}
 section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transform:none;letter-spacing:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px 16px}
-.card{display:block;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:8px}
+.card{display:block;min-width:0;position:relative}
 .card .cv{display:block}
-.card .cv{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--panel2);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.card .cv{position:relative;aspect-ratio:1;border-radius:5px;overflow:hidden;background:var(--panel2);box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
-.card .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);font:700 40px "Barlow Condensed",sans-serif}
+.card .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);font:700 26px "Barlow Condensed",sans-serif}
+.hov .ph{font-size:60px}
 .card .play{position:absolute;right:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;opacity:0;transform:translateY(4px);transition:.15s;box-shadow:0 2px 6px rgba(0,0,0,.3)}
-.card:hover img{transform:scale(1.04)}
-.card:hover .play,.card:focus-visible .play{opacity:1;transform:none}
-.card .t{font-weight:700;line-height:1.2;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hov .cv:hover .play,.hov .cv:focus-visible .play{opacity:1;transform:none}
+/* the hover panel: a bigger cover centred over the small one, with the album, artist and genre under it */
+.hov{position:absolute;z-index:8;width:232px;left:50%;top:calc(50% - 116px);transform:translateX(calc(-50% + var(--dx, 0px))) scale(.92);
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 10px 11px;box-shadow:0 14px 40px rgba(0,0,0,.35);
+  opacity:0;visibility:hidden;transition:opacity .14s,transform .14s,visibility 0s .14s}
+/* mouse only: on touch screens a tap on the cover goes straight to Apple Music (the user chose this) */
+@media (hover:hover){
+  .card:hover .hov,.card:focus-within .hov{opacity:1;visibility:visible;transform:translateX(calc(-50% + var(--dx, 0px)));transition:opacity .14s .08s,transform .14s .08s,visibility 0s .08s}
+  .card:hover,.card:focus-within{z-index:9}
+}
+.card .t{font-weight:700;line-height:1.2;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .a{color:var(--ink2);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .a a,.card .m a{text-decoration:none}
 .card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
 .card .m{color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card.hl .cv{outline:3px solid var(--accent);outline-offset:2px}
 .empty{color:var(--ink2);padding:24px 0}
+/* albums from Pitchfork's 1990s list that aren't favorited: a small badge on the cover */
+.card .tag{position:absolute;left:4px;bottom:4px;background:#111c;color:#fff;font:700 10px/1 Barlow,sans-serif;letter-spacing:.4px;padding:3px 4px 2px;border-radius:3px;pointer-events:none}
+.hov .tag{display:none}
+.card .l{font-size:12px;color:var(--accent);font-weight:600;margin-top:3px}
+.tog{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--ink2);cursor:pointer;user-select:none;white-space:nowrap}
+.tog input{accent-color:var(--accent);margin:0}
 footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding:18px 0 40px;margin-top:30px}
 footer a{color:var(--ink2)}
 @media (max-width:600px){
   .sub{display:none}
   .logo{font-size:clamp(18px,6.2vw,26px);white-space:normal}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px 12px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
   html{scroll-padding-top:120px}
 }
 </style>
@@ -109,7 +137,7 @@ footer a{color:var(--ink2)}
   <div class="wrap">
     <div class="row">
       <input class="search" id="q" type="search" placeholder="Search artist, album, genre or year" aria-label="Search artist, album, genre or year">
-      <button class="btn" id="rand" title="Pick a random album">🎲 Random</button>
+      <label class="tog" title="Albums from Pitchfork’s Top 100 Albums of the 1990s (2003) that aren’t favorited, marked P4K"><input type="checkbox" id="p4k"> Pitchfork ’90s</label>
     </div>
   </div>
 </div>
@@ -120,15 +148,21 @@ footer a{color:var(--ink2)}
     <div id="out"><p class="empty">Loading…</p></div>
   </div>
   <aside class="side" id="side" hidden>
-    <h3>Most-favorited artists</h3>
-    <div class="sub2">Favorited albums per artist</div>
-    <ol class="top" id="top"></ol>
+    <section class="box">
+      <div class="bh"><h3>Random albums</h3><button class="shuf" id="shuf" title="Pick 5 more" aria-label="Pick 5 more random albums">↻</button></div>
+      <ul class="rnd" id="rnd"></ul>
+    </section>
+    <section class="box">
+      <h3>Most-favorited artists</h3>
+      <div class="sub2">Favorited albums per artist</div>
+      <ol class="top" id="top"></ol>
+    </section>
   </aside>
 </main>
 
 <footer>
   <div class="wrap">
-    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Genres are Apple Music’s.
+    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Genres are Apple Music’s. Covers marked P4K aren’t favorited: they’re from <a href="https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/" target="_blank" rel="noopener">Pitchfork’s Top 100 Albums of the 1990s</a> (2003).
     · <a href="../">Best albums of the year</a>
   </div>
 </footer>
@@ -153,7 +187,7 @@ $("theme").onclick = () => {
   applyTheme(t); store.set("music-theme", t);
 };
 
-let albums = [];
+let albums = [], favs = 0;
 
 const yearOf = a => a.y || a.am && a.am.y || 0; // a.y: the year from the library export (albums.txt)
 const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
@@ -161,16 +195,22 @@ const genreOf = a => { const g = a.am && a.am.g || "Unknown"; return GENRE[g] ||
 const link = a => a.am ? a.am.u : "https://music.apple.com/us/search?term=" + encodeURIComponent(a.artist + " " + a.album);
 
 // Albums are shown by year only; clicking an artist or genre searches for it
+// Small cover only; hover (or keyboard focus) shows .hov: a bigger cover with album, artist and genre
 function card(a) {
   const cover = a.am && a.am.art
     ? `<img loading="lazy" src="${esc(a.am.art)}" alt="">`
     : `<div class="ph">${esc(letter(a.artist))}</div>`;
   const g = genreOf(a);
+  const href = esc(link(a)), label = `${esc(a.album)} by ${esc(a.artist)} on Apple Music`;
   return `<div class="card" id="al-${a.i}" data-i="${a.i}">
-    <a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></a>
-    <div class="t">${esc(a.album)}</div>
-    <div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a></div>
-    <div class="m">${g !== "Unknown" ? `<a href="#" data-q="${esc(g)}" title="Search for ${esc(g)}">${esc(g)}</a>` : ""}</div></div>`;
+    <a class="cv" href="${href}" target="_blank" rel="noopener" aria-label="${label}">${cover}${a.x ? `<span class="tag">P4K</span>` : ""}</a>
+    <div class="hov">
+      <a class="cv" href="${href}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" tabindex="-1" aria-hidden="true">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></a>
+      <div class="t">${esc(a.album)}</div>
+      <div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a></div>
+      <div class="m">${g !== "Unknown" ? `<a href="#" data-q="${esc(g)}" title="Search for ${esc(g)}">${esc(g)}</a>` : ""}</div>
+      ${a.p4k ? `<div class="l">Pitchfork ’90s #${a.p4k}${a.x ? " · not favorited" : ""}</div>` : ""}
+    </div></div>`;
 }
 
 function groups(list) {
@@ -182,20 +222,32 @@ function groups(list) {
 
 // Most-favorited artists: "Belle & Sebastian" = "Belle and Sebastian", "The" and case ignored; compilations left out
 const artistKey = s => sortKey(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " ");
+// Random albums: 5 different albums from the full list (↻ picks again)
+function renderRandom() {
+  const pool = albums.filter(a => !a.x); // favorites only
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  $("rnd").innerHTML = pool.slice(0, 5).map(a => {
+    const cover = a.am && a.am.art ? `<img loading="lazy" src="${esc(a.am.art.replace("/300x300bb.", "/100x100bb."))}" alt="">` : `<span class="ph">${esc(letter(a.artist))}</span>`;
+    return `<li><a class="cv" href="${esc(link(a))}" target="_blank" rel="noopener" title="Open in Apple Music" aria-label="${esc(a.album)} by ${esc(a.artist)} on Apple Music">${cover}</a>
+      <div><div class="t">${esc(a.album)}</div><div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a>${yearOf(a) ? ` <span class="y">· ${yearOf(a)}</span>` : ""}</div></div></li>`;
+  }).join("");
+}
+$("shuf").onclick = renderRandom;
+
 function renderTop() {
   const m = new Map();
   for (const a of albums) {
-    if (/^various artists$/i.test(a.artist)) continue;
+    if (a.x || /^various artists$/i.test(a.artist)) continue;
     const k = artistKey(a.artist);
     if (!m.has(k)) m.set(k, {n: 0, names: new Map()});
     const e = m.get(k); e.n++; e.names.set(a.artist, (e.names.get(a.artist) || 0) + 1);
   }
   const all = [...m.values()].map(e => ({n: e.n, name: [...e.names].sort((x, y) => y[1] - x[1])[0][0]}))
     .sort((x, y) => y.n - x.n || cmp(sortKey(x.name), sortKey(y.name)));
-  // top 10; artists tied with the 10th are kept too (up to 15 rows)
-  const cut = all[9] ? all[9].n : 0;
-  let top = all.filter((e, i) => i < 10 || e.n === cut);
-  if (top.length > 15) top = all.slice(0, 10);
+  // top 5; artists tied with the 5th are kept too (up to 8 rows)
+  const TOP = 5, cut = all[TOP - 1] ? all[TOP - 1].n : 0;
+  let top = all.filter((e, i) => i < TOP || e.n === cut);
+  if (top.length > TOP + 3) top = all.slice(0, TOP);
   if (!top.length) return;
   $("top").innerHTML = top.map(e => `<li><span class="r">${all.findIndex(x => x.n === e.n) + 1}</span>
     <a href="#" data-q="${esc(e.name)}" title="Search for ${esc(e.name)}">${esc(e.name)}</a><span class="c" title="${e.n} favorited albums">${e.n}</span></li>`).join("");
@@ -205,37 +257,42 @@ function renderTop() {
 function render() {
   const sq = s => fold(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " "); // "&" finds "and" and back
   const q = sq($("q").value.trim());
-  const list = q ? albums.filter(a => sq(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a)).includes(q)) : albums;
+  const shown = $("p4k").checked ? albums : albums.filter(a => !a.x);
+  const list = q ? shown.filter(a => sq(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a) + (a.p4k ? " p4k pitchfork" : "")).includes(q)) : shown;
   const gs = groups(list);
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
-    ? `${list.length} of ${albums.length} albums match`
-    : `${albums.length} albums by ${artists} artists`;
+    ? `${list.length} of ${shown.length} albums match`
+    : `${shown.length} albums by ${artists} artists` + (shown.length > favs ? ` (${favs} favorites + ${shown.length - favs} from Pitchfork’s ’90s list)` : "");
   $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp"><h2>${esc(g.k)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
     <div class="grid">${g.items.map(card).join("")}</div></section>`).join("")
     : `<p class="empty">No albums match “${esc($("q").value)}”.</p>`;
 }
 
 $("q").oninput = render;
+// Pitchfork's 1990s list: shown unless switched off (remembered)
+$("p4k").checked = store.get("fav-p4k", true);
+$("p4k").onchange = () => { store.set("fav-p4k", $("p4k").checked); render(); };
+$("out").addEventListener("mouseover", e => {
+  const c = e.target.closest(".card"); if (!c || c.dataset.fit) return;
+  c.dataset.fit = 1;
+  const h = c.querySelector(".hov"), r = c.getBoundingClientRect(), w = 232, W = document.documentElement.clientWidth;
+  const left = r.left + r.width / 2 - w / 2;
+  h.style.setProperty("--dx", (left < 8 ? 8 - left : left + w > W - 8 ? W - 8 - left - w : 0) + "px");
+});
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-q]"); if (!a) return;
   e.preventDefault();
   $("q").value = a.dataset.q; render(); window.scrollTo({top: 0});
 });
-$("rand").onclick = () => {
-  const cards = [...document.querySelectorAll(".card")];
-  if (!cards.length) return;
-  document.querySelectorAll(".card.hl").forEach(c => c.classList.remove("hl"));
-  const c = cards[Math.floor(Math.random() * cards.length)];
-  c.classList.add("hl");
-  c.scrollIntoView({behavior: "smooth", block: "center"});
-  c.querySelector(".cv").focus({preventScroll: true});
-};
 
 fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
-  const ys = albums.map(yearOf).filter(Boolean);
-  $("sub").textContent = ys.length ? `${albums.length} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
+  const fav = albums.filter(a => !a.x), ys = fav.map(yearOf).filter(Boolean);
+  favs = fav.length;
+  $("p4k").parentNode.hidden = favs === albums.length;
+  $("sub").textContent = ys.length ? `${favs} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
+  renderRandom();
   renderTop();
   render();
 }).catch(e => { console.error(e); $("out").innerHTML = `<p class="empty">Couldn’t load the album list.</p>`; });

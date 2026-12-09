@@ -11,6 +11,8 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
+  // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
+  {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -40,6 +42,32 @@ export function pageAuthor(html) {
   return m ? m[1] : "";
 }
 
+// Reads a Yahoo Sports team page: article links from the page, then headline/date/photo/summary from each article's meta tags.
+// Articles already in the previous news-extra.json are reused instead of fetched again.
+export function articleMeta(html) {
+  const meta = k => { const m = html.match(new RegExp(`<meta[^>]+(?:property|name|itemprop)=["']${k}["'][^>]*>`, "i")); const c = m && m[0].match(/content=["']([^"']*)["']/i); return c ? unesc(c[1]).trim() : ""; };
+  const ld = (html.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1] || "";
+  const tm = (html.match(/<time[^>]+datetime=["']([^"']+)["']/i) || [])[1] || "";
+  const d = new Date(meta("article:published_time") || meta("og:article:published_time") || ld || meta("pubdate") || tm);
+  const title = (meta("og:title") || (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || "").replace(/\s*[-|]\s*Yahoo Sports\s*$/i, "").trim();
+  const img = meta("og:image"), desc = meta("og:description") || meta("description");
+  return {title: dec(title), ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(/^https:\/\//.test(img) ? {img} : {})};
+}
+async function yahooTeamPage(html, prev) {
+  const links = [...new Set([...html.matchAll(/href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi)]
+    .map(m => m[1].startsWith("/") ? "https://sports.yahoo.com" + m[1] : m[1]))].slice(0, 20);
+  const old = new Map((prev.items || []).filter(i => i.src === "Yahoo Sports").map(i => [i.url, i]));
+  const out = await Promise.all(links.map(async url => {
+    if (old.has(url)) { const {team, src, ...i} = old.get(url); return i; }
+    try {
+      const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+      if (!r.ok) return null;
+      return {url, ...articleMeta(await r.text())};
+    } catch { return null; }
+  }));
+  return out.filter(i => i && i.title && i.ts);
+}
+
 export function parseFeed(xml) {
   const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) || [];
   return blocks.map(b => {
@@ -60,10 +88,20 @@ async function main() {
   await Promise.all(FEEDS.map(async f => {
     const key = `${f.team}|${f.src}`;
     try {
-      const r = await fetch(f.url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      let list = parseFeed(await r.text());
-      let note = "";
+      let list = [], note = "", errs = [];
+      for (const url of f.urls || [f.url]) { // several urls = try each until one gives stories
+        try {
+          const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          const txt = await r.text();
+          list = f.page ? await f.page(txt, prev) : parseFeed(txt);
+          if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
+          if (!list.length) throw new Error("no items found");
+          if (f.urls) note = " from " + url;
+          break;
+        } catch (e) { errs.push((f.urls ? url.replace(/^https:\/\/[^/]+/, "") + " " : "") + e.message); }
+      }
+      if (!list.length) throw new Error(errs.join("; "));
       if (f.authors) { // keep only stories by the listed writers; the author comes from the feed, else from the article page (cached by URL)
         const norm = x => (x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
         const cache = new Map((prev.items || []).filter(i => i.by).map(i => [i.url, i.by]));

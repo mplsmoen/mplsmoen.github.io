@@ -9,6 +9,7 @@ import {sim} from "./aoty.mjs";
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "FavoriteAlbums");
 const OUT = process.env.OUT || join(DIR, "albums.json");
+const LISTS = [["p4k-90s.txt", "p4k"]]; // [file, key]: "Rank | Artist | Album | Year [| Apple id]"
 const UA = "mplsmoen.github.io favorite-albums";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -95,8 +96,36 @@ async function main() {
     }
     albums.push({artist, album, ...(year ? {y: +year} : {}), ...(am ? {am} : {})});
   }
+  // Ranked lists (e.g. Pitchfork's 1990s top 100): a listed album already favorited gets its rank (p4k);
+  // the others are added after the favorites with x: 1 (not favorited), so the page can mark them
+  const key = s => flat(s).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/^the /, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+  const same = (a, b) => key(a.artist) === key(b.artist) && (key(a.album) === key(b.album) || sim(a.album, b.album) >= 0.85);
+  for (const [file, tag] of LISTS) {
+    let rows = [];
+    try { rows = readFileSync(join(DIR, file), "utf8").split("\n").map(l => l.trim()).filter(l => l && !l.startsWith("#")); } catch { continue; }
+    for (const row of rows) {
+      const [rank, artist, album, y, pin] = row.split("|").map(s => s.trim());
+      const e = {artist, album};
+      let fav = albums.find(a => !a.x && same(a, e));
+      let am;
+      if (!fav) {
+        const old = prev.find(p => p.x && p.artist === artist && p.album === album);
+        am = old && old.am && (!pin || String(old.am.id) === pin) ? old.am : undefined;
+        if (!am) {
+          try {
+            if (pin) { const r = (await itunes("lookup", "id=" + pin)).find(r => r.collectionId); am = r ? amOf(r) : null; }
+            else am = await apple(artist, album, +y || 0);
+          } catch (e) { console.warn(`  lookup failed for ${artist} / ${album}: ${e.message}`); am = old && old.am; }
+          console.log(`${tag} ${am ? "✓" : "✗"} ${artist} — ${album}${am ? `  →  ${am.a} — ${am.n} (${am.y}, ${am.g})` : ""}`);
+        }
+        if (am) fav = albums.find(a => !a.x && a.am && a.am.id === am.id); // favorited under another spelling
+      }
+      if (fav) fav[tag] = +rank;
+      else albums.push({artist, album, ...(+y ? {y: +y} : {}), ...(am ? {am} : {}), x: 1, [tag]: +rank});
+    }
+  }
   for (const a of albums) if (a.am) delete a.am.d; // album notes are no longer used
   writeFileSync(OUT, JSON.stringify({albums}, null, 1) + "\n");
-  console.log(`${albums.length} albums, ${albums.filter(a => !a.am).length} without an Apple Music match`);
+  console.log(`${albums.filter(a => !a.x).length} favorites + ${albums.filter(a => a.x).length} from lists, ${albums.filter(a => !a.am).length} without an Apple Music match`);
 }
 main().catch(e => { console.error(e); process.exit(1); });

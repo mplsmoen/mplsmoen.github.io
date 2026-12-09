@@ -1,27 +1,198 @@
 {
- "updated": "2026-12-06T21:40:07.142Z",
+ "updated": "2026-12-09T19:29:35.379Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "united|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15"
+  "twins|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Yahoo Sports": "ok 15"
  },
  "items": [
   {
    "team": "wild",
    "src": "The Athletic",
+   "title": "With Cup aspirations, Wild begin laying groundwork to add secondary scoring by trade deadline",
+   "url": "https://www.nytimes.com/athletic/7849327/2026/12/09/wild-trade-deadline-plan-bill-guerin/",
+   "ts": "2026-12-09T16:30:52.000Z",
+   "desc": "The Wild are holding pro scouting meetings this week to prepare Bill Guerin's trade-deadline shopping list.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09112932/2025-12-13T185300Z_1747392164_MT1USATODAY27808211_RTRMADP_3_NHL-OTTAWA-SENATORS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gopher Women Return Home for Final Non-Conference Run",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42166/gopher-womensbasketball-northern-iowa-the-barn",
+   "ts": "2026-12-09T16:30:00.000Z",
+   "desc": "The Minnesota Golden Gophers return home for the next two weeks to close out the remainder of their non-conference season having taken down all comers so far in 2026-27. Minnesota is 10-0 so far this season and the polls are noticing as Minnesota moved up to #14 in the AP poll this week and #12 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-08T173536.576.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 13",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42163/2026-minnesota-golden-gophers-in-the-nfl-week-13",
+   "ts": "2026-12-09T13:30:00.000Z",
+   "desc": "Week 13 was full of injuries and bye weeks. Between the two only about half of the Gophers in the NFL actually saw action this week. Boye Mafe added another sack to tie for the NFL season lead, and Daniel Faalele started his first game in over a season in Jacksonville. Here is a full […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308751344.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
    "title": "NHL Playoffs 2026: Latest projections",
    "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
-   "ts": "2026-12-06T10:55:46.000Z",
+   "ts": "2026-12-09T10:55:46.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild’s top line struggles, team no-shows in loss to Oilers: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7848944/2026/12/09/wild-oilers-top-line-takeaways/",
+   "ts": "2026-12-09T05:06:09.000Z",
+   "desc": "Part of the pain stems from being dominated by players other than Edmonton's big three of Connor McDavid, Leon Draisaitl and Evan Bouchard.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08235840/2026-12-09T021950Z_1638676027_MT1USATODAY30547138_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "#2 Illinois cruises to a 91-77 win over Minnesota at the Barn",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41909/2-illinois-cruises-to-a-91-77-win-over-minnesota-at-the-barn",
+   "ts": "2026-12-09T03:26:16.000Z",
+   "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
+   "ts": "2026-12-08T23:50:00.000Z",
+   "desc": "A chance to storm the court!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys to beating #2 Illinois and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
+   "ts": "2026-12-08T19:31:38.000Z",
+   "desc": "The Barn 6:00 Peacock Illinois Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their conference home opener. A roster that was riddled with six players, dropped the game at […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Luke Drzewiecki named Big Ten’s Bakken-Andersen Kicker of the Year",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42140/minnesota-football-luke-drzewiecki-named-big-tens-bakken-andersen-kicker-of-the-year",
+   "ts": "2026-12-08T17:39:44.000Z",
+   "desc": "Minnesota Golden Gophers kicker Luke Drzewiecki has been named the Big Ten’s Bakken-Andersen Kicker of the Year, in addition to Javon Tracy being honored as the Rodgers-Dwight Return Specialist of the Year. Drzewiecki is also one of three finalists for the Lou Groza Award, which is presented annually to the nation’s top placekicker. The winner […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2306111132.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Keegan Cook Fired as Gopher Volleyball Coach",
+   "url": "https://www.thedailygopher.com/womens-volleyball/42136/keegan-cook-fired-as-minnesota-gopher-volleyball-coach",
+   "ts": "2026-12-08T03:21:12.000Z",
+   "desc": "Minnesota Athletic Director dropped a surprise announcement on Monday morning when a press release stating that Golden Gopher volleyball coach Keegan Cook had been relieved of his duties was released. Cook had been the head coach of the Minnesota volleyball team the past four seasons and ends his tenure with the Gophers with an 81-44 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/cook.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "After dealing with tragedy, rejuvenated Steven Okert returns to a Twins team with 'different feels'",
+   "url": "https://www.nytimes.com/athletic/7845854/2026/12/07/steven-okert-twins-return-minnesota/",
+   "ts": "2026-12-07T22:41:18.000Z",
+   "desc": "Steven Okert witnessed the Minnesota Twins' 2024 collapse but now rejoins a team that \"looks like a lot of fun.\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07163002/GettyImages-2291454484.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "In defense of bowl games",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42127/in-defense-of-bowl-games",
+   "ts": "2026-12-07T21:25:49.000Z",
+   "desc": "In a few weeks, a life-size Pop-Tart will commit a public act of self-immolation, descending into a giant toaster and emerging ready to be devoured by a team of college football players and their head coach. Days before that, a head football coach will voluntarily submit to having a cooler of mayonnaise (or a watered-down, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2192340719.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-stars-meteoric-rise-191230144.html",
+   "title": "Minnesota United star's meteoric rise continues with US national team call-up",
+   "ts": "2026-12-07T19:12:30.000Z",
+   "desc": "Markanich becomes the first Loon since 2020 to represent the United States.",
+   "img": "https://s.yimg.com/lo/mysterio/api/3810d66a9bccc63a156bf51356e9a62bb0e21acec34f5badb0a7df400ac29d48/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbringmethesports_121%2F8bdec29c1f6c378a7454974b2169c7cb.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "NBA Power Rankings: Rockets, Spurs and Lakers get our top first-quarter grades",
+   "url": "https://www.nytimes.com/athletic/7844869/2026/12/07/nba-power-rankings-rockets-spurs-lakers/",
+   "ts": "2026-12-07T16:59:17.000Z",
+   "desc": "Every team has passed the 20-games played milestone this season. That means it's time for us to hand out our marks for the first quarter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07103401/261207-Kevin-Durant-scaled-e1796657728710.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-defender-anthony-markanich-163800193.html",
+   "title": "Minnesota United defender Anthony Markanich called up to U.S. team",
+   "ts": "2026-12-07T16:38:00.000Z",
+   "desc": "Minnesota United left back Anthony Markanich received a call-up Monday to participate in the U.S. men’s national team’s December training camp. The defender from Bourbonnais, Ill., has been an outstanding goal-scorer in MLS over the past two seasons, registering nine goals in each of the 2025 and 2026 seasons. Last summer, his prowess in front of goal, especially on set pieces, earned him a ..."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "After thriving on the road, Wild welcome an extended stretch at home",
+   "url": "https://www.nytimes.com/athletic/7841273/2026/12/07/minnesota-wild-homestand-travel-recovery/",
+   "ts": "2026-12-07T12:01:16.000Z",
+   "desc": "The Wild have already played half of their road games for the season. Now they need to prepare for a different kind of challenge.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06181422/2026-12-06T031646Z_579703866_MT1USATODAY30524123_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-MINNESOTA-WILD-1-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Twins roster projection 1.0: Only one big vacancy in lineup after a flurry of moves",
+   "url": "https://www.nytimes.com/athletic/7843021/2026/12/07/minnesota-twins-roster-projection-mlb/",
+   "ts": "2026-12-07T12:00:08.000Z",
+   "desc": "The Athletic's Dan Hayes offers an early look at how the Twins' 26-man roster may look whenever the lockout ends.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06210404/GettyImages-2296158985-scaled.jpeg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Rudy Gobert is dared to meet the moment. This time he comes through for surging Timberwolves",
+   "url": "https://www.nytimes.com/athletic/7844202/2026/12/07/rudy-gobert-timberwolves-offense-nba-win-streak-stats/",
+   "ts": "2026-12-07T11:00:35.000Z",
+   "desc": "Gobert played all 12 minutes in the fourth quarter and came up with three clutch plays down the stretch, including the game-winning assist.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: The Gophers are headed to the Cactus Bowl",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42119/minnesota-football-the-gophers-are-headed-to-the-cactus-bowl",
+   "ts": "2026-12-06T23:41:40.000Z",
+   "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "wild",
@@ -142,16 +313,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Who could be the Gophers’ next offensive coordinator?",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41760/minnesota-football-who-could-be-the-gophers-next-offensive-coordinator",
-   "ts": "2026-12-03T15:15:00.000Z",
-   "desc": "Who will be the next offensive coordinator at Minnesota? Only head coach P.J. Fleck knows (and even he may not know for sure yet). We can only speculate… so that’s what we’re going to do. With no inside knowledge — Fleck has generally kept a tight lid on coordinator search processes during his tenure at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2239222582.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
@@ -170,36 +331,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers fall 81-67 at Michigan State",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
-   "ts": "2026-12-03T03:22:30.000Z",
-   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers at Michigan State to open the Big Ten season",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41904/open-thread-gophers-at-michigan-state-to-open-the-big-ten-season",
-   "ts": "2026-12-02T23:15:00.000Z",
-   "desc": "Now with Cade Tyson!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY28266699585931049.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "2026 Minnesota Golden Gophers in the NFL: Week 12",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41968/2026-minnesota-golden-gophers-in-the-nfl-week-12",
-   "ts": "2026-12-02T22:18:00.000Z",
-   "desc": "Week 12 returned to the injury loaded season we had seen prior. Several former Gophers were inactive with injuries including several big names. Boye Mafe continues to have a great season for the Bengals, and offensively things were quiet this week. Atlanta Falcons Week 12 @ Minnesota Vikings Week 13 vs Detroit Lions Terell Smith—CB […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2304109639.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
@@ -207,56 +338,6 @@
    "ts": "2026-12-02T20:35:27.000Z",
    "desc": "The Twins orchestrated a rapid-fire, exciting offseason rarely seen in the Twin Cities.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02143556/AP26335684593863-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Big Ten Football Power Poll: Week Thirteen",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41967/big-ten-football-power-poll-week-thirteen",
-   "ts": "2026-12-02T16:00:00.000Z",
-   "desc": "Well here we are. The end of the road. One game left to see who wins the final Big Ten Championship game, and earns an auto bid into the College Football Playoff. Based upon the ranking released Tuesday night that will make a pair of Big Ten teams in the playoff as yes, you do […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2306615605.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DT Lemani Fehoko signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42046/minnesota-football-recruiting-dt-lemani-fehoko-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T15:18:22.000Z",
-   "desc": "Lemani Fehoko Position: Defensive TackleHeight: 6’1”Weight: 275 Hometown: San Mateo, CA Power 4 Scholarship Offers: Arizona, Arizona State, Boston College, Cal, Duke, Michigan State, Tennessee, and Washington 247 Sports Composite Rating: .8611 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Fehoko logged 29 total tackles, 12 tackles for loss, three sacks, and one forced fumble […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DE Cameron Saunders signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42052/minnesota-football-recruiting-de-cameron-saunders-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T15:11:21.000Z",
-   "desc": "Cameron Saunders Position: Defensive EndHeight: 6’4”Weight: 245 Hometown: San Jose, CA Power 4 Scholarship Offers: Arizona State, Boston College, Cal, UCLA, and Utah 247 Sports Composite Rating: .8644 TDG Commitment Profile Spring Enrollee: No Scouting Report Saunders recorded 64 total tackles, eight tackles for loss, 7.5 sacks, and five fumble recoveries last season. He has […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: DB Maxwell Miles signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42037/minnesota-football-recruiting-db-maxwell-miles-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T15:07:35.000Z",
-   "desc": "Maxwell Miles Position: SafetyHeight: 6’1”Weight: 190 Hometown: Las Vegas, NV Power 4 Scholarship Offers: Cal, Michigan, Vanderbilt, and Wake Forest 247 Sports Composite Rating: .8800 TDG Commitment Profile Spring Enrollee: Yes Scouting Report Miles recorded 77 total tackles, six tackles for loss, six interceptions, and 10 pass breakups last season. He possesses plus ball skills […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football Recruiting: OL Joseph Hamer signs letter of intent on Early National Signing Day 2026",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42003/minnesota-football-recruiting-ol-joseph-hamer-signs-letter-of-intent-on-early-national-signing-day-2026",
-   "ts": "2026-12-02T14:26:22.000Z",
-   "desc": "Joseph Hamer Position: Offensive LineHeight: 6’6”Weight: 295 Hometown: Lakeville, MN Power 4 Scholarship Offers: Arkansas and Kansas State 247 Sports Composite Rating: .8711 TDG Commitment Profile Spring Enrollee: No Scouting Report Hamer is a high-ceiling offensive tackle prospect. Even at 6’7” and weighing in at 315 lbs., he looks lean for his size and could easily […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/2026_NSD_TDG.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -268,15 +349,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
-   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
-   "ts": "2026-12-02T12:01:52.000Z",
-   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "How Taj Bradley found a home with the Minnesota Twins: 'They get my jokes'",
@@ -284,15 +356,6 @@
    "ts": "2026-12-02T12:00:39.000Z",
    "desc": "The 25-year-old right-hander said he's never felt more comfortable in his own jersey than he does with the Twins.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01185614/GettyImages-2296661824-scaled-e1796169405725.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild snap recent funk with 'greasy' 5-4 overtime win over Ducks: 'We just kept coming back'",
-   "url": "https://www.nytimes.com/athletic/7830281/2026/12/02/wild-kaprizov-brink-ducks-takeaways/",
-   "ts": "2026-12-02T11:01:22.000Z",
-   "desc": "Minnesota snapped a three-game losing streak with a much-needed victory on Tuesday night.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02025341/2026-12-02T024155Z_1210259381_MT1USATODAY30492823_RTRMADP_3_NHL-MINNESOTA-WILD-AT-ANAHEIM-DUCKS-scaled.jpg"
   },
   {
    "team": "twins",
@@ -313,15 +376,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02030644/GettyImages-2307746792-1-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL arena attendance check-in: Mammoth, Sabres surge while Senators, Canucks dip",
-   "url": "https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/",
-   "ts": "2026-12-02T10:30:11.000Z",
-   "desc": "An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01161243/2026-11-22T003114Z_393771309_MT1USATODAY30420498_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-UTAH-MAMMOTH-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "MLB owners lock out players, putting the 2027 season in jeopardy",
@@ -329,6 +383,15 @@
    "ts": "2026-12-02T05:02:30.000Z",
    "desc": "A decades-old fight over a salary cap has reignited, with profound consequences for the sport and no clear timetable for baseball's return.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html",
+   "title": "Minnesota United re-sign midfielder Wil Trapp",
+   "ts": "2026-12-01T20:33:00.000Z",
+   "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: Re-signedMinnesota United FC have re-signed midfielder Wil Trapp through the 2027-28 season, the club announced Tuesday. Trapp was out of contract after the ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/131cf860e22f419239c7aa2a012eb9d632c1f7f26f4db22dbba3fd706ce20141/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F7390a2bc685125497d64557053c1b22b.png_up.jpg"
   },
   {
    "team": "twins",
@@ -484,40 +547,109 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22100304/GettyImages-2305786080-scaled.jpg"
   },
   {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Dodgers, Twins deal former top prospects: Who gains from the change of scenery?",
-   "url": "https://www.nytimes.com/athletic/7801427/2026/11/22/dodgers-twins-trade-royce-lewis-bobby-miller/",
-   "ts": "2026-11-22T11:00:35.000Z",
-   "desc": "Royce Lewis and Bobby Miller are too good and too young to ignore, despite the lack of consistent production from either.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/21203929/GettyImages-2295837066-scaled.jpg"
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-roster-michael-boxall-180000502.html",
+   "title": "Minnesota United roster update: Michael Boxall, Wil Trapp in talks to return",
+   "ts": "2026-11-19T18:00:00.000Z",
+   "desc": "By MLSsoccer staffMinnesota United FC announced their year-end roster decisions on Thursday, confirming discussions to bring back defender Michael Boxall and midfielder Wil Trapp.The club legends are ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/7d202a189469c668778a807c852d1472efb4158b02697f4ea7fe23e151c36d55/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2Fa3df80992872a935a33fa3cd46b976f7.jpg"
   },
   {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Inside the viral moment between Kyrie Irving and a Palestinian teenager",
-   "url": "https://www.nytimes.com/athletic/7797295/2026/11/22/kyrie-irving-palestinian-teenager-jersey/",
-   "ts": "2026-11-22T08:00:21.000Z",
-   "desc": "Irving signed a jersey and took a photo with the brothers that has gone viral over several Palestinian and Muslim basketball accounts.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155259/Screenshot-2026-11-20-at-3.52.40%E2%80%AFPM.png"
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-starting-offseason-roster-front-142100657.html",
+   "title": "Loons starting to make offseason roster and front-office decisions",
+   "ts": "2026-11-19T14:21:00.000Z",
+   "desc": ""
   },
   {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "Confident in youth movement, Twins move on from valued members of their former core",
-   "url": "https://www.nytimes.com/athletic/7799534/2026/11/21/twins-royce-lewis-trade-confident-future-young-core/",
-   "ts": "2026-11-21T12:00:22.000Z",
-   "desc": "The Twins will try to return to the playoffs without Royce Lewis and others who were part of the 2023 team that snapped a miserable streak.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20221752/GettyImages-2296003169-scaled.jpg"
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/khaled-el-ahmad-set-back-163500078.html",
+   "title": "How Khaled El-Ahmad set back Minnesota United",
+   "ts": "2026-11-18T16:35:00.000Z",
+   "desc": "Khaled El-Ahmad’s seismic exit from the Loons went public on Aug. 20, but the outgoing Chief Soccer Officer did not leave Minnesota under the cloak of darkness. The next day, he was still milling around the club’s training grounds in Blaine. Before United’s training session that morning, El-Ahmad was saying goodbyes to staff, and his parting words came with a hopeful comparison. The Pioneer ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/6f163d21ec6f3f3de587897f99f1cc6ec78ef0dd34886e4c3831b1815e5d3b75/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2Ffbcd0a39bb27df2367b79714127c072b.jpg"
   },
   {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "The similarities between Karl-Anthony Towns and LaMelo Ball are uncanny",
-   "url": "https://www.nytimes.com/athletic/7796983/2026/11/20/karl-anthony-towns-lamelo-ball-timberwolves-knicks/",
-   "ts": "2026-11-20T13:45:43.000Z",
-   "desc": "KAT and Melo are two easy-to-dismiss stars at first glance. Look closer, and the outlines of a winning player come into stark relief.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20034217/AP26324081120136-scaled-e1795164175873.jpg"
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-fully-acquire-defender-164700113.html",
+   "title": "Minnesota United fully acquire defender Cherrion Valerius",
+   "ts": "2026-11-17T16:47:00.000Z",
+   "desc": "By Dylan ButlerTRANSFER TRACKER STATUS: Option exercised Minnesota United FC have exercised their permanent transfer option on defender Cherrion Valerius from NAC Breda of the Eerste Divisie, the cl...",
+   "img": "https://s.yimg.com/lo/mysterio/api/df8fc901db5017c715036de7c9aca665f604f890c71e56ebffcc0997af0e41f6/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F77a246e4a43389603a344759f837b7fb.png"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-sign-drake-callender-190100823.html",
+   "title": "Minnesota United sign Drake Callender to contract extension",
+   "ts": "2026-11-16T19:01:00.000Z",
+   "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: ExtensionMinnesota United FC have signed goalkeeper Drake Callender to a new contract through the 2028-29 MLS season with an option for 2029-30, the club ann...",
+   "img": "https://s.yimg.com/lo/mysterio/api/b67447cfc69a871dfc2f10798ef345e5a6e14b6ab16ec877686055ce8abaeba7/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F289cd2ba3bc49737dd7bef386473956f.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-beat-san-jose-kept-021500158.html",
+   "title": "Loons beat San Jose but miss MLS Cup Playoffs",
+   "ts": "2026-11-08T02:15:00.000Z",
+   "desc": "Minnesota United did its part to make the MLS Cup Playoffs over the past three weeks, but the club’s poor performances from May to late September ultimately kept it out of the postseason. A 3-1 win Saturday over San Jose at Allianz Field gave the Loons nine points out of nine when they needed them most at the end of the season, but only nine of a possible 48 points from May to end of September ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/24554bd99c470b483aaa92c1ac1c4ff9ee2f42e31b5540531f219baa3a04dc6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2F4162b80994805a5458d08aa964257c45.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
+   "title": "How late surge made playoffs possible for Minnesota United",
+   "ts": "2026-11-06T21:23:00.000Z",
+   "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/uninspired-lafc-drops-regular-season-054039784.html",
+   "title": "Uninspired LAFC drops regular season home finale to Minnesota United FC",
+   "ts": "2026-11-02T05:40:39.000Z",
+   "desc": "Los Angeles looked flat and lacked energy, suffering a disappointing loss in front of the home fans.",
+   "img": "https://s.yimg.com/lo/mysterio/api/79eed70005cad783d6edd0890c98cab9aa24ddef31d059694353651c6c29c3e0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2F1f9c78311bc7b2cf11fb8b8cec04a515.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/tst-images-minnesota-united-fc-035939461.html",
+   "title": "TST Images: Minnesota United FC defeats LAFC, 3-1, at BMO Stadium",
+   "ts": "2026-11-02T03:59:39.000Z",
+   "desc": "LOS ANGELES – Minnesota United FC defeated LAFC, 3-1, at BMO Stadium on Nov.",
+   "img": "https://s.yimg.com/lo/mysterio/api/cf8a848139aed9c8f7995bc5c429aeaaba53ce3009154472aed51e774cdd9a0b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2F234bc89a33176c625996c3ac5545b969.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-dominate-lafc-3-1-034400572.html",
+   "title": "Loons dominate LAFC in 3-1 win, take playoff chances to Decision Day",
+   "ts": "2026-11-02T03:44:00.000Z",
+   "desc": "After Minnesota United lost all five of its games in September, the Loons’ MLS Cup Playoff chances looked kaput. But the Loons went unbeaten in October (2-0-3) and started November with a 3-1 win over LAFC on Sunday that keeps them in the playoff mix going into Decision Day. On the final day of the regular season, MNUFC will host San Jose at 6 p.m. Saturday at Allianz Field. “The season could ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/34eeaaf3eb03d3f790efe3dab161a558373f5894ce699ef0bcf1a6886b454be7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2Fa44b2e4f2147dc97bf5a8b92b567e84d.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-ceo-misses-mark-fan-182300411.html",
+   "title": "Loons new CEO misses mark on fan question about club roster spending",
+   "ts": "2026-10-31T18:23:00.000Z",
+   "desc": "Minnesota United at Los Angeles FC When: 7:30 p.m. CT Sunday Where: BMO Stadium, Los Angeles Stream: Apple TV Radio: KSTP-AM 1500 Weather: 67 degrees, overcast, 2 mph south wind Form: MNUFC (9-12-11, 38 points) has two wins in its last three matches with a 3-1 comeback over Sporting KC on Wednesday. LAFC (12-9-11, 47 points) is unbeaten in four with a 2-2 derby draw with L.A. Galaxy last ..."
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/everton-leading-race-sign-26-165000818.html",
+   "title": "Everton are leading the race to sign 26-year-old forward",
+   "ts": "2026-10-31T16:50:00.000Z",
+   "desc": "Kelvin Yeboah transfer latest as Everton weigh up Premier League striker optionKelvin Yeboah is emerging as a name to watch ahead of the January window, with talkSPORT reporting that the Minnesota Uni...",
+   "img": "https://s.yimg.com/lo/mysterio/api/6c5403cab2be7b72cf27cf80f833f52a97cc855ccd2e9115a1161b35a9b7d572/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fepl_index_articles_253%2F20cef2857460a8ae09a7e24fc2f7ecf9.jpg"
   }
  ]
 }

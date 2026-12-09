@@ -54,7 +54,8 @@
     "y": 1991,
     "n": "The Low End Theory",
     "a": "A Tribe Called Quest"
-   }
+   },
+   "p4k": 56
   },
   {
    "artist": "A Tribe Called Quest",
@@ -138,7 +139,8 @@
     "y": 1998,
     "n": "Moon Safari",
     "a": "Air"
-   }
+   },
+   "p4k": 46
   },
   {
    "artist": "Alan Sparhawk & Trampled By Turtles",
@@ -488,7 +490,8 @@
     "y": 1996,
     "n": "If You're Feeling Sinister",
     "a": "Belle and Sebastian"
-   }
+   },
+   "p4k": 14
   },
   {
    "artist": "Belle & Sebastian",
@@ -698,7 +701,8 @@
     "y": 1995,
     "n": "Post",
     "a": "Björk"
-   }
+   },
+   "p4k": 20
   },
   {
    "artist": "Blanket",
@@ -801,7 +805,8 @@
     "y": 1994,
     "n": "Parklife",
     "a": "Blur"
-   }
+   },
+   "p4k": 54
   },
   {
    "artist": "Bob Mould",
@@ -969,7 +974,8 @@
     "y": 1997,
     "n": "Perfect from Now On",
     "a": "Built to Spill"
-   }
+   },
+   "p4k": 22
   },
   {
    "artist": "Bully",
@@ -1389,7 +1395,8 @@
     "y": 1997,
     "n": "Homework",
     "a": "Daft Punk"
-   }
+   },
+   "p4k": 65
   },
   {
    "artist": "Dan Auerbach",
@@ -1632,7 +1639,8 @@
     "y": 1999,
     "n": "Emergency & I",
     "a": "The Dismemberment Plan"
-   }
+   },
+   "p4k": 16
   },
   {
    "artist": "Dove Ellis",
@@ -1744,7 +1752,8 @@
     "y": 1997,
     "n": "Either/Or",
     "a": "Elliott Smith"
-   }
+   },
+   "p4k": 59
   },
   {
    "artist": "Elliott Smith",
@@ -1758,7 +1767,8 @@
     "y": 1998,
     "n": "XO",
     "a": "Elliott Smith"
-   }
+   },
+   "p4k": 68
   },
   {
    "artist": "Failure",
@@ -3312,7 +3322,8 @@
     "y": 1998,
     "n": "Mezzanine",
     "a": "Massive Attack"
-   }
+   },
+   "p4k": 95
   },
   {
    "artist": "Medium Build",
@@ -3550,7 +3561,8 @@
     "y": 1998,
     "n": "In the Aeroplane Over the Sea",
     "a": "Neutral Milk Hotel"
-   }
+   },
+   "p4k": 4
   },
   {
    "artist": "The New Pornographers",
@@ -3592,7 +3604,8 @@
     "y": 1993,
     "n": "In Utero (20th Anniversary Edition)",
     "a": "Nirvana"
-   }
+   },
+   "p4k": 13
   },
   {
    "artist": "Nirvana",
@@ -3606,7 +3619,8 @@
     "y": 1991,
     "n": "Nevermind",
     "a": "Nirvana"
-   }
+   },
+   "p4k": 6
   },
   {
    "artist": "Nur-D",
@@ -3821,7 +3835,8 @@
     "y": 1994,
     "n": "Crooked Rain, Crooked Rain",
     "a": "Pavement"
-   }
+   },
+   "p4k": 8
   },
   {
    "artist": "Pavement",
@@ -3835,7 +3850,8 @@
     "y": 1992,
     "n": "Slanted & Enchanted",
     "a": "Pavement"
-   }
+   },
+   "p4k": 5
   },
   {
    "artist": "Phoebe Bridgers",
@@ -4102,7 +4118,8 @@
     "y": 1997,
     "n": "OK Computer",
     "a": "Radiohead"
-   }
+   },
+   "p4k": 1
   },
   {
    "artist": "Radiohead",
@@ -4130,7 +4147,8 @@
     "y": 1995,
     "n": "The Bends",
     "a": "Radiohead"
-   }
+   },
+   "p4k": 15
   },
   {
    "artist": "Radiohead",
@@ -4550,7 +4568,8 @@
     "y": 1993,
     "n": "Siamese Dream",
     "a": "The Smashing Pumpkins"
-   }
+   },
+   "p4k": 18
   },
   {
    "artist": "Snocaps",
@@ -4732,7 +4751,8 @@
     "y": 1996,
     "n": "Emperor Tomato Ketchup",
     "a": "Stereolab"
-   }
+   },
+   "p4k": 51
   },
   {
    "artist": "Still Woozy",
@@ -5577,7 +5597,8 @@
     "y": 1997,
     "n": "I Can Hear the Heart Beating As One",
     "a": "Yo La Tengo"
-   }
+   },
+   "p4k": 25
   },
   {
    "artist": "Zach Bryan",
@@ -5620,6 +5641,1243 @@
     "n": "Zach Bryan",
     "a": "Zach Bryan"
    }
+  },
+  {
+   "artist": "The Orb",
+   "album": "The Orb's Adventures Beyond the Ultraworld",
+   "y": 1991,
+   "am": {
+    "id": 1452851519,
+    "u": "https://music.apple.com/us/album/the-orbs-adventures-beyond-the-ultraworld/1452851519",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/d9/94/e6d994a2-585a-4940-ff6d-5b4d73b330b2/06UMGIM03957.rgb.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1991,
+    "n": "The Orb's Adventures Beyond the Ultraworld",
+    "a": "The Orb"
+   },
+   "x": 1,
+   "p4k": 100
+  },
+  {
+   "artist": "Raekwon",
+   "album": "Only Built 4 Cuban Linx...",
+   "y": 1995,
+   "am": {
+    "id": 258634938,
+    "u": "https://music.apple.com/us/album/only-built-4-cuban-linx/258634938",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/b1/de/e1b1de50-cca7-28d1-9e40-00c2251ead3d/078636666327.jpg/300x300bb.jpg",
+    "g": "Rap",
+    "y": 1995,
+    "n": "Only Built 4 Cuban Linx...",
+    "a": "Raekwon"
+   },
+   "x": 1,
+   "p4k": 99
+  },
+  {
+   "artist": "KMD",
+   "album": "Mr. Hood",
+   "y": 1991,
+   "am": {
+    "id": 376268300,
+    "u": "https://music.apple.com/us/album/mr-hood/376268300",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/0a/db/d30adbd4-01c9-3210-9cc6-638676ec9951/mzi.oretbsrp.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1991,
+    "n": "Mr. Hood",
+    "a": "KMD"
+   },
+   "x": 1,
+   "p4k": 98
+  },
+  {
+   "artist": "Mogwai",
+   "album": "Young Team",
+   "y": 1997,
+   "am": {
+    "id": 313441854,
+    "u": "https://music.apple.com/us/album/young-team/313441854",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/9b/1b/ee9b1b71-c23a-7695-0662-d6705bb471c9/mzi.iksxkksi.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1997,
+    "n": "Young Team",
+    "a": "Mogwai"
+   },
+   "x": 1,
+   "p4k": 97
+  },
+  {
+   "artist": "Herbert",
+   "album": "Around the House",
+   "y": 1998,
+   "am": {
+    "id": 552021418,
+    "u": "https://music.apple.com/us/album/around-the-house/552021418",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9b/41/21/9b412142-3a3a-c077-ea33-62436eecc938/dj.dbrbbcht.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1998,
+    "n": "Around the House",
+    "a": "Matthew Herbert"
+   },
+   "x": 1,
+   "p4k": 96
+  },
+  {
+   "artist": "Frank Black",
+   "album": "Teenager of the Year",
+   "y": 1994,
+   "am": {
+    "id": 513245412,
+    "u": "https://music.apple.com/us/album/teenager-of-the-year/513245412",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/4c/90/c84c908b-1c73-144f-7baf-e5abbebd61e5/652637400953.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "Teenager of the Year",
+    "a": "Frank Black"
+   },
+   "x": 1,
+   "p4k": 94
+  },
+  {
+   "artist": "Bob Dylan",
+   "album": "Time Out of Mind",
+   "y": 1997,
+   "am": {
+    "id": 190392344,
+    "u": "https://music.apple.com/us/album/time-out-of-mind/190392344",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features/3d/33/c8/dj.tbmerqlj.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1997,
+    "n": "Time Out of Mind",
+    "a": "Bob Dylan"
+   },
+   "x": 1,
+   "p4k": 93
+  },
+  {
+   "artist": "Scott Walker",
+   "album": "Tilt",
+   "y": 1995,
+   "am": {
+    "id": 1444007296,
+    "u": "https://music.apple.com/us/album/tilt/1444007296",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/31/1c/7c/311c7ce3-f311-8b95-1cec-d28c441c5111/00731452685926.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1995,
+    "n": "Tilt",
+    "a": "Scott Walker"
+   },
+   "x": 1,
+   "p4k": 92
+  },
+  {
+   "artist": "Tortoise",
+   "album": "TNT",
+   "y": 1998,
+   "am": {
+    "id": 314874253,
+    "u": "https://music.apple.com/us/album/tnt/314874253",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/82/dd/4c82ddf1-30e7-8f7c-2df0-e20d4c3789f5/dj.ioxepqhb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1998,
+    "n": "TNT",
+    "a": "Tortoise"
+   },
+   "x": 1,
+   "p4k": 91
+  },
+  {
+   "artist": "Cocteau Twins",
+   "album": "Heaven or Las Vegas",
+   "y": 1990,
+   "am": {
+    "id": 258198881,
+    "u": "https://music.apple.com/us/album/heaven-or-las-vegas-remastered/258198881",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1990,
+    "n": "Heaven Or Las Vegas (Remastered)",
+    "a": "Cocteau Twins"
+   },
+   "x": 1,
+   "p4k": 90
+  },
+  {
+   "artist": "Squarepusher",
+   "album": "Music Is Rotted One Note",
+   "y": 1999,
+   "am": {
+    "id": 199327768,
+    "u": "https://music.apple.com/us/album/music-is-rotted-one-note/199327768",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/1e/88/64/mzi.nelgciap.tif/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1998,
+    "n": "Music Is Rotted One Note",
+    "a": "Squarepusher"
+   },
+   "x": 1,
+   "p4k": 89
+  },
+  {
+   "artist": "Wilco",
+   "album": "Being There",
+   "y": 1996,
+   "am": {
+    "id": 926196086,
+    "u": "https://music.apple.com/us/album/being-there/926196086",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/17/f7/ed17f7ca-2f2b-2925-9e8a-686c124a6617/075597957723.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1996,
+    "n": "Being There",
+    "a": "Wilco"
+   },
+   "x": 1,
+   "p4k": 88
+  },
+  {
+   "artist": "GZA",
+   "album": "Liquid Swords",
+   "y": 1995,
+   "am": {
+    "id": 1440835438,
+    "u": "https://music.apple.com/us/album/liquid-swords/1440835438",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1995,
+    "n": "Liquid Swords",
+    "a": "GZA"
+   },
+   "x": 1,
+   "p4k": 87
+  },
+  {
+   "artist": "Destroyer",
+   "album": "City of Daughters",
+   "y": 1998,
+   "am": {
+    "id": 1839104011,
+    "u": "https://music.apple.com/us/album/city-of-daughters/1839104011",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/c7/dc/13c7dc17-02e4-e535-e809-08451a9c28ac/56785.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1998,
+    "n": "City of Daughters",
+    "a": "Destroyer"
+   },
+   "x": 1,
+   "p4k": 86
+  },
+  {
+   "artist": "Massive Attack",
+   "album": "Blue Lines",
+   "y": 1991,
+   "am": {
+    "id": 715864097,
+    "u": "https://music.apple.com/us/album/blue-lines-2012-mix-master/715864097",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/f7/c0/e5f7c07d-2182-e732-8ad6-be03814fe93c/13UABIM04453.rgb.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1991,
+    "n": "Blue Lines (2012 Mix/Master)",
+    "a": "Massive Attack"
+   },
+   "x": 1,
+   "p4k": 85
+  },
+  {
+   "artist": "Company Flow",
+   "album": "Funcrusher Plus",
+   "y": 1997,
+   "am": {
+    "id": 1675275204,
+    "u": "https://music.apple.com/us/album/funcrusher-plus/1675275204",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/ed/9e/72ed9e09-3bc3-d8c4-8e36-60cade6b153e/8445888190351.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1997,
+    "n": "Funcrusher Plus",
+    "a": "Company Flow"
+   },
+   "x": 1,
+   "p4k": 84
+  },
+  {
+   "artist": "Pixies",
+   "album": "Trompe le Monde",
+   "y": 1991,
+   "am": {
+    "id": 1457604293,
+    "u": "https://music.apple.com/us/album/trompe-le-monde/1457604293",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/55/42/1d5542b3-9258-4460-c833-bbdf114f5d5b/652637101485.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1991,
+    "n": "Trompe le Monde",
+    "a": "Pixies"
+   },
+   "x": 1,
+   "p4k": 83
+  },
+  {
+   "artist": "Sonic Youth",
+   "album": "Goo",
+   "y": 1990,
+   "am": {
+    "id": 1440838993,
+    "u": "https://music.apple.com/us/album/goo/1440838993",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/b5/df/ecb5dfa7-e50f-d44e-eef0-9a4c38abc76f/00602547570017.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1990,
+    "n": "Goo",
+    "a": "Sonic Youth"
+   },
+   "x": 1,
+   "p4k": 82
+  },
+  {
+   "artist": "The Breeders",
+   "album": "Pod",
+   "y": 1990,
+   "am": {
+    "id": 310996771,
+    "u": "https://music.apple.com/us/album/pod/310996771",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/ed/dc/f5eddc58-8754-b6e6-0304-bae14406418b/652637000665.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1990,
+    "n": "Pod",
+    "a": "The Breeders"
+   },
+   "x": 1,
+   "p4k": 81
+  },
+  {
+   "artist": "The Pharcyde",
+   "album": "Bizarre Ride II The Pharcyde",
+   "y": 1992,
+   "am": {
+    "id": 1440913414,
+    "u": "https://music.apple.com/us/album/bizarre-ride-ii-the-pharcyde/1440913414",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/15/65/b0156584-a2ef-0891-87e3-9978859f3b6b/00669910400050.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1992,
+    "n": "Bizarre Ride II the Pharcyde",
+    "a": "The Pharcyde"
+   },
+   "x": 1,
+   "p4k": 80
+  },
+  {
+   "artist": "Dr. Dre",
+   "album": "The Chronic",
+   "y": 1992,
+   "am": {
+    "id": 1668460963,
+    "u": "https://music.apple.com/us/album/the-chronic/1668460963",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/55/6c/22556ce7-92fb-3a7a-af98-33b0e4bed0d8/23UMGIM07603.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1992,
+    "n": "The Chronic",
+    "a": "Dr. Dre"
+   },
+   "x": 1,
+   "p4k": 79
+  },
+  {
+   "artist": "Stereolab",
+   "album": "Mars Audiac Quintet",
+   "y": 1994,
+   "am": {
+    "id": 1231421047,
+    "u": "https://music.apple.com/us/album/mars-audiac-quintet/1231421047",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/48/86/6d/48866dcb-e9e3-af22-b29a-ab74d319c8e4/5060384612256.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "Mars Audiac Quintet",
+    "a": "Stereolab"
+   },
+   "x": 1,
+   "p4k": 78
+  },
+  {
+   "artist": "Primal Scream",
+   "album": "Screamadelica",
+   "y": 1991,
+   "am": {
+    "id": 302077857,
+    "u": "https://music.apple.com/us/album/screamadelica/302077857",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/b2/ac/42b2ac20-430c-9099-0704-5d50cfd6bb00/mzi.yjfmvrdv.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1991,
+    "n": "Screamadelica",
+    "a": "Primal Scream"
+   },
+   "x": 1,
+   "p4k": 77
+  },
+  {
+   "artist": "Mercury Rev",
+   "album": "Deserter's Songs",
+   "y": 1998,
+   "am": {
+    "id": 1523532121,
+    "u": "https://music.apple.com/us/album/deserted-songs/1523532121",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/20/f7/8a20f72a-8f50-71da-57f1-b57c9b768201/881626599860_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1998,
+    "n": "Deserted Songs",
+    "a": "Mercury Rev"
+   },
+   "x": 1,
+   "p4k": 76
+  },
+  {
+   "artist": "A Tribe Called Quest",
+   "album": "Midnight Marauders",
+   "y": 1993,
+   "am": {
+    "id": 265670545,
+    "u": "https://music.apple.com/us/album/midnight-marauders/265670545",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/300x300bb.jpg",
+    "g": "Rap",
+    "y": 1993,
+    "n": "Midnight Marauders",
+    "a": "A Tribe Called Quest"
+   },
+   "x": 1,
+   "p4k": 75
+  },
+  {
+   "artist": "Ride",
+   "album": "Nowhere",
+   "y": 1990,
+   "x": 1,
+   "p4k": 74
+  },
+  {
+   "artist": "Brainiac",
+   "album": "Hissing Prigs in Static Couture",
+   "y": 1996,
+   "am": {
+    "id": 1120320647,
+    "u": "https://music.apple.com/us/album/hissing-prigs-in-static-couture/1120320647",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/41/a8/1941a89d-0ae1-5bb3-59dd-7b3034ddb705/cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1996,
+    "n": "Hissing Prigs in Static Couture",
+    "a": "Brainiac"
+   },
+   "x": 1,
+   "p4k": 73
+  },
+  {
+   "artist": "Silver Jews",
+   "album": "American Water",
+   "y": 1998,
+   "am": {
+    "id": 57937208,
+    "u": "https://music.apple.com/us/album/american-water/57937208",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/25/f6/7225f655-4279-a80f-60e1-c92b7d9bf645/036172914920.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1998,
+    "n": "American Water",
+    "a": "Silver Jews"
+   },
+   "x": 1,
+   "p4k": 72
+  },
+  {
+   "artist": "Dr. Octagon",
+   "album": "Octagonecologyst",
+   "y": 1996,
+   "am": {
+    "id": 1440770693,
+    "u": "https://music.apple.com/us/album/dr-octagonecologyst/1440770693",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/aa/13/dcaa1385-8bc0-f2bb-9a4c-1ea841c4996f/00600445002128.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1996,
+    "n": "Dr. Octagonecologyst",
+    "a": "Dr. Octagon"
+   },
+   "x": 1,
+   "p4k": 71
+  },
+  {
+   "artist": "Jawbox",
+   "album": "For Your Own Special Sweetheart",
+   "y": 1994,
+   "am": {
+    "id": 207081205,
+    "u": "https://music.apple.com/us/album/for-your-own-special-sweetheart/207081205",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/ea/36/mzi.vwzmeitc.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "For Your Own Special Sweetheart",
+    "a": "Jawbox"
+   },
+   "x": 1,
+   "p4k": 70
+  },
+  {
+   "artist": "Jeff Buckley",
+   "album": "Grace",
+   "y": 1994,
+   "am": {
+    "id": 1046187510,
+    "u": "https://music.apple.com/us/album/grace/1046187510",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/26/d6/e3/26d6e339-a7a9-d61e-1b5f-0852a5515a55/886445517880.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1994,
+    "n": "Grace",
+    "a": "Jeff Buckley"
+   },
+   "x": 1,
+   "p4k": 69
+  },
+  {
+   "artist": "Mouse on Mars",
+   "album": "Iaora Tahiti",
+   "y": 1995,
+   "am": {
+    "id": 251668883,
+    "u": "https://music.apple.com/us/album/iaora-tahiti/251668883",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/f0/e5/1ff0e527-9f7b-a3f5-48a2-1f623a901bbe/644918004868.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1995,
+    "n": "Iaora Tahiti",
+    "a": "Mouse On Mars"
+   },
+   "x": 1,
+   "p4k": 67
+  },
+  {
+   "artist": "Tricky",
+   "album": "Maxinquaye",
+   "y": 1995,
+   "am": {
+    "id": 1440918276,
+    "u": "https://music.apple.com/us/album/maxinquaye/1440918276",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/46/8a/da468ae4-2956-89d5-de70-0fce8dcfd572/00731452408921.rgb.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1995,
+    "n": "Maxinquaye",
+    "a": "Tricky"
+   },
+   "x": 1,
+   "p4k": 66
+  },
+  {
+   "artist": "The Breeders",
+   "album": "Last Splash",
+   "y": 1993,
+   "am": {
+    "id": 1251495447,
+    "u": "https://music.apple.com/us/album/last-splash/1251495447",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c7/f2/9c/c7f29c36-434e-3e40-b517-dce503eb2d5c/652637301458.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1993,
+    "n": "Last Splash",
+    "a": "The Breeders"
+   },
+   "x": 1,
+   "p4k": 64
+  },
+  {
+   "artist": "De La Soul",
+   "album": "De La Soul Is Dead",
+   "y": 1991,
+   "am": {
+    "id": 1673848395,
+    "u": "https://music.apple.com/us/album/de-la-soul-is-dead/1673848395",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/2e/8e/932e8ed1-a720-df29-cfb0-d35a728b556f/810098505970.png/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1991,
+    "n": "De La Soul Is Dead",
+    "a": "De La Soul"
+   },
+   "x": 1,
+   "p4k": 63
+  },
+  {
+   "artist": "Aphex Twin",
+   "album": "Selected Ambient Works, Vol. II",
+   "y": 1994,
+   "am": {
+    "id": 280649372,
+    "u": "https://music.apple.com/us/album/selected-ambient-works-vol-ii/280649372",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/59/cd/b459cd17-d4cb-6810-074f-2eef4f292430/mzi.obgacqgc.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1994,
+    "n": "Selected Ambient Works, Vol. II",
+    "a": "Aphex Twin"
+   },
+   "x": 1,
+   "p4k": 62
+  },
+  {
+   "artist": "Pulp",
+   "album": "Different Class",
+   "y": 1995,
+   "am": {
+    "id": 1440923838,
+    "u": "https://music.apple.com/us/album/different-class/1440923838",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/4c/c7/a74cc719-a64b-66f7-c8c4-ee3a23b40037/00731452416520.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1995,
+    "n": "Different Class",
+    "a": "Pulp"
+   },
+   "x": 1,
+   "p4k": 61
+  },
+  {
+   "artist": "Palace Music",
+   "album": "Viva Last Blues",
+   "y": 1995,
+   "am": {
+    "id": 273738466,
+    "u": "https://music.apple.com/us/album/viva-last-blues/273738466",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/54/bd/bf54bdcb-80ba-31f3-ecb5-3feb42b51ae9/781484006527.png/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1995,
+    "n": "Viva Last Blues",
+    "a": "Palace Music"
+   },
+   "x": 1,
+   "p4k": 60
+  },
+  {
+   "artist": "The Jesus Lizard",
+   "album": "Liar",
+   "y": 1992,
+   "am": {
+    "id": 1120149482,
+    "u": "https://music.apple.com/us/album/liar/1120149482",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/74/e9/17/74e91740-c91b-ebff-4170-d48cca314ab8/cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1992,
+    "n": "Liar",
+    "a": "The Jesus Lizard"
+   },
+   "x": 1,
+   "p4k": 58
+  },
+  {
+   "artist": "Brainiac",
+   "album": "Bonsai Superstar",
+   "y": 1994,
+   "am": {
+    "id": 1443717569,
+    "u": "https://music.apple.com/us/album/bonsai-superstar/1443717569",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/70/ed/12/70ed126d-cadd-c3e4-1e70-9b506fd7bf6e/00601501430220.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "Bonsai Superstar",
+    "a": "Brainiac"
+   },
+   "x": 1,
+   "p4k": 57
+  },
+  {
+   "artist": "Spiritualized",
+   "album": "Ladies and Gentlemen, We Are Floating in Space",
+   "y": 1997,
+   "am": {
+    "id": 1502476612,
+    "u": "https://music.apple.com/us/album/ladies-and-gentlemen-we-are-floating-in-space/1502476612",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/d1/b6/32d1b6a7-1ff3-212b-b85c-95cead2d7372/195081146409.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1997,
+    "n": "Ladies and gentlemen we are floating in space",
+    "a": "Spiritualized"
+   },
+   "x": 1,
+   "p4k": 55
+  },
+  {
+   "artist": "Weezer",
+   "album": "Pinkerton",
+   "y": 1996,
+   "am": {
+    "id": 1440898333,
+    "u": "https://music.apple.com/us/album/pinkerton/1440898333",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/a1/6d/1fa16d48-6522-9b8f-396c-1a84e92946d0/16UMGIM52973.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1996,
+    "n": "Pinkerton",
+    "a": "Weezer"
+   },
+   "x": 1,
+   "p4k": 53
+  },
+  {
+   "artist": "PJ Harvey",
+   "album": "Rid of Me",
+   "y": 1993,
+   "am": {
+    "id": 1440923277,
+    "u": "https://music.apple.com/us/album/rid-of-me/1440923277",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/62/47/276247bf-c8c4-8590-47c2-48b053c0c62a/00731451469626.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1993,
+    "n": "Rid of Me",
+    "a": "PJ Harvey"
+   },
+   "x": 1,
+   "p4k": 52
+  },
+  {
+   "artist": "Outkast",
+   "album": "Aquemini",
+   "y": 1998,
+   "am": {
+    "id": 1536669507,
+    "u": "https://music.apple.com/us/album/aquemini/1536669507",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/48/dd/0e48dd9a-07c9-46de-a838-b4ddb4e508a7/886448814191.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1998,
+    "n": "Aquemini",
+    "a": "Outkast"
+   },
+   "x": 1,
+   "p4k": 50
+  },
+  {
+   "artist": "Tom Waits",
+   "album": "Bone Machine",
+   "y": 1992,
+   "am": {
+    "id": 1695049294,
+    "u": "https://music.apple.com/us/album/bone-machine-2023-remaster/1695049294",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/44/49/5e4449f4-9cb5-1378-44aa-92f6f42a5419/23UMGIM74402.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1992,
+    "n": "Bone Machine (2023 Remaster)",
+    "a": "Tom Waits"
+   },
+   "x": 1,
+   "p4k": 49
+  },
+  {
+   "artist": "Portishead",
+   "album": "Dummy",
+   "y": 1994,
+   "am": {
+    "id": 1440653096,
+    "u": "https://music.apple.com/us/album/dummy/1440653096",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/71/93/c1719342-df7d-e9c5-c87c-53dae5afb289/00042282855329.rgb.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1994,
+    "n": "Dummy",
+    "a": "Portishead"
+   },
+   "x": 1,
+   "p4k": 48
+  },
+  {
+   "artist": "Oval",
+   "album": "94diskont",
+   "y": 1995,
+   "am": {
+    "id": 5506844,
+    "u": "https://music.apple.com/us/album/94-diskont/5506844",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8b/4c/22/8b4c2238-59d8-fd11-394a-89d6346c2ab7/dj.txpkedlp.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1995,
+    "n": "94 Diskont",
+    "a": "Oval"
+   },
+   "x": 1,
+   "p4k": 47
+  },
+  {
+   "artist": "Godspeed You! Black Emperor",
+   "album": "F# A# Infinity",
+   "y": 1998,
+   "x": 1,
+   "p4k": 45
+  },
+  {
+   "artist": "Boredoms",
+   "album": "Super Ae",
+   "y": 1998,
+   "x": 1,
+   "p4k": 44
+  },
+  {
+   "artist": "R.E.M.",
+   "album": "Automatic for the People",
+   "y": 1992,
+   "am": {
+    "id": 1440949853,
+    "u": "https://music.apple.com/us/album/automatic-for-the-people/1440949853",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/d9/e2/fbd9e203-818c-06cf-405d-8906f2eae6ec/00888072396258.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1992,
+    "n": "Automatic For The People",
+    "a": "R.E.M."
+   },
+   "x": 1,
+   "p4k": 43
+  },
+  {
+   "artist": "Fugazi",
+   "album": "Red Medicine",
+   "y": 1995,
+   "am": {
+    "id": 49250097,
+    "u": "https://music.apple.com/us/album/red-medicine/49250097",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/6b/19/cc/6b19cc56-cc22-7333-f0fc-11b668f40a30/dj.ejuowjfc.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1995,
+    "n": "Red Medicine",
+    "a": "Fugazi"
+   },
+   "x": 1,
+   "p4k": 42
+  },
+  {
+   "artist": "Yo La Tengo",
+   "album": "Painful",
+   "y": 1993,
+   "am": {
+    "id": 1589240889,
+    "u": "https://music.apple.com/us/album/painful/1589240889",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/4c/0d/a04c0d02-b4cc-b375-6716-f7541a3daf70/744861006930.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1993,
+    "n": "Painful",
+    "a": "Yo La Tengo"
+   },
+   "x": 1,
+   "p4k": 41
+  },
+  {
+   "artist": "Aphex Twin",
+   "album": "The Richard D. James Album",
+   "y": 1996,
+   "am": {
+    "id": 281111401,
+    "u": "https://music.apple.com/us/album/richard-d-james-album/281111401",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/bc/20/6b/mzi.nhqretkn.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1996,
+    "n": "Richard D. James Album",
+    "a": "Aphex Twin"
+   },
+   "x": 1,
+   "p4k": 40
+  },
+  {
+   "artist": "The Olivia Tremor Control",
+   "album": "Dusk at Cubist Castle",
+   "y": 1996,
+   "am": {
+    "id": 375351701,
+    "u": "https://music.apple.com/us/album/music-from-the-unrealized-film-script-dusk-at-cubist-castle/375351701",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/e5/9d/mzi.kfwsfgnf.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1996,
+    "n": "Music From The Unrealized Film Script: Dusk At Cubist Castle",
+    "a": "The Olivia Tremor Control"
+   },
+   "x": 1,
+   "p4k": 39
+  },
+  {
+   "artist": "The Jesus Lizard",
+   "album": "Goat",
+   "y": 1991,
+   "am": {
+    "id": 1120152897,
+    "u": "https://music.apple.com/us/album/goat-remaster-reissue/1120152897",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/97/32/da97329e-8552-6843-b84f-3c71306fc348/cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1991,
+    "n": "Goat (Remaster / Reissue)",
+    "a": "The Jesus Lizard"
+   },
+   "x": 1,
+   "p4k": 38
+  },
+  {
+   "artist": "Magnetic Fields",
+   "album": "69 Love Songs",
+   "y": 1999,
+   "am": {
+    "id": 1839158450,
+    "u": "https://music.apple.com/us/album/69-love-songs/1839158450",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/58/a5/c358a5e7-f4de-b068-e831-fb2ac7de53d2/57123.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1999,
+    "n": "69 Love Songs",
+    "a": "The Magnetic Fields"
+   },
+   "x": 1,
+   "p4k": 37
+  },
+  {
+   "artist": "Wu-Tang Clan",
+   "album": "Enter the Wu-Tang (36 Chambers)",
+   "y": 1993,
+   "am": {
+    "id": 1746566237,
+    "u": "https://music.apple.com/us/album/enter-the-wu-tang-36-chambers/1746566237",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/20/1f/8c201f03-7617-2d8b-3d8d-e0ba2d55041b/196872123784.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1993,
+    "n": "Enter the Wu-Tang (36 Chambers)",
+    "a": "Wu-Tang Clan"
+   },
+   "x": 1,
+   "p4k": 36
+  },
+  {
+   "artist": "Boards of Canada",
+   "album": "Music Has the Right to Children",
+   "y": 1998,
+   "am": {
+    "id": 281116024,
+    "u": "https://music.apple.com/us/album/music-has-the-right-to-children/281116024",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1998,
+    "n": "Music Has the Right to Children",
+    "a": "Boards of Canada"
+   },
+   "x": 1,
+   "p4k": 35
+  },
+  {
+   "artist": "Beastie Boys",
+   "album": "Check Your Head",
+   "y": 1992,
+   "am": {
+    "id": 724690226,
+    "u": "https://music.apple.com/us/album/check-your-head/724690226",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/23/ab/f0/23abf094-b6b6-9339-c1e2-9589cb24c152/00077779893850.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1992,
+    "n": "Check Your Head",
+    "a": "Beastie Boys"
+   },
+   "x": 1,
+   "p4k": 34
+  },
+  {
+   "artist": "Nas",
+   "album": "Illmatic",
+   "y": 1994,
+   "am": {
+    "id": 856131729,
+    "u": "https://music.apple.com/us/album/illmatic/856131729",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1994,
+    "n": "Illmatic",
+    "a": "Nas"
+   },
+   "x": 1,
+   "p4k": 33
+  },
+  {
+   "artist": "The Notorious B.I.G.",
+   "album": "Ready to Die",
+   "y": 1994,
+   "am": {
+    "id": 204669326,
+    "u": "https://music.apple.com/us/album/ready-to-die-the-remaster/204669326",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/5b/0e/505b0e6f-cb2d-df8f-58df-02a8d8e61c59/075679456762.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1994,
+    "n": "Ready to Die (The Remaster)",
+    "a": "The Notorious B.I.G."
+   },
+   "x": 1,
+   "p4k": 32
+  },
+  {
+   "artist": "Wilco",
+   "album": "Summerteeth",
+   "y": 1999,
+   "am": {
+    "id": 926190405,
+    "u": "https://music.apple.com/us/album/summerteeth/926190405",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/31/22/e031227f-2d7c-79ae-c4df-7e3c23cbd4db/093624728269.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1999,
+    "n": "Summerteeth",
+    "a": "Wilco"
+   },
+   "x": 1,
+   "p4k": 31
+  },
+  {
+   "artist": "Liz Phair",
+   "album": "Exile in Guyville",
+   "y": 1993,
+   "am": {
+    "id": 1589236833,
+    "u": "https://music.apple.com/us/album/exile-in-guyville-2018-remaster/1589236833",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f0/96/e6/f096e697-a41a-2ec3-e48e-754b4f85aada/744861111450.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1993,
+    "n": "Exile In Guyville (2018 Remaster)",
+    "a": "Liz Phair"
+   },
+   "x": 1,
+   "p4k": 30
+  },
+  {
+   "artist": "Modest Mouse",
+   "album": "The Lonesome Crowded West",
+   "y": 1997,
+   "am": {
+    "id": 6827360076,
+    "u": "https://music.apple.com/us/album/the-lonesome-crowded-west/6827360076",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/4f/fb/e74ffbb4-f2ad-dac4-c11e-efd0d9555901/00842812148750_Cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1997,
+    "n": "The Lonesome Crowded West",
+    "a": "Modest Mouse"
+   },
+   "x": 1,
+   "p4k": 29
+  },
+  {
+   "artist": "Pixies",
+   "album": "Bossanova",
+   "y": 1990,
+   "am": {
+    "id": 1025319099,
+    "u": "https://music.apple.com/us/album/bossanova/1025319099",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/9b/c3/689bc3f6-b6b9-f926-ccf9-4ff34cb942c8/652637001037.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1990,
+    "n": "Bossanova",
+    "a": "Pixies"
+   },
+   "x": 1,
+   "p4k": 28
+  },
+  {
+   "artist": "Guided by Voices",
+   "album": "Alien Lanes",
+   "y": 1995,
+   "am": {
+    "id": 1589230315,
+    "u": "https://music.apple.com/us/album/alien-lanes/1589230315",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/b8/11/acb8111f-58b4-7fee-b8f1-3524c9d09bf8/744861012337.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1995,
+    "n": "Alien Lanes",
+    "a": "Guided By Voices"
+   },
+   "x": 1,
+   "p4k": 27
+  },
+  {
+   "artist": "Weezer",
+   "album": "Weezer",
+   "y": 1994,
+   "am": {
+    "id": 1890580956,
+    "u": "https://music.apple.com/us/album/weezer-2024-remaster/1890580956",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/f8/ab/98f8ab48-2bb6-ef63-4061-404459b02202/16UMGIM52971.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1994,
+    "n": "Weezer (2024 Remaster)",
+    "a": "Weezer"
+   },
+   "x": 1,
+   "p4k": 26
+  },
+  {
+   "artist": "Built to Spill",
+   "album": "There's Nothing Wrong With Love",
+   "y": 1994,
+   "am": {
+    "id": 41757310,
+    "u": "https://music.apple.com/us/album/theres-nothing-wrong-with-love/41757310",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a9/e9/dd/a9e9ddb0-9bf0-4e16-7b26-4c582a65e913/s05.iqrwugdd.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "There's Nothing Wrong with Love",
+    "a": "Built to Spill"
+   },
+   "x": 1,
+   "p4k": 24
+  },
+  {
+   "artist": "The Beta Band",
+   "album": "The Three EPs",
+   "y": 1999,
+   "am": {
+    "id": 1339273695,
+    "u": "https://music.apple.com/us/album/the-three-e-p-s/1339273695",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/77/03/b7770399-4054-a936-f784-2ef4a2cd5579/5060525434150_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1998,
+    "n": "The Three E.P.'s",
+    "a": "The Beta Band"
+   },
+   "x": 1,
+   "p4k": 23
+  },
+  {
+   "artist": "Björk",
+   "album": "Homogenic",
+   "y": 1997,
+   "am": {
+    "id": 20833577,
+    "u": "https://music.apple.com/us/album/homogenic/20833577",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/bd/d0/7fbdd0e0-c588-ef4b-a6dd-4dca21f8b41f/081227607364.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1997,
+    "n": "Homogenic",
+    "a": "Björk"
+   },
+   "x": 1,
+   "p4k": 21
+  },
+  {
+   "artist": "Beck",
+   "album": "Odelay",
+   "y": 1996,
+   "am": {
+    "id": 1510827144,
+    "u": "https://music.apple.com/us/album/odelay/1510827144",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7f/cd/e2/7fcde2a5-93be-d7ed-a015-6969298b5d96/19UM1IM00477.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1996,
+    "n": "Odelay",
+    "a": "Beck"
+   },
+   "x": 1,
+   "p4k": 19
+  },
+  {
+   "artist": "Public Enemy",
+   "album": "Fear of a Black Planet",
+   "y": 1990,
+   "am": {
+    "id": 1440837282,
+    "u": "https://music.apple.com/us/album/fear-of-a-black-planet/1440837282",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/56/ff/5f56ff7b-71b3-3e5f-208a-3b20d96bb4b0/06UMGIM21173.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1990,
+    "n": "Fear of a Black Planet",
+    "a": "Public Enemy"
+   },
+   "x": 1,
+   "p4k": 17
+  },
+  {
+   "artist": "Slint",
+   "album": "Spiderland",
+   "y": 1991,
+   "am": {
+    "id": 295785324,
+    "u": "https://music.apple.com/us/album/spiderland/295785324",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/d0/8b/a1d08b04-058e-c82a-06b2-2b722ee50574/mzi.ufdnaayh.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1991,
+    "n": "Spiderland",
+    "a": "Slint"
+   },
+   "x": 1,
+   "p4k": 12
+  },
+  {
+   "artist": "Talk Talk",
+   "album": "Laughing Stock",
+   "y": 1991,
+   "am": {
+    "id": 1444218854,
+    "u": "https://music.apple.com/us/album/laughing-stock/1444218854",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/d3/44/4ed34448-31df-5d76-5043-77c1dc257575/00042284771726.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1991,
+    "n": "Laughing Stock",
+    "a": "Talk Talk"
+   },
+   "x": 1,
+   "p4k": 11
+  },
+  {
+   "artist": "Guided by Voices",
+   "album": "Bee Thousand",
+   "y": 1994,
+   "am": {
+    "id": 280175064,
+    "u": "https://music.apple.com/us/album/bee-thousand/280175064",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/64/8c/30648c51-8175-bd35-06df-2f93614c24ba/mzi.yujsojxq.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "Bee Thousand",
+    "a": "Guided By Voices"
+   },
+   "x": 1,
+   "p4k": 10
+  },
+  {
+   "artist": "Bonnie \"Prince\" Billy",
+   "album": "I See a Darkness",
+   "y": 1999,
+   "am": {
+    "id": 280377293,
+    "u": "https://music.apple.com/us/album/i-see-a-darkness/280377293",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d9/87/5c/d9875cb2-93fb-c5d4-0db1-220a75c3c803/781484802228.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1999,
+    "n": "I See a Darkness",
+    "a": "Bonnie \"Prince\" Billy"
+   },
+   "x": 1,
+   "p4k": 9
+  },
+  {
+   "artist": "DJ Shadow",
+   "album": "Endtroducing.....",
+   "y": 1996,
+   "am": {
+    "id": 1660485817,
+    "u": "https://music.apple.com/us/album/endtroducing/1660485817",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0d/14/6d/0d146d5c-44c5-22e2-c596-2242180f4774/5400863103361_cover.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1996,
+    "n": "Endtroducing.....",
+    "a": "DJ Shadow"
+   },
+   "x": 1,
+   "p4k": 7
+  },
+  {
+   "artist": "The Flaming Lips",
+   "album": "The Soft Bulletin",
+   "y": 1999,
+   "am": {
+    "id": 1247942375,
+    "u": "https://music.apple.com/us/album/the-soft-bulletin/1247942375",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/cc/ca/dacccae4-4f00-f451-6051-46d04a7d5099/093624911791.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1999,
+    "n": "The Soft Bulletin",
+    "a": "The Flaming Lips"
+   },
+   "x": 1,
+   "p4k": 3
+  },
+  {
+   "artist": "My Bloody Valentine",
+   "album": "Loveless",
+   "y": 1991,
+   "am": {
+    "id": 1556921230,
+    "u": "https://music.apple.com/us/album/loveless/1556921230",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/e1/51/4ce15131-7ac5-daf5-bf62-0202f27d691d/887830015998.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1991,
+    "n": "loveless",
+    "a": "my bloody valentine"
+   },
+   "x": 1,
+   "p4k": 2
   }
  ]
 }
