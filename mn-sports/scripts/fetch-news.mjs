@@ -13,6 +13,7 @@ const FEEDS = [
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
   // Yahoo Sports MNUFC (https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest). Yahoo doesn't list its feed addresses,
   // so these are tried in order (first that works wins; the status line says which). The general soccer feeds are filtered by "match".
+  {team: "united", src: "Yahoo Probe", probe: 1, urls: ["https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", "https://sports.yahoo.com/soccer/mls/rss/", "https://sports.yahoo.com/soccer/rss/"]},
   {team: "united", src: "Yahoo Sports", match: /\b(minnesota|mnufc|loons)\b/i, urls: [
     "https://sports.yahoo.com/soccer/teams/minnesota/rss.xml", "https://sports.yahoo.com/soccer/teams/minnesota/rss", "https://sports.yahoo.com/soccer/mls/teams/minnesota/rss/",
     "https://sports.yahoo.com/mls/teams/minnesota/rss/", "https://sports.yahoo.com/soccer/teams/minnesota-united/rss/", "https://sports.yahoo.com/soccer/mls/rss/", "https://sports.yahoo.com/soccer/rss/"]},
@@ -70,8 +71,15 @@ async function main() {
         try {
           const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
           if (!r.ok) throw new Error("HTTP " + r.status);
-          list = parseFeed(await r.text());
+          const txt = await r.text();
+          list = parseFeed(txt);
+          const n0 = list.length;
           if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc));
+          if (f.probe) { // temporary: describe what came back
+            const hrefs = [...new Set([...txt.matchAll(/href="([^"]*(?:articles|news)\/[^"]+\.html)"/g)].map(m => m[1]))];
+            errs.push(`${url.replace(/^https:\/\/[^/]+/, "")} ${r.headers.get("content-type")} ${txt.length}b items=${n0} kept=${list.length} articleLinks=${hrefs.length} [${hrefs.slice(0, 4).join(" ")}] dates=${(txt.match(/"(?:datePublished|pubtime|published_time|publishedAt)"\s*:\s*"?[^",}]{0,30}/g) || []).slice(0, 3).join(" ")}`);
+            list = []; continue;
+          }
           if (!list.length) throw new Error("no items found");
           if (f.urls) note = " from " + url;
           break;
