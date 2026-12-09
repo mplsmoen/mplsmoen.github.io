@@ -59,8 +59,8 @@ a.g:hover{background:var(--panel2)}
 .sp{width:18px;height:18px;display:block}
 .chip .sp{width:15px;height:15px}
 .time{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:14px}
-.badge{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:3px 7px;font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.3px;color:#fff;background:var(--c);white-space:nowrap;justify-self:start}
-.badge small{font:600 10.5px/1 Barlow,sans-serif;text-transform:uppercase;opacity:.85;letter-spacing:.3px}
+.badge{display:inline-flex;align-items:baseline;gap:5px;font-weight:600;white-space:nowrap;justify-self:start;min-width:0}
+.badge small{font-size:12.5px;font-weight:500;color:var(--ink3)}
 .opp{min-width:0}
 .opp b{font-weight:600}
 .opp .va{color:var(--ink3);margin-right:5px;font-size:13px}
@@ -144,7 +144,7 @@ function row(g, team) {
   return `<a class="g ${g.x ? 'x' : ''}" href="${esc(g.u)}" target="_blank" rel="noopener">
     ${ICON[team.s] || '<span></span>'}
     <span class="time">${g.nt ? '' : fmtTime(d)}</span>
-    <span class="badge" style="--c:${team.c}">${esc(team.name)}<small>${team.g}</small></span>
+    <span class="badge">${esc(team.name)}<small>${team.g}</small></span>
     <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b>${g.c ? '<span class="conf">*</span>' : ''}</span>
     <span class="res">${res}</span>
   </a>`;
