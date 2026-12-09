@@ -11,10 +11,10 @@ const MP = 'https://www.maxpreps.com';
 export const TEAMS = [
   // c = badge color (school colors from MaxPreps; Roosevelt girls use the gold so the two Roosevelt teams differ)
   { id: 'slp',  name: 'St. Louis Park',    short: 'SLP',   g: 'Boys',  c: '#CC4E10', school: '/mn/st-louis-park/st-louis-park-orioles/',          path: 'basketball/schedule/' },
-  { id: 'mha',  name: 'Minnehaha Academy', short: 'MA',    g: 'Boys',  c: '#CC0022', school: '/mn/minneapolis/minnehaha-academy-red-hawks/',      path: 'basketball/schedule/' },
+  { id: 'mha',  name: 'Minnehaha Academy', short: 'MA',    g: 'Boys',  c: '#1D4F91', school: '/mn/minneapolis/minnehaha-academy-red-hawks/',      path: 'basketball/schedule/' },
   { id: 'rsb',  name: 'Roosevelt',         short: 'ROOS',  g: 'Boys',  c: '#8F0018', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/schedule/' },
   { id: 'rsg',  name: 'Roosevelt',         short: 'ROOS',  g: 'Girls', c: '#C8880A', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/girls/schedule/' },
-  { id: 'rich', name: 'Richfield',         short: 'RICH',  g: 'Boys',  c: '#1D4F91', school: '/mn/richfield/richfield-spartans/',                 path: 'basketball/schedule/' },
+  { id: 'rich', name: 'Richfield',         short: 'RICH',  g: 'Boys',  c: '#CC0022', school: '/mn/richfield/richfield-spartans/',                 path: 'basketball/schedule/' },
 ];
 
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
