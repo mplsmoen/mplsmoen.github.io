@@ -99,7 +99,6 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 
 <script>
 const TZ = 'America/Chicago';
-const RECENT_DAYS = 7;           // past games shown before "show earlier"
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -148,7 +147,6 @@ function render() {
   const games = data.games.filter(g => !off.has(g.t));
   const now = new Date();
   const today = dayKey(now), tomorrow = dayKey(new Date(now.getTime() + 864e5));
-  const cutoff = dayKey(new Date(now.getTime() - RECENT_DAYS * 864e5));
 
   const days = new Map();
   for (const g of games) {
@@ -157,7 +155,9 @@ function render() {
     days.get(k).push(g);
   }
   const keys = [...days.keys()].sort();
-  const hidden = showAll ? [] : keys.filter(k => k < cutoff);
+  // past games: only the most recent day that had games (usually yesterday); older ones behind "show earlier"
+  const lastPast = keys.filter(k => k < today).pop();
+  const hidden = showAll ? [] : keys.filter(k => k < today && k !== lastPast);
   const nHidden = hidden.reduce((n, k) => n + days.get(k).length, 0);
 
   let html = nHidden ? `<button class="more" id="more">Show ${nHidden} earlier game${nHidden > 1 ? 's' : ''}</button>` : '';
