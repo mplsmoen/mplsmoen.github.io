@@ -57,7 +57,7 @@
 59 | Enya | Watermark | 1988
 60 | Lou Reed | New York | 1989
 61 | Sea Hags | Sea Hags | 1989
-62 | Peter Gabriel | Peter Gabriel
+62 | Peter Gabriel | Peter Gabriel 3: Melt | 1980 | 986713177
 63 | Living Colour | Vivid | 1988
 64 | R.E.M. | Document | 1987
 66 | Janet Jackson | Control | 1986
