@@ -108,12 +108,16 @@ section.grp h2 .n{font:500 14px Barlow,sans-serif;color:var(--ink3);text-transfo
 .card .a a:hover,.card .m a:hover{color:var(--accent);text-decoration:underline}
 .card .m{color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .empty{color:var(--ink2);padding:24px 0}
-/* albums from Pitchfork's 1990s list that aren't favorited: a small badge on the cover */
+/* albums from the ranked lists (LISTS) that aren't favorited: a small badge on the cover */
 .card .tag{position:absolute;left:4px;bottom:4px;background:#111c;color:#fff;font:700 10px/1 Barlow,sans-serif;letter-spacing:.4px;padding:3px 4px 2px;border-radius:3px;pointer-events:none}
 .hov .tag{display:none}
 .card .l{font-size:12px;color:var(--accent);font-weight:600;margin-top:3px}
-.tog{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--ink2);cursor:pointer;user-select:none;white-space:nowrap}
-.tog input{accent-color:var(--accent);margin:0}
+.lists{display:grid}
+.tog{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;user-select:none}
+.tog:first-child{border-top:0}
+.tog input{accent-color:var(--accent);margin:0;width:15px;height:15px}
+.tog .c{color:var(--ink2);font-size:13px;font-weight:600}
+.tog .src{color:var(--ink3);font-size:12px;font-weight:400;display:block}
 footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding:18px 0 40px;margin-top:30px}
 footer a{color:var(--ink2)}
 @media (max-width:600px){
@@ -137,7 +141,6 @@ footer a{color:var(--ink2)}
   <div class="wrap">
     <div class="row">
       <input class="search" id="q" type="search" placeholder="Search artist, album, genre or year" aria-label="Search artist, album, genre or year">
-      <label class="tog" title="Albums from Pitchfork’s Top 100 Albums of the 1990s (2003) that aren’t favorited, marked P4K"><input type="checkbox" id="p4k"> Pitchfork ’90s</label>
     </div>
   </div>
 </div>
@@ -157,12 +160,17 @@ footer a{color:var(--ink2)}
       <div class="sub2">Favorited albums per artist</div>
       <ol class="top" id="top"></ol>
     </section>
+    <section class="box" id="listbox" hidden>
+      <h3>Lists</h3>
+      <div class="sub2">Albums not favorited are marked on the cover</div>
+      <div class="lists" id="lists"></div>
+    </section>
   </aside>
 </main>
 
 <footer>
   <div class="wrap">
-    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Genres are Apple Music’s. Covers marked P4K aren’t favorited: they’re from <a href="https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/" target="_blank" rel="noopener">Pitchfork’s Top 100 Albums of the 1990s</a> (2003).
+    Every album favorited in Apple Music, by year. Click a cover to open it in Apple Music; click an artist or genre to search for it. Genres are Apple Music’s. Covers marked P4K or AOTY aren’t favorited: they’re from <a href="https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/" target="_blank" rel="noopener">Pitchfork’s Top 100 Albums of the 1990s</a> (2003) or <a href="https://www.albumoftheyear.org/ratings/6-highest-rated/1980s/1" target="_blank" rel="noopener">Album of the Year’s highest rated albums of the 1980s</a>.
     · <a href="../">Best albums of the year</a>
   </div>
 </footer>
@@ -188,6 +196,14 @@ $("theme").onclick = () => {
 };
 
 let albums = [], favs = 0;
+// Ranked lists mixed in by favorites.mjs (album key = rank); albums not favorited have x: 1. Each can be hidden (remembered).
+const LISTS = [
+  {k: "p4k", tag: "P4K", name: "Pitchfork ’90s", src: "Top 100 Albums of the 1990s (2003)", words: "p4k pitchfork"},
+  {k: "aoty", tag: "AOTY", name: "AOTY ’80s", src: "Album of the Year: highest rated", words: "aoty album of the year"},
+];
+const on = {};
+for (const l of LISTS) on[l.k] = store.get("fav-" + l.k, true);
+const visible = a => !a.x || LISTS.some(l => a[l.k] && on[l.k]);
 
 const yearOf = a => a.y || a.am && a.am.y || 0; // a.y: the year from the library export (albums.txt)
 const GENRE = {"Rock y Alternativo": "Alternative"}; // Apple sometimes labels a genre in another language
@@ -203,13 +219,13 @@ function card(a) {
   const g = genreOf(a);
   const href = esc(link(a)), label = `${esc(a.album)} by ${esc(a.artist)} on Apple Music`;
   return `<div class="card" id="al-${a.i}" data-i="${a.i}">
-    <a class="cv" href="${href}" target="_blank" rel="noopener" aria-label="${label}">${cover}${a.x ? `<span class="tag">P4K</span>` : ""}</a>
+    <a class="cv" href="${href}" target="_blank" rel="noopener" aria-label="${label}">${cover}${a.x ? `<span class="tag">${LISTS.filter(l => a[l.k]).map(l => l.tag).join(" · ")}</span>` : ""}</a>
     <div class="hov">
       <a class="cv" href="${href}" target="_blank" rel="noopener" title="Open in Apple Music${a.am ? "" : " (search)"}" tabindex="-1" aria-hidden="true">${cover}<span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></a>
       <div class="t">${esc(a.album)}</div>
       <div class="a"><a href="#" data-q="${esc(a.artist)}" title="Search for ${esc(a.artist)}">${esc(a.artist)}</a></div>
       <div class="m">${g !== "Unknown" ? `<a href="#" data-q="${esc(g)}" title="Search for ${esc(g)}">${esc(g)}</a>` : ""}</div>
-      ${a.p4k ? `<div class="l">Pitchfork ’90s #${a.p4k}${a.x ? " · not favorited" : ""}</div>` : ""}
+      ${LISTS.filter(l => a[l.k]).map(l => `<div class="l">${l.name} #${a[l.k]}${a.x ? " · not favorited" : ""}</div>`).join("")}
     </div></div>`;
 }
 
@@ -257,22 +273,27 @@ function renderTop() {
 function render() {
   const sq = s => fold(s).replace(/\s*&\s*/g, " and ").replace(/\s+/g, " "); // "&" finds "and" and back
   const q = sq($("q").value.trim());
-  const shown = $("p4k").checked ? albums : albums.filter(a => !a.x);
-  const list = q ? shown.filter(a => sq(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a) + (a.p4k ? " p4k pitchfork" : "")).includes(q)) : shown;
+  const shown = albums.filter(visible);
+  const list = q ? shown.filter(a => sq(a.artist + " " + a.album + " " + genreOf(a) + " " + yearOf(a) + LISTS.map(l => a[l.k] ? " " + l.words : "").join("")).includes(q)) : shown;
   const gs = groups(list);
   const artists = new Set(list.map(a => sortKey(a.artist))).size;
   $("sum").textContent = q
     ? `${list.length} of ${shown.length} albums match`
-    : `${shown.length} albums by ${artists} artists` + (shown.length > favs ? ` (${favs} favorites + ${shown.length - favs} from Pitchfork’s ’90s list)` : "");
+    : `${shown.length} albums by ${artists} artists` + (shown.length > favs ? ` (${favs} favorites + ${shown.length - favs} from lists)` : "");
   $("out").innerHTML = gs.length ? gs.map(g => `<section class="grp"><h2>${esc(g.k)}<span class="n">${g.items.length} album${g.items.length === 1 ? "" : "s"}</span></h2>
     <div class="grid">${g.items.map(card).join("")}</div></section>`).join("")
     : `<p class="empty">No albums match “${esc($("q").value)}”.</p>`;
 }
 
 $("q").oninput = render;
-// Pitchfork's 1990s list: shown unless switched off (remembered)
-$("p4k").checked = store.get("fav-p4k", true);
-$("p4k").onchange = () => { store.set("fav-p4k", $("p4k").checked); render(); };
+// Lists box (under Most-favorited artists): one checkbox per list, with how many of its albums are favorited
+function renderLists() {
+  const ls = LISTS.map(l => ({...l, all: albums.filter(a => a[l.k]).length, fav: albums.filter(a => a[l.k] && !a.x).length})).filter(l => l.all);
+  $("lists").innerHTML = ls.map(l => `<label class="tog" title="${esc(l.all - l.fav)} albums not favorited, marked ${esc(l.tag)}"><input type="checkbox" data-k="${l.k}"${on[l.k] ? " checked" : ""}>
+    <span>${esc(l.name)}<span class="src">${esc(l.src)}</span></span><span class="c" title="${l.fav} of ${l.all} favorited">${l.fav}/${l.all}</span></label>`).join("");
+  $("listbox").hidden = !ls.length;
+}
+$("lists").addEventListener("change", e => { const k = e.target.dataset.k; on[k] = e.target.checked; store.set("fav-" + k, on[k]); render(); });
 $("out").addEventListener("mouseover", e => {
   const c = e.target.closest(".card"); if (!c || c.dataset.fit) return;
   c.dataset.fit = 1;
@@ -290,7 +311,7 @@ fetch("albums.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   albums = d.albums.map((a, i) => ({...a, i}));
   const fav = albums.filter(a => !a.x), ys = fav.map(yearOf).filter(Boolean);
   favs = fav.length;
-  $("p4k").parentNode.hidden = favs === albums.length;
+  renderLists();
   $("sub").textContent = ys.length ? `${favs} albums, ${Math.min(...ys)}–${Math.max(...ys)}` : "";
   renderRandom();
   renderTop();
