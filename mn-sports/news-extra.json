@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-09T04:18:33.080Z",
+ "updated": "2026-12-09T06:04:31.504Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15"
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "#2 Illinois cruises to a 91-77 win over Minnesota at the Barn",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41909/2-illinois-cruises-to-a-91-77-win-over-minnesota-at-the-barn",
-   "ts": "2026-12-09T03:26:16.000Z",
-   "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
-   "ts": "2026-12-08T23:50:00.000Z",
-   "desc": "A chance to storm the court!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild’s top line struggles, team no-shows in loss to Oilers: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7848944/2026/12/09/wild-oilers-top-line-takeaways/",
+   "ts": "2026-12-09T05:06:09.000Z",
+   "desc": "Part of the pain stems from being dominated by players other than Edmonton's big three of Connor McDavid, Leon Draisaitl and Evan Bouchard.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08235840/2026-12-09T021950Z_1638676027_MT1USATODAY30547138_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MINNESOTA-WILD-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -295,6 +284,26 @@
    "by": "gophernation"
   },
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers at Michigan State to open the Big Ten season",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41904/open-thread-gophers-at-michigan-state-to-open-the-big-ten-season",
+   "ts": "2026-12-02T23:15:00.000Z",
+   "desc": "Now with Cade Tyson!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY28266699585931049.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 12",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41968/2026-minnesota-golden-gophers-in-the-nfl-week-12",
+   "ts": "2026-12-02T22:18:00.000Z",
+   "desc": "Week 12 returned to the injury loaded season we had seen prior. Several former Gophers were inactive with injuries including several big names. Boye Mafe continues to have a great season for the Bengals, and offensively things were quiet this week. Atlanta Falcons Week 12 @ Minnesota Vikings Week 13 vs Detroit Lions Terell Smith—CB […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2304109639.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
@@ -329,15 +338,6 @@
    "ts": "2026-12-02T12:00:39.000Z",
    "desc": "The 25-year-old right-hander said he's never felt more comfortable in his own jersey than he does with the Twins.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01185614/GettyImages-2296661824-scaled-e1796169405725.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild snap recent funk with 'greasy' 5-4 overtime win over Ducks: 'We just kept coming back'",
-   "url": "https://www.nytimes.com/athletic/7830281/2026/12/02/wild-kaprizov-brink-ducks-takeaways/",
-   "ts": "2026-12-02T11:01:22.000Z",
-   "desc": "Minnesota snapped a three-game losing streak with a much-needed victory on Tuesday night.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02025341/2026-12-02T024155Z_1210259381_MT1USATODAY30492823_RTRMADP_3_NHL-MINNESOTA-WILD-AT-ANAHEIM-DUCKS-scaled.jpg"
   },
   {
    "team": "twins",
