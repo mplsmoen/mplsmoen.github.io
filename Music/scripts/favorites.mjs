@@ -98,7 +98,7 @@ async function main() {
   }
   // Ranked lists (e.g. Pitchfork's 1990s top 100): a listed album already favorited gets its rank (p4k);
   // the others are added after the favorites with x: 1 (not favorited), so the page can mark them
-  const key = s => flat(s).replace(/^the /, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+  const key = s => flat(s).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/^the /, "").replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
   const same = (a, b) => key(a.artist) === key(b.artist) && (key(a.album) === key(b.album) || sim(a.album, b.album) >= 0.85);
   for (const [file, tag] of LISTS) {
     let rows = [];

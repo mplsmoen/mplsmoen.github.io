@@ -17,7 +17,7 @@
 88 | Wilco | Being There | 1996
 87 | GZA | Liquid Swords | 1995
 86 | Destroyer | City of Daughters | 1998
-85 | Massive Attack | Blue Lines | 1991
+85 | Massive Attack | Blue Lines | 1991 | 715864097
 84 | Company Flow | Funcrusher Plus | 1997
 83 | Pixies | Trompe le Monde | 1991
 82 | Sonic Youth | Goo | 1990
@@ -63,7 +63,7 @@
 42 | Fugazi | Red Medicine | 1995
 41 | Yo La Tengo | Painful | 1993
 40 | Aphex Twin | The Richard D. James Album | 1996
-39 | Olivia Tremor Control | Dusk at Cubist Castle | 1996
+39 | The Olivia Tremor Control | Dusk at Cubist Castle | 1996 | 375351701
 38 | The Jesus Lizard | Goat | 1991
 37 | Magnetic Fields | 69 Love Songs | 1999
 36 | Wu-Tang Clan | Enter the Wu-Tang (36 Chambers) | 1993
@@ -76,7 +76,7 @@
 29 | Modest Mouse | The Lonesome Crowded West | 1997
 28 | Pixies | Bossanova | 1990
 27 | Guided by Voices | Alien Lanes | 1995
-26 | Weezer | Weezer | 1994
+26 | Weezer | Weezer | 1994 | 1890580956
 25 | Yo La Tengo | I Can Hear the Heart Beating as One | 1997
 24 | Built to Spill | There's Nothing Wrong With Love | 1994
 23 | The Beta Band | The Three EPs | 1999
