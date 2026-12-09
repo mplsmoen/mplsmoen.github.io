@@ -17,7 +17,7 @@
   color-scheme:dark;
 }
 :root[data-theme="light"]{
-  --bg:#f6f4f0; --panel:#ffffff; --panel2:#f0ede7; --line:#e2ddd4;
+  --bg:#ffffff; --panel:#ffffff; --panel2:#f4f4f5; --line:#e4e4e7;
   --ink:#1c1b1a; --ink2:#5d5a55; --ink3:#8b8780;
   --accent:#c85f17; --win:#22894a; --loss:#c23b35;
   color-scheme:light;
@@ -53,11 +53,11 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .day h2 em{font:600 12px/1 Barlow,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.6px;background:var(--accent);color:#fff;border-radius:4px;padding:3px 6px}
 .day.past h2{color:var(--ink2)}
 .list{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.g{display:grid;grid-template-columns:64px 104px minmax(0,1fr) auto;align-items:center;gap:12px;padding:8px 14px;border-top:1px solid var(--line)}
+.g{display:grid;grid-template-columns:64px 190px minmax(0,1fr) auto;align-items:center;gap:12px;padding:8px 14px;border-top:1px solid var(--line)}
 .g:first-child{border-top:0}
 a.g:hover{background:var(--panel2)}
 .time{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:14px}
-.badge{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:3px 7px;font:700 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;color:#fff;background:var(--c);white-space:nowrap;justify-self:start}
+.badge{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:3px 7px;font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.3px;color:#fff;background:var(--c);white-space:nowrap;justify-self:start}
 .badge small{font:600 10.5px/1 Barlow,sans-serif;text-transform:uppercase;opacity:.85;letter-spacing:.3px}
 .opp{min-width:0}
 .opp b{font-weight:600}
@@ -106,7 +106,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 // theme
 const root = document.documentElement;
 const setTheme = t => { root.dataset.theme = t; localStorage.setItem('hoops-theme', t); };
-setTheme(localStorage.getItem('hoops-theme') || 'dark');
+setTheme(localStorage.getItem('hoops-theme') || 'light');
 $('#theme').onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
 
 let data, showAll = false;
@@ -136,7 +136,7 @@ function row(g, team) {
     : d < Date.now() - 3 * 3600e3 ? '<span class="na">no score</span>' : '';
   return `<a class="g ${g.x ? 'x' : ''}" href="${esc(g.u)}" target="_blank" rel="noopener">
     <span class="time">${fmtTime(d)}</span>
-    <span class="badge" style="--c:${team.c}">${esc(team.short)}<small>${team.g}</small></span>
+    <span class="badge" style="--c:${team.c}">${esc(team.name)}<small>${team.g}</small></span>
     <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b>${g.c ? '<span class="conf">*</span>' : ''}</span>
     <span class="res">${res}</span>
   </a>`;
