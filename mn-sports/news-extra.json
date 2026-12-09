@@ -1,19 +1,18 @@
 {
- "updated": "2026-12-09T19:28:26.032Z",
+ "updated": "2026-12-09T19:29:35.379Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
   "united|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "united|Yahoo Probe": "error: /soccer/teams/minnesota/?tab=latest text/html; charset=utf-8 643670b items=0 kept=0 articleLinks=18 [/soccer/articles/minnesota-united-stars-meteoric-rise-191230144.html /soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html /articles/kilbane-urges-everton-repeat-mls-192000220.html /articles/loons-starting-offseason-roster-front-142100657.html] dates=; /soccer/mls/rss/ application/xml 289013b items=50 kept=50 articleLinks=18 [https://sports.yahoo.com/articles/nashville-sc-dethrones-messis-miami-234810127.html https://sports.yahoo.com/articles/mls-cup-winners-scores-results-103315240.html https://sports.yahoo.com/soccer/articles/st-louis-city-takes-advantage-230559060.html https://sports.yahoo.com/soccer/articles/mls-playoff-format-explained-16-192914252.html] dates=; /soccer/rss/ application/xml 242709b items=50 kept=50 articleLinks=3 [https://sports.yahoo.com/articles/arsenal-jose-mourinho-reveals-envies-112436580.html https://sports.yahoo.com/soccer/articles/declan-rice-signs-arsenal-contract-100543213.html https://sports.yahoo.com/sports-business/articles/want-10-bombshell-findings-man-110246659.html] dates=",
-  "united|Yahoo Sports": "error: /soccer/teams/minnesota/rss.xml HTTP 404; /soccer/teams/minnesota/rss HTTP 404; /soccer/mls/teams/minnesota/rss/ HTTP 404; /mls/teams/minnesota/rss/ HTTP 404; /soccer/teams/minnesota-united/rss/ HTTP 404; /soccer/mls/rss/ no items found; /soccer/rss/ no items found"
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Yahoo Sports": "ok 15"
  },
  "items": [
   {
@@ -133,6 +132,15 @@
    "by": "Blake Ruane"
   },
   {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-stars-meteoric-rise-191230144.html",
+   "title": "Minnesota United star's meteoric rise continues with US national team call-up",
+   "ts": "2026-12-07T19:12:30.000Z",
+   "desc": "Markanich becomes the first Loon since 2020 to represent the United States.",
+   "img": "https://s.yimg.com/lo/mysterio/api/3810d66a9bccc63a156bf51356e9a62bb0e21acec34f5badb0a7df400ac29d48/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbringmethesports_121%2F8bdec29c1f6c378a7454974b2169c7cb.jpg"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "NBA Power Rankings: Rockets, Spurs and Lakers get our top first-quarter grades",
@@ -140,6 +148,14 @@
    "ts": "2026-12-07T16:59:17.000Z",
    "desc": "Every team has passed the 20-games played milestone this season. That means it's time for us to hand out our marks for the first quarter.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07103401/261207-Kevin-Durant-scaled-e1796657728710.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-defender-anthony-markanich-163800193.html",
+   "title": "Minnesota United defender Anthony Markanich called up to U.S. team",
+   "ts": "2026-12-07T16:38:00.000Z",
+   "desc": "Minnesota United left back Anthony Markanich received a call-up Monday to participate in the U.S. men’s national team’s December training camp. The defender from Bourbonnais, Ill., has been an outstanding goal-scorer in MLS over the past two seasons, registering nine goals in each of the 2025 and 2026 seasons. Last summer, his prowess in front of goal, especially on set pieces, earned him a ..."
   },
   {
    "team": "wild",
@@ -369,6 +385,15 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
   },
   {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html",
+   "title": "Minnesota United re-sign midfielder Wil Trapp",
+   "ts": "2026-12-01T20:33:00.000Z",
+   "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: Re-signedMinnesota United FC have re-signed midfielder Wil Trapp through the 2027-28 season, the club announced Tuesday. Trapp was out of contract after the ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/131cf860e22f419239c7aa2a012eb9d632c1f7f26f4db22dbba3fd706ce20141/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F7390a2bc685125497d64557053c1b22b.png_up.jpg"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins' bullpen gets stronger with addition of Steven Okert: Sources",
@@ -520,6 +545,111 @@
    "ts": "2026-11-22T15:52:29.000Z",
    "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22100304/GettyImages-2305786080-scaled.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-roster-michael-boxall-180000502.html",
+   "title": "Minnesota United roster update: Michael Boxall, Wil Trapp in talks to return",
+   "ts": "2026-11-19T18:00:00.000Z",
+   "desc": "By MLSsoccer staffMinnesota United FC announced their year-end roster decisions on Thursday, confirming discussions to bring back defender Michael Boxall and midfielder Wil Trapp.The club legends are ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/7d202a189469c668778a807c852d1472efb4158b02697f4ea7fe23e151c36d55/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2Fa3df80992872a935a33fa3cd46b976f7.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-starting-offseason-roster-front-142100657.html",
+   "title": "Loons starting to make offseason roster and front-office decisions",
+   "ts": "2026-11-19T14:21:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/khaled-el-ahmad-set-back-163500078.html",
+   "title": "How Khaled El-Ahmad set back Minnesota United",
+   "ts": "2026-11-18T16:35:00.000Z",
+   "desc": "Khaled El-Ahmad’s seismic exit from the Loons went public on Aug. 20, but the outgoing Chief Soccer Officer did not leave Minnesota under the cloak of darkness. The next day, he was still milling around the club’s training grounds in Blaine. Before United’s training session that morning, El-Ahmad was saying goodbyes to staff, and his parting words came with a hopeful comparison. The Pioneer ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/6f163d21ec6f3f3de587897f99f1cc6ec78ef0dd34886e4c3831b1815e5d3b75/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2Ffbcd0a39bb27df2367b79714127c072b.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-fully-acquire-defender-164700113.html",
+   "title": "Minnesota United fully acquire defender Cherrion Valerius",
+   "ts": "2026-11-17T16:47:00.000Z",
+   "desc": "By Dylan ButlerTRANSFER TRACKER STATUS: Option exercised Minnesota United FC have exercised their permanent transfer option on defender Cherrion Valerius from NAC Breda of the Eerste Divisie, the cl...",
+   "img": "https://s.yimg.com/lo/mysterio/api/df8fc901db5017c715036de7c9aca665f604f890c71e56ebffcc0997af0e41f6/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F77a246e4a43389603a344759f837b7fb.png"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/minnesota-united-sign-drake-callender-190100823.html",
+   "title": "Minnesota United sign Drake Callender to contract extension",
+   "ts": "2026-11-16T19:01:00.000Z",
+   "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: ExtensionMinnesota United FC have signed goalkeeper Drake Callender to a new contract through the 2028-29 MLS season with an option for 2029-30, the club ann...",
+   "img": "https://s.yimg.com/lo/mysterio/api/b67447cfc69a871dfc2f10798ef345e5a6e14b6ab16ec877686055ce8abaeba7/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F289cd2ba3bc49737dd7bef386473956f.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-beat-san-jose-kept-021500158.html",
+   "title": "Loons beat San Jose but miss MLS Cup Playoffs",
+   "ts": "2026-11-08T02:15:00.000Z",
+   "desc": "Minnesota United did its part to make the MLS Cup Playoffs over the past three weeks, but the club’s poor performances from May to late September ultimately kept it out of the postseason. A 3-1 win Saturday over San Jose at Allianz Field gave the Loons nine points out of nine when they needed them most at the end of the season, but only nine of a possible 48 points from May to end of September ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/24554bd99c470b483aaa92c1ac1c4ff9ee2f42e31b5540531f219baa3a04dc6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2F4162b80994805a5458d08aa964257c45.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
+   "title": "How late surge made playoffs possible for Minnesota United",
+   "ts": "2026-11-06T21:23:00.000Z",
+   "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/uninspired-lafc-drops-regular-season-054039784.html",
+   "title": "Uninspired LAFC drops regular season home finale to Minnesota United FC",
+   "ts": "2026-11-02T05:40:39.000Z",
+   "desc": "Los Angeles looked flat and lacked energy, suffering a disappointing loss in front of the home fans.",
+   "img": "https://s.yimg.com/lo/mysterio/api/79eed70005cad783d6edd0890c98cab9aa24ddef31d059694353651c6c29c3e0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2F1f9c78311bc7b2cf11fb8b8cec04a515.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/tst-images-minnesota-united-fc-035939461.html",
+   "title": "TST Images: Minnesota United FC defeats LAFC, 3-1, at BMO Stadium",
+   "ts": "2026-11-02T03:59:39.000Z",
+   "desc": "LOS ANGELES – Minnesota United FC defeated LAFC, 3-1, at BMO Stadium on Nov.",
+   "img": "https://s.yimg.com/lo/mysterio/api/cf8a848139aed9c8f7995bc5c429aeaaba53ce3009154472aed51e774cdd9a0b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2F234bc89a33176c625996c3ac5545b969.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-dominate-lafc-3-1-034400572.html",
+   "title": "Loons dominate LAFC in 3-1 win, take playoff chances to Decision Day",
+   "ts": "2026-11-02T03:44:00.000Z",
+   "desc": "After Minnesota United lost all five of its games in September, the Loons’ MLS Cup Playoff chances looked kaput. But the Loons went unbeaten in October (2-0-3) and started November with a 3-1 win over LAFC on Sunday that keeps them in the playoff mix going into Decision Day. On the final day of the regular season, MNUFC will host San Jose at 6 p.m. Saturday at Allianz Field. “The season could ...",
+   "img": "https://s.yimg.com/lo/mysterio/api/34eeaaf3eb03d3f790efe3dab161a558373f5894ce699ef0bcf1a6886b454be7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2Fa44b2e4f2147dc97bf5a8b92b567e84d.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/loons-ceo-misses-mark-fan-182300411.html",
+   "title": "Loons new CEO misses mark on fan question about club roster spending",
+   "ts": "2026-10-31T18:23:00.000Z",
+   "desc": "Minnesota United at Los Angeles FC When: 7:30 p.m. CT Sunday Where: BMO Stadium, Los Angeles Stream: Apple TV Radio: KSTP-AM 1500 Weather: 67 degrees, overcast, 2 mph south wind Form: MNUFC (9-12-11, 38 points) has two wins in its last three matches with a 3-1 comeback over Sporting KC on Wednesday. LAFC (12-9-11, 47 points) is unbeaten in four with a 2-2 derby draw with L.A. Galaxy last ..."
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/everton-leading-race-sign-26-165000818.html",
+   "title": "Everton are leading the race to sign 26-year-old forward",
+   "ts": "2026-10-31T16:50:00.000Z",
+   "desc": "Kelvin Yeboah transfer latest as Everton weigh up Premier League striker optionKelvin Yeboah is emerging as a name to watch ahead of the January window, with talkSPORT reporting that the Minnesota Uni...",
+   "img": "https://s.yimg.com/lo/mysterio/api/6c5403cab2be7b72cf27cf80f833f52a97cc855ccd2e9115a1161b35a9b7d572/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fepl_index_articles_253%2F20cef2857460a8ae09a7e24fc2f7ecf9.jpg"
   }
  ]
 }
