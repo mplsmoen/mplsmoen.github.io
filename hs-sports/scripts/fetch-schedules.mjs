@@ -1,4 +1,4 @@
-// Reads each team's MaxPreps schedule page and writes hoops/schedule.json.
+// Reads each team's MaxPreps schedule page and writes hs-sports/schedule.json.
 // Games come from the page's schema.org JSON-LD (SportsEvent list); results from
 // the schedule table's links (aria-label "W 79-69 vs Kennedy, 12/8"), matched by
 // the contest id (?c=...) because the JSON-LD lags behind on scores.
