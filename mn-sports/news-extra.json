@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-09T08:29:23.652Z",
+ "updated": "2026-12-09T10:21:34.004Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
   "lynx|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Which goalie fights NHL players want to see, and why most involve Jordan Binnington",
+   "url": "https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/",
+   "ts": "2026-12-09T10:05:40.000Z",
+   "desc": "Binnington received by far the most individual votes in our player polling and also appeared in the most-desired matchup.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08143004/1209_NHLPlayerPoll-Goalies-Fight.png"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -320,15 +329,6 @@
    "ts": "2026-12-02T12:50:08.000Z",
    "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
-   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
-   "ts": "2026-12-02T12:01:52.000Z",
-   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
   },
   {
    "team": "twins",
