@@ -199,7 +199,7 @@ let albums = [], favs = 0;
 // Ranked lists mixed in by favorites.mjs (album key = rank); albums not favorited have x: 1. Each can be hidden (remembered).
 const LISTS = [
   {k: "p4k", tag: "P4K", name: "Pitchfork ’90s", src: "Top 100 Albums of the 1990s (2003)", words: "p4k pitchfork"},
-  {k: "aoty", tag: "AOTY", name: "AOTY ’80s", src: "Album of the Year: highest rated", words: "aoty album of the year"},
+  {k: "aoty", tag: "AOTY", name: "AOTY ’80s", src: "Highest rated (albumoftheyear.org)", words: "aoty album of the year"},
 ];
 const on = {};
 for (const l of LISTS) on[l.k] = store.get("fav-" + l.k, true);
