@@ -1,28 +1,27 @@
 {
- "updated": "2026-12-09T16:07:18.777Z",
+ "updated": "2026-12-09T17:56:45.553Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15"
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "2026 Minnesota Golden Gophers in the NFL: Week 13",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42163/2026-minnesota-golden-gophers-in-the-nfl-week-13",
-   "ts": "2026-12-09T13:30:00.000Z",
-   "desc": "Week 13 was full of injuries and bye weeks. Between the two only about half of the Gophers in the NFL actually saw action this week. Boye Mafe added another sack to tie for the NFL season lead, and Daniel Faalele started his first game in over a season in Jacksonville. Here is a full […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308751344.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "With Cup aspirations, Wild begin laying groundwork to add secondary scoring by trade deadline",
+   "url": "https://www.nytimes.com/athletic/7849327/2026/12/09/wild-trade-deadline-plan-bill-guerin/",
+   "ts": "2026-12-09T16:30:52.000Z",
+   "desc": "The Wild are holding pro scouting meetings this week to prepare Bill Guerin's trade-deadline shopping list.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09112932/2025-12-13T185300Z_1747392164_MT1USATODAY27808211_RTRMADP_3_NHL-OTTAWA-SENATORS-AT-MINNESOTA-WILD-scaled.jpg"
   },
   {
    "team": "wild",
@@ -304,6 +303,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
   },
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers fall 81-67 at Michigan State",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
+   "ts": "2026-12-03T03:22:30.000Z",
+   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
+   "by": "gophernation"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
@@ -320,15 +329,6 @@
    "ts": "2026-12-02T12:50:08.000Z",
    "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
-   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
-   "ts": "2026-12-02T12:01:52.000Z",
-   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
   },
   {
    "team": "twins",
