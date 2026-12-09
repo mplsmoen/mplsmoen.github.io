@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-09T19:27:38.956Z",
+ "updated": "2026-12-09T19:28:26.032Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
+  "united|Yahoo Probe": "error: /soccer/teams/minnesota/?tab=latest text/html; charset=utf-8 643670b items=0 kept=0 articleLinks=18 [/soccer/articles/minnesota-united-stars-meteoric-rise-191230144.html /soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html /articles/kilbane-urges-everton-repeat-mls-192000220.html /articles/loons-starting-offseason-roster-front-142100657.html] dates=; /soccer/mls/rss/ application/xml 289013b items=50 kept=50 articleLinks=18 [https://sports.yahoo.com/articles/nashville-sc-dethrones-messis-miami-234810127.html https://sports.yahoo.com/articles/mls-cup-winners-scores-results-103315240.html https://sports.yahoo.com/soccer/articles/st-louis-city-takes-advantage-230559060.html https://sports.yahoo.com/soccer/articles/mls-playoff-format-explained-16-192914252.html] dates=; /soccer/rss/ application/xml 242709b items=50 kept=50 articleLinks=3 [https://sports.yahoo.com/articles/arsenal-jose-mourinho-reveals-envies-112436580.html https://sports.yahoo.com/soccer/articles/declan-rice-signs-arsenal-contract-100543213.html https://sports.yahoo.com/sports-business/articles/want-10-bombshell-findings-man-110246659.html] dates=",
   "united|Yahoo Sports": "error: /soccer/teams/minnesota/rss.xml HTTP 404; /soccer/teams/minnesota/rss HTTP 404; /soccer/mls/teams/minnesota/rss/ HTTP 404; /mls/teams/minnesota/rss/ HTTP 404; /soccer/teams/minnesota-united/rss/ HTTP 404; /soccer/mls/rss/ no items found; /soccer/rss/ no items found"
  },
  "items": [
