@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - "hs-sports/scripts/**"
+      - "hs-sports/hockey.txt"
       - ".github/workflows/hs-sports.yml"
 permissions:
   contents: write
