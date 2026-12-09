@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-09T12:02:55.749Z",
+ "updated": "2026-12-09T14:20:12.384Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15"
+  "united|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
   {
    "team": "wild",
    "src": "The Athletic",
-   "title": "Which goalie fights NHL players want to see, and why most involve Jordan Binnington",
-   "url": "https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/",
-   "ts": "2026-12-09T10:05:40.000Z",
-   "desc": "Binnington received by far the most individual votes in our player polling and also appeared in the most-desired matchup.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08143004/1209_NHLPlayerPoll-Goalies-Fight.png"
+   "title": "NHL Playoffs 2026: Latest projections",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
+   "ts": "2026-12-09T10:55:46.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
   },
   {
    "team": "wild",
@@ -146,15 +146,6 @@
    "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
-   "ts": "2026-12-06T10:55:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
   },
   {
    "team": "wild",
@@ -329,6 +320,15 @@
    "ts": "2026-12-02T12:50:08.000Z",
    "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Kirill Kaprizov and Mats Zuccarello's bond remains strong, even half a country apart",
+   "url": "https://www.nytimes.com/athletic/7829468/2026/12/02/kirill-kaprizov-mats-zuccarello-wild-kings-friendship/",
+   "ts": "2026-12-02T12:01:52.000Z",
+   "desc": "The two forwards formed a quick friendship off the ice and a remarkable connection on it for the Wild. This season marks a new chapter.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01212454/GettyImages-21803617761-scaled.jpg"
   },
   {
    "team": "twins",
