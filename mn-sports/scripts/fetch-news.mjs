@@ -11,7 +11,11 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
-  {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/rss/"}, // feed for https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest
+  // Yahoo Sports MNUFC (https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest). Yahoo doesn't list its feed addresses,
+  // so these are tried in order (first that works wins; the status line says which). The general soccer feeds are filtered by "match".
+  {team: "united", src: "Yahoo Sports", match: /\b(minnesota|mnufc|loons)\b/i, urls: [
+    "https://sports.yahoo.com/soccer/teams/minnesota/rss.xml", "https://sports.yahoo.com/soccer/teams/minnesota/rss", "https://sports.yahoo.com/soccer/mls/teams/minnesota/rss/",
+    "https://sports.yahoo.com/mls/teams/minnesota/rss/", "https://sports.yahoo.com/soccer/teams/minnesota-united/rss/", "https://sports.yahoo.com/soccer/mls/rss/", "https://sports.yahoo.com/soccer/rss/"]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -61,10 +65,19 @@ async function main() {
   await Promise.all(FEEDS.map(async f => {
     const key = `${f.team}|${f.src}`;
     try {
-      const r = await fetch(f.url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      let list = parseFeed(await r.text());
-      let note = "";
+      let list = [], note = "", errs = [];
+      for (const url of f.urls || [f.url]) { // several urls = try each until one gives stories
+        try {
+          const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          list = parseFeed(await r.text());
+          if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc));
+          if (!list.length) throw new Error("no items found");
+          if (f.urls) note = " from " + url;
+          break;
+        } catch (e) { errs.push((f.urls ? url.replace(/^https:\/\/[^/]+/, "") + " " : "") + e.message); }
+      }
+      if (!list.length) throw new Error(errs.join("; "));
       if (f.authors) { // keep only stories by the listed writers; the author comes from the feed, else from the article page (cached by URL)
         const norm = x => (x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ");
         const cache = new Map((prev.items || []).filter(i => i.by).map(i => [i.url, i.by]));
