@@ -1,20 +1,30 @@
 {
- "updated": "2026-12-10T18:50:22.020Z",
+ "updated": "2026-12-10T20:20:51.689Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: John Nestor declares for the NFL Draft",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42182/minnesota-football-john-nestor-declares-for-the-nfl-draft",
+   "ts": "2026-12-10T19:16:49.000Z",
+   "desc": "Minnesota Golden Gophers cornerback John Nestor announced Thursday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, so fans have likely seen Nestor play his last game in maroon and gold. The former Iowa transfer started 11 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302449360.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -97,7 +107,7 @@
    "title": "3 Keys to beating #2 Illinois and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
    "ts": "2026-12-08T19:31:38.000Z",
-   "desc": "The Barn 6:00 Peacock Illinois Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their conference home opener. A roster that was riddled with six players, dropped the game at […]",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
   },
@@ -247,16 +257,6 @@
    "ts": "2026-12-05T11:31:34.000Z",
    "desc": "With the trade deadline just over three months away, it’s a good time to start thinking about which players make sense for different teams.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04172208/2026-11-08T011022Z_334272322_MT1USATODAY30309391_RTRMADP_3_NHL-CHICAGO-BLACKHAWKS-AT-CAROLINA-HURRICANES.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gopher Volleyball Faces Georgia in First Round of NCAA Tournament",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-volleyball/42115/minnesota-gophers-volleyball-georgia-bulldogs-ncaa-tournament",
-   "ts": "2026-12-04T15:57:47.000Z",
-   "desc": "The Minnesota Golden Gophers volleyball team will open the NCAA Tournament as the #5 seed in the Pittsburgh Regional on Friday afternoon when they face unseeded Georgia at 4PM in Lawrence, Kansas. The Gophers will look to continue their streak of advancing past the First Round of the NCAA Tournament every season since they missed […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-04T095659.223.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "wild",
