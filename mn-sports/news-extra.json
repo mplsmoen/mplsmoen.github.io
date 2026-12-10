@@ -1,20 +1,29 @@
 {
- "updated": "2026-12-10T17:02:59.827Z",
+ "updated": "2026-12-10T18:50:22.020Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild owner Craig Leipold on Quinn Hughes extension: 'We’ll take as long as we can get'",
+   "url": "https://www.nytimes.com/athletic/7853077/2026/12/10/quinn-hughes-wild-extension-craig-leipold/",
+   "ts": "2026-12-10T18:02:57.000Z",
+   "desc": "Leipold says that \"everything that (GM Bill Guerin) says makes me feel good about the opportunities that we have going forward with Quinn.\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10130027/GettyImages-2301957262-scaled.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -320,15 +329,6 @@
    "ts": "2026-12-03T11:57:24.000Z",
    "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "'Last Thrasher standing': Zach Bogosian's path from Atlanta to the Wild and 1,000 NHL games",
-   "url": "https://www.nytimes.com/athletic/7831597/2026/12/03/zach-bogosian-wild-thrashers-1000-games/",
-   "ts": "2026-12-03T11:06:36.000Z",
-   "desc": "Bogosian, drafted in 2008, is set to play his 1,000th game on Thursday against the Kings.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
   },
   {
    "team": "twins",
