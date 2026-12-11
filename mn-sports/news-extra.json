@@ -1,20 +1,29 @@
 {
- "updated": "2026-12-11T02:43:37.550Z",
+ "updated": "2026-12-11T04:32:34.198Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "wild|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Seven cannon blasts, 1 ugly start as the Wild's comeback falls short in Columbus: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7853961/2026/12/10/wild-blue-jackets-seven-goals-takeaways-score-result/",
+   "ts": "2026-12-11T04:31:45.000Z",
+   "desc": "Filip Gustavsson gives up four goals on 10 shots in the first period as Columbus blitzes Minnesota.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10232434/AP26345069985106-scaled.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -311,15 +320,6 @@
    "ts": "2026-12-04T10:00:30.000Z",
    "desc": "Wallstedt sealed the game with his empty-netter with 90 seconds to go as Zach Bogosian played his 1,000th game.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04023302/2026-12-04T024529Z_1369824005_MT1USATODAY30507128_RTRMADP_3_NHL-MINNESOTA-WILD-AT-LOS-ANGELES-KINGS-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild goalie Jesper Wallstedt scores goal vs. L.A. Kings",
-   "url": "https://www.nytimes.com/athletic/7835839/2026/12/04/goalie-goal-wild-wallstedt-kings/",
-   "ts": "2026-12-04T06:26:24.000Z",
-   "desc": "Wallstedt previously scored empty net goals in Sweden and for the Iowa Wild of the AHL.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
   },
   {
    "team": "timberwolves",
