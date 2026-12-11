@@ -1,20 +1,38 @@
 {
- "updated": "2026-12-11T10:35:09.831Z",
+ "updated": "2026-12-11T12:17:29.170Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Chris Finch takes the blame for Timberwolves' 4th-quarter meltdown in Sacramento",
+   "url": "https://www.nytimes.com/athletic/7854340/2026/12/11/timberwolves-kings-finch-takes-blame-nba/",
+   "ts": "2026-12-11T12:04:08.000Z",
+   "desc": "\"Ultimately that loss is on me because I should've stuck with the guys who were playing well and helping us win the game,\" Finch said.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11023934/2026-12-11T004538Z_333978019_MT1USATODAY30563482_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-SACRAMENTO-KINGS-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "The Wild have seven games at home to find the team they were on the road",
+   "url": "https://www.nytimes.com/athletic/7854457/2026/12/11/minnesota-wild-home-games-versus-road/",
+   "ts": "2026-12-11T11:00:54.000Z",
+   "desc": "Minnesota hasn't had a full practice since Nov. 28. Their physical and mental errors have made the toll clear.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -313,15 +331,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03194900/GettyImages-2297982222-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
-   "url": "https://www.nytimes.com/athletic/7687434/2026/12/04/minnesota-wild-news-schedule/",
-   "ts": "2026-12-04T10:25:03.000Z",
-   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
@@ -536,15 +545,6 @@
    "ts": "2026-11-23T07:00:46.000Z",
    "desc": "A social media video of Ball remembering the names of those around him went viral recently. But he doesn't understand the fuss.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155631/2026-11-03T033023Z_540559203_MT1USATODAY30261849_RTRMADP_3_NBA-MILWAUKEE-BUCKS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Jaden McDaniels has become Mr. Reliable for Chris Finch and the Timberwolves",
-   "url": "https://www.nytimes.com/athletic/7802002/2026/11/22/jaden-mcdaniels-timberwolves-reliable/",
-   "ts": "2026-11-22T15:52:29.000Z",
-   "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22100304/GettyImages-2305786080-scaled.jpg"
   },
   {
    "team": "united",
