@@ -36,17 +36,25 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .logo{font:italic 800 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;text-transform:uppercase}
 .logo span{color:var(--accent)}
 .sub{color:var(--ink2);font-size:14px;flex:1}
-.iconbtn{margin-left:auto;font-size:18px;background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center}
+.iconbtn{font-size:18px;background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center}
 .iconbtn:hover{background:var(--panel2)}
 
-.teams{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.filters{position:relative;margin-left:auto}
+.filters summary{cursor:pointer;list-style:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px;font:600 14px/1.1 Barlow,sans-serif;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filters summary:hover{background:var(--panel2)}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::before{content:"\25B8";display:inline-block;width:1.1em;transition:transform .15s}
+.filters[open] summary::before{transform:rotate(90deg)}
+.teams{position:absolute;right:0;top:calc(100% + 8px);width:min(420px,calc(100vw - 24px));display:flex;flex-wrap:wrap;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.teams .all{flex-basis:100%;display:flex;gap:12px;font-size:13px;color:var(--ink2)}
+.teams .all button{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .chip{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px 5px 9px;cursor:pointer;font-size:14px;font-weight:600}
 .chip i{width:11px;height:11px;border-radius:50%;background:var(--c)}
 .chip small{color:var(--ink3);font-weight:500}
 .chip.off{opacity:.4}
 .chip.off i{background:none;box-shadow:inset 0 0 0 1.5px var(--c)}
 .chip:hover{background:var(--panel2)}
-.hint{color:var(--ink3);font-size:12.5px;margin:0 0 18px}
+.hint{color:var(--ink3);font-size:12.5px;margin:18px 0 14px}
 
 .more{display:block;width:100%;margin:0 0 18px;background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:9px;cursor:pointer;color:var(--ink2);font-size:14px}
 .more:hover{background:var(--panel2)}
@@ -80,7 +88,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 @media (max-width:560px){
   .wrap{padding:0 12px}
   .sub{display:none}
-  .logo{font-size:24px}
+  .logo{font-size:21px;white-space:nowrap}
+  header .wrap{gap:10px}
+  .filters summary{padding:7px 11px;max-width:150px}
+  .teams{position:fixed;left:12px;right:12px;top:72px;width:auto}
   .g{grid-template-columns:18px 46px minmax(0,1fr) auto;gap:4px 10px;padding:9px 12px}
   .g .sp{grid-column:1;grid-row:1/3}
   .g .time{grid-column:2;grid-row:1/3}
@@ -94,12 +105,12 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 <header><div class="wrap">
   <a class="logo" href="./">Minnesota <span>HS Sports</span></a>
   <div class="sub">2026–27 basketball &amp; hockey</div>
+  <details class="filters" id="filters"><summary id="fsum">Teams: All</summary><div class="teams" id="teams"></div></details>
   <button class="iconbtn" id="theme" title="Light/dark">◐</button>
 </div></header>
 
 <main class="wrap">
-  <div class="teams" id="teams"></div>
-  <p class="hint">Click a team to hide or show it. <span style="color:var(--accent)">*</span> = conference game.</p>
+  <p class="hint"><span style="color:var(--accent)">*</span> = conference game</p>
   <div id="sched"><p class="empty">Loading…</p></div>
   <footer id="foot"></footer>
 </main>
@@ -127,10 +138,14 @@ const fmtDay = d => new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'l
 const fmtTime = d => new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).format(d).replace(' AM', 'a').replace(' PM', 'p');
 
 function teamChips() {
-  $('#teams').innerHTML = data.teams.map(t => `
+  const on = data.teams.filter(t => !off.has(t.id));
+  $('#fsum').textContent = 'Teams: ' + (on.length === data.teams.length ? 'All'
+    : on.length === 1 ? `${on[0].name} ${on[0].g}` : `${on.length} of ${data.teams.length}`);
+  $('#teams').innerHTML = `<div class="all"><button data-all="1">Show all</button><span>Click a team to hide or show it</span></div>` + data.teams.map(t => `
     <button class="chip ${off.has(t.id) ? 'off' : ''}" data-id="${t.id}" style="--c:${t.c}">
       <i></i>${ICON[t.s] || ''}${esc(t.name)} <small>${t.g}</small>
     </button>`).join('');
+  $('[data-all]').onclick = () => { off.clear(); localStorage.setItem('hoops-off', '[]'); render(); };
   document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
     off.has(b.dataset.id) ? off.delete(b.dataset.id) : off.add(b.dataset.id);
     if (off.size === data.teams.length) off.clear();
@@ -185,6 +200,11 @@ function render() {
   $('#sched').innerHTML = html || '<p class="empty">No games.</p>';
   if ($('#more')) $('#more').onclick = () => { showAll = true; render(); };
 }
+
+// close the team menu on a click outside it or Escape
+// (composedPath: a clicked chip is re-rendered, so it is no longer inside the menu by the time this runs)
+document.addEventListener('click', e => { if (!e.composedPath().includes($('#filters'))) $('#filters').open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#filters').open = false; });
 
 fetch('schedule.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
   data = d;
