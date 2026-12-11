@@ -1,20 +1,29 @@
 {
- "updated": "2026-12-11T08:51:38.296Z",
+ "updated": "2026-12-11T10:35:09.831Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "wild|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "How many NHL players use Zyn or snus? Polling estimates run as high as 90 percent",
+   "url": "https://www.nytimes.com/athletic/7853513/2026/12/11/nhl-player-poll-zyn-snus-tobacco-nicotine/",
+   "ts": "2026-12-11T10:05:38.000Z",
+   "desc": "In The Athletic's player poll, 28 percent of respondents admitted to using nicotine pouches, but estimates of usage ran much higher.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10160010/nhl-poll-tobacco.png"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -311,15 +320,6 @@
    "ts": "2026-12-04T10:25:03.000Z",
    "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Quinn Hughes' return, a milestone tally and a goalie goal spark Wild vs. Kings: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7835930/2026/12/04/wild-jesper-wallstedt-goalie-goal-kings/",
-   "ts": "2026-12-04T10:00:30.000Z",
-   "desc": "Wallstedt sealed the game with his empty-netter with 90 seconds to go as Zach Bogosian played his 1,000th game.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04023302/2026-12-04T024529Z_1369824005_MT1USATODAY30507128_RTRMADP_3_NHL-MINNESOTA-WILD-AT-LOS-ANGELES-KINGS-scaled.jpg"
   },
   {
    "team": "timberwolves",
