@@ -1,20 +1,30 @@
 {
- "updated": "2026-12-11T22:58:22.279Z",
+ "updated": "2026-12-12T00:01:04.493Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
+   "ts": "2026-12-11T22:55:21.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-3KenPom Rank: 37 SMU MustangsRecord: 9-2KenPom Rank: 71 Andy Enfield is in his third season as the head coach of the Mustangs and is looking to improve on last year’s trip to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -23,6 +33,16 @@
    "ts": "2026-12-11T15:00:55.000Z",
    "desc": "We’ve got the official breakdown of the NHL's naughty and nice lists, plus surges from the Atlantic Division.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11094842/1211_nhlpowerrankings.png"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Gophers to hire Luke Schleusner as offensive coordinator",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42189/minnesota-football-gophers-to-hire-luke-schleusner-as-offensive-coordinator",
+   "ts": "2026-12-11T14:02:09.000Z",
+   "desc": "Luke Schleusner will be the new offensive coordinator and quarterbacks coach for the Minnesota Golden Gophers, replacing Greg Harbaugh Jr. after he was fired midseason. Pete Thamel was the first to report it. For the past five years, Schleusner has served as the offensive coordinator and quarterbacks coach under head coach Jason Eck, first at […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Schleusner.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -186,16 +206,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07163002/GettyImages-2291454484.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "In defense of bowl games",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42127/in-defense-of-bowl-games",
-   "ts": "2026-12-07T21:25:49.000Z",
-   "desc": "In a few weeks, a life-size Pop-Tart will commit a public act of self-immolation, descending into a giant toaster and emerging ready to be devoured by a team of college football players and their head coach. Days before that, a head football coach will voluntarily submit to having a cooler of mayonnaise (or a watered-down, […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2192340719.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-stars-meteoric-rise-191230144.html",
@@ -247,16 +257,6 @@
    "ts": "2026-12-07T11:00:35.000Z",
    "desc": "Gobert played all 12 minutes in the fourth quarter and came up with three clutch plays down the stretch, including the game-winning assist.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: The Gophers are headed to the Cactus Bowl",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42119/minnesota-football-the-gophers-are-headed-to-the-cactus-bowl",
-   "ts": "2026-12-06T23:41:40.000Z",
-   "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "wild",
