@@ -1,27 +1,37 @@
 {
- "updated": "2026-12-12T20:40:12.427Z",
+ "updated": "2026-12-12T21:59:22.842Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers drop another golden resume opportunity, lose in OT to SMU",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
+   "ts": "2026-12-12T21:23:55.000Z",
+   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "zipsofakron"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
    "title": "Wild place Kirill Kaprizov on injured reserve with lower-body injury",
    "url": "https://www.nytimes.com/athletic/7857550/2026/12/12/kirill-kaprizov-wild-injured-reserve/",
    "ts": "2026-12-12T19:13:46.000Z",
-   "desc": "Kaprizov will miss the Wild's next two games, but general manager Bill Guerin said he \"shouldn't be too long.\"",
+   "desc": "Kaprizov is expected to miss seven to 14 days, and Wild GM Bill Guerin said the injury is \"not severe.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12134256/GettyImages-2307715981-scaled.jpg"
   },
   {
@@ -194,16 +204,6 @@
    "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Luke Drzewiecki named Big Ten’s Bakken-Andersen Kicker of the Year",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42140/minnesota-football-luke-drzewiecki-named-big-tens-bakken-andersen-kicker-of-the-year",
-   "ts": "2026-12-08T17:39:44.000Z",
-   "desc": "Minnesota Golden Gophers kicker Luke Drzewiecki has been named the Big Ten’s Bakken-Andersen Kicker of the Year, in addition to Javon Tracy being honored as the Rodgers-Dwight Return Specialist of the Year. Drzewiecki is also one of three finalists for the Lou Groza Award, which is presented annually to the nation’s top placekicker. The winner […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2306111132.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "twins",
