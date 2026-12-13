@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T13:58:57.201Z",
+ "updated": "2026-12-13T13:59:56.248Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "wild|The Athletic": "ok 15",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 12 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Yahoo Sports": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "pwhl|frost": "ok 28 games"
  },
@@ -560,7 +560,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/10/vegas-holds-off-minnesota-in-2-1-win",
-   "title": "VEGAS HOLDS OFF MINNESOTA IN 2-1 WIN",
+   "title": "Vegas Holds Off Minnesota in 2-1 Win",
    "ts": "2026-12-10T00:00:00.000Z",
    "desc": "LAS VEGAS, NV – The Vegas Vanguards outlasted the Minnesota Frost in a 2-1 victory on Wednesday night at T-Mobile Arena, picking up their second straight win to open their inaugural PWHL season. The Frost suffered their first loss in two games of the n...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MINvsVGS_rf_2026-12-10_0433?_a=DATAiZUqZAA0"
@@ -569,7 +569,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/10/dec-10-minnesota-at-vegas-pregame-primer",
-   "title": "DEC. 10: MINNESOTA AT VEGAS PREGAME PRIMER",
+   "title": "Dec. 10: Minnesota at Vegas Pregame Primer",
    "ts": "2026-12-10T00:00:00.000Z",
    "desc": "WATCH LIVE: The Spot Vegas 34, FOX 9+, PWHL YouTube & thepwhl.com, More\nJamie Hersch (Play-by-Play), Alison Lukan (Analyst), Stormy Buonantony (Reporter)\nMINNESOTA FROST\nRecord: 1-0-0-0 | 3 PTS | 1ST PLACE TIED (West)\nTop Scorer: Sara Swiderski – 1 GP,...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/v1/Brightcove/videos/images/PWHL-Minnesota-Frost-at-Vegas-Vanguards-December-10-2026-lOkyYteLGTw?_a=DATAiZUqZAA0"
@@ -744,7 +744,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd",
-   "title": "MINNESOTA EDGES SAN JOSE 3-1 IN FRONT OF RECORD CROWD",
+   "title": "Minnesota Edges San Jose 3-1 in Front of Record Crowd",
    "ts": "2026-12-06T00:00:00.000Z",
    "desc": "SAN JOSE, CA – The Minnesota Frost spoiled the party on Saturday night, defeating the San Jose Sea Lions 3-1 in their expansion debut in front of a record crowd of 17,435 at the sold-out SAP Center. Rookie defender Sara Swiderski scored twice for the F...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/SJxMIN_Postgame_Recap_Web_Header_Pic?_a=DATAiZUqZAA0"
@@ -762,7 +762,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/05/dec-5-minnesota-at-san-jose-pregame-primer",
-   "title": "DEC. 5: MINNESOTA AT SAN JOSE PREGAME PRIMER",
+   "title": "Dec. 5: Minnesota at San Jose Pregame Primer",
    "ts": "2026-12-05T00:00:00.000Z",
    "desc": "WATCH LIVE: Game of the Week on ION, , PWHL YouTube & thepwhl.com, More\nDavid Korzeniowski (Play-by-Play), Blake Bolden (Analyst), Abby Labar (Reporter)MINNESOTA FROST                    \n2025-26: 13-3-5-9 | 50 PTS | 3RD PLACE\n2025-26 Top Scorer: Kelly...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/20261205_Frost_vs_Sea_Lions23451?_a=DATAiZUqZAA0"
@@ -809,7 +809,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster",
-   "title": "MINNESOTA FROST ANNOUNCE 2026-27 ROSTER",
+   "title": "Minnesota Frost announce 2026-27 Roster",
    "ts": "2026-12-04T00:00:00.000Z",
    "desc": "ST. PAUL, MN – The Minnesota Frost have announced their official roster ahead of the 2026-27 Professional Women’s Hockey League (PWHL) season. The full roster has 25 players with 24 active members who will open the season on Saturday. The 25 consists o...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/26.12.4_Frost_Roster?_a=DATAiZUqZAA0"
@@ -827,7 +827,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/03/new-teams-fresh-leadership-and-established-contenders-shape-the-western-conference",
-   "title": "NEW TEAMS, FRESH LEADERSHIP AND ESTABLISHED CONTENDERS SHAPE THE WESTERN CONFERENCE",
+   "title": "New Teams, Fresh Leadership and Established Contenders Shape the Western Conference",
    "ts": "2026-12-03T00:00:00.000Z",
    "desc": "The Western Conference enters the 2026-27 PWHL season with expansion teams Detroit, San Jose and Vegas joining second-year clubs Vancouver and Seattle, alongside two-time Walter Cup champion Minnesota. The newcomers will establish their identities whil...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/westheaderoption?_a=DATAiZUqZAA0"
@@ -936,7 +936,7 @@
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/november/30/minnesota-frost-announce-roster-update-nov-30-2026",
-   "title": "MINNESOTA FROST ANNOUNCE ROSTER UPDATE – NOV. 30, 2026",
+   "title": "Minnesota Frost Announce Roster Update – Nov. 30, 2026",
    "ts": "2026-11-30T00:00:00.000Z",
    "desc": "ST. PAUL, MN – The Minnesota Frost announced today that the team placed goaltender Marlène Boissonnault on waivers to provide her an opportunity to explore options with another team. Her 2026-27 contract has been claimed by the Vancouver Goldeneyes.Boi...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MIN_Roster_Updates_Header_Graphic?_a=DATAiZUqZAA0"
