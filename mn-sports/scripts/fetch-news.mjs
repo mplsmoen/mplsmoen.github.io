@@ -11,6 +11,10 @@ const FEEDS = [
   {team: "twins", src: "The Athletic", url: NYT + "mlb/twins/"},
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
+  // Jon Marthaler (https://www.jonmarthaler.com): feed address unknown (site is blocked in the cloud sandbox), so try the usual ones.
+  // He writes about more than the Loons, so only MNUFC stories are kept.
+  {team: "united", src: "Jon Marthaler", match: /\b(minnesota united|mnufc|loons?|allianz field)\b/i,
+    urls: ["https://www.jonmarthaler.com/feed", "https://www.jonmarthaler.com/feed/", "https://www.jonmarthaler.com/rss/", "https://www.jonmarthaler.com/rss.xml", "https://www.jonmarthaler.com/index.xml", "https://www.jonmarthaler.com/atom.xml", "https://www.jonmarthaler.com/feed.xml"]},
   // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
   {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
@@ -95,9 +99,10 @@ async function main() {
           if (!r.ok) throw new Error("HTTP " + r.status);
           const txt = await r.text();
           list = f.page ? await f.page(txt, prev) : parseFeed(txt);
+          const n0 = list.length;
           if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
-          if (!list.length) throw new Error("no items found");
-          if (f.urls) note = " from " + url;
+          if (!list.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
+          if (f.urls) note = ` from ${url}${f.match ? ` (${list.length} of ${n0} matched)` : ""}`;
           break;
         } catch (e) { errs.push((f.urls ? url.replace(/^https:\/\/[^/]+/, "") + " " : "") + e.message); }
       }

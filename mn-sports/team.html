@@ -29,6 +29,8 @@ a{color:inherit}
 .card h2{font:700 22px "Barlow Condensed",sans-serif;margin:0 0 6px;letter-spacing:.02em}
 .card h3{font:600 12px Barlow,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:12px 0 4px}
 .msg{color:var(--mute);padding:6px 0;font-size:14px}
+.card h2 .rec{font:500 15px Barlow,sans-serif;color:var(--mute);letter-spacing:0;margin-left:6px}
+.card.off{opacity:.62}
 .nrow{display:block;padding:9px 0;border-top:1px solid var(--line);text-decoration:none}
 .nrow:first-of-type{border-top:0}
 .nrow:hover .nt{text-decoration:underline}
@@ -68,7 +70,7 @@ footer{color:var(--mute);font-size:13px;margin-top:22px}
     <div class="stack">
       <div class="card"><h2>News</h2><div id="news"><div class="msg">Loading headlines…</div></div></div>
     </div>
-    <div class="stack">
+    <div class="stack" id="side">
       <div class="card"><h2>Division standings</h2><div id="stand"><div class="msg">Loading…</div></div></div>
       <div class="card"><h2>Games</h2><div id="games"><div class="msg">Loading…</div></div></div>
       <div class="card"><h2>Team leaders</h2><div id="leaders"><div class="msg">Loading…</div></div></div>
@@ -83,7 +85,13 @@ const TEAMS={
  twins:{n:"Minnesota Twins",s:"baseball",l:"mlb",id:9,c:"#002B5C"},
  wild:{n:"Minnesota Wild",s:"hockey",l:"nhl",id:30,c:"#154734"},
  united:{n:"Minnesota United",s:"soccer",l:"usa.1",id:17362,c:"#8CD2F4"},
- lynx:{n:"Minnesota Lynx",s:"basketball",l:"wnba",id:8,c:"#78BE20"}
+ lynx:{n:"Minnesota Lynx",s:"basketball",l:"wnba",id:8,c:"#78BE20"},
+ // Gophers: one page for all eight sports (news from all of them, a games card per sport)
+ gophers:{n:"Minnesota Golden Gophers",s:"football",l:"college-football",id:135,c:"#7A0019",multi:[
+  ["Football","football","college-football"],["Men's Basketball","basketball","mens-college-basketball"],
+  ["Women's Basketball","basketball","womens-college-basketball"],["Men's Hockey","hockey","mens-college-hockey"],
+  ["Women's Hockey","hockey","womens-college-hockey"],["Volleyball","volleyball","womens-college-volleyball"],
+  ["Baseball","baseball","college-baseball"],["Softball","baseball","college-softball"]].map(([n,s,l])=>({n,s,l,id:135}))}
 };
 const KEY=(new URLSearchParams(location.search).get("team")||"").toLowerCase();
 const T=TEAMS[KEY],$=id=>document.getElementById(id),diag=[];
@@ -92,14 +100,14 @@ const API="https://site.api.espn.com/apis/site/v2/sports/";
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
 const dayFmt=new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric"}),timeFmt=new Intl.DateTimeFormat(undefined,{hour:"numeric",minute:"2-digit"});
 function relTime(ts){const m=Math.round((Date.now()-ts)/6e4);if(m<1)return"just now";if(m<60)return m+"m ago";const h=Math.round(m/60);if(h<24)return h+"h ago";const d=Math.round(h/24);return d<7?d+"d ago":dayFmt.format(new Date(ts))}
-function logoFor(t){const b="https://a.espncdn.com/i/teamlogos/";return t.s==="soccer"?b+"soccer/500/"+t.id+".png":b+t.l+"/500/min.png"}
+function logoFor(t){const b="https://a.espncdn.com/i/teamlogos/";return t.s==="soccer"?b+"soccer/500/"+t.id+".png":t.l.includes("college")?b+"ncaa/500/"+t.id+".png":b+t.l+"/500/min.png"}
 const themeBtn=$("theme");
 function applyTheme(t){document.documentElement.setAttribute("data-theme",t);themeBtn.textContent=t==="light"?"☾":"☀︎";const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#f6f4f1":"#000000")}
 let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
 applyTheme(theme);
 themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);try{localStorage.setItem("mn-theme",theme)}catch(e){}};
 
-const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(Wild|Minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i};
+const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(Wild|Minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i,gophers:/\b(gophers?|minnesota)\b/i};
 // ---- News: same sources and filter as the main page (ESPN + news-extra.json), newest 10 ----
 async function loadNews(){
   const all=[],seen=new Set();
@@ -107,14 +115,14 @@ async function loadNews(){
   const add=(src,h,href,ts,d)=>{const k=href.split("?")[0].replace(/\/$/,"");if(seen.has(k))return;seen.add(k);all.push({src,h,href,ts,d:clip(d)})};
   let e1="ok",e2="ok";
   await Promise.all([
-    getJSON(`${API}${T.s}/${T.l}/news?team=${T.id}&limit=40`).then(j=>(j.articles||[]).forEach(a=>{
+    ...(T.multi||[T]).map(t=>getJSON(`${API}${t.s}/${t.l}/news?team=${t.id}&limit=${T.multi?25:40}`).then(j=>(j.articles||[]).forEach(a=>{
       const href=a.links&&a.links.web&&a.links.web.href,ts=Date.parse(a.published);
       if(!href||!a.headline||isNaN(ts))return;
       if(HEADRX[KEY]&&!HEADRX[KEY].test(a.headline))return;
       const tc=(a.categories||[]).filter(c=>c.type==="team");
       if(tc.length&&!tc.some(c=>String(c.teamId!=null?c.teamId:c.team&&c.team.id)===String(T.id)))return;
       add("ESPN",a.headline,href,ts,a.description);
-    })).catch(()=>{e1="failed"}),
+    })).catch(()=>{e1="failed"})),
     getJSON("news-extra.json?_="+Math.floor(Date.now()/6e5)).then(j=>(j.items||[]).forEach(x=>{
       const ts=Date.parse(x.ts);if(x.team===KEY&&x.title&&x.url&&x.src!=="Star Tribune"&&!isNaN(ts))add(x.src||"News",x.title,x.url,ts,x.desc);
     })).catch(()=>{e2="not available"})
@@ -154,7 +162,7 @@ async function loadStandings(){
 }
 
 // ---- Games: last 5 results, next 3 ----
-function parseGame(ev){
+function parseGame(ev,T){
   const comp=ev.competitions&&ev.competitions[0];if(!comp)return null;
   const me=comp.competitors.find(c=>String(c.team.id)===String(T.id)),opp=comp.competitors.find(c=>c!==me);if(!me||!opp)return null;
   const sc=c=>c&&c.score!=null?(typeof c.score==="object"?c.score.displayValue:c.score):null;
@@ -165,11 +173,11 @@ function parseGame(ev){
     tv:[...new Set((comp.broadcasts||[]).flatMap(b=>b.names||(b.media&&b.media.shortName?[b.media.shortName]:[])))].join(", ")};
 }
 let SEASON=null;
-async function loadGames(){
-  const seen=new Map(),add=j=>(j.events||[]).forEach(ev=>{const g=parseGame(ev);if(g&&!seen.has(g.id))seen.set(g.id,g)});
+async function loadGames(T=TEAMS[KEY],el=$("games"),nLast=5,nNext=3){
+  const seen=new Map(),add=j=>(j.events||[]).forEach(ev=>{const g=parseGame(ev,T);if(g&&!seen.has(g.id))seen.set(g.id,g)});
   const src=[];
   const run=async(label,fn)=>{try{await fn();src.push(label+" ok")}catch(e){src.push(label+" failed")}};
-  await run("schedule",async()=>{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}/schedule`);if(j.season&&j.season.year)SEASON=j.season.year;add(j)});
+  await run("schedule",async()=>{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}/schedule`);if(j.season&&j.season.year&&!SEASON)SEASON=j.season.year;add(j)});
   if(T.s==="soccer")await run("fixtures",async()=>add(await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}/schedule?fixture=true`)));
   let games=[...seen.values()];
   if(!games.some(g=>g.state==="pre")){
@@ -180,14 +188,15 @@ async function loadGames(){
     });
     games=[...seen.values()];
   }
-  const done=games.filter(g=>g.state==="post").sort((a,b)=>b.date-a.date).slice(0,5);
-  const next=games.filter(g=>g.state==="in"||(g.state==="pre"&&g.date>Date.now()-4*36e5)).sort((a,b)=>a.date-b.date).slice(0,3);
+  const done=games.filter(g=>g.state==="post").sort((a,b)=>b.date-a.date).slice(0,nLast);
+  const next=games.filter(g=>g.state==="in"||(g.state==="pre"&&g.date>Date.now()-4*36e5)).sort((a,b)=>a.date-b.date).slice(0,nNext);
   const row=(g,fin)=>{
     const r=fin?(g.win===true?"w":g.win===false?"l":""):"";
     const res=fin?`${r?(r==="w"?"W ":"L "):""}${esc(g.my??"")}–${esc(g.their??"")}`:(g.state==="in"?"LIVE":timeFmt.format(g.date));
     return `<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&!fin?` <span class="gd">· ${esc(g.tv)}</span>`:""}<a class="gl" href="${esc(fin?g.link:g.link)}" target="_blank" rel="noopener">${fin?"Recap":g.state==="in"?"Live":"Preview"}</a>${fin?`<a class="gl" href="${esc(g.box)}" target="_blank" rel="noopener">Box score</a>`:""}</span><span class="gr ${r}">${res}</span></div>`};
-  $("games").innerHTML=`<h3 style="margin-top:0">Last ${done.length||5}</h3>${done.length?done.map(g=>row(g,1)).join(""):`<div class="msg">No recent games.</div>`}<h3>Next ${next.length||3}</h3>${next.length?next.map(g=>row(g,0)).join(""):`<div class="msg">No upcoming games scheduled right now.</div>`}`;
-  diag.push(`Games: ${src.join(", ")}, ${done.length} past, ${next.length} upcoming`);
+  el.innerHTML=`<h3 style="margin-top:0">Last ${done.length||nLast}</h3>${done.length?done.map(g=>row(g,1)).join(""):`<div class="msg">No recent games.</div>`}<h3>Next ${next.length||nNext}</h3>${next.length?next.map(g=>row(g,0)).join(""):`<div class="msg">No upcoming games scheduled right now.</div>`}`;
+  diag.push(`Games${T.multi||!TEAMS[KEY].multi?"":" ("+T.n+")"}: ${src.join(", ")}, ${done.length} past, ${next.length} upcoming`);
+  return {done,next};
 }
 
 // ---- Team leaders (ESPN core API; names come from a second lookup per athlete) ----
@@ -212,9 +221,29 @@ async function loadLeaders(){
   diag.push(`Leaders: ${ok.length} of ${rows.length} resolved (${used})`);
 }
 
+// ---- Gophers: a card per sport (record, last 3, next 2); sports in season first ----
+async function loadSports(){
+  const box=$("side");
+  box.innerHTML=T.multi.map((t,i)=>`<div class="card" id="sp${i}"><h2>${esc(t.n)} <span class="rec" id="rec${i}"></span></h2><div id="g${i}"><div class="msg">Loading…</div></div></div>`).join("");
+  const res=await Promise.all(T.multi.map(async(t,i)=>{
+    const [g]=await Promise.all([
+      loadGames(t,$("g"+i),3,2).catch(()=>({done:[],next:[]})),
+      getJSON(`${API}${t.s}/${t.l}/teams/${t.id}`).then(j=>{const it=((j.team||{}).record||{}).items||[],x=it.find(y=>y.type==="total")||it[0];if(x&&x.summary)$("rec"+i).textContent=x.summary}).catch(()=>{})
+    ]);
+    const last=g.done[0],nxt=g.next[0],now=Date.now();
+    // in season = a game in the last 3 weeks or the next 3 weeks
+    const active=(last&&now-last.date<21*864e5)||(nxt&&nxt.date-now<21*864e5);
+    return {i,active,soon:nxt?+nxt.date:Infinity,recent:last?+last.date:0};
+  }));
+  res.sort((a,b)=>(b.active-a.active)||(a.soon-b.soon)||(b.recent-a.recent)).forEach(x=>{
+    const c=$("sp"+x.i);box.appendChild(c);
+    if(!x.active)c.classList.add("off");
+  });
+}
+
 async function loadHero(){
-  let sub="";
-  try{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}`);const t=j.team||{};
+  let sub=T.multi?"Football · Basketball · Hockey · Volleyball · Baseball · Softball":"";
+  if(!T.multi)try{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}`);const t=j.team||{};
     const it=(t.record&&t.record.items)||[],x=it.find(y=>y.type==="total")||it[0];
     sub=[x&&x.summary,t.standingSummary].filter(Boolean).join(" · ");
   }catch(e){}
@@ -226,8 +255,8 @@ async function init(){
   document.title=T.n+" | Minnesota Sports";
   document.documentElement.style.setProperty("--c",T.c);
   document.querySelectorAll(".hero,.card,.nm b").forEach(e=>e.style.setProperty("--c",T.c));
-  await Promise.all([loadHero(),loadNews(),loadStandings(),loadGames()]);
-  await loadLeaders();
+  if(T.multi){await Promise.all([loadHero(),loadNews(),loadSports()])}
+  else{await Promise.all([loadHero(),loadNews(),loadStandings(),loadGames()]);await loadLeaders()}
   $("diag").textContent="Data check · "+diag.join(" · ");
 }
 init();
