@@ -7,6 +7,7 @@ on:
     paths:
       - "Music/FavoriteAlbums/albums.txt"
       - "Music/FavoriteAlbums/p4k-90s.txt"
+      - "Music/FavoriteAlbums/aoty-80s.txt"
       - "Music/scripts/favorites.mjs"
       - ".github/workflows/favorites.yml"
 permissions:

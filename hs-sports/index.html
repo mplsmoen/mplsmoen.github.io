@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minnesota HS Sports</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="HS Sports">
+<meta name="description" content="High school basketball and hockey schedules and scores: St. Louis Park, Minnehaha Academy, Roosevelt, Richfield and Minneapolis hockey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121214; --panel:#1b1b1f; --panel2:#24242a; --line:#2e2e35;
+  --ink:#ececef; --ink2:#a9a9b3; --ink3:#74747e;
+  --accent:#e8792f; --win:#4cbf73; --loss:#e0605a;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#ffffff; --panel:#ffffff; --panel2:#f4f4f5; --line:#e4e4e7;
+  --ink:#1c1b1a; --ink2:#5d5a55; --ink3:#8b8780;
+  --accent:#c85f17; --win:#22894a; --loss:#c23b35;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font:italic 800 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.logo span{color:var(--accent)}
+.sub{color:var(--ink2);font-size:14px;flex:1}
+.iconbtn{font-size:18px;background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center}
+.iconbtn:hover{background:var(--panel2)}
+
+.filters{position:relative;margin-left:auto}
+.filters summary{cursor:pointer;list-style:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px;font:600 14px/1.1 Barlow,sans-serif;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filters summary:hover{background:var(--panel2)}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::before{content:"\25B8";display:inline-block;width:1.1em;transition:transform .15s}
+.filters[open] summary::before{transform:rotate(90deg)}
+.teams{position:absolute;right:0;top:calc(100% + 8px);width:min(420px,calc(100vw - 24px));display:flex;flex-wrap:wrap;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.teams .all{flex-basis:100%;display:flex;gap:12px;font-size:13px;color:var(--ink2)}
+.teams .all button{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.chip{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px 5px 9px;cursor:pointer;font-size:14px;font-weight:600}
+.chip i{width:11px;height:11px;border-radius:50%;background:var(--c)}
+.chip small{color:var(--ink3);font-weight:500}
+.chip.off{opacity:.4}
+.chip.off i{background:none;box-shadow:inset 0 0 0 1.5px var(--c)}
+.chip:hover{background:var(--panel2)}
+.hint{color:var(--ink3);font-size:12.5px;margin:18px 0 14px}
+
+.more{display:block;width:100%;margin:0 0 18px;background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:9px;cursor:pointer;color:var(--ink2);font-size:14px}
+.more:hover{background:var(--panel2)}
+
+.day{margin:0 0 18px}
+.day h2{font:700 19px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.6px;margin:0 0 6px;display:flex;align-items:baseline;gap:8px}
+.day h2 em{font:600 12px/1 Barlow,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.6px;background:var(--accent);color:#fff;border-radius:4px;padding:3px 6px}
+.day.past h2{color:var(--ink2)}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.g{display:grid;grid-template-columns:18px 58px 190px minmax(0,1fr) auto;align-items:center;gap:12px;padding:8px 14px;border-top:1px solid var(--line)}
+.g:first-child{border-top:0}
+a.g:hover{background:var(--panel2)}
+.sp{width:18px;height:18px;display:block}
+.chip .sp{width:15px;height:15px}
+.time{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:14px}
+.badge{display:inline-flex;align-items:baseline;gap:5px;font-weight:600;white-space:nowrap;justify-self:start;min-width:0}
+.badge small{font-size:12.5px;font-weight:500;color:var(--ink3)}
+.opp{min-width:0}
+.opp b{font-weight:600}
+.opp .va{color:var(--ink3);margin-right:5px;font-size:13px}
+.opp .conf{color:var(--accent);font-weight:700;margin-left:2px}
+.res{font:700 16px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.res .W{color:var(--win)} .res .L{color:var(--loss)}
+.res .na{font:500 12.5px/1 Barlow,sans-serif;color:var(--ink3)}
+.g.x .opp b{text-decoration:line-through;color:var(--ink3)}
+
+footer{color:var(--ink3);font-size:13px;margin:30px 0 40px;line-height:1.7}
+footer a{text-decoration:underline;text-underline-offset:2px}
+.empty{color:var(--ink2);padding:30px 0}
+
+@media (max-width:560px){
+  .wrap{padding:0 12px}
+  .sub{display:none}
+  .logo{font-size:21px;white-space:nowrap}
+  header .wrap{gap:10px}
+  .filters summary{padding:7px 11px;max-width:150px}
+  .teams{position:fixed;left:12px;right:12px;top:72px;width:auto}
+  .g{grid-template-columns:18px 46px minmax(0,1fr) auto;gap:4px 10px;padding:9px 12px}
+  .g .sp{grid-column:1;grid-row:1/3}
+  .g .time{grid-column:2;grid-row:1/3}
+  .g .badge{grid-column:3;grid-row:1}
+  .g .opp{grid-column:3;grid-row:2}
+  .g .res{grid-column:4;grid-row:1/3}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./">Minnesota <span>HS Sports</span></a>
+  <div class="sub">2026–27 basketball &amp; hockey</div>
+  <details class="filters" id="filters"><summary id="fsum">Teams: All</summary><div class="teams" id="teams"></div></details>
+  <button class="iconbtn" id="theme" title="Light/dark">◐</button>
+</div></header>
+
+<main class="wrap">
+  <p class="hint"><span style="color:var(--accent)">*</span> = conference game</p>
+  <div id="sched"><p class="empty">Loading…</p></div>
+  <footer id="foot"></footer>
+</main>
+
+<script>
+const TZ = 'America/Chicago';
+const ICON = {
+  basketball: '<svg class="sp" viewBox="0 0 24 24" aria-label="Basketball"><title>Basketball</title><circle cx="12" cy="12" r="10.4" fill="#E8792F" stroke="#7A3410" stroke-width="1.2"/><path d="M1.6 12h20.8M12 1.6v20.8M5 4.4c3.5 3.8 3.5 11.4 0 15.2M19 4.4c-3.5 3.8-3.5 11.4 0 15.2" fill="none" stroke="#7A3410" stroke-width="1.2"/></svg>',
+  hockey: '<svg class="sp" viewBox="0 0 24 24" aria-label="Hockey"><title>Hockey</title><path d="M2 9.5v5c0 2 4.5 3.6 10 3.6s10-1.6 10-3.6v-5" fill="#151515" stroke="#777" stroke-width=".8"/><ellipse cx="12" cy="9.5" rx="10" ry="3.6" fill="#3b3b3b" stroke="#777" stroke-width=".8"/></svg>',
+};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// theme
+const root = document.documentElement;
+const setTheme = t => { root.dataset.theme = t; localStorage.setItem('hoops-theme', t); };
+setTheme(localStorage.getItem('hoops-theme') || 'light');
+$('#theme').onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+let data, showAll = false;
+let off = new Set(JSON.parse(localStorage.getItem('hoops-off') || '[]'));
+
+const dayKey = d => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+const fmtDay = d => new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'long', month: 'short', day: 'numeric' }).format(d);
+const fmtTime = d => new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' }).format(d).replace(' AM', 'a').replace(' PM', 'p');
+
+function teamChips() {
+  const on = data.teams.filter(t => !off.has(t.id));
+  $('#fsum').textContent = 'Teams: ' + (on.length === data.teams.length ? 'All'
+    : on.length === 1 ? `${on[0].name} ${on[0].g}` : `${on.length} of ${data.teams.length}`);
+  $('#teams').innerHTML = `<div class="all"><button data-all="1">Show all</button><span>Click a team to hide or show it</span></div>` + data.teams.map(t => `
+    <button class="chip ${off.has(t.id) ? 'off' : ''}" data-id="${t.id}" style="--c:${t.c}">
+      <i></i>${ICON[t.s] || ''}${esc(t.name)} <small>${t.g}</small>
+    </button>`).join('');
+  $('[data-all]').onclick = () => { off.clear(); localStorage.setItem('hoops-off', '[]'); render(); };
+  document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+    off.has(b.dataset.id) ? off.delete(b.dataset.id) : off.add(b.dataset.id);
+    if (off.size === data.teams.length) off.clear();
+    localStorage.setItem('hoops-off', JSON.stringify([...off]));
+    render();
+  });
+}
+
+function row(g, team) {
+  const d = new Date(g.d);
+  const res = g.x ? `<span class="na">${g.x}</span>`
+    : g.r ? `<span class="${g.r === 'T' ? '' : g.r}">${g.r}</span> ${g.s}`
+    : d < Date.now() - 3 * 3600e3 ? '<span class="na">no score</span>' : '';
+  return `<a class="g ${g.x ? 'x' : ''}" href="${esc(g.u)}" target="_blank" rel="noopener">
+    ${ICON[team.s] || '<span></span>'}
+    <span class="time">${g.nt ? '' : fmtTime(d)}</span>
+    <span class="badge">${esc(team.name)}<small>${team.g}</small></span>
+    <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b>${g.c ? '<span class="conf">*</span>' : ''}</span>
+    <span class="res">${res}</span>
+  </a>`;
+}
+
+function render() {
+  teamChips();
+  const teams = Object.fromEntries(data.teams.map(t => [t.id, t]));
+  const games = data.games.filter(g => !off.has(g.t));
+  const now = new Date();
+  const today = dayKey(now), tomorrow = dayKey(new Date(now.getTime() + 864e5));
+
+  const days = new Map();
+  for (const g of games) {
+    const k = dayKey(new Date(g.d));
+    if (!days.has(k)) days.set(k, []);
+    days.get(k).push(g);
+  }
+  const keys = [...days.keys()].sort();
+  // past games: only the most recent day that had games (usually yesterday); older ones behind "show earlier"
+  const lastPast = keys.filter(k => k < today).pop();
+  const hidden = showAll ? [] : keys.filter(k => k < today && k !== lastPast);
+  const nHidden = hidden.reduce((n, k) => n + days.get(k).length, 0);
+
+  let html = nHidden ? `<button class="more" id="more">Show ${nHidden} earlier game${nHidden > 1 ? 's' : ''}</button>` : '';
+  for (const k of keys) {
+    if (hidden.includes(k)) continue;
+    const list = days.get(k);
+    const tag = k === today ? '<em>Today</em>' : k === tomorrow ? '<em>Tomorrow</em>' : '';
+    html += `<section class="day ${k < today ? 'past' : ''}" ${k === today ? 'id="today"' : ''}>
+      <h2>${fmtDay(new Date(list[0].d))}${tag}</h2>
+      <div class="list">${list.map(g => row(g, teams[g.t])).join('')}</div>
+    </section>`;
+  }
+  $('#sched').innerHTML = html || '<p class="empty">No games.</p>';
+  if ($('#more')) $('#more').onclick = () => { showAll = true; render(); };
+}
+
+// close the team menu on a click outside it or Escape
+// (composedPath: a clicked chip is re-rendered, so it is no longer inside the menu by the time this runs)
+document.addEventListener('click', e => { if (!e.composedPath().includes($('#filters'))) $('#filters').open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#filters').open = false; });
+
+fetch('schedule.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+  data = d;
+  render();
+  const up = new Date(d.updated);
+  $('#foot').innerHTML = `Basketball schedules and scores from MaxPreps, updated ${fmtDay(up)} at ${fmtTime(up)}. `
+    + `Minneapolis hockey from Star Tribune Varsity, entered by hand. Times are Central.<br>`
+    + d.teams.map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)} ${t.g.toLowerCase()} ${t.s || ''}</a>`).join(' · ');
+}).catch(e => { $('#sched').innerHTML = `<p class="empty">Couldn't load the schedule (${esc(e.message)}).</p>`; });
+</script>
+</body>
+</html>

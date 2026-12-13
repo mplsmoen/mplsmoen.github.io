@@ -420,7 +420,8 @@
     "y": 1986,
     "n": "Licensed to Ill",
     "a": "Beastie Boys"
-   }
+   },
+   "aoty": 41
   },
   {
    "artist": "Beastie Boys",
@@ -434,7 +435,8 @@
     "y": 1989,
     "n": "Paul's Boutique",
     "a": "Beastie Boys"
-   }
+   },
+   "aoty": 15
   },
   {
    "artist": "Been Stellar",
@@ -3949,7 +3951,8 @@
     "y": 1988,
     "n": "Surfer Rosa",
     "a": "Pixies"
-   }
+   },
+   "aoty": 4
   },
   {
    "artist": "Pkew Pkew Pkew",
@@ -4639,7 +4642,8 @@
     "y": 1988,
     "n": "Daydream Nation (Deluxe Edition)",
     "a": "Sonic Youth"
-   }
+   },
+   "aoty": 47
   },
   {
    "artist": "Soul Asylum",
@@ -6878,6 +6882,966 @@
    },
    "x": 1,
    "p4k": 2
+  },
+  {
+   "artist": "Tom Waits",
+   "album": "Rain Dogs",
+   "y": 1985,
+   "am": {
+    "id": 1695046955,
+    "u": "https://music.apple.com/us/album/rain-dogs-2023-remaster/1695046955",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/6f/43/f76f4343-8432-d507-26d9-ba136541085b/23UMGIM74399.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1985,
+    "n": "Rain Dogs (2023 Remaster)",
+    "a": "Tom Waits"
+   },
+   "x": 1,
+   "aoty": 1
+  },
+  {
+   "artist": "Prince",
+   "album": "Sign o' the Times",
+   "y": 1987,
+   "am": {
+    "id": 1544303593,
+    "u": "https://music.apple.com/us/album/sign-o-the-times/1544303593",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/52/38/a95238ab-10f9-e407-4bc8-755148d32d65/886448874546.jpg/300x300bb.jpg",
+    "g": "R&B/Soul",
+    "y": 1987,
+    "n": "Sign O' The Times",
+    "a": "Prince"
+   },
+   "x": 1,
+   "aoty": 2
+  },
+  {
+   "artist": "Pixies",
+   "album": "Doolittle",
+   "y": 1989,
+   "am": {
+    "id": 7060469,
+    "u": "https://music.apple.com/us/album/doolittle/7060469",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/07/72/34077276-8f67-c638-8c4f-73dd89d2dfab/5014436905025.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1989,
+    "n": "Doolittle",
+    "a": "Pixies"
+   },
+   "x": 1,
+   "aoty": 3
+  },
+  {
+   "artist": "Public Enemy",
+   "album": "It Takes a Nation of Millions to Hold Us Back",
+   "y": 1988,
+   "am": {
+    "id": 1440837788,
+    "u": "https://music.apple.com/us/album/it-takes-a-nation-of-millions-to-hold-us-back/1440837788",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/49/d0/9f49d09b-6842-081e-8cec-67b19a686397/06UMGIM18700.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1988,
+    "n": "It Takes a Nation of Millions to Hold Us Back",
+    "a": "Public Enemy"
+   },
+   "x": 1,
+   "aoty": 5
+  },
+  {
+   "artist": "The Smiths",
+   "album": "The Queen Is Dead",
+   "y": 1986,
+   "am": {
+    "id": 800092985,
+    "u": "https://music.apple.com/us/album/the-queen-is-dead/800092985",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/e8/70/1ae870c3-b402-096b-c4c4-8022af5a2ed9/745099189662.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1986,
+    "n": "The Queen Is Dead",
+    "a": "The Smiths"
+   },
+   "x": 1,
+   "aoty": 6
+  },
+  {
+   "artist": "Paul Simon",
+   "album": "Graceland",
+   "y": 1986,
+   "am": {
+    "id": 529574560,
+    "u": "https://music.apple.com/us/album/graceland/529574560",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a7/73/c1/a773c1f0-281c-324c-204f-540444080ea8/886443445697.jpg/300x300bb.jpg",
+    "g": "Singer/Songwriter",
+    "y": 1986,
+    "n": "Graceland",
+    "a": "Paul Simon"
+   },
+   "x": 1,
+   "aoty": 7
+  },
+  {
+   "artist": "Prince and The Revolution",
+   "album": "Purple Rain",
+   "y": 1984,
+   "am": {
+    "id": 1746833068,
+    "u": "https://music.apple.com/us/album/purple-rain/1746833068",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/17/f2/0017f24f-e580-b77a-71a8-1bc7b75881bf/603497822065.jpg/300x300bb.jpg",
+    "g": "Soundtrack",
+    "y": 1984,
+    "n": "Purple Rain",
+    "a": "Prince & The Revolution"
+   },
+   "x": 1,
+   "aoty": 8
+  },
+  {
+   "artist": "Metallica",
+   "album": "Master of Puppets",
+   "y": 1986,
+   "am": {
+    "id": 1275551221,
+    "u": "https://music.apple.com/us/album/master-of-puppets-expanded-edition/1275551221",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ed/ee/7f/edee7f18-85b6-ebb4-0620-89cbe56fe205/858978005554.png/300x300bb.jpg",
+    "g": "Metal",
+    "y": 1986,
+    "n": "Master of Puppets (Expanded Edition)",
+    "a": "Metallica"
+   },
+   "x": 1,
+   "aoty": 9
+  },
+  {
+   "artist": "Prince",
+   "album": "Dirty Mind",
+   "y": 1980,
+   "am": {
+    "id": 1544296643,
+    "u": "https://music.apple.com/us/album/dirty-mind/1544296643",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c3/a5/8c/c3a58ccb-18d8-a6e4-4fb1-a3c4797806f3/886448892984.jpg/300x300bb.jpg",
+    "g": "R&B/Soul",
+    "y": 1980,
+    "n": "Dirty Mind",
+    "a": "Prince"
+   },
+   "x": 1,
+   "aoty": 10
+  },
+  {
+   "artist": "Talking Heads",
+   "album": "Remain in Light",
+   "y": 1980,
+   "am": {
+    "id": 300948043,
+    "u": "https://music.apple.com/us/album/remain-in-light/300948043",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/5f/5b/mzi.zzquknhm.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1980,
+    "n": "Remain In Light",
+    "a": "Talking Heads"
+   },
+   "x": 1,
+   "aoty": 11
+  },
+  {
+   "artist": "Michael Jackson",
+   "album": "Thriller",
+   "y": 1982,
+   "am": {
+    "id": 269572838,
+    "u": "https://music.apple.com/us/album/thriller/269572838",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1982,
+    "n": "Thriller",
+    "a": "Michael Jackson"
+   },
+   "x": 1,
+   "aoty": 12
+  },
+  {
+   "artist": "De La Soul",
+   "album": "3 Feet High and Rising",
+   "y": 1989,
+   "am": {
+    "id": 1673853423,
+    "u": "https://music.apple.com/us/album/3-feet-high-and-rising/1673853423",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/43/a2/1743a2ab-0630-6527-cca5-a73d855df4a1/810098505963.png/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1989,
+    "n": "3 Feet High and Rising",
+    "a": "De La Soul"
+   },
+   "x": 1,
+   "aoty": 13
+  },
+  {
+   "artist": "Tom Waits",
+   "album": "Swordfishtrombones",
+   "y": 1983,
+   "am": {
+    "id": 1695048997,
+    "u": "https://music.apple.com/us/album/swordfishtrombones-2023-remaster/1695048997",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/7e/23/357e232f-741c-e7fe-ae19-713d617ab51f/23UMGIM74400.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1983,
+    "n": "Swordfishtrombones (2023 Remaster)",
+    "a": "Tom Waits"
+   },
+   "x": 1,
+   "aoty": 14
+  },
+  {
+   "artist": "AC/DC",
+   "album": "Back in Black",
+   "y": 1980,
+   "am": {
+    "id": 574050396,
+    "u": "https://music.apple.com/us/album/back-in-black/574050396",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1980,
+    "n": "Back In Black",
+    "a": "AC/DC"
+   },
+   "x": 1,
+   "aoty": 16
+  },
+  {
+   "artist": "Kate Bush",
+   "album": "Hounds of Love",
+   "y": 1985,
+   "am": {
+    "id": 1675375084,
+    "u": "https://music.apple.com/us/album/hounds-of-love/1675375084",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/3e/c9/2c3ec991-0f6e-bec3-7eff-750f50c5b3a6/cover.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1985,
+    "n": "Hounds of Love",
+    "a": "Kate Bush"
+   },
+   "x": 1,
+   "aoty": 17
+  },
+  {
+   "artist": "U2",
+   "album": "The Joshua Tree",
+   "y": 1987,
+   "am": {
+    "id": 1443155637,
+    "u": "https://music.apple.com/us/album/the-joshua-tree/1443155637",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/e2/c3/8fe2c384-f6cb-9af7-371d-2b6a9b204e59/17UMGIM79292.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1987,
+    "n": "The Joshua Tree",
+    "a": "U2"
+   },
+   "x": 1,
+   "aoty": 18
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "album": "Born in the U.S.A.",
+   "y": 1984,
+   "am": {
+    "id": 203708420,
+    "u": "https://music.apple.com/us/album/born-in-the-u-s-a/203708420",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1984,
+    "n": "Born In the U.S.A.",
+    "a": "Bruce Springsteen"
+   },
+   "x": 1,
+   "aoty": 19
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "album": "Tunnel of Love",
+   "y": 1987,
+   "am": {
+    "id": 192745941,
+    "u": "https://music.apple.com/us/album/tunnel-of-love/192745941",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bf/42/60/bf42601d-baf5-8e50-0784-28bc65aa9b80/074644099928.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1987,
+    "n": "Tunnel of Love",
+    "a": "Bruce Springsteen"
+   },
+   "x": 1,
+   "aoty": 20
+  },
+  {
+   "artist": "XTC",
+   "album": "Skylarking",
+   "y": 1986,
+   "am": {
+    "id": 1440889477,
+    "u": "https://music.apple.com/us/album/skylarking-remastered/1440889477",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/60/36/686036d4-baf9-ac17-e70a-54589a5ab24b/00602557412673.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1986,
+    "n": "Skylarking (Remastered)",
+    "a": "XTC"
+   },
+   "x": 1,
+   "aoty": 21
+  },
+  {
+   "artist": "EPMD",
+   "album": "Strictly Business",
+   "y": 1988,
+   "am": {
+    "id": 721248274,
+    "u": "https://music.apple.com/us/album/strictly-business/721248274",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/82/71/3a827138-fb34-d566-67f4-496b18373245/13UABIM51648.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1988,
+    "n": "Strictly Business",
+    "a": "EPMD"
+   },
+   "x": 1,
+   "aoty": 22
+  },
+  {
+   "artist": "The Replacements",
+   "album": "Let It Be",
+   "y": 1984,
+   "am": {
+    "id": 162563989,
+    "u": "https://music.apple.com/us/album/let-it-be/162563989",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/a6/08/0ca6088a-2080-af21-ff00-89d00a718d7a/mzi.rxizoyov.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1984,
+    "n": "Let It Be",
+    "a": "The Replacements"
+   },
+   "x": 1,
+   "aoty": 23
+  },
+  {
+   "artist": "Prince",
+   "album": "1999",
+   "y": 1982,
+   "am": {
+    "id": 1544173941,
+    "u": "https://music.apple.com/us/album/1999-2019-remaster/1544173941",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/a7/64/56a7645d-4a05-f470-8fcd-5d9d68b7189d/886448877554.jpg/300x300bb.jpg",
+    "g": "R&B/Soul",
+    "y": 1982,
+    "n": "1999 (2019 Remaster)",
+    "a": "Prince"
+   },
+   "x": 1,
+   "aoty": 24
+  },
+  {
+   "artist": "Sonic Youth",
+   "album": "Sister",
+   "y": 1987,
+   "am": {
+    "id": 520274588,
+    "u": "https://music.apple.com/us/album/sister/520274588",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/72/98/0c729889-cc68-0b8a-65d1-075847c8f0ed/818756010941_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1987,
+    "n": "Sister",
+    "a": "Sonic Youth"
+   },
+   "x": 1,
+   "aoty": 25
+  },
+  {
+   "artist": "R.E.M.",
+   "album": "Murmur",
+   "y": 1983,
+   "am": {
+    "id": 1440872981,
+    "u": "https://music.apple.com/us/album/murmur/1440872981",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6c/e2/c3/6ce2c349-4169-df92-e5ca-2faba4cf087f/09UMGIM13824.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1983,
+    "n": "Murmur",
+    "a": "R.E.M."
+   },
+   "x": 1,
+   "aoty": 26
+  },
+  {
+   "artist": "Madonna",
+   "album": "Like a Prayer",
+   "y": 1989,
+   "am": {
+    "id": 83448003,
+    "u": "https://music.apple.com/us/album/like-a-prayer/83448003",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/3c/f5/203cf53d-689e-528f-29d7-ba33758254aa/mzi.rotbotfl.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1989,
+    "n": "Like a Prayer",
+    "a": "Madonna"
+   },
+   "x": 1,
+   "aoty": 27
+  },
+  {
+   "artist": "Guns N' Roses",
+   "album": "Appetite for Destruction",
+   "y": 1987,
+   "am": {
+    "id": 1377813284,
+    "u": "https://music.apple.com/us/album/appetite-for-destruction/1377813284",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1987,
+    "n": "Appetite For Destruction",
+    "a": "Guns N' Roses"
+   },
+   "x": 1,
+   "aoty": 28
+  },
+  {
+   "artist": "The Soft Boys",
+   "album": "Underwater Moonlight",
+   "y": 1980,
+   "am": {
+    "id": 390659172,
+    "u": "https://music.apple.com/us/album/underwater-moonlight/390659172",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/b9/08/40b90843-28bc-aafb-060b-4e86b751a46a/mzi.igylzqhb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1980,
+    "n": "Underwater Moonlight",
+    "a": "The Soft Boys"
+   },
+   "x": 1,
+   "aoty": 29
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "album": "The River",
+   "y": 1980,
+   "am": {
+    "id": 186064796,
+    "u": "https://music.apple.com/us/album/the-river/186064796",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/29/8f/ac298fbd-fa23-e8de-09d7-dec9c977f912/074643685429.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1980,
+    "n": "The River",
+    "a": "Bruce Springsteen"
+   },
+   "x": 1,
+   "aoty": 30
+  },
+  {
+   "artist": "The Human League",
+   "album": "Dare",
+   "y": 1981,
+   "am": {
+    "id": 724437555,
+    "u": "https://music.apple.com/us/album/dare/724437555",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/b1/b0/60b1b052-1a98-b1c7-7554-dc68d91da6e7/13UABIM56819.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1981,
+    "n": "Dare",
+    "a": "The Human League"
+   },
+   "x": 1,
+   "aoty": 31
+  },
+  {
+   "artist": "Joy Division",
+   "album": "Closer",
+   "y": 1980,
+   "am": {
+    "id": 266610001,
+    "u": "https://music.apple.com/us/album/closer-collectors-edition/266610001",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/d9/2a/d1/d92ad12e-cdf2-e567-9612-af2fdfa82237/dj.uzqznczn.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1980,
+    "n": "Closer (Collector's Edition)",
+    "a": "Joy Division"
+   },
+   "x": 1,
+   "aoty": 32
+  },
+  {
+   "artist": "Cocteau Twins",
+   "album": "Treasure",
+   "y": 1984,
+   "am": {
+    "id": 1027469081,
+    "u": "https://music.apple.com/us/album/treasure/1027469081",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/93/da/8893da24-c559-a08a-b750-07185eb9960a/652637041200.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1984,
+    "n": "Treasure",
+    "a": "Cocteau Twins"
+   },
+   "x": 1,
+   "aoty": 35
+  },
+  {
+   "artist": "The Jesus and Mary Chain",
+   "album": "Psychocandy",
+   "y": 1985,
+   "am": {
+    "id": 1676759774,
+    "u": "https://music.apple.com/us/album/psychocandy/1676759774",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e4/0e/5c/e40e5c8f-9622-c75e-b7a2-de7ce61c0a91/artwork.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1985,
+    "n": "Psychocandy",
+    "a": "The Jesus and Mary Chain"
+   },
+   "x": 1,
+   "aoty": 36
+  },
+  {
+   "artist": "Hüsker Dü",
+   "album": "New Day Rising",
+   "y": 1985,
+   "am": {
+    "id": 515394889,
+    "u": "https://music.apple.com/us/album/new-day-rising/515394889",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/25/3b/42/253b425d-a323-4f44-4a26-087c35d9941a/dj.vmxuycmg.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1985,
+    "n": "New Day Rising",
+    "a": "Hüsker Dü"
+   },
+   "x": 1,
+   "aoty": 37
+  },
+  {
+   "artist": "Eric B. & Rakim",
+   "album": "Paid in Full",
+   "y": 1987,
+   "am": {
+    "id": 1440841577,
+    "u": "https://music.apple.com/us/album/paid-in-full/1440841577",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/11/10/13111001-0c28-9fd7-9d50-194e72e23f53/00602547742254.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1987,
+    "n": "Paid In Full",
+    "a": "Eric B. & Rakim"
+   },
+   "x": 1,
+   "aoty": 38
+  },
+  {
+   "artist": "Hüsker Dü",
+   "album": "Zen Arcade",
+   "y": 1984,
+   "am": {
+    "id": 515427828,
+    "u": "https://music.apple.com/us/album/zen-arcade/515427828",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/6e/e2/a46ee2c0-5082-5ff9-31bf-3aba75ea7e29/dj.ewnapbia.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1984,
+    "n": "Zen Arcade",
+    "a": "Hüsker Dü"
+   },
+   "x": 1,
+   "aoty": 39
+  },
+  {
+   "artist": "The Replacements",
+   "album": "Tim",
+   "y": 1985,
+   "am": {
+    "id": 778205096,
+    "u": "https://music.apple.com/us/album/tim/778205096",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b4/af/95/b4af952c-ffce-de2d-12ec-94bdb2569043/081227990213.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1985,
+    "n": "Tim",
+    "a": "The Replacements"
+   },
+   "x": 1,
+   "aoty": 40
+  },
+  {
+   "artist": "Sonic Youth",
+   "album": "EVOL",
+   "y": 1986,
+   "am": {
+    "id": 520273579,
+    "u": "https://music.apple.com/us/album/evol/520273579",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/62/1c/76/621c7676-d45d-9484-186a-6dcbbed75974/818756010934_cover.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1986,
+    "n": "Evol",
+    "a": "Sonic Youth"
+   },
+   "x": 1,
+   "aoty": 42
+  },
+  {
+   "artist": "Peter Gabriel",
+   "album": "So",
+   "y": 1986,
+   "am": {
+    "id": 986800858,
+    "u": "https://music.apple.com/us/album/so/986800858",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/d7/7d/29d77d60-24b8-f45b-936f-d8cf3ce52d8d/884108003503.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1986,
+    "n": "So",
+    "a": "Peter Gabriel"
+   },
+   "x": 1,
+   "aoty": 43
+  },
+  {
+   "artist": "Metallica",
+   "album": "Ride the Lightning",
+   "y": 1984,
+   "am": {
+    "id": 579148345,
+    "u": "https://music.apple.com/us/album/ride-the-lightning-remastered-2016-remastered-version/579148345",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/0f/7a/74/0f7a7472-92fa-e77d-384a-1e4304705e83/dj.jbiruenb.png/300x300bb.jpg",
+    "g": "Metal",
+    "y": 1984,
+    "n": "Ride the Lightning (Remastered) [2016 Remastered Version]",
+    "a": "Metallica"
+   },
+   "x": 1,
+   "aoty": 45
+  },
+  {
+   "artist": "Jane's Addiction",
+   "album": "Nothing's Shocking",
+   "y": 1988,
+   "am": {
+    "id": 1018518208,
+    "u": "https://music.apple.com/us/album/nothings-shocking/1018518208",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/10/3e/01103e60-0892-8fe2-3789-31ba2637237d/603497887576.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1988,
+    "n": "Nothing's Shocking",
+    "a": "Jane's Addiction"
+   },
+   "x": 1,
+   "aoty": 46
+  },
+  {
+   "artist": "The Cure",
+   "album": "Disintegration",
+   "y": 1989,
+   "am": {
+    "id": 372100016,
+    "u": "https://music.apple.com/us/album/disintegration-2010-remaster/372100016",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/3c/2c/mzi.ujtdsknz.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1989,
+    "n": "Disintegration (2010 Remaster)",
+    "a": "The Cure"
+   },
+   "x": 1,
+   "aoty": 48
+  },
+  {
+   "artist": "Leonard Cohen",
+   "album": "I'm Your Man",
+   "y": 1988,
+   "am": {
+    "id": 511065875,
+    "u": "https://music.apple.com/us/album/im-your-man/511065875",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/a0/e9/24a0e901-deba-6c60-c8e1-b69711f60885/dj.uejuaywe.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1988,
+    "n": "I'm Your Man",
+    "a": "Leonard Cohen"
+   },
+   "x": 1,
+   "aoty": 49
+  },
+  {
+   "artist": "The Smiths",
+   "album": "The Smiths",
+   "y": 1984,
+   "am": {
+    "id": 799995884,
+    "u": "https://music.apple.com/us/album/the-smiths/799995884",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9d/b2/b0/9db2b04c-d7b2-050b-5c9e-4f64c6e03a3a/745099189228.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1984,
+    "n": "The Smiths",
+    "a": "The Smiths"
+   },
+   "x": 1,
+   "aoty": 50
+  },
+  {
+   "artist": "Elvis Costello & The Attractions",
+   "album": "Get Happy!!",
+   "y": 1980,
+   "am": {
+    "id": 1442996908,
+    "u": "https://music.apple.com/us/album/get-happy/1442996908",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/12/79/a8/1279a880-1ebb-fe83-3013-7c77862d6783/00602547382016.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1980,
+    "n": "Get Happy!!",
+    "a": "Elvis Costello & The Attractions"
+   },
+   "x": 1,
+   "aoty": 51
+  },
+  {
+   "artist": "Boogie Down Productions",
+   "album": "Criminal Minded",
+   "y": 1987,
+   "am": {
+    "id": 1094407338,
+    "u": "https://music.apple.com/us/album/criminal-minded/1094407338",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/33/f7/aa33f735-a078-50ad-8f84-27415f83292d/BB-2006_-_Boogie_Down_Productions_-_Criminal_Minded.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1987,
+    "n": "Criminal Minded",
+    "a": "Boogie Down Productions"
+   },
+   "x": 1,
+   "aoty": 52
+  },
+  {
+   "artist": "Def Leppard",
+   "album": "Hysteria",
+   "y": 1987,
+   "am": {
+    "id": 1440903625,
+    "u": "https://music.apple.com/us/album/hysteria/1440903625",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/76/fa/0f76fa8d-8341-c0af-84d8-543b9193c728/17UM1IM41552.rgb.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1987,
+    "n": "Hysteria",
+    "a": "Def Leppard"
+   },
+   "x": 1,
+   "aoty": 53
+  },
+  {
+   "artist": "3rd Bass",
+   "album": "The Cactus Album",
+   "y": 1989,
+   "am": {
+    "id": 1444038293,
+    "u": "https://music.apple.com/us/album/the-cactus-album/1444038293",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/bb/e0/07bbe025-834e-2858-91b2-d6863cff7782/06UMGIM06444.rgb.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 1989,
+    "n": "The Cactus Album",
+    "a": "3rd Bass"
+   },
+   "x": 1,
+   "aoty": 54
+  },
+  {
+   "artist": "Squeeze",
+   "album": "Argybargy",
+   "y": 1980,
+   "am": {
+    "id": 1444083911,
+    "u": "https://music.apple.com/us/album/argybargy/1444083911",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/26/c8/22/26c822c1-f41e-63fb-9978-3ee0e25ff0ac/00075021323223.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1981,
+    "n": "Argybargy",
+    "a": "Squeeze"
+   },
+   "x": 1,
+   "aoty": 56
+  },
+  {
+   "artist": "Slayer",
+   "album": "Reign in Blood",
+   "y": 1986,
+   "am": {
+    "id": 1733768895,
+    "u": "https://music.apple.com/us/album/reign-in-blood/1733768895",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6b/83/2c/6b832cb7-7234-0fb7-3930-38d9c385dc9a/23UM1IM55794.rgb.jpg/300x300bb.jpg",
+    "g": "Metal",
+    "y": 1986,
+    "n": "Reign In Blood",
+    "a": "Slayer"
+   },
+   "x": 1,
+   "aoty": 58
+  },
+  {
+   "artist": "Enya",
+   "album": "Watermark",
+   "y": 1988,
+   "am": {
+    "id": 62446480,
+    "u": "https://music.apple.com/us/album/watermark/62446480",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/a4/e7/9ea4e751-f374-4173-2aca-faea06440e0c/s06.pnpmefxw.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1988,
+    "n": "Watermark",
+    "a": "Enya"
+   },
+   "x": 1,
+   "aoty": 59
+  },
+  {
+   "artist": "Lou Reed",
+   "album": "New York",
+   "y": 1989,
+   "am": {
+    "id": 979401773,
+    "u": "https://music.apple.com/us/album/new-york/979401773",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/3b/b1/a63bb10c-4127-5c4c-8a84-2a22bb9039f6/603497891764.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1989,
+    "n": "New York",
+    "a": "Lou Reed"
+   },
+   "x": 1,
+   "aoty": 60
+  },
+  {
+   "artist": "Sea Hags",
+   "album": "Sea Hags",
+   "y": 1989,
+   "am": {
+    "id": 716013213,
+    "u": "https://music.apple.com/us/album/sea-hags/716013213",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/35/f7/af35f745-3dbe-469a-0dfc-4f44b1455711/00094632166555.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1989,
+    "n": "Sea Hags",
+    "a": "Sea Hags"
+   },
+   "x": 1,
+   "aoty": 61
+  },
+  {
+   "artist": "Peter Gabriel",
+   "album": "Peter Gabriel 3: Melt",
+   "y": 1980,
+   "am": {
+    "id": 986713177,
+    "u": "https://music.apple.com/us/album/peter-gabriel-3-melt-remastered/986713177",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f4/a5/7d/f4a57dc3-4941-5a90-e487-1781ed025cd6/dj.eknlykaw.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1980,
+    "n": "Peter Gabriel 3: Melt (Remastered)",
+    "a": "Peter Gabriel"
+   },
+   "x": 1,
+   "aoty": 62
+  },
+  {
+   "artist": "Living Colour",
+   "album": "Vivid",
+   "y": 1988,
+   "am": {
+    "id": 273290580,
+    "u": "https://music.apple.com/us/album/vivid-2023-remaster/273290580",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/db/b4/e5dbb437-e4a0-ee47-d08c-58adf1379192/5099746075828.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1988,
+    "n": "Vivid (2023 Remaster)",
+    "a": "Living Colour"
+   },
+   "x": 1,
+   "aoty": 63
+  },
+  {
+   "artist": "R.E.M.",
+   "album": "Document",
+   "y": 1987,
+   "am": {
+    "id": 1440850529,
+    "u": "https://music.apple.com/us/album/document/1440850529",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/a9/b3/e8a9b351-578c-12b7-4cc4-791b90fac17b/00602537796731.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1987,
+    "n": "Document",
+    "a": "R.E.M."
+   },
+   "x": 1,
+   "aoty": 64
+  },
+  {
+   "artist": "Janet Jackson",
+   "album": "Control",
+   "y": 1986,
+   "am": {
+    "id": 1440831636,
+    "u": "https://music.apple.com/us/album/control/1440831636",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/b0/20/edb02000-b77f-22f4-6b7f-c46f62d4517c/00602547592361.rgb.jpg/300x300bb.jpg",
+    "g": "Pop",
+    "y": 1986,
+    "n": "Control",
+    "a": "Janet Jackson"
+   },
+   "x": 1,
+   "aoty": 66
+  },
+  {
+   "artist": "Sade",
+   "album": "Diamond Life",
+   "y": 1984,
+   "am": {
+    "id": 211429791,
+    "u": "https://music.apple.com/us/album/diamond-life/211429791",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/d0/6a/mzi.zxcjkymx.jpg/300x300bb.jpg",
+    "g": "R&B/Soul",
+    "y": 1984,
+    "n": "Diamond Life",
+    "a": "Sade"
+   },
+   "x": 1,
+   "aoty": 68
+  },
+  {
+   "artist": "David Bowie",
+   "album": "Scary Monsters (And Super Creeps)",
+   "y": 1980,
+   "am": {
+    "id": 1347896167,
+    "u": "https://music.apple.com/us/album/scary-monsters-and-super-creeps-2017-remaster/1347896167",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/fe/14/71fe14df-5d77-9d69-2968-c38b6bfa82a4/190295842598.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1980,
+    "n": "Scary Monsters (And Super Creeps) [2017 Remaster]",
+    "a": "David Bowie"
+   },
+   "x": 1,
+   "aoty": 71
+  },
+  {
+   "artist": "Elvis Costello & The Attractions",
+   "album": "Imperial Bedroom",
+   "y": 1982,
+   "am": {
+    "id": 1440836169,
+    "u": "https://music.apple.com/us/album/imperial-bedroom/1440836169",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/7b/69/2d7b69ea-4eb1-3461-9b73-b4ec2a58729c/00602547382122.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1982,
+    "n": "Imperial Bedroom",
+    "a": "Elvis Costello & The Attractions"
+   },
+   "x": 1,
+   "aoty": 73
+  },
+  {
+   "artist": "The Waterboys",
+   "album": "This Is the Sea",
+   "y": 1985,
+   "am": {
+    "id": 1631049263,
+    "u": "https://music.apple.com/us/album/this-is-the-sea-deluxe-version/1631049263",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7a/5a/84/7a5a84db-26ac-5650-637d-1604dfecb510/0810098501125.png/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1985,
+    "n": "This Is the Sea (Deluxe Version)",
+    "a": "The Waterboys"
+   },
+   "x": 1,
+   "aoty": 74
   }
  ]
 }

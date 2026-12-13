@@ -1,20 +1,153 @@
 {
- "updated": "2026-12-09T19:29:35.379Z",
+ "updated": "2026-12-13T00:31:44.662Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Yahoo Sports": "ok 15"
+  "united|Yahoo Sports": "ok 15",
+  "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Gophers to hire Tanner Morgan as quarterbacks coach",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42214/minnesota-football-gophers-to-hire-tanner-morgan-as-quarterbacks-coach",
+   "ts": "2026-12-13T00:06:03.000Z",
+   "desc": "For the first time in the P.J. Fleck era at Minnesota, the offensive coordinator and the quarterbacks coach will not be the same person, as the Golden Gophers are set to bring back former quarterback Tanner Morgan as an assistant coach. Andy Greder of the Pioneer Press was the first to report it. According to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-1244330878.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Greg Johnson declares for the NFL Draft",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42215/minnesota-football-greg-johnson-declares-for-the-nfl-draft",
+   "ts": "2026-12-12T23:57:02.000Z",
+   "desc": "Minnesota Golden Gophers offensive lineman Greg Johnson announced Saturday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, which the Gophers will have to play without their first-, second-, or third-string center. A three-year starter, the Prior […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302923386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers drop another golden resume opportunity, lose in OT to SMU",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
+   "ts": "2026-12-12T21:23:55.000Z",
+   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "zipsofakron"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild place Kirill Kaprizov on injured reserve with lower-body injury",
+   "url": "https://www.nytimes.com/athletic/7857550/2026/12/12/kirill-kaprizov-wild-injured-reserve/",
+   "ts": "2026-12-12T19:13:46.000Z",
+   "desc": "Kaprizov is expected to miss seven to 14 days, and Wild GM Bill Guerin said the injury is \"not severe.\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12134256/GettyImages-2307715981-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers and SMU in Frisco",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
+   "ts": "2026-12-12T18:15:00.000Z",
+   "desc": "Is Frisco the new Dunk City?",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY280486811183381965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
+   "ts": "2026-12-11T22:55:21.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-3KenPom Rank: 37 SMU MustangsRecord: 9-2KenPom Rank: 71 Andy Enfield is in his third season as the head coach of the Mustangs and is looking to improve on last year’s trip to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL Power Rankings: Atlantic surges, Wild plummet — plus Santa's naughty list",
+   "url": "https://www.nytimes.com/athletic/7855145/2026/12/11/nhl-power-rankings-santas-lists/",
+   "ts": "2026-12-11T15:00:55.000Z",
+   "desc": "We’ve got the official breakdown of the NHL's naughty and nice lists, plus surges from the Atlantic Division.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11094842/1211_nhlpowerrankings.png"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Gophers to hire Luke Schleusner as offensive coordinator",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42189/minnesota-football-gophers-to-hire-luke-schleusner-as-offensive-coordinator",
+   "ts": "2026-12-11T14:02:09.000Z",
+   "desc": "Luke Schleusner will be the new offensive coordinator and quarterbacks coach for the Minnesota Golden Gophers, replacing Greg Harbaugh Jr. after he was fired midseason. Pete Thamel was the first to report it. For the past five years, Schleusner has served as the offensive coordinator and quarterbacks coach under head coach Jason Eck, first at […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Schleusner.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Mike Woodson reminds the Kings how to light Sacramento's beam once again",
+   "url": "https://www.nytimes.com/athletic/7854811/2026/12/11/sacramento-kings-timberwolves-beam-woodson-nba/",
+   "ts": "2026-12-11T13:15:41.000Z",
+   "desc": "“We had nowhere to go but up,” the new Kings coach said.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11032025/2026-12-11T023537Z_1903097967_MT1USATODAY30563598_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-SACRAMENTO-KINGS-scaled.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Chris Finch takes the blame for Timberwolves' 4th-quarter meltdown in Sacramento",
+   "url": "https://www.nytimes.com/athletic/7854340/2026/12/11/timberwolves-kings-finch-takes-blame-nba/",
+   "ts": "2026-12-11T12:04:08.000Z",
+   "desc": "\"Ultimately that loss is on me because I should've stuck with the guys who were playing well and helping us win the game,\" Finch said.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11023934/2026-12-11T004538Z_333978019_MT1USATODAY30563482_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-SACRAMENTO-KINGS-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "The Wild have seven games at home to find the team they were on the road",
+   "url": "https://www.nytimes.com/athletic/7854457/2026/12/11/minnesota-wild-home-games-versus-road/",
+   "ts": "2026-12-11T11:00:54.000Z",
+   "desc": "Minnesota hasn't had a full practice since Nov. 28. Their physical and mental errors have made the toll clear.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Seven cannon blasts, 1 ugly start as the Wild's comeback falls short in Columbus: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7853961/2026/12/10/wild-blue-jackets-seven-goals-takeaways-score-result/",
+   "ts": "2026-12-11T04:31:45.000Z",
+   "desc": "Filip Gustavsson gives up four goals on 10 shots in the first period as Columbus blitzes Minnesota.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10232434/AP26345069985106-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: John Nestor declares for the NFL Draft",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42182/minnesota-football-john-nestor-declares-for-the-nfl-draft",
+   "ts": "2026-12-10T19:16:49.000Z",
+   "desc": "Minnesota Golden Gophers cornerback John Nestor announced Thursday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, so fans have likely seen Nestor play his last game in maroon and gold. The former Iowa transfer started 11 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302449360.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild owner Craig Leipold on Quinn Hughes extension: 'We’ll take as long as we can get'",
+   "url": "https://www.nytimes.com/athletic/7853077/2026/12/10/quinn-hughes-wild-extension-craig-leipold/",
+   "ts": "2026-12-10T18:02:57.000Z",
+   "desc": "Leipold says that \"everything that (GM Bill Guerin) says makes me feel good about the opportunities that we have going forward with Quinn.\"",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10130027/GettyImages-2301957262-scaled.jpg"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -73,46 +206,6 @@
    "by": "gophernation"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
-   "ts": "2026-12-08T23:50:00.000Z",
-   "desc": "A chance to storm the court!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating #2 Illinois and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
-   "ts": "2026-12-08T19:31:38.000Z",
-   "desc": "The Barn 6:00 Peacock Illinois Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their conference home opener. A roster that was riddled with six players, dropped the game at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Luke Drzewiecki named Big Ten’s Bakken-Andersen Kicker of the Year",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42140/minnesota-football-luke-drzewiecki-named-big-tens-bakken-andersen-kicker-of-the-year",
-   "ts": "2026-12-08T17:39:44.000Z",
-   "desc": "Minnesota Golden Gophers kicker Luke Drzewiecki has been named the Big Ten’s Bakken-Andersen Kicker of the Year, in addition to Javon Tracy being honored as the Rodgers-Dwight Return Specialist of the Year. Drzewiecki is also one of three finalists for the Lou Groza Award, which is presented annually to the nation’s top placekicker. The winner […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2306111132.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Keegan Cook Fired as Gopher Volleyball Coach",
-   "url": "https://www.thedailygopher.com/womens-volleyball/42136/keegan-cook-fired-as-minnesota-gopher-volleyball-coach",
-   "ts": "2026-12-08T03:21:12.000Z",
-   "desc": "Minnesota Athletic Director dropped a surprise announcement on Monday morning when a press release stating that Golden Gopher volleyball coach Keegan Cook had been relieved of his duties was released. Cook had been the head coach of the Minnesota volleyball team the past four seasons and ends his tenure with the Gophers with an 81-44 […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/cook.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "After dealing with tragedy, rejuvenated Steven Okert returns to a Twins team with 'different feels'",
@@ -120,16 +213,6 @@
    "ts": "2026-12-07T22:41:18.000Z",
    "desc": "Steven Okert witnessed the Minnesota Twins' 2024 collapse but now rejoins a team that \"looks like a lot of fun.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07163002/GettyImages-2291454484.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "In defense of bowl games",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42127/in-defense-of-bowl-games",
-   "ts": "2026-12-07T21:25:49.000Z",
-   "desc": "In a few weeks, a life-size Pop-Tart will commit a public act of self-immolation, descending into a giant toaster and emerging ready to be devoured by a team of college football players and their head coach. Days before that, a head football coach will voluntarily submit to having a cooler of mayonnaise (or a watered-down, […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2192340719.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "united",
@@ -185,16 +268,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07021100/GettyImages-2308090617.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: The Gophers are headed to the Cactus Bowl",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42119/minnesota-football-the-gophers-are-headed-to-the-cactus-bowl",
-   "ts": "2026-12-06T23:41:40.000Z",
-   "desc": "The Minnesota Golden Gophers (6-6) have a date with the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, in Tempe, Arizona. This will be the first ever meeting between the programs, and the Gophers’ sixth trip to the Cactus Bowl (previously the Rate Bowl), including last year’s matchup against New Mexico. The […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2305452843.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
    "team": "wild",
    "src": "The Athletic",
    "title": "NHL 2026-27: Schedule, game projections and scores",
@@ -240,16 +313,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04172208/2026-11-08T011022Z_334272322_MT1USATODAY30309391_RTRMADP_3_NHL-CHICAGO-BLACKHAWKS-AT-CAROLINA-HURRICANES.jpg"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gopher Volleyball Faces Georgia in First Round of NCAA Tournament",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-volleyball/42115/minnesota-gophers-volleyball-georgia-bulldogs-ncaa-tournament",
-   "ts": "2026-12-04T15:57:47.000Z",
-   "desc": "The Minnesota Golden Gophers volleyball team will open the NCAA Tournament as the #5 seed in the Pittsburgh Regional on Friday afternoon when they face unseeded Georgia at 4PM in Lawrence, Kansas. The Gophers will look to continue their streak of advancing past the First Round of the NCAA Tournament every season since they missed […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-04T095659.223.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "wild",
    "src": "The Athletic",
    "title": "NHL Power Rankings: Our Christmas wish list and a top-5 shakeup",
@@ -257,15 +320,6 @@
    "ts": "2026-12-04T15:02:53.000Z",
    "desc": "None of these are available in stores, and some of them aren’t available at all — but every team deserves something nice.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04095352/1204_nhlpowerrankings.png"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "A one-on-one with Bill Guerin on Wild's start, Quinn Hughes and deadline additions",
-   "url": "https://www.nytimes.com/athletic/7835300/2026/12/04/bill-guerin-exclusive-minnesota-wild-quinn-hughes/",
-   "ts": "2026-12-04T11:30:16.000Z",
-   "desc": "Guerin gives The Athletic his thoughts on Wild superstar Hughes' contract, potential deadline additions and the Wild's torrid start.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04005431/GettyImages-2298152260-scaled-e1796363775390.jpg"
   },
   {
    "team": "timberwolves",
@@ -286,33 +340,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03194900/GettyImages-2297982222-scaled.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
-   "url": "https://www.nytimes.com/athletic/7687434/2026/12/04/minnesota-wild-news-schedule/",
-   "ts": "2026-12-04T10:25:03.000Z",
-   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Quinn Hughes' return, a milestone tally and a goalie goal spark Wild vs. Kings: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7835930/2026/12/04/wild-jesper-wallstedt-goalie-goal-kings/",
-   "ts": "2026-12-04T10:00:30.000Z",
-   "desc": "Wallstedt sealed the game with his empty-netter with 90 seconds to go as Zach Bogosian played his 1,000th game.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04023302/2026-12-04T024529Z_1369824005_MT1USATODAY30507128_RTRMADP_3_NHL-MINNESOTA-WILD-AT-LOS-ANGELES-KINGS-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild goalie Jesper Wallstedt scores goal vs. L.A. Kings",
-   "url": "https://www.nytimes.com/athletic/7835839/2026/12/04/goalie-goal-wild-wallstedt-kings/",
-   "ts": "2026-12-04T06:26:24.000Z",
-   "desc": "Wallstedt previously scored empty net goals in Sweden and for the Iowa Wild of the AHL.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04011356/GettyImages-2307535036-scaled.jpg"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
@@ -320,15 +347,6 @@
    "ts": "2026-12-03T11:57:24.000Z",
    "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "'Last Thrasher standing': Zach Bogosian's path from Atlanta to the Wild and 1,000 NHL games",
-   "url": "https://www.nytimes.com/athletic/7831597/2026/12/03/zach-bogosian-wild-thrashers-1000-games/",
-   "ts": "2026-12-03T11:06:36.000Z",
-   "desc": "Bogosian, drafted in 2008, is set to play his 1,000th game on Thursday against the Kings.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02172110/1203_bogosian.jpg"
   },
   {
    "team": "twins",
@@ -527,24 +545,6 @@
    "ts": "2026-11-23T16:20:35.000Z",
    "desc": "With the holiday near, let’s pause and acknowledge what each team has provided a month into the season.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23094226/NBA_1123_PRs.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "LaMelo Ball makes Timberwolves staffers feel seen. It starts with remembering their names",
-   "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/",
-   "ts": "2026-11-23T07:00:46.000Z",
-   "desc": "A social media video of Ball remembering the names of those around him went viral recently. But he doesn't understand the fuss.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/20155631/2026-11-03T033023Z_540559203_MT1USATODAY30261849_RTRMADP_3_NBA-MILWAUKEE-BUCKS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Jaden McDaniels has become Mr. Reliable for Chris Finch and the Timberwolves",
-   "url": "https://www.nytimes.com/athletic/7802002/2026/11/22/jaden-mcdaniels-timberwolves-reliable/",
-   "ts": "2026-11-22T15:52:29.000Z",
-   "desc": "McDaniels put up 25 points, five rebounds and four assists in a 104-95 victory over the Memphis Grizzlies on Saturday night.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/22100304/GettyImages-2305786080-scaled.jpg"
   },
   {
    "team": "united",

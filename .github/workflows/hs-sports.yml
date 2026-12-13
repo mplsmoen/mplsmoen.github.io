@@ -1,0 +1,31 @@
+name: Update HS sports schedules
+on:
+  schedule:
+    # 6:00 am Central Standard Time (12:00 UTC). GitHub runs scheduled jobs late at busy times.
+    # After daylight saving starts (Mar 14, 2027) this is 7:00 am CDT; use "0 11 * * *" then.
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "hs-sports/scripts/**"
+      - "hs-sports/hockey.txt"
+      - ".github/workflows/hs-sports.yml"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch MaxPreps schedules
+        run: node hs-sports/scripts/fetch-schedules.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "hs-sports-bot"
+          git config user.email "hs-sports-bot@users.noreply.github.com"
+          git add hs-sports/schedule.json
+          git diff --staged --quiet || (git commit -m "Update HS sports schedules" && git pull --rebase && git push)

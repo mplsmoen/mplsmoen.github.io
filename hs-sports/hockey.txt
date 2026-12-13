@@ -1,0 +1,57 @@
+# Hand-kept schedules for teams MaxPreps doesn't carry (Minneapolis co-op hockey).
+# Typed from the Star Tribune Varsity schedule pages (PDFs the user uploaded, Dec 9 2026).
+# fetch-schedules.mjs merges these into schedule.json on every run.
+#
+# team: id | name | Boys/Girls | sport (hockey/basketball) | badge color | schedule link
+# game: date | time (Central; blank if unknown) | vs (home) or @ (away) | opponent | result "W 6-2" / "L 4-2" / "T 3-3" (winner's score first)
+
+team: mhb | Minneapolis | Boys | hockey | #5B2A86 | https://varsity.startribune.com/schools/minneapolis/boys-hockey/scores-schedules
+2026-12-03 |         | vs | Westonka             | W 6-2
+2026-12-05 |         | vs | Waseca               | W 6-3
+2026-12-08 |         | @  | Cloquet/Esko         | W 5-0
+2026-12-10 | 7:00 PM | @  | Chisago Lakes
+2026-12-17 | 7:00 PM | vs | Irondale
+2026-12-19 | 3:00 PM | vs | Hutchinson
+2026-12-22 | 7:00 PM | vs | St. Louis Park
+2026-12-28 | 1:30 PM | vs | Waconia
+2027-01-02 | 3:00 PM | @  | Osseo
+2027-01-07 | 7:00 PM | vs | Dodge County
+2027-01-09 | 3:00 PM | @  | Delano
+2027-01-12 | 7:00 PM | vs | Rochester Lourdes
+2027-01-15 | 7:00 PM | @  | Duluth Denfeld
+2027-01-16 | 2:00 PM | @  | Duluth Marshall
+2027-01-21 | 7:00 PM | vs | Orono
+2027-01-26 | 7:00 PM | @  | Robbinsdale Armstrong
+2027-02-04 | 7:00 PM | @  | Providence Academy
+2027-02-06 | 3:00 PM | vs | Blake
+2027-02-09 | 7:00 PM | vs | Academy of Holy Angels
+2027-02-11 | 7:00 PM | vs | St. Paul
+2027-02-18 | 7:15 PM | @  | Mankato West
+2027-02-20 | 1:00 PM | @  | Breck
+
+team: mhg | Minneapolis | Girls | hockey | #0E7C86 | https://varsity.startribune.com/schools/minneapolis/girls-hockey/scores-schedules
+2026-11-12 |          | @  | Northern Tier          | W 5-0
+2026-11-14 |          | vs | Chisago Lakes          | W 11-1
+2026-11-19 |          | @  | Pine City Area         | W 5-0
+2026-11-21 |          | vs | Blake                  | T 3-3
+2026-12-01 |          | vs | Mounds View/Irondale   | W 2-1
+2026-12-04 |          | @  | Albert Lea             | T 3-3
+2026-12-08 |          | vs | Bloomington Jefferson  | L 4-2
+2026-12-12 | 1:00 PM  | @  | South St. Paul
+2026-12-15 | 7:00 PM  | vs | Visitation
+2026-12-17 | 7:00 PM  | @  | Chaska/Chanhassen
+2026-12-19 | 2:00 PM  | @  | Waconia
+2026-12-22 | 7:00 PM  | @  | Eastview/Apple Valley
+2026-12-28 | 4:00 PM  | @  | Hastings
+2026-12-29 | 11:00 AM | vs | St. Paul/Two Rivers
+2027-01-02 | 3:00 PM  | vs | Westonka/Southwest
+2027-01-05 | 7:00 PM  | vs | Benilde-St. Margaret's
+2027-01-07 | 7:00 PM  | @  | Academy of Holy Angels
+2027-01-14 | 7:00 PM  | @  | New Prague
+2027-01-16 | 3:00 PM  | @  | Bloomington Jefferson
+2027-01-21 | 7:00 PM  | @  | Orono
+2027-01-23 | 7:00 PM  | vs | Chaska/Chanhassen
+2027-01-28 | 7:00 PM  | vs | Waconia
+2027-01-30 | 7:00 PM  | vs | Academy of Holy Angels
+2027-02-04 | 7:00 PM  | vs | Robbinsdale Armstrong
+2027-02-06 | 1:30 PM  | vs | New Prague

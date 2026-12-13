@@ -9,7 +9,7 @@ import {sim} from "./aoty.mjs";
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "FavoriteAlbums");
 const OUT = process.env.OUT || join(DIR, "albums.json");
-const LISTS = [["p4k-90s.txt", "p4k"]]; // [file, key]: "Rank | Artist | Album | Year [| Apple id]"
+const LISTS = [["p4k-90s.txt", "p4k"], ["aoty-80s.txt", "aoty"]]; // [file, key]: "Rank | Artist | Album | Year [| Apple id]"
 const UA = "mplsmoen.github.io favorite-albums";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -106,7 +106,7 @@ async function main() {
     for (const row of rows) {
       const [rank, artist, album, y, pin] = row.split("|").map(s => s.trim());
       const e = {artist, album};
-      let fav = albums.find(a => !a.x && same(a, e));
+      let fav = albums.find(a => same(a, e)); // a favorite, or already added from another list
       let am;
       if (!fav) {
         const old = prev.find(p => p.x && p.artist === artist && p.album === album);
@@ -118,7 +118,7 @@ async function main() {
           } catch (e) { console.warn(`  lookup failed for ${artist} / ${album}: ${e.message}`); am = old && old.am; }
           console.log(`${tag} ${am ? "✓" : "✗"} ${artist} — ${album}${am ? `  →  ${am.a} — ${am.n} (${am.y}, ${am.g})` : ""}`);
         }
-        if (am) fav = albums.find(a => !a.x && a.am && a.am.id === am.id); // favorited under another spelling
+        if (am) fav = albums.find(a => a.am && a.am.id === am.id); // favorited under another spelling
       }
       if (fav) fav[tag] = +rank;
       else albums.push({artist, album, ...(+y ? {y: +y} : {}), ...(am ? {am} : {}), x: 1, [tag]: +rank});
