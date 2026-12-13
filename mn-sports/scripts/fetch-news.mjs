@@ -67,6 +67,19 @@ export function articleMeta(html) {
 function yahooTeamPage(html, prev, url) {
   return linkedArticles(html, prev, url, /href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi, "Yahoo Sports");
 }
+// "VEGAS HOLDS OFF MINNESOTA IN 2-1 WIN" -> "Vegas Holds Off Minnesota in 2-1 Win" (only for headlines with no lowercase letters)
+const KEEP = new Set(["PWHL", "NHL", "NCAA", "USA", "US", "OT", "SO", "PP", "MVP", "GM", "CEO", "II", "III", "TV", "WCHA", "NWHL"]);
+const SMALL = new Set(["a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "vs", "with"]);
+export function unshout(t) {
+  if (/[a-z]/.test(t) || !/[A-Z]{3}/.test(t)) return t;
+  return t.split(" ").map((w, i) => {
+    const core = w.replace(/[^A-Z0-9.]/gi, "");
+    if (KEEP.has(core.replace(/\./g, ""))) return w;
+    const l = w.toLowerCase();
+    if (i && SMALL.has(l)) return l;
+    return l.replace(/(^|[-–'’(“"/])([a-zà-ÿ])/g, (m, a, c) => a + c.toUpperCase());
+  }).join(" ");
+}
 // Article links found on a listing page (rx's group 1, absolute or root-relative), each opened once for its meta tags
 async function linkedArticles(html, prev, pageUrl, rx, src) {
   const origin = new URL(pageUrl).origin;
@@ -74,11 +87,12 @@ async function linkedArticles(html, prev, pageUrl, rx, src) {
     .filter(u => !/\/en\/news\/?$/.test(u)).slice(0, 20);
   const old = new Map((prev.items || []).filter(i => i.src === src).map(i => [i.url, i]));
   const out = await Promise.all(links.map(async url => {
-    if (old.has(url)) { const {team, src, ...i} = old.get(url); return i; }
+    if (old.has(url)) { const {team, src, ...i} = old.get(url); return {...i, title: unshout(i.title)}; }
     try {
       const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
       if (!r.ok) return null;
-      return {url, ...articleMeta(await r.text())};
+      const m = articleMeta(await r.text());
+      return {url, ...m, title: unshout(m.title)};
     } catch { return null; }
   }));
   return out.filter(i => i && i.title && i.ts);
