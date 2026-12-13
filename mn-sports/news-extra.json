@@ -1,20 +1,40 @@
 {
- "updated": "2026-12-12T23:00:42.821Z",
+ "updated": "2026-12-13T00:31:44.662Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Gophers to hire Tanner Morgan as quarterbacks coach",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42214/minnesota-football-gophers-to-hire-tanner-morgan-as-quarterbacks-coach",
+   "ts": "2026-12-13T00:06:03.000Z",
+   "desc": "For the first time in the P.J. Fleck era at Minnesota, the offensive coordinator and the quarterbacks coach will not be the same person, as the Golden Gophers are set to bring back former quarterback Tanner Morgan as an assistant coach. Andy Greder of the Pioneer Press was the first to report it. According to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-1244330878.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Greg Johnson declares for the NFL Draft",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42215/minnesota-football-greg-johnson-declares-for-the-nfl-draft",
+   "ts": "2026-12-12T23:57:02.000Z",
+   "desc": "Minnesota Golden Gophers offensive lineman Greg Johnson announced Saturday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, which the Gophers will have to play without their first-, second-, or third-string center. A three-year starter, the Prior […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302923386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -183,26 +203,6 @@
    "ts": "2026-12-09T03:26:16.000Z",
    "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
-   "ts": "2026-12-08T23:50:00.000Z",
-   "desc": "A chance to storm the court!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating #2 Illinois and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
-   "ts": "2026-12-08T19:31:38.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
   },
   {
