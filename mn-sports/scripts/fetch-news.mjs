@@ -1,6 +1,6 @@
 // Fetches team RSS feeds and writes news-extra.json for the page (run by .github/workflows/news.yml).
 // Edit FEEDS to add, remove or fix a feed. "team" is the page's section id:
-// vikings, timberwolves, twins, wild, united, lynx, gophers
+// vikings, timberwolves, twins, wild, united, lynx, frost, gophers
 import {readFileSync, writeFileSync} from "node:fs";
 
 const OUT = process.env.OUT || "news-extra.json";
@@ -17,6 +17,13 @@ const FEEDS = [
     urls: ["https://www.jonmarthaler.com/feed", "https://www.jonmarthaler.com/feed/", "https://www.jonmarthaler.com/rss/", "https://www.jonmarthaler.com/rss.xml", "https://www.jonmarthaler.com/index.xml", "https://www.jonmarthaler.com/atom.xml", "https://www.jonmarthaler.com/feed.xml"]},
   // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
   {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
+  // Minnesota Frost (PWHL): feed addresses are guesses (these sites are blocked in the cloud sandbox), tried in order; status says which worked
+  {team: "frost", src: "Pioneer Press", match: /\b(frost|pwhl)\b/i,
+    urls: [PP + "pwhl/minnesota-frost/feed/", PP + "minnesota-frost/feed/", "https://www.twincities.com/tag/minnesota-frost/feed/", PP + "pwhl/feed/"]},
+  {team: "frost", src: "The Athletic", match: /\b(frost|minnesota)\b/i,
+    urls: [NYT + "pwhl/minnesota-frost/", NYT + "pwhl/frost/", NYT + "pwhl/minnesota/", NYT + "pwhl/"]},
+  {team: "frost", src: "PWHL", match: /\b(frost|minnesota)\b/i,
+    urls: ["https://www.thepwhl.com/en/rss", "https://www.thepwhl.com/en/news/rss", "https://www.thepwhl.com/rss.xml", "https://www.thepwhl.com/feed"]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
