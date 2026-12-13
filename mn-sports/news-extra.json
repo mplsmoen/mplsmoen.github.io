@@ -1,25 +1,403 @@
 {
- "updated": "2026-12-13T02:48:48.813Z",
+ "updated": "2026-12-13T13:59:56.248Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|Pioneer Press": "error: HTTP 403",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15"
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 12 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "vikings|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "pwhl|frost": "ok 28 games"
+ },
+ "frost": {
+  "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
+  "games": [
+   {
+    "id": "375",
+    "d": "2026-12-13T19:00:00.000Z",
+    "home": 1,
+    "opp": "Seattle Torrent",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+",
+     "FOX 13+",
+     "Youtube Ch.6"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/375"
+   },
+   {
+    "id": "385",
+    "d": "2026-12-18T00:00:00.000Z",
+    "home": 1,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet Pacific",
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/385"
+   },
+   {
+    "id": "388",
+    "d": "2026-12-20T19:00:00.000Z",
+    "home": 1,
+    "opp": "Montréal Victoire",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "RDS (FR)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/388"
+   },
+   {
+    "id": "397",
+    "d": "2026-12-28T00:00:00.000Z",
+    "home": 0,
+    "opp": "Seattle Torrent",
+    "venue": "Climate Pledge Arena | Seattle, WA",
+    "tv": [
+     "FOX 9+",
+     "KONG"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/397"
+   },
+   {
+    "id": "403",
+    "d": "2027-01-01T01:00:00.000Z",
+    "home": 1,
+    "opp": "Hamilton Havoc",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet East",
+     "NESN",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/403"
+   },
+   {
+    "id": "406",
+    "d": "2027-01-03T19:00:00.000Z",
+    "home": 1,
+    "opp": "San Jose Sea Lions",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+",
+     "KPIX+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/406"
+   },
+   {
+    "id": "415",
+    "d": "2027-01-10T00:00:00.000Z",
+    "home": 1,
+    "opp": "Detroit Clutch",
+    "venue": "United Center | Chicago, IL",
+    "tv": [
+     "ION",
+     "The Spot (Detroit 20)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/415"
+   },
+   {
+    "id": "423",
+    "d": "2027-01-16T17:00:00.000Z",
+    "home": 0,
+    "opp": "New York Sirens",
+    "venue": "Prudential Center | Newark, NJ",
+    "tv": [
+     "FOX 9+",
+     "MSG",
+     "FOX 5+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/423"
+   },
+   {
+    "id": "429",
+    "d": "2027-01-20T00:00:00.000Z",
+    "home": 0,
+    "opp": "Ottawa Charge",
+    "venue": "Canadian Tire Centre | Ottawa, ON",
+    "tv": [
+     "Prime Video (CA)",
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/429"
+   },
+   {
+    "id": "435",
+    "d": "2027-01-24T00:00:00.000Z",
+    "home": 0,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Rogers Place | Edmonton, AB",
+    "tv": [
+     "CBC",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/435"
+   },
+   {
+    "id": "444",
+    "d": "2027-01-30T00:00:00.000Z",
+    "home": 1,
+    "opp": "Boston Fleet",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "NESN",
+     "TV38",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/444"
+   },
+   {
+    "id": "449",
+    "d": "2027-02-03T00:00:00.000Z",
+    "home": 1,
+    "opp": "Vegas Vanguards",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+",
+     "The Spot (Vegas 34)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/449"
+   },
+   {
+    "id": "451",
+    "d": "2027-02-05T00:00:00.000Z",
+    "home": 0,
+    "opp": "Detroit Clutch",
+    "venue": "Little Caesars Arena | Detroit, MI",
+    "tv": [
+     "The Spot (Detroit 20)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/451"
+   },
+   {
+    "id": "454",
+    "d": "2027-02-06T17:30:00.000Z",
+    "home": 1,
+    "opp": "San Jose Sea Lions",
+    "venue": "Lenovo Center | Raleigh, NC",
+    "tv": [
+     "FOX 9+",
+     "KPIX+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/454"
+   },
+   {
+    "id": "462",
+    "d": "2027-02-11T02:30:00.000Z",
+    "home": 0,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Pacific Coliseum | Vancouver, BC",
+    "tv": [
+     "TSN",
+     "NESN",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/462"
+   },
+   {
+    "id": "470",
+    "d": "2027-02-18T00:00:00.000Z",
+    "home": 1,
+    "opp": "New York Sirens",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+",
+     "MSGSN"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/470"
+   },
+   {
+    "id": "477",
+    "d": "2027-02-21T00:00:00.000Z",
+    "home": 1,
+    "opp": "Ottawa Charge",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "NESN+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/477"
+   },
+   {
+    "id": "484",
+    "d": "2027-02-27T19:00:00.000Z",
+    "home": 0,
+    "opp": "Toronto Sceptres",
+    "venue": "Coca-Cola Coliseum | Toronto, ON",
+    "tv": [
+     "CBC",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/484"
+   },
+   {
+    "id": "495",
+    "d": "2027-03-13T00:00:00.000Z",
+    "home": 0,
+    "opp": "Montréal Victoire",
+    "venue": "Place Bell | Laval, QC",
+    "tv": [
+     "TSN",
+     "RDS (FR)",
+     "NESN+",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/495"
+   },
+   {
+    "id": "499",
+    "d": "2027-03-14T17:00:00.000Z",
+    "home": 0,
+    "opp": "Boston Fleet",
+    "venue": "Agganis Arena | Boston, MA",
+    "tv": [
+     "NESN+",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/499"
+   },
+   {
+    "id": "502",
+    "d": "2027-03-19T02:00:00.000Z",
+    "home": 0,
+    "opp": "San Jose Sea Lions",
+    "venue": "SAP Center | San Jose, CA",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/502"
+   },
+   {
+    "id": "504",
+    "d": "2027-03-20T19:00:00.000Z",
+    "home": 1,
+    "opp": "Detroit Clutch",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "CBC",
+     "ION",
+     "The Spot (Detroit 20)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/504"
+   },
+   {
+    "id": "513",
+    "d": "2027-03-26T23:00:00.000Z",
+    "home": 1,
+    "opp": "Seattle Torrent",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "FOX 9+",
+     "FOX 13+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/513"
+   },
+   {
+    "id": "516",
+    "d": "2027-03-28T18:00:00.000Z",
+    "home": 0,
+    "opp": "Hamilton Havoc",
+    "venue": "TD Coliseum | Hamilton, ON",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/516"
+   },
+   {
+    "id": "522",
+    "d": "2027-04-03T19:00:00.000Z",
+    "home": 1,
+    "opp": "Toronto Sceptres",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "ION"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/522"
+   },
+   {
+    "id": "530",
+    "d": "2027-04-10T01:00:00.000Z",
+    "home": 0,
+    "opp": "Seattle Torrent",
+    "venue": "Ball Arena | Denver, CO",
+    "tv": [
+     "FOX 9+",
+     "KONG"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/530"
+   },
+   {
+    "id": "534",
+    "d": "2027-04-11T17:00:00.000Z",
+    "home": 0,
+    "opp": "Detroit Clutch",
+    "venue": "Little Caesars Arena | Detroit, MI",
+    "tv": [
+     "Sportsnet 1",
+     "The Spot (Detroit 20)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/534"
+   },
+   {
+    "id": "538",
+    "d": "2027-04-16T16:00:00.000Z",
+    "tbd": 1,
+    "home": 1,
+    "opp": "Vegas Vanguards",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/538"
+   }
+  ]
  },
  "items": [
   {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "With more than $112 million in Timberwolves on the bench, Zyon Pullin stepped up",
+   "url": "https://www.nytimes.com/athletic/7858168/2026/12/13/timberwolves-zyon-pullin-win-suns/",
+   "ts": "2026-12-13T12:00:49.000Z",
+   "desc": "Minnesota continued its season-long resourcefulness, this time led by a two-way player in Pullin, on Saturday night in a win at Phoenix.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13050542/GettyImages-2309602940-1-scaled-e1797156372313.jpg"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
-   "title": "Wild open crucial homestand with a ‘get-right game’ against Jets: Takeaways",
+   "title": "A year after blockbuster trade, Quinn Hughes remains noncommittal about Wild future",
+   "url": "https://www.nytimes.com/athletic/7857989/2026/12/13/quinn-hughes-wild-contract-trade-future/",
+   "ts": "2026-12-13T11:13:53.000Z",
+   "desc": "The 27-year-old superstar defenseman is a pending UFA this summer and insists \"no decisions have been made\" about what he plans to do.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild open crucial homestand with ‘get-right game’ against Jets: Takeaways",
    "url": "https://www.nytimes.com/athletic/7857691/2026/12/12/wild-jets-takeaways-nhl/",
    "ts": "2026-12-13T01:44:17.000Z",
    "desc": "Minnesota showed lots of promise by rediscovering its defensive identity and dramatically outplaying Winnipeg during a come-from-behind win.",
@@ -48,7 +426,7 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "Gophers drop another golden resume opportunity, lose in OT to SMU",
+   "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
    "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
@@ -131,6 +509,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
   },
   {
+   "team": "frost",
+   "src": "Pioneer Press",
+   "title": "Frost come up short in Vegas",
+   "url": "https://www.twincities.com/2026/12/10/frost-come-up-short-in-vegas/",
+   "ts": "2026-12-11T05:41:58.000Z",
+   "desc": "Grace Zumwinkle scored, and Maddie Rooney made 39 saves for Minnesota.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/stp-z-PHWL-1212-01.jpg?w=1400px&#038;strip=all",
+   "by": "Staff and wire reports"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Seven cannon blasts, 1 ugly start as the Wild's comeback falls short in Columbus: Takeaways",
@@ -167,6 +555,24 @@
    "desc": "New Minnesota sporting director Grétar Steinsson isn't in the Twin Cities yet, but club CEO Christina Hennington laid out how his arrival came to pass.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/xfQG_CMQ.jpeg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/10/vegas-holds-off-minnesota-in-2-1-win",
+   "title": "Vegas Holds Off Minnesota in 2-1 Win",
+   "ts": "2026-12-10T00:00:00.000Z",
+   "desc": "LAS VEGAS, NV – The Vegas Vanguards outlasted the Minnesota Frost in a 2-1 victory on Wednesday night at T-Mobile Arena, picking up their second straight win to open their inaugural PWHL season. The Frost suffered their first loss in two games of the n...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MINvsVGS_rf_2026-12-10_0433?_a=DATAiZUqZAA0"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/10/dec-10-minnesota-at-vegas-pregame-primer",
+   "title": "Dec. 10: Minnesota at Vegas Pregame Primer",
+   "ts": "2026-12-10T00:00:00.000Z",
+   "desc": "WATCH LIVE: The Spot Vegas 34, FOX 9+, PWHL YouTube & thepwhl.com, More\nJamie Hersch (Play-by-Play), Alison Lukan (Analyst), Stormy Buonantony (Reporter)\nMINNESOTA FROST\nRecord: 1-0-0-0 | 3 PTS | 1ST PLACE TIED (West)\nTop Scorer: Sara Swiderski – 1 GP,...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/v1/Brightcove/videos/images/PWHL-Minnesota-Frost-at-Vegas-Vanguards-December-10-2026-lOkyYteLGTw?_a=DATAiZUqZAA0"
   },
   {
    "team": "wild",
@@ -325,6 +731,25 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06000018/2026-12-06T031646Z_579703866_MT1USATODAY30524123_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-MINNESOTA-WILD-scaled-e1796533245265.jpg"
   },
   {
+   "team": "frost",
+   "src": "Pioneer Press",
+   "title": "Frost win PWHL season opener at San Jose",
+   "url": "https://www.twincities.com/2026/12/05/frost-win-season-opener-at-san-jose/",
+   "ts": "2026-12-06T03:09:06.000Z",
+   "desc": "Rookie Sara Swiderski scores twice as Minnesota hangs 3-1 loss on expansion Sea Lions.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-FROST-1206.jpg?w=1400px&#038;strip=all",
+   "by": "Staff and wire reports"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/05/minnesota-edges-san-jose-3-1-in-front-of-record-crowd",
+   "title": "Minnesota Edges San Jose 3-1 in Front of Record Crowd",
+   "ts": "2026-12-06T00:00:00.000Z",
+   "desc": "SAN JOSE, CA – The Minnesota Frost spoiled the party on Saturday night, defeating the San Jose Sea Lions 3-1 in their expansion debut in front of a record crowd of 17,435 at the sold-out SAP Center. Rookie defender Sara Swiderski scored twice for the F...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/SJxMIN_Postgame_Recap_Web_Header_Pic?_a=DATAiZUqZAA0"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "With a borrowed curve and buzzing phone, Wild's Jesper Wallstedt savors goalie goal",
@@ -334,13 +759,13 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/05142729/AP26338216571566-scaled-e1796501812159.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "One player for every NHL team to target as a potential trade candidate",
-   "url": "https://www.nytimes.com/athletic/7835550/2026/12/05/nhl-trade-candidates-players-targets/",
-   "ts": "2026-12-05T11:31:34.000Z",
-   "desc": "With the trade deadline just over three months away, it’s a good time to start thinking about which players make sense for different teams.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04172208/2026-11-08T011022Z_334272322_MT1USATODAY30309391_RTRMADP_3_NHL-CHICAGO-BLACKHAWKS-AT-CAROLINA-HURRICANES.jpg"
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/05/dec-5-minnesota-at-san-jose-pregame-primer",
+   "title": "Dec. 5: Minnesota at San Jose Pregame Primer",
+   "ts": "2026-12-05T00:00:00.000Z",
+   "desc": "WATCH LIVE: Game of the Week on ION, , PWHL YouTube & thepwhl.com, More\nDavid Korzeniowski (Play-by-Play), Blake Bolden (Analyst), Abby Labar (Reporter)MINNESOTA FROST                    \n2025-26: 13-3-5-9 | 50 PTS | 3RD PLACE\n2025-26 Top Scorer: Kelly...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/20261205_Frost_vs_Sea_Lions23451?_a=DATAiZUqZAA0"
   },
   {
    "team": "united",
@@ -381,6 +806,15 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03194900/GettyImages-2297982222-scaled.jpg"
   },
   {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster",
+   "title": "Minnesota Frost announce 2026-27 Roster",
+   "ts": "2026-12-04T00:00:00.000Z",
+   "desc": "ST. PAUL, MN – The Minnesota Frost have announced their official roster ahead of the 2026-27 Professional Women’s Hockey League (PWHL) season. The full roster has 25 players with 24 active members who will open the season on Saturday. The 25 consists o...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/26.12.4_Frost_Roster?_a=DATAiZUqZAA0"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Bones Hyland's eruption against Clippers epitomizes the Timberwolves' early success",
@@ -388,6 +822,15 @@
    "ts": "2026-12-03T11:57:24.000Z",
    "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/03/new-teams-fresh-leadership-and-established-contenders-shape-the-western-conference",
+   "title": "New Teams, Fresh Leadership and Established Contenders Shape the Western Conference",
+   "ts": "2026-12-03T00:00:00.000Z",
+   "desc": "The Western Conference enters the 2026-27 PWHL season with expansion teams Detroit, San Jose and Vegas joining second-year clubs Vancouver and Seattle, alongside two-time Walter Cup champion Minnesota. The newcomers will establish their identities whil...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/westheaderoption?_a=DATAiZUqZAA0"
   },
   {
    "team": "twins",
@@ -488,6 +931,15 @@
    "ts": "2026-11-30T16:34:43.000Z",
    "desc": "Which new faces have helped their teams this season and which ones have made less of a positive impact?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30112452/NBA_1130.jpg"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/november/30/minnesota-frost-announce-roster-update-nov-30-2026",
+   "title": "Minnesota Frost Announce Roster Update – Nov. 30, 2026",
+   "ts": "2026-11-30T00:00:00.000Z",
+   "desc": "ST. PAUL, MN – The Minnesota Frost announced today that the team placed goaltender Marlène Boissonnault on waivers to provide her an opportunity to explore options with another team. Her 2026-27 contract has been claimed by the Vancouver Goldeneyes.Boi...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MIN_Roster_Updates_Header_Graphic?_a=DATAiZUqZAA0"
   },
   {
    "team": "twins",
@@ -607,15 +1059,6 @@
    "ts": "2026-11-24T02:11:20.000Z",
    "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23203300/GettyImages-2298597028-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "NBA Power Rankings: Karl-Anthony Towns, Knicks have much to be thankful for",
-   "url": "https://www.nytimes.com/athletic/7806039/2026/11/23/nba-power-rankings-knicks-sixers-spurs-lakers/",
-   "ts": "2026-11-23T16:20:35.000Z",
-   "desc": "With the holiday near, let’s pause and acknowledge what each team has provided a month into the season.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23094226/NBA_1123_PRs.jpg"
   },
   {
    "team": "united",
@@ -801,6 +1244,16 @@
    "ts": "2026-10-31T16:50:00.000Z",
    "desc": "Kelvin Yeboah transfer latest as Everton weigh up Premier League striker optionKelvin Yeboah is emerging as a name to watch ahead of the January window, with talkSPORT reporting that the Minnesota Uni...",
    "img": "https://s.yimg.com/lo/mysterio/api/6c5403cab2be7b72cf27cf80f833f52a97cc855ccd2e9115a1161b35a9b7d572/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fepl_index_articles_253%2F20cef2857460a8ae09a7e24fc2f7ecf9.jpg"
+  },
+  {
+   "team": "frost",
+   "src": "Pioneer Press",
+   "title": "Kendall Coyne Schofield taking PWHL season off after announcing pregnancy",
+   "url": "https://www.twincities.com/2026/10/29/kendall-coyne-schofield-taking-pwhl-season-off-after-announcing-pregnancy/",
+   "ts": "2026-10-30T01:09:49.000Z",
+   "desc": "Frost captain expecting her second child, taking leave from hockey.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-KCS-1030.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   }
  ]
 }

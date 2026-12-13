@@ -1,6 +1,6 @@
 // Fetches team RSS feeds and writes news-extra.json for the page (run by .github/workflows/news.yml).
 // Edit FEEDS to add, remove or fix a feed. "team" is the page's section id:
-// vikings, timberwolves, twins, wild, united, lynx, gophers
+// vikings, timberwolves, twins, wild, united, lynx, frost, gophers
 import {readFileSync, writeFileSync} from "node:fs";
 
 const OUT = process.env.OUT || "news-extra.json";
@@ -17,6 +17,13 @@ const FEEDS = [
     urls: ["https://www.jonmarthaler.com/feed", "https://www.jonmarthaler.com/feed/", "https://www.jonmarthaler.com/rss/", "https://www.jonmarthaler.com/rss.xml", "https://www.jonmarthaler.com/index.xml", "https://www.jonmarthaler.com/atom.xml", "https://www.jonmarthaler.com/feed.xml"]},
   // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
   {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
+  // Minnesota Frost (PWHL): feed addresses are guesses (these sites are blocked in the cloud sandbox), tried in order; status says which worked
+  {team: "frost", src: "Pioneer Press", match: /\b(frost|pwhl)\b/i,
+    urls: [PP + "pwhl/minnesota-frost/feed/", PP + "minnesota-frost/feed/", "https://www.twincities.com/tag/minnesota-frost/feed/", PP + "pwhl/feed/"]},
+  // PWHL site has no RSS: read its news pages for article links (team page first, then league-wide news filtered to the Frost)
+  {team: "frost", src: "PWHL", match: /\b(frost|minnesota)\b/i,
+    urls: ["https://www.thepwhl.com/en/teams/minnesota-frost/news", "https://www.thepwhl.com/en/teams/minnesota-frost", "https://www.thepwhl.com/en/news"],
+    page: (h, prev, url) => linkedArticles(h, prev, url, /href=["']((?:https:\/\/www\.thepwhl\.com)?\/en\/news\/[^"'?#]+)["']/gi, "PWHL")},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -57,16 +64,35 @@ export function articleMeta(html) {
   const img = meta("og:image"), desc = meta("og:description") || meta("description");
   return {title: dec(title), ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(/^https:\/\//.test(img) ? {img} : {})};
 }
-async function yahooTeamPage(html, prev) {
-  const links = [...new Set([...html.matchAll(/href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi)]
-    .map(m => m[1].startsWith("/") ? "https://sports.yahoo.com" + m[1] : m[1]))].slice(0, 20);
-  const old = new Map((prev.items || []).filter(i => i.src === "Yahoo Sports").map(i => [i.url, i]));
+function yahooTeamPage(html, prev, url) {
+  return linkedArticles(html, prev, url, /href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi, "Yahoo Sports");
+}
+// "VEGAS HOLDS OFF MINNESOTA IN 2-1 WIN" -> "Vegas Holds Off Minnesota in 2-1 Win" (only for headlines with no lowercase letters)
+const KEEP = new Set(["PWHL", "NHL", "NCAA", "USA", "US", "OT", "SO", "PP", "MVP", "GM", "CEO", "II", "III", "TV", "WCHA", "NWHL"]);
+const SMALL = new Set(["a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "vs", "with"]);
+export function unshout(t) {
+  if (/[a-z]/.test(t) || !/[A-Z]{3}/.test(t)) return t;
+  return t.split(" ").map((w, i) => {
+    const core = w.replace(/[^A-Z0-9.]/gi, "");
+    if (KEEP.has(core.replace(/\./g, ""))) return w;
+    const l = w.toLowerCase();
+    if (i && SMALL.has(l)) return l;
+    return l.replace(/(^|[-–'’(“"/])([a-zà-ÿ])/g, (m, a, c) => a + c.toUpperCase());
+  }).join(" ");
+}
+// Article links found on a listing page (rx's group 1, absolute or root-relative), each opened once for its meta tags
+async function linkedArticles(html, prev, pageUrl, rx, src) {
+  const origin = new URL(pageUrl).origin;
+  const links = [...new Set([...html.matchAll(rx)].map(m => m[1].startsWith("/") ? origin + m[1] : m[1]))]
+    .filter(u => !/\/en\/news\/?$/.test(u)).slice(0, 20);
+  const old = new Map((prev.items || []).filter(i => i.src === src).map(i => [i.url, i]));
   const out = await Promise.all(links.map(async url => {
-    if (old.has(url)) { const {team, src, ...i} = old.get(url); return i; }
+    if (old.has(url)) { const {team, src, ...i} = old.get(url); return {...i, title: unshout(i.title)}; }
     try {
       const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
       if (!r.ok) return null;
-      return {url, ...articleMeta(await r.text())};
+      const m = articleMeta(await r.text());
+      return {url, ...m, title: unshout(m.title)};
     } catch { return null; }
   }));
   return out.filter(i => i && i.title && i.ts);
@@ -85,6 +111,49 @@ export function parseFeed(xml) {
   }).filter(i => i.title && i.url && i.ts);
 }
 
+// ---- PWHL schedule (the team's schedule page lists upcoming games as server-rendered .schedule-card blocks) ----
+const PWHL_URL = "https://www.thepwhl.com/en/teams/minnesota-frost/schedule";
+const MON = {jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11};
+// Wall-clock time in New York -> UTC ISO string (handles EST/EDT)
+function etToIso(y, mo, d, h, mi) {
+  let t = Date.UTC(y, mo, d, h + 5, mi);
+  for (let k = 0; k < 2; k++) {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric"})
+      .formatToParts(new Date(t)).map(x => [x.type, +x.value]));
+    t += Date.UTC(y, mo, d, h, mi) - Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute);
+  }
+  return new Date(t).toISOString();
+}
+export function parsePwhl(html, me = "MINNESOTA FROST") {
+  const yr = +((html.match(/(20\d\d)-\d\d (?:Regular Season|Playoffs|Preseason)/) || [])[1] || new Date().getFullYear());
+  const starts = [...html.matchAll(/<div class="schedule-card">/g)].map(m => m.index);
+  const cls = (b, c) => { const m = b.match(new RegExp(`class="schedule-card__${c}"[^>]*>([^<]*)<`)); return m ? dec(m[1]) : ""; };
+  const games = [];
+  starts.forEach((st, k) => {
+    const b = html.slice(st, starts[k + 1] ?? st + 20000);
+    const teams = [...b.matchAll(/class="schedule-card__team-name"[^>]*>([^<]*)</g)].map(m => dec(m[1]));
+    const mine = teams.findIndex(t => t.toUpperCase() === me);
+    if (teams.length !== 2 || mine < 0) return;
+    const dm = cls(b, "game-date").match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})/), tm = cls(b, "game-time").match(/(\d{1,2}):(\d{2})\s*([ap])\.?m/i);
+    if (!dm || !(dm[1].toLowerCase() in MON)) return;
+    const mo = MON[dm[1].toLowerCase()], y = mo >= 7 ? yr : yr + 1; // season "2026-27": Aug-Dec in 2026, Jan-Jul in 2027
+    const h = tm ? (+tm[1] % 12) + (/p/i.test(tm[3]) ? 12 : 0) : 12;
+    const id = (b.match(/game-center\/(\d+)/) || [])[1] || "";
+    const opp = teams[1 - mine].toLowerCase().split(" ").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+    const tv = [...b.matchAll(/alt="Broadcaster - ([^"]+)"/g)].map(m => dec(m[1])).filter(n => !/more places/i.test(n));
+    games.push({id, d: etToIso(y, mo, +dm[2], h, tm ? +tm[2] : 0), ...(tm ? {} : {tbd: 1}), home: mine === 1 ? 1 : 0, opp,
+      venue: cls(b, "venue"), tv, u: id ? "https://www.thepwhl.com/en/stats/game-center/" + id : PWHL_URL});
+  });
+  return games;
+}
+async function fetchPwhl(url) {
+  const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const games = parsePwhl(await r.text());
+  if (!games.length) throw new Error("no games found");
+  return {src: url, games};
+}
+
 async function main() {
   let prev = {items: [], status: {}};
   try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
@@ -98,7 +167,7 @@ async function main() {
           const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
           if (!r.ok) throw new Error("HTTP " + r.status);
           const txt = await r.text();
-          list = f.page ? await f.page(txt, prev) : parseFeed(txt);
+          list = f.page ? await f.page(txt, prev, url) : parseFeed(txt);
           const n0 = list.length;
           if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
           if (!list.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
@@ -132,9 +201,13 @@ async function main() {
     }
     console.log(key, status[key]);
   }));
+  // PWHL Minnesota Frost schedule (ESPN doesn't carry the PWHL); kept from the last good run if the page fails
+  let frost = prev.frost || null;
+  try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
+  catch (e) { status["pwhl|frost"] = "error: " + e.message; }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
-  const same = JSON.stringify({items, status}) === JSON.stringify({items: prev.items, status: prev.status});
+  const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
   if (same) return console.log("No changes");
-  writeFileSync(OUT, JSON.stringify({updated: new Date().toISOString(), status, items}, null, 1));
+  writeFileSync(OUT, JSON.stringify({updated: new Date().toISOString(), status, ...(frost ? {frost} : {}), items}, null, 1));
 }
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) main();

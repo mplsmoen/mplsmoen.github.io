@@ -86,6 +86,8 @@ const TEAMS={
  wild:{n:"Minnesota Wild",s:"hockey",l:"nhl",id:30,c:"#154734"},
  united:{n:"Minnesota United",s:"soccer",l:"usa.1",id:17362,c:"#8CD2F4"},
  lynx:{n:"Minnesota Lynx",s:"basketball",l:"wnba",id:8,c:"#78BE20"},
+ // PWHL: not on ESPN. News and upcoming games both come from news-extra.json (the Action reads thepwhl.com)
+ frost:{n:"Minnesota Frost",s:"hockey",l:"pwhl",id:"frost",c:"#2E1A47",pwhl:1},
  // Gophers: one page for all eight sports (news from all of them, a games card per sport)
  gophers:{n:"Minnesota Golden Gophers",s:"football",l:"college-football",id:135,c:"#7A0019",multi:[
   ["Football","football","college-football"],["Men's Basketball","basketball","mens-college-basketball"],
@@ -100,7 +102,7 @@ const API="https://site.api.espn.com/apis/site/v2/sports/";
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
 const dayFmt=new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric"}),timeFmt=new Intl.DateTimeFormat(undefined,{hour:"numeric",minute:"2-digit"});
 function relTime(ts){const m=Math.round((Date.now()-ts)/6e4);if(m<1)return"just now";if(m<60)return m+"m ago";const h=Math.round(m/60);if(h<24)return h+"h ago";const d=Math.round(h/24);return d<7?d+"d ago":dayFmt.format(new Date(ts))}
-function logoFor(t){const b="https://a.espncdn.com/i/teamlogos/";return t.s==="soccer"?b+"soccer/500/"+t.id+".png":t.l.includes("college")?b+"ncaa/500/"+t.id+".png":b+t.l+"/500/min.png"}
+function logoFor(t){const b="https://a.espncdn.com/i/teamlogos/";return t.pwhl?"https://res.cloudinary.com/pwhl-low/image/upload/PWHL_Minnesota_Frost_Emblem_Primary_cmwh4l":t.s==="soccer"?b+"soccer/500/"+t.id+".png":t.l.includes("college")?b+"ncaa/500/"+t.id+".png":b+t.l+"/500/min.png"}
 const themeBtn=$("theme");
 function applyTheme(t){document.documentElement.setAttribute("data-theme",t);themeBtn.textContent=t==="light"?"☾":"☀︎";const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#f6f4f1":"#000000")}
 let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
@@ -115,7 +117,7 @@ async function loadNews(){
   const add=(src,h,href,ts,d)=>{const k=href.split("?")[0].replace(/\/$/,"");if(seen.has(k))return;seen.add(k);all.push({src,h,href,ts,d:clip(d)})};
   let e1="ok",e2="ok";
   await Promise.all([
-    ...(T.multi||[T]).map(t=>getJSON(`${API}${t.s}/${t.l}/news?team=${t.id}&limit=${T.multi?25:40}`).then(j=>(j.articles||[]).forEach(a=>{
+    ...(T.pwhl?[]:T.multi||[T]).map(t=>getJSON(`${API}${t.s}/${t.l}/news?team=${t.id}&limit=${T.multi?25:40}`).then(j=>(j.articles||[]).forEach(a=>{
       const href=a.links&&a.links.web&&a.links.web.href,ts=Date.parse(a.published);
       if(!href||!a.headline||isNaN(ts))return;
       if(HEADRX[KEY]&&!HEADRX[KEY].test(a.headline))return;
@@ -130,7 +132,7 @@ async function loadNews(){
   all.sort((a,b)=>b.ts-a.ts);
   const top=all.slice(0,10);
   $("news").innerHTML=top.length?top.map((n,i)=>`<a class="nrow" href="${esc(n.href)}" target="_blank" rel="noopener"><span class="nt">${esc(n.h)}</span>${!i&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<span class="nd">${esc(n.d)}</span>`:""}<span class="nm"><b>${esc(n.src)}</b> · ${relTime(n.ts)}</span></a>`).join(""):`<div class="msg">No headlines found right now.</div>`;
-  diag.push(`News: ESPN ${e1}, other feeds ${e2}, ${top.length} shown`);
+  diag.push(`News: ESPN ${T.pwhl?"n/a":e1}, other feeds ${e2}, ${top.length} shown`);
 }
 
 // ---- Division standings ----
@@ -241,9 +243,21 @@ async function loadSports(){
   });
 }
 
+// ---- Frost: upcoming games from news-extra.json (the PWHL page has no scores) ----
+async function loadPwhl(){
+  const el=$("games");
+  try{
+    const j=await getJSON("news-extra.json?_="+Math.floor(Date.now()/6e5));
+    const next=((j.frost&&j.frost.games)||[]).map(x=>({...x,date:new Date(x.d)})).filter(x=>x.date>Date.now()-4*36e5).sort((a,b)=>a.date-b.date).slice(0,5);
+    el.innerHTML=`<h3 style="margin-top:0">Next ${next.length||5}</h3>`+(next.length?next.map(g=>`<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&g.tv.length?` <span class="gd">· ${esc(g.tv.slice().sort((a,b)=>/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(b)-/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(a)).slice(0,2).join(", "))}</span>`:""}<a class="gl" href="${esc(g.u)}" target="_blank" rel="noopener">Game center</a></span><span class="gr">${g.tbd?"TBD":timeFmt.format(g.date)}</span></div>`).join(""):`<div class="msg">No upcoming games listed right now.</div>`)
+      +`<div class="msg">Scores and standings: <a href="https://www.thepwhl.com/en/teams/minnesota-frost/schedule" target="_blank" rel="noopener">thepwhl.com</a></div>`;
+    diag.push(`Games: PWHL ${next.length} upcoming`);
+  }catch(e){el.innerHTML=`<div class="msg">Schedule isn't available right now.</div>`;diag.push("Games: PWHL failed")}
+}
+
 async function loadHero(){
   let sub=T.multi?"Football · Basketball · Hockey · Volleyball · Baseball · Softball":"";
-  if(!T.multi)try{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}`);const t=j.team||{};
+  if(!T.multi&&!T.pwhl)try{const j=await getJSON(`${API}${T.s}/${T.l}/teams/${T.id}`);const t=j.team||{};
     const it=(t.record&&t.record.items)||[],x=it.find(y=>y.type==="total")||it[0];
     sub=[x&&x.summary,t.standingSummary].filter(Boolean).join(" · ");
   }catch(e){}
@@ -256,6 +270,10 @@ async function init(){
   document.documentElement.style.setProperty("--c",T.c);
   document.querySelectorAll(".hero,.card,.nm b").forEach(e=>e.style.setProperty("--c",T.c));
   if(T.multi){await Promise.all([loadHero(),loadNews(),loadSports()])}
+  else if(T.pwhl){
+    $("stand").closest(".card").remove();$("leaders").closest(".card").remove();
+    await Promise.all([loadHero(),loadNews(),loadPwhl()]);
+  }
   else{await Promise.all([loadHero(),loadNews(),loadStandings(),loadGames()]);await loadLeaders()}
   $("diag").textContent="Data check · "+diag.join(" · ");
 }
