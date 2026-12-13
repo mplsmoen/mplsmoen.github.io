@@ -12,8 +12,8 @@ const FEEDS = [
   {team: "timberwolves", src: "The Athletic", url: NYT + "nba/timberwolves/"},
   {team: "wild", src: "The Athletic", url: NYT + "nhl/wild/"},
   // Jon Marthaler (https://www.jonmarthaler.com): feed address unknown (site is blocked in the cloud sandbox), so try the usual ones.
-  // He writes about more than the Loons, so only MNUFC stories are kept.
-  {team: "united", src: "Jon Marthaler", match: /\b(minnesota united|mnufc|loons?|allianz field)\b/i,
+  // Everything from the feed is kept (the user's choice; no MNUFC keyword filter).
+  {team: "united", src: "Jon Marthaler",
     urls: ["https://www.jonmarthaler.com/feed", "https://www.jonmarthaler.com/feed/", "https://www.jonmarthaler.com/rss/", "https://www.jonmarthaler.com/rss.xml", "https://www.jonmarthaler.com/index.xml", "https://www.jonmarthaler.com/atom.xml", "https://www.jonmarthaler.com/feed.xml"]},
   // Yahoo Sports MNUFC: Yahoo has no team feed, so read the team page's "Latest" list and open each new article once for its date
   {team: "united", src: "Yahoo Sports", url: "https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest", match: /\b(minnesota|mnufc|loons?)\b/i, page: yahooTeamPage},
