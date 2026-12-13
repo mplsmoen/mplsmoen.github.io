@@ -487,6 +487,7 @@ function importPicks(){
 // ---- Headlines by team: ESPN live, other sources via news-extra.json (written by scripts/fetch-news.mjs) ----
 function logoFor(t){
   const b="https://a.espncdn.com/i/teamlogos/";
+  if(t.l==="pwhl")return "https://res.cloudinary.com/pwhl-low/image/upload/PWHL_Minnesota_Frost_Emblem_Primary_cmwh4l"; // PWHL's own emblem (ESPN has none)
   if(t.s==="soccer")return b+"soccer/500/"+t.id+".png";
   if(t.l.includes("college"))return b+"ncaa/500/"+t.id+".png";
   return b+t.l+"/500/min.png";
@@ -503,6 +504,7 @@ const SECTIONS=[
   {id:"wild",n:"Minnesota Wild",teams:["Minnesota Wild"]},
   {id:"united",n:"Minnesota United",teams:["Minnesota United"]},
   {id:"lynx",n:"Minnesota Lynx",teams:["Minnesota Lynx"]},
+  {id:"frost",n:"Minnesota Frost",teams:["Minnesota Frost"]},
   {id:"gophers",n:"Gophers",teams:TEAMS.filter(t=>t.g==="gopher").map(t=>t.n)}
 ];
 const secOf=n=>SECTIONS.find(x=>x.teams.includes(n));

@@ -20,10 +20,10 @@ const FEEDS = [
   // Minnesota Frost (PWHL): feed addresses are guesses (these sites are blocked in the cloud sandbox), tried in order; status says which worked
   {team: "frost", src: "Pioneer Press", match: /\b(frost|pwhl)\b/i,
     urls: [PP + "pwhl/minnesota-frost/feed/", PP + "minnesota-frost/feed/", "https://www.twincities.com/tag/minnesota-frost/feed/", PP + "pwhl/feed/"]},
-  {team: "frost", src: "The Athletic", match: /\b(frost|minnesota)\b/i,
-    urls: [NYT + "pwhl/minnesota-frost/", NYT + "pwhl/frost/", NYT + "pwhl/minnesota/", NYT + "pwhl/"]},
+  // PWHL site has no RSS: read its news pages for article links (team page first, then league-wide news filtered to the Frost)
   {team: "frost", src: "PWHL", match: /\b(frost|minnesota)\b/i,
-    urls: ["https://www.thepwhl.com/en/rss", "https://www.thepwhl.com/en/news/rss", "https://www.thepwhl.com/rss.xml", "https://www.thepwhl.com/feed"]},
+    urls: ["https://www.thepwhl.com/en/teams/minnesota-frost/news", "https://www.thepwhl.com/en/teams/minnesota-frost", "https://www.thepwhl.com/en/news"],
+    page: (h, prev, url) => linkedArticles(h, prev, url, /href=["']((?:https:\/\/www\.thepwhl\.com)?\/en\/news\/[^"'?#]+)["']/gi, "PWHL")},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -64,10 +64,15 @@ export function articleMeta(html) {
   const img = meta("og:image"), desc = meta("og:description") || meta("description");
   return {title: dec(title), ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(/^https:\/\//.test(img) ? {img} : {})};
 }
-async function yahooTeamPage(html, prev) {
-  const links = [...new Set([...html.matchAll(/href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi)]
-    .map(m => m[1].startsWith("/") ? "https://sports.yahoo.com" + m[1] : m[1]))].slice(0, 20);
-  const old = new Map((prev.items || []).filter(i => i.src === "Yahoo Sports").map(i => [i.url, i]));
+function yahooTeamPage(html, prev, url) {
+  return linkedArticles(html, prev, url, /href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi, "Yahoo Sports");
+}
+// Article links found on a listing page (rx's group 1, absolute or root-relative), each opened once for its meta tags
+async function linkedArticles(html, prev, pageUrl, rx, src) {
+  const origin = new URL(pageUrl).origin;
+  const links = [...new Set([...html.matchAll(rx)].map(m => m[1].startsWith("/") ? origin + m[1] : m[1]))]
+    .filter(u => !/\/en\/news\/?$/.test(u)).slice(0, 20);
+  const old = new Map((prev.items || []).filter(i => i.src === src).map(i => [i.url, i]));
   const out = await Promise.all(links.map(async url => {
     if (old.has(url)) { const {team, src, ...i} = old.get(url); return i; }
     try {
@@ -148,7 +153,7 @@ async function main() {
           const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
           if (!r.ok) throw new Error("HTTP " + r.status);
           const txt = await r.text();
-          list = f.page ? await f.page(txt, prev) : parseFeed(txt);
+          list = f.page ? await f.page(txt, prev, url) : parseFeed(txt);
           const n0 = list.length;
           if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
           if (!list.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
