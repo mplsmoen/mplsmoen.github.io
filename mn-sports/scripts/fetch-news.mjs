@@ -85,6 +85,49 @@ export function parseFeed(xml) {
   }).filter(i => i.title && i.url && i.ts);
 }
 
+// ---- PWHL schedule (the team's schedule page lists upcoming games as server-rendered .schedule-card blocks) ----
+const PWHL_URL = "https://www.thepwhl.com/en/teams/minnesota-frost/schedule";
+const MON = {jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11};
+// Wall-clock time in New York -> UTC ISO string (handles EST/EDT)
+function etToIso(y, mo, d, h, mi) {
+  let t = Date.UTC(y, mo, d, h + 5, mi);
+  for (let k = 0; k < 2; k++) {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric"})
+      .formatToParts(new Date(t)).map(x => [x.type, +x.value]));
+    t += Date.UTC(y, mo, d, h, mi) - Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute);
+  }
+  return new Date(t).toISOString();
+}
+export function parsePwhl(html, me = "MINNESOTA FROST") {
+  const yr = +((html.match(/(20\d\d)-\d\d (?:Regular Season|Playoffs|Preseason)/) || [])[1] || new Date().getFullYear());
+  const starts = [...html.matchAll(/<div class="schedule-card">/g)].map(m => m.index);
+  const cls = (b, c) => { const m = b.match(new RegExp(`class="schedule-card__${c}"[^>]*>([^<]*)<`)); return m ? dec(m[1]) : ""; };
+  const games = [];
+  starts.forEach((st, k) => {
+    const b = html.slice(st, starts[k + 1] ?? st + 20000);
+    const teams = [...b.matchAll(/class="schedule-card__team-name"[^>]*>([^<]*)</g)].map(m => dec(m[1]));
+    const mine = teams.findIndex(t => t.toUpperCase() === me);
+    if (teams.length !== 2 || mine < 0) return;
+    const dm = cls(b, "game-date").match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})/), tm = cls(b, "game-time").match(/(\d{1,2}):(\d{2})\s*([ap])\.?m/i);
+    if (!dm || !(dm[1].toLowerCase() in MON)) return;
+    const mo = MON[dm[1].toLowerCase()], y = mo >= 7 ? yr : yr + 1; // season "2026-27": Aug-Dec in 2026, Jan-Jul in 2027
+    const h = tm ? (+tm[1] % 12) + (/p/i.test(tm[3]) ? 12 : 0) : 12;
+    const id = (b.match(/game-center\/(\d+)/) || [])[1] || "";
+    const opp = teams[1 - mine].toLowerCase().split(" ").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+    const tv = [...b.matchAll(/alt="Broadcaster - ([^"]+)"/g)].map(m => dec(m[1])).filter(n => !/more places/i.test(n));
+    games.push({id, d: etToIso(y, mo, +dm[2], h, tm ? +tm[2] : 0), ...(tm ? {} : {tbd: 1}), home: mine === 1 ? 1 : 0, opp,
+      venue: cls(b, "venue"), tv, u: id ? "https://www.thepwhl.com/en/stats/game-center/" + id : PWHL_URL});
+  });
+  return games;
+}
+async function fetchPwhl(url) {
+  const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const games = parsePwhl(await r.text());
+  if (!games.length) throw new Error("no games found");
+  return {src: url, games};
+}
+
 async function main() {
   let prev = {items: [], status: {}};
   try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
@@ -132,22 +175,13 @@ async function main() {
     }
     console.log(key, status[key]);
   }));
-  // TEMPORARY: describe the PWHL Frost schedule page (the user's link) so a parser can be written; remove after one run
-  try {
-    const r = await fetch("https://www.thepwhl.com/en/teams/minnesota-frost/schedule", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
-    const h = await r.text(), uniq = a => [...new Set(a)];
-    const txt = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-    const i = txt.search(/(Ottawa|Boston|Montr|Toronto|New York|Seattle|Vancouver)/);
-    const clean = x => x.replace(/<svg[\s\S]*?<\/svg>/gi, "<svg/>").replace(/\s+/g, " ");
-    const starts = [...h.matchAll(/<(\w+)[^>]*class=["'][^"']*\bschedule-card\b[^"']*["']/gi)].map(m => m.index);
-    const cards = starts.map((st, k) => clean(h.slice(st, starts[k + 1] ?? st + 6000)));
-    const past = cards.filter(c => /final|\b\d+\s*[-–]\s*\d+\b/i.test(c.replace(/<[^>]+>/g, " ")));
-    status["probe|pwhl"] = JSON.stringify({n: cards.length, first: cards[0]?.slice(0, 3500), second: cards[1]?.slice(0, 1500), pastCount: past.length, pastSample: past[0]?.slice(0, 3500),
-      seasons: [...new Set([...h.matchAll(/20\d\d-\d\d (?:Regular Season|Playoffs|Preseason)/g)].map(m => m[0]))]});
-  } catch (e) { status["probe|pwhl"] = "error: " + e.message; }
+  // PWHL Minnesota Frost schedule (ESPN doesn't carry the PWHL); kept from the last good run if the page fails
+  let frost = prev.frost || null;
+  try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
+  catch (e) { status["pwhl|frost"] = "error: " + e.message; }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
-  const same = JSON.stringify({items, status}) === JSON.stringify({items: prev.items, status: prev.status});
+  const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
   if (same) return console.log("No changes");
-  writeFileSync(OUT, JSON.stringify({updated: new Date().toISOString(), status, items}, null, 1));
+  writeFileSync(OUT, JSON.stringify({updated: new Date().toISOString(), status, ...(frost ? {frost} : {}), items}, null, 1));
 }
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) main();

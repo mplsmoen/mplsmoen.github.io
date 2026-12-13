@@ -227,6 +227,8 @@ const TEAMS=[
  {n:"Minnesota Wild",g:"pro",s:"hockey",l:"nhl",id:30,c:"#154734",c2:"#A6192E"},
  {n:"Minnesota United",g:"pro",s:"soccer",l:"usa.1",id:17362,c:"#8CD2F4",c2:"#231F20",board:true},
  {n:"Minnesota Lynx",g:"pro",s:"basketball",l:"wnba",id:8,c:"#78BE20",c2:"#236192"},
+ // PWHL: not on ESPN. Schedule comes from news-extra.json "frost" (the Action reads thepwhl.com); static = no ESPN records/picks
+ {n:"Minnesota Frost",g:"pro",s:"hockey",l:"pwhl",id:"frost",c:"#2E1A47",c2:"#A7A8AA",static:true},
  {n:"Gophers Football",g:"gopher",s:"football",l:"college-football",id:135},
  {n:"Gophers Men's Basketball",g:"gopher",s:"basketball",l:"mens-college-basketball",id:135},
  {n:"Gophers Women's Basketball",g:"gopher",s:"basketball",l:"womens-college-basketball",id:135},
@@ -237,6 +239,7 @@ const TEAMS=[
  {n:"Gophers Softball",g:"gopher",s:"baseball",l:"college-softball",id:135}
 ].map(t=>({...t,c:t.c||"#7A0019",c2:t.c2||"#FFCC33"}));
 
+const ESPNN=TEAMS.filter(t=>!t.static).length;
 const URL_=t=>`https://site.api.espn.com/apis/site/v2/sports/${t.s}/${t.l}/teams/${t.id}/schedule`;
 let games=[],recent=[],failed=[],diag=[],days=3,diagMN="",allGames=[],newsDiag="",filter="all";
 const out=document.getElementById("out"),chips=document.getElementById("chips");
@@ -269,6 +272,21 @@ async function load(){
   await Promise.all(TEAMS.map(async t=>{
     let ok=false;
     const run=async(label,fn)=>{try{diag.push(t.n+" "+label+": "+await fn());ok=true}catch(e){diag.push(t.n+" "+label+": error")}};
+    if(t.l==="pwhl"){
+      // Upcoming games only (the PWHL page has no scores), so games drop off 4 hours after puck drop
+      await run("pwhl",async()=>{
+        const j=await getJSON("news-extra.json?_="+Math.floor(Date.now()/6e5)),list=(j.frost&&j.frost.games)||[];
+        if(!list.length)throw new Error("none");
+        const mn=/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i;
+        list.forEach(x=>{const date=new Date(x.d);if(isNaN(date)||date<Date.now()-4*36e5)return;
+          games.push({t,date,home:!!x.home,opp:x.opp,oshort:x.opp,state:"pre",detail:"",win:null,my:null,their:null,tbd:!!x.tbd,
+            eid:"pwhl"+x.id,mid:null,oid:null,mrec:"",orec:"",box:"",prev:x.u,
+            tv:(x.tv||[]).slice().sort((a,b)=>mn.test(b)-mn.test(a)).slice(0,2).join(", ")})});
+        return list.length;
+      });
+      if(!ok)failed.push(t.n);
+      return;
+    }
     await run("schedule",async()=>add(t,await getJSON(URL_(t))));
     if(t.board){
       // Soccer: the team schedule can omit upcoming matches, so also ask for fixtures and the league scoreboard
@@ -507,7 +525,7 @@ async function loadNews(){
   const clip=t=>{t=dec(String(t||"").replace(/<[^>]+>/g," ")).replace(/\s+/g," ").trim();return t.length>240?t.slice(0,237).replace(/\s+\S*$/,"")+"\u2026":t};
   const add=(sid,src,h,href,ts,d,img)=>{if(ts>Date.now()+36e5)return;const k=href.split("?")[0].replace(/\/$/,"");if(seen.has(k))return;seen.add(k);all.push({sid,src,h,href,ts,d:clip(d),img:/^https:\/\//.test(img||"")?img:""})};
   await Promise.all([
-    ...TEAMS.map(async t=>{
+    ...TEAMS.filter(t=>!t.static).map(async t=>{
       try{
         const j=await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${t.s}/${t.l}/news?team=${t.id}&limit=25`);
         (j.articles||[]).forEach(a=>{
@@ -526,7 +544,7 @@ async function loadNews(){
   ]);
   NEWS=all.sort((a,b)=>b.ts-a.ts);
   const st=extra&&extra.status?Object.entries(extra.status):[],bad=st.filter(([k,v])=>!/^ok/.test(v)).map(([k])=>k.replace("|","/"));
-  newsDiag=`News: ${got} ESPN articles (${TEAMS.length-fail}/${TEAMS.length} teams)`+(extra?`; other feeds ${st.length-bad.length}/${st.length} ok${bad.length?" (failing: "+bad.slice(0,4).join(", ")+(bad.length>4?"\u2026":"")+")":""}`:"; other sources not set up yet");
+  newsDiag=`News: ${got} ESPN articles (${ESPNN-fail}/${ESPNN} teams)`+(extra?`; other feeds ${st.length-bad.length}/${st.length} ok${bad.length?" (failing: "+bad.slice(0,4).join(", ")+(bad.length>4?"\u2026":"")+")":""}`:"; other sources not set up yet");
   showDiag();renderNews();
 }
 const secShown=x=>filter==="all"||filter===x.id||(filter==="pro"&&x.id!=="gophers")||(filter==="gopher"&&x.id==="gophers")||x.teams.includes(filter);
