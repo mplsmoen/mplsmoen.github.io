@@ -1,20 +1,377 @@
 {
- "updated": "2026-12-13T13:54:43.385Z",
+ "updated": "2026-12-13T13:56:56.754Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "timberwolves|The Athletic": "ok 15",
-  "probe|pwhl": "{\"n\":28,\"first\":\"<div class=\\\"schedule-card\\\"><a class=\\\"schedule-card__game-center-link\\\" aria-label=\\\"Game Center\\\" href=\\\"https://www.thepwhl.com/en/stats/game-center/375\\\" role=\\\"group\\\"><div class=\\\"schedule-card__game-center\\\"><div class=\\\"schedule-card__teams\\\"><div class=\\\"schedule-card__team\\\"><div class=\\\"schedule-card__team-logo\\\"><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/SEA-t-11.4.25-logo-RGB-Lock-up-Primary_qhe8r8, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/SEA-t-11.4.25-logo-RGB-Lock-up-Primary_qhe8r8 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/SEA-t-11.4.25-logo-RGB-Lock-up-Primary_qhe8r8 3x\\\" alt=\\\"\\\" loading=\\\"eager\\\" class=\\\"schedule-card__team-logo-img\\\"/></picture></div><div class=\\\"schedule-card__team-name\\\">SEATTLE TORRENT</div></div><div class=\\\"schedule-card__team\\\"><div class=\\\"schedule-card__team-logo\\\"><img src=\\\"https://res.cloudinary.com/pwhl-low/image/upload/PWHL_Minnesota_Frost_Emblem_Primary_cmwh4l\\\" loading=\\\"eager\\\" alt=\\\"\\\" class=\\\"schedule-card__team-logo-img\\\"/></div><div class=\\\"schedule-card__team-name\\\">MINNESOTA FROST</div></div></div><div class=\\\"schedule-card__time-and-networks\\\"><div><div class=\\\"schedule-card__game-date\\\">Sun, Dec 13</div><div class=\\\"schedule-card__game-time\\\">2:00 p.m. ET</div><div class=\\\"schedule-card__venue\\\">Grand Casino Arena | St. Paul, MN</div></div><div class=\\\"schedule-card__network-icons\\\"><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/Sportsnet1, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/Sportsnet1 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/Sportsnet1 3x\\\" alt=\\\"Broadcaster - Sportsnet 1\\\" loading=\\\"eager\\\" class=\\\"schedule-card__network-icon\\\"/></picture><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/WFTC_FOX9_PLUS_LOGO_BLUE_WITH_CORSAC_2026_small, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/WFTC_FOX9_PLUS_LOGO_BLUE_WITH_CORSAC_2026_small 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/WFTC_FOX9_PLUS_LOGO_BLUE_WITH_CORSAC_2026_small 3x\\\" alt=\\\"Broadcaster - FOX 9+\\\" loading=\\\"eager\\\" class=\\\"schedule-card__network-icon\\\"/></picture><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/FOX13__V3, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/FOX13__V3 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/FOX13__V3 3x\\\" alt=\\\"Broadcaster - FOX 13+\\\" loading=\\\"eager\\\" class=\\\"schedule-card__network-icon\\\"/></picture><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/YouTube_Logo_2017, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/YouTube_Logo_2017 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/YouTube_Logo_2017 3x\\\" alt=\\\"Broadcaster - Youtube Ch.6\\\" loading=\\\"eager\\\" class=\\\"schedule-card__network-icon\\\"/></picture><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/2627-WEB-More_Places_to_Watch_Icon-4103_V2_3, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/2627-WEB-More_Places_to_Watch_Icon-4103_V2_3 2x, https://res.cloudinary.com/pwhl-low\",\"second\":\"<div class=\\\"schedule-card\\\"><a class=\\\"schedule-card__game-center-link\\\" aria-label=\\\"Game Center\\\" href=\\\"https://www.thepwhl.com/en/stats/game-center/385\\\" role=\\\"group\\\"><div class=\\\"schedule-card__game-center\\\"><div class=\\\"schedule-card__teams\\\"><div class=\\\"schedule-card__team\\\"><div class=\\\"schedule-card__team-logo\\\"><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/vancouver_logo, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/vancouver_logo 2x, https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/vancouver_logo 3x\\\" alt=\\\"\\\" loading=\\\"eager\\\" class=\\\"schedule-card__team-logo-img\\\"/></picture></div><div class=\\\"schedule-card__team-name\\\">VANCOUVER GOLDENEYES</div></div><div class=\\\"schedule-card__team\\\"><div class=\\\"schedule-card__team-logo\\\"><img src=\\\"https://res.cloudinary.com/pwhl-low/image/upload/PWHL_Minnesota_Frost_Emblem_Primary_cmwh4l\\\" loading=\\\"eager\\\" alt=\\\"\\\" class=\\\"schedule-card__team-logo-img\\\"/></div><div class=\\\"schedule-card__team-name\\\">MINNESOTA FROST</div></div></div><div class=\\\"schedule-card__time-and-networks\\\"><div><div class=\\\"schedule-card__game-date\\\">Thu, Dec 17</div><div class=\\\"schedule-card__game-time\\\">7:00 p.m. ET</div><div class=\\\"schedule-card__venue\\\">Grand Casino Arena | St. Paul, MN</div></div><div class=\\\"schedule-card__network-icons\\\"><picture class=\\\"schedule-card__picture\\\"><img srcSet=\\\"https://res.cloudinary.com/pwhl-low/image/upload/c_auto/q_auto/f_auto/StartTV_C\",\"pastCount\":0,\"seasons\":[\"2026-27 Regular Season\"]}"
+  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "pwhl|frost": "ok 28 games"
+ },
+ "frost": {
+  "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
+  "games": [
+   {
+    "id": "375",
+    "d": "2026-12-13T19:00:00.000Z",
+    "home": 1,
+    "opp": "Seattle Torrent",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+",
+     "FOX 13+",
+     "Youtube Ch.6"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/375"
+   },
+   {
+    "id": "385",
+    "d": "2026-12-18T00:00:00.000Z",
+    "home": 1,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet Pacific",
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/385"
+   },
+   {
+    "id": "388",
+    "d": "2026-12-20T19:00:00.000Z",
+    "home": 1,
+    "opp": "Montréal Victoire",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "RDS (FR)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/388"
+   },
+   {
+    "id": "397",
+    "d": "2026-12-28T00:00:00.000Z",
+    "home": 0,
+    "opp": "Seattle Torrent",
+    "venue": "Climate Pledge Arena | Seattle, WA",
+    "tv": [
+     "FOX 9+",
+     "KONG"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/397"
+   },
+   {
+    "id": "403",
+    "d": "2027-01-01T01:00:00.000Z",
+    "home": 1,
+    "opp": "Hamilton Havoc",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet East",
+     "NESN",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/403"
+   },
+   {
+    "id": "406",
+    "d": "2027-01-03T19:00:00.000Z",
+    "home": 1,
+    "opp": "San Jose Sea Lions",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+",
+     "KPIX+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/406"
+   },
+   {
+    "id": "415",
+    "d": "2027-01-10T00:00:00.000Z",
+    "home": 1,
+    "opp": "Detroit Clutch",
+    "venue": "United Center | Chicago, IL",
+    "tv": [
+     "ION",
+     "The Spot (Detroit 20)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/415"
+   },
+   {
+    "id": "423",
+    "d": "2027-01-16T17:00:00.000Z",
+    "home": 0,
+    "opp": "New York Sirens",
+    "venue": "Prudential Center | Newark, NJ",
+    "tv": [
+     "FOX 9+",
+     "MSG",
+     "FOX 5+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/423"
+   },
+   {
+    "id": "429",
+    "d": "2027-01-20T00:00:00.000Z",
+    "home": 0,
+    "opp": "Ottawa Charge",
+    "venue": "Canadian Tire Centre | Ottawa, ON",
+    "tv": [
+     "Prime Video (CA)",
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/429"
+   },
+   {
+    "id": "435",
+    "d": "2027-01-24T00:00:00.000Z",
+    "home": 0,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Rogers Place | Edmonton, AB",
+    "tv": [
+     "CBC",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/435"
+   },
+   {
+    "id": "444",
+    "d": "2027-01-30T00:00:00.000Z",
+    "home": 1,
+    "opp": "Boston Fleet",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "NESN",
+     "TV38",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/444"
+   },
+   {
+    "id": "449",
+    "d": "2027-02-03T00:00:00.000Z",
+    "home": 1,
+    "opp": "Vegas Vanguards",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+",
+     "The Spot (Vegas 34)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/449"
+   },
+   {
+    "id": "451",
+    "d": "2027-02-05T00:00:00.000Z",
+    "home": 0,
+    "opp": "Detroit Clutch",
+    "venue": "Little Caesars Arena | Detroit, MI",
+    "tv": [
+     "The Spot (Detroit 20)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/451"
+   },
+   {
+    "id": "454",
+    "d": "2027-02-06T17:30:00.000Z",
+    "home": 1,
+    "opp": "San Jose Sea Lions",
+    "venue": "Lenovo Center | Raleigh, NC",
+    "tv": [
+     "FOX 9+",
+     "KPIX+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/454"
+   },
+   {
+    "id": "462",
+    "d": "2027-02-11T02:30:00.000Z",
+    "home": 0,
+    "opp": "Vancouver Goldeneyes",
+    "venue": "Pacific Coliseum | Vancouver, BC",
+    "tv": [
+     "TSN",
+     "NESN",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/462"
+   },
+   {
+    "id": "470",
+    "d": "2027-02-18T00:00:00.000Z",
+    "home": 1,
+    "opp": "New York Sirens",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+",
+     "MSGSN"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/470"
+   },
+   {
+    "id": "477",
+    "d": "2027-02-21T00:00:00.000Z",
+    "home": 1,
+    "opp": "Ottawa Charge",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "NESN+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/477"
+   },
+   {
+    "id": "484",
+    "d": "2027-02-27T19:00:00.000Z",
+    "home": 0,
+    "opp": "Toronto Sceptres",
+    "venue": "Coca-Cola Coliseum | Toronto, ON",
+    "tv": [
+     "CBC",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/484"
+   },
+   {
+    "id": "495",
+    "d": "2027-03-13T00:00:00.000Z",
+    "home": 0,
+    "opp": "Montréal Victoire",
+    "venue": "Place Bell | Laval, QC",
+    "tv": [
+     "TSN",
+     "RDS (FR)",
+     "NESN+",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/495"
+   },
+   {
+    "id": "499",
+    "d": "2027-03-14T17:00:00.000Z",
+    "home": 0,
+    "opp": "Boston Fleet",
+    "venue": "Agganis Arena | Boston, MA",
+    "tv": [
+     "NESN+",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/499"
+   },
+   {
+    "id": "502",
+    "d": "2027-03-19T02:00:00.000Z",
+    "home": 0,
+    "opp": "San Jose Sea Lions",
+    "venue": "SAP Center | San Jose, CA",
+    "tv": [
+     "Scripps Fast Channel",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/502"
+   },
+   {
+    "id": "504",
+    "d": "2027-03-20T19:00:00.000Z",
+    "home": 1,
+    "opp": "Detroit Clutch",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "CBC",
+     "ION",
+     "The Spot (Detroit 20)"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/504"
+   },
+   {
+    "id": "513",
+    "d": "2027-03-26T23:00:00.000Z",
+    "home": 1,
+    "opp": "Seattle Torrent",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "FOX 9+",
+     "FOX 13+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/513"
+   },
+   {
+    "id": "516",
+    "d": "2027-03-28T18:00:00.000Z",
+    "home": 0,
+    "opp": "Hamilton Havoc",
+    "venue": "TD Coliseum | Hamilton, ON",
+    "tv": [
+     "Sportsnet 1",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/516"
+   },
+   {
+    "id": "522",
+    "d": "2027-04-03T19:00:00.000Z",
+    "home": 1,
+    "opp": "Toronto Sceptres",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "TSN",
+     "ION"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/522"
+   },
+   {
+    "id": "530",
+    "d": "2027-04-10T01:00:00.000Z",
+    "home": 0,
+    "opp": "Seattle Torrent",
+    "venue": "Ball Arena | Denver, CO",
+    "tv": [
+     "FOX 9+",
+     "KONG"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/530"
+   },
+   {
+    "id": "534",
+    "d": "2027-04-11T17:00:00.000Z",
+    "home": 0,
+    "opp": "Detroit Clutch",
+    "venue": "Little Caesars Arena | Detroit, MI",
+    "tv": [
+     "Sportsnet 1",
+     "The Spot (Detroit 20)",
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/534"
+   },
+   {
+    "id": "538",
+    "d": "2027-04-16T16:00:00.000Z",
+    "tbd": 1,
+    "home": 1,
+    "opp": "Vegas Vanguards",
+    "venue": "Grand Casino Arena | St. Paul, MN",
+    "tv": [
+     "FOX 9+"
+    ],
+    "u": "https://www.thepwhl.com/en/stats/game-center/538"
+   }
+  ]
  },
  "items": [
   {
