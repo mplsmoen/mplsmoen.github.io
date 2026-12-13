@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-13T21:55:19.104Z",
+ "updated": "2026-12-13T22:57:43.521Z",
  "status": {
+  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Yahoo Sports": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 12 matched)",
+  "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "pwhl|frost": "ok 28 games"
  },
  "frost": {
@@ -23,16 +23,12 @@
   "games": [
    {
     "id": "375",
-    "d": "2026-12-13T19:00:00.000Z",
+    "d": "2026-12-13T17:00:00.000Z",
+    "tbd": 1,
     "home": 1,
     "opp": "Seattle Torrent",
-    "venue": "Grand Casino Arena | St. Paul, MN",
-    "tv": [
-     "Sportsnet 1",
-     "FOX 9+",
-     "FOX 13+",
-     "Youtube Ch.6"
-    ],
+    "venue": "",
+    "tv": [],
     "u": "https://www.thepwhl.com/en/stats/game-center/375"
    },
    {
@@ -377,6 +373,16 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Gophers Volleyball Hires Jason Williams",
+   "url": "https://www.thedailygopher.com/womens-volleyball/42225/minnesota-gophers-volleyball-hires-jason-williams-tcu",
+   "ts": "2026-12-13T22:35:14.000Z",
+   "desc": "Sunday morning the Minnesota Golden Gophers announced that they had officially hired a new volleyball coach. The coach is Jason Williams who comes to the Gophers after spending the past five seasons as the head coach at TCU. He will be awarded a five year contract pending Board of Regents approval and the completion of […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2292314322.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "With more than $112 million in Timberwolves on the bench, Zyon Pullin stepped up",
@@ -629,16 +635,6 @@
    "ts": "2026-12-09T05:06:09.000Z",
    "desc": "Part of the pain stems from being dominated by players other than Edmonton's big three of Connor McDavid, Leon Draisaitl and Evan Bouchard.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08235840/2026-12-09T021950Z_1638676027_MT1USATODAY30547138_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "#2 Illinois cruises to a 91-77 win over Minnesota at the Barn",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41909/2-illinois-cruises-to-a-91-77-win-over-minnesota-at-the-barn",
-   "ts": "2026-12-09T03:26:16.000Z",
-   "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "united",
