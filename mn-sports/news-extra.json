@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-13T02:38:39.440Z",
+ "updated": "2026-12-13T02:44:55.639Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 11 from https://www.jonmarthaler.com/feed (11 of 15 matched)",
   "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15"
  },
  "items": [
@@ -156,6 +157,16 @@
    "ts": "2026-12-10T18:02:57.000Z",
    "desc": "Leipold says that \"everything that (GM Bill Guerin) says makes me feel good about the opportunities that we have going forward with Quinn.\"",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10130027/GettyImages-2301957262-scaled.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "In Grétar Rafn Steinsson, Minnesota United hopes to have a sporting director who can think differently about MLS",
+   "url": "https://www.jonmarthaler.com/in-gretar-rafn-steinsson-minnesota-united-hopes-to-have-a-sporting-director-who-can-think-differently-about-mls/",
+   "ts": "2026-12-10T15:42:56.000Z",
+   "desc": "New Minnesota sporting director Grétar Steinsson isn't in the Twin Cities yet, but club CEO Christina Hennington laid out how his arrival came to pass.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/xfQG_CMQ.jpeg",
+   "by": "Jon Marthaler"
   },
   {
    "team": "wild",
@@ -358,6 +369,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02143556/AP26335684593863-scaled.jpg"
   },
   {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "The top questions facing a new Minnesota United chief soccer officer",
+   "url": "https://www.jonmarthaler.com/the-top-questions-facing-a-new-minnesota-united-chief-soccer-officer/",
+   "ts": "2026-12-02T15:52:49.000Z",
+   "desc": "Nothing is official yet on the MNUFC chief soccer officer front - but that doesn't mean the key questions he's facing have changed.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "The Timberwolves are 13-5 without Anthony Edwards. How are they doing it?",
@@ -475,6 +496,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25222401/GettyImages-2296990436-scaled.jpg"
   },
   {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 12: Chief Soccer Boss, with Jonathan Harrison",
+   "url": "https://www.jonmarthaler.com/episode-12-chief-soccer-boss-with-jonathan-harrison/",
+   "ts": "2026-11-25T19:03:47.000Z",
+   "desc": "The Loons might have a new chief soccer officer / director / boss, and so Jonathan Harrison joined me to talk about it.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4905-X2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Heat-76ers, Thunder-Timberwolves highlight penultimate night of NBA Cup group play",
@@ -500,6 +531,16 @@
    "ts": "2026-11-25T02:39:56.000Z",
    "desc": "Plus: What's next for Baltimore, comparing Kevin Gausman and Sonny Gray and more news and notes.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24212240/GettyImages-2301064022-scaled.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "What could Minnesota United expect if they hire Grétar Steinsson as chief soccer officer?",
+   "url": "https://www.jonmarthaler.com/what-could-minnesota-united-expect-if-they-hire-gretar-steinsson-as-chief-soccer-officer/",
+   "ts": "2026-11-24T18:58:57.000Z",
+   "desc": "A look at the potential new Minnesota sporting director, who has experience at the highest levels.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/Gretar-Steinsson.jpeg",
+   "by": "Jon Marthaler"
   },
   {
    "team": "timberwolves",
@@ -548,12 +589,32 @@
   },
   {
    "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 11: Contract news galore",
+   "url": "https://www.jonmarthaler.com/episode-11-contract-news-galore/",
+   "ts": "2026-11-20T17:15:02.000Z",
+   "desc": "Minnesota United dropped their contract decisions for the off-season, so we have plenty to talk about.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4930-X2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/minnesota-united-roster-michael-boxall-180000502.html",
    "title": "Minnesota United roster update: Michael Boxall, Wil Trapp in talks to return",
    "ts": "2026-11-19T18:00:00.000Z",
    "desc": "By MLSsoccer staffMinnesota United FC announced their year-end roster decisions on Thursday, confirming discussions to bring back defender Michael Boxall and midfielder Wil Trapp.The club legends are ...",
    "img": "https://s.yimg.com/lo/mysterio/api/7d202a189469c668778a807c852d1472efb4158b02697f4ea7fe23e151c36d55/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2Fa3df80992872a935a33fa3cd46b976f7.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Loons pick up six options, decline option on Kyle Duncan",
+   "url": "https://www.jonmarthaler.com/loons-pick-up-six-options-decline-option-on-kyle-duncan/",
+   "ts": "2026-11-19T17:06:28.000Z",
+   "desc": "Minnesota made its first round of offseason roster decisions - but negotiations continue.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/DSC_7579-X2.jpg",
+   "by": "Jon Marthaler"
   },
   {
    "team": "united",
@@ -583,12 +644,42 @@
   },
   {
    "team": "united",
+   "src": "Jon Marthaler",
+   "title": "The 2027 Minnesota United offseason primer",
+   "url": "https://www.jonmarthaler.com/the-2027-minnesota-united-offseason-primer/",
+   "ts": "2026-11-17T15:46:21.000Z",
+   "desc": "The Loons have most of their core under team control, but will start making contract decisions this week.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-6361-X2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/minnesota-united-sign-drake-callender-190100823.html",
    "title": "Minnesota United sign Drake Callender to contract extension",
    "ts": "2026-11-16T19:01:00.000Z",
    "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: ExtensionMinnesota United FC have signed goalkeeper Drake Callender to a new contract through the 2028-29 MLS season with an option for 2029-30, the club ann...",
    "img": "https://s.yimg.com/lo/mysterio/api/b67447cfc69a871dfc2f10798ef345e5a6e14b6ab16ec877686055ce8abaeba7/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F289cd2ba3bc49737dd7bef386473956f.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 10: The (Total Lack Of) Matchday Preview Podcast",
+   "url": "https://www.jonmarthaler.com/episode-10-the-total-lack-of-matchday-preview-podcast/",
+   "ts": "2026-11-13T19:03:17.000Z",
+   "desc": "The Loons season may be over, but there's no reason the podcast has to be. This week, I'm joined by Loons radio color announcer and podcast host Jonathan Harrison, who not only took this week's Fifty Hats Games Loons quiz, but also looked back on the Minnesota United season that was.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261028-MNUFCvsSKC-6259-X2-1.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Minnesota 3, San Jose 1: Oh, for one more",
+   "url": "https://www.jonmarthaler.com/minnesota-3-san-jose-1-oh-for-one-more/",
+   "ts": "2026-11-09T17:43:48.000Z",
+   "desc": "The Loons came up just short of a playoff berth - and probably wish the sprint season started this week.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-7330-X2.jpg",
+   "by": "Jon Marthaler"
   },
   {
    "team": "united",
@@ -601,11 +692,31 @@
   },
   {
    "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 9: Decision Day",
+   "url": "https://www.jonmarthaler.com/episode-9-decision-day/",
+   "ts": "2026-11-06T23:19:02.000Z",
+   "desc": "The Loons head into what feels like a playoff game, even if it's not in the postseason.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261028-MNUFCvsSKC-6259-X2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
    "title": "How late surge made playoffs possible for Minnesota United",
    "ts": "2026-11-06T21:23:00.000Z",
    "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Free Headers: Postseason or no postseason, Saturday is playoff time",
+   "url": "https://www.jonmarthaler.com/free-headers-postseason-or-no-postseason-saturday-is-playoff-time/",
+   "ts": "2026-11-06T20:10:19.000Z",
+   "desc": "Minnesota United has long odds to make the postseason - but Saturday's win-or-go-home game will feel like the playoffs, regardless.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20260919-MNUFCvsLAG--20--X2.jpg",
+   "by": "Jon Marthaler"
   },
   {
    "team": "united",
