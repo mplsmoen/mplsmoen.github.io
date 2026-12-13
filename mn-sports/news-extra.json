@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-13T15:56:59.184Z",
+ "updated": "2026-12-13T17:00:34.355Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "wild|The Athletic": "ok 15",
+  "wild|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 12 matched)",
   "united|Yahoo Sports": "ok 15",
@@ -412,6 +412,15 @@
    "desc": "For the first time in the P.J. Fleck era at Minnesota, the offensive coordinator and the quarterbacks coach will not be the same person, as the Golden Gophers are set to bring back former quarterback Tanner Morgan as an assistant coach. Andy Greder of the Pioneer Press was the first to report it. According to […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-1244330878.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/13/dec-13-seattle-at-minnesota-pregame-primer",
+   "title": "Dec. 13: Seattle at Minnesota Pregame Primer",
+   "ts": "2026-12-13T00:00:00.000Z",
+   "desc": "WATCH LIVE: FOX 9+, FOX 13+, Sportsnet ONE, PWHL YouTube & thepwhl.com (U.S. / International), More\nSam Ekstrom (Play-by-Play), Julie Friend (Analyst), Kevin Gorg (Reporter)SEATTLE TORRENT                      \nRecord: 1-0-0-1 | 3 PTS | 4TH PLACE TIED ...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/copy_of_20260111_min_v_sea_-_2nd_take_-082?_a=DATAiZUqZAA0"
   },
   {
    "team": "gophers",
@@ -822,15 +831,6 @@
    "ts": "2026-12-03T11:57:24.000Z",
    "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
-  },
-  {
-   "team": "frost",
-   "src": "PWHL",
-   "url": "https://www.thepwhl.com/en/news/2026/december/03/new-teams-fresh-leadership-and-established-contenders-shape-the-western-conference",
-   "title": "New Teams, Fresh Leadership and Established Contenders Shape the Western Conference",
-   "ts": "2026-12-03T00:00:00.000Z",
-   "desc": "The Western Conference enters the 2026-27 PWHL season with expansion teams Detroit, San Jose and Vegas joining second-year clubs Vancouver and Seattle, alongside two-time Walter Cup champion Minnesota. The newcomers will establish their identities whil...",
-   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/westheaderoption?_a=DATAiZUqZAA0"
   },
   {
    "team": "twins",
