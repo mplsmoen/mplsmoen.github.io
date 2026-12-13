@@ -132,6 +132,20 @@ async function main() {
     }
     console.log(key, status[key]);
   }));
+  // TEMPORARY: describe the PWHL Frost schedule page (the user's link) so a parser can be written; remove after one run
+  try {
+    const r = await fetch("https://www.thepwhl.com/en/teams/minnesota-frost/schedule", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+    const h = await r.text(), uniq = a => [...new Set(a)];
+    const txt = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+    const i = txt.search(/(Ottawa|Boston|Montr|Toronto|New York|Seattle|Vancouver)/);
+    status["probe|pwhl"] = JSON.stringify({http: r.status, len: h.length,
+      scripts: uniq([...h.matchAll(/<script[^>]+src=["']([^"']+)/gi)].map(m => m[1])).slice(0, 25),
+      iframes: uniq([...h.matchAll(/<iframe[^>]+src=["']([^"']+)/gi)].map(m => m[1])),
+      dataUrls: uniq([...h.matchAll(/https?:\/\/[^"'\s<>]*(?:hockeytech|lscluster|leaguestat|feed|api|json)[^"'\s<>]*/gi)].map(m => m[0])).slice(0, 25),
+      mentions: uniq([...h.matchAll(/.{0,80}(?:client_code|clientCode|hockeytech|lscluster|ht_key|apiKey|statviewfeed|schedule-widget|data-league|data-team|data-season).{0,120}/gi)].map(m => m[0])).slice(0, 20),
+      jsonld: (h.match(/application\/ld\+json/gi) || []).length, nextData: /__NEXT_DATA__|__NUXT__|wp-json/.test(h),
+      textAroundOpponent: i < 0 ? "" : txt.slice(Math.max(0, i - 300), i + 600)});
+  } catch (e) { status["probe|pwhl"] = "error: " + e.message; }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status}) === JSON.stringify({items: prev.items, status: prev.status});
   if (same) return console.log("No changes");
