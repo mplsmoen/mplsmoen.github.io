@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T23:57:20.443Z",
+ "updated": "2026-12-14T01:25:56.531Z",
  "status": {
-  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
   "vikings|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "twins|The Athletic": "ok 15",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
+  "timberwolves|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 12 matched)",
+  "wild|Pioneer Press": "error: HTTP 403",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 13 matched)",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "pwhl|frost": "ok 28 games"
  },
@@ -418,6 +418,15 @@
    "desc": "For the first time in the P.J. Fleck era at Minnesota, the offensive coordinator and the quarterbacks coach will not be the same person, as the Golden Gophers are set to bring back former quarterback Tanner Morgan as an assistant coach. Andy Greder of the Pioneer Press was the first to report it. According to […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-1244330878.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/13/seattle-spoils-minnesota-home-opener-in-5-1-victory",
+   "title": "Seattle Spoils Minnesota Home Opener in 5-1 Victory",
+   "ts": "2026-12-13T00:00:00.000Z",
+   "desc": "Highlights and Press Conferences available on Minnesota and Seattle YouTube channels  ST. PAUL, MN (December 13, 2026) – A two-goal game from Julia Gosling helped Seattle play spoiler on Sunday afternoon, defeating the Minnesota Frost 5-1 in their home...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/12.13.26_MIN_SEA?_a=DATAiZUqZAA0"
   },
   {
    "team": "frost",
