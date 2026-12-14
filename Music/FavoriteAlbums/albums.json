@@ -693,6 +693,21 @@
   },
   {
    "artist": "Bjork",
+   "album": "Homogenic",
+   "y": 1997,
+   "am": {
+    "id": 20833577,
+    "u": "https://music.apple.com/us/album/homogenic/20833577",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/bd/d0/7fbdd0e0-c588-ef4b-a6dd-4dca21f8b41f/081227607364.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 1997,
+    "n": "Homogenic",
+    "a": "Björk"
+   },
+   "p4k": 21
+  },
+  {
+   "artist": "Bjork",
    "album": "Post",
    "y": 1995,
    "am": {
@@ -705,6 +720,20 @@
     "a": "Björk"
    },
    "p4k": 20
+  },
+  {
+   "artist": "Bjork",
+   "album": "Vespertine",
+   "y": 2001,
+   "am": {
+    "id": 20920260,
+    "u": "https://music.apple.com/us/album/vespertine/20920260",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/d6/28/32d62861-0e24-2111-d3ed-3b54f23083d5/081227607265.jpg/300x300bb.jpg",
+    "g": "Electronic",
+    "y": 2001,
+    "n": "Vespertine",
+    "a": "Björk"
+   }
   },
   {
    "artist": "Blanket",
@@ -951,6 +980,34 @@
    }
   },
   {
+   "artist": "Broken Social Scene",
+   "album": "Broken Social Scene",
+   "y": 2005,
+   "am": {
+    "id": 1443075425,
+    "u": "https://music.apple.com/us/album/broken-social-scene/1443075425",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/15/c7/e815c723-ef1b-57be-d9f4-f4b0a9bd93ed/00827590140059.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2005,
+    "n": "Broken Social Scene",
+    "a": "Broken Social Scene"
+   }
+  },
+  {
+   "artist": "Broken Social Scene",
+   "album": "You Forgot It In People",
+   "y": 2003,
+   "am": {
+    "id": 1442853882,
+    "u": "https://music.apple.com/us/album/you-forgot-it-in-people/1442853882",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c6/b1/49/c6b14990-0dc7-3763-0e4d-acf243f1b8ee/00827590010062.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2002,
+    "n": "You Forgot It In People",
+    "a": "Broken Social Scene"
+   }
+  },
+  {
    "artist": "Brother Ali",
    "album": "All the Beauty In This Whole Life",
    "y": 2017,
@@ -962,6 +1019,34 @@
     "y": 2017,
     "n": "All the Beauty In This Whole Life",
     "a": "Brother Ali"
+   }
+  },
+  {
+   "artist": "Brother Ali",
+   "album": "Shadows On The Sun",
+   "y": 2004,
+   "am": {
+    "id": 1516730717,
+    "u": "https://music.apple.com/us/album/shadows-on-the-sun/1516730717",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4f/e3/7e/4fe37edf-b9f4-9c10-47b0-a6a16a1c6b62/cover.jpg/300x300bb.jpg",
+    "g": "Hip-Hop/Rap",
+    "y": 2003,
+    "n": "Shadows on the Sun",
+    "a": "Brother Ali"
+   }
+  },
+  {
+   "artist": "Built To Spill",
+   "album": "Keep It Like A Secret",
+   "y": 1999,
+   "am": {
+    "id": 311570820,
+    "u": "https://music.apple.com/us/album/keep-it-like-a-secret/311570820",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/61/c9/77/61c97792-b27f-daa4-4b20-e8cbb8a5e2d3/mzi.omlqskll.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1999,
+    "n": "Keep It Like a Secret",
+    "a": "Built to Spill"
    }
   },
   {
@@ -978,6 +1063,21 @@
     "a": "Built to Spill"
    },
    "p4k": 22
+  },
+  {
+   "artist": "Built To Spill",
+   "album": "There's Nothing Wrong With Love",
+   "y": 1994,
+   "am": {
+    "id": 41757310,
+    "u": "https://music.apple.com/us/album/theres-nothing-wrong-with-love/41757310",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a9/e9/dd/a9e9ddb0-9bf0-4e16-7b26-4c582a65e913/s05.iqrwugdd.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 1994,
+    "n": "There's Nothing Wrong with Love",
+    "a": "Built to Spill"
+   },
+   "p4k": 24
   },
   {
    "artist": "Bully",
@@ -1298,20 +1398,6 @@
     "g": "Indie Rock",
     "y": 2025,
     "n": "Always Been",
-    "a": "Craig Finn"
-   }
-  },
-  {
-   "artist": "Craig Finn",
-   "album": "Blankets - Single",
-   "y": 2019,
-   "am": {
-    "id": 1783161789,
-    "u": "https://music.apple.com/us/album/blankets-single/1783161789",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d9/28/4dd9280a-0252-73e1-fbfe-b82191d74dcc/720841236801_Cover.jpg/300x300bb.jpg",
-    "g": "Alternative",
-    "y": 2019,
-    "n": "Blankets - Single",
     "a": "Craig Finn"
    }
   },
@@ -1756,6 +1842,34 @@
     "a": "Elliott Smith"
    },
    "p4k": 59
+  },
+  {
+   "artist": "Elliott Smith",
+   "album": "Elliott Smith",
+   "y": 1995,
+   "am": {
+    "id": 313345408,
+    "u": "https://music.apple.com/us/album/elliott-smith/313345408",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/8c/96/mzi.hzfwdqan.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 1995,
+    "n": "Elliott Smith",
+    "a": "Elliott Smith"
+   }
+  },
+  {
+   "artist": "Elliott Smith",
+   "album": "Figure 8",
+   "y": 2000,
+   "am": {
+    "id": 1440745328,
+    "u": "https://music.apple.com/us/album/figure-8/1440745328",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/3b/5d/7b3b5dec-f542-2fc3-c7af-4f7188dcbb06/06UMGIM07876.rgb.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2000,
+    "n": "Figure 8",
+    "a": "Elliott Smith"
+   }
   },
   {
    "artist": "Elliott Smith",
@@ -2526,6 +2640,20 @@
     "y": 1995,
     "n": "You'd Prefer An Astronaut",
     "a": "Hum"
+   }
+  },
+  {
+   "artist": "Hurray for the Riff Raff",
+   "album": "LIFE ON EARTH",
+   "y": 2022,
+   "am": {
+    "id": 1591469028,
+    "u": "https://music.apple.com/us/album/life-on-earth/1591469028",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/9b/24/3c9b24cc-c487-baf0-6c48-5fa630c82e4f/075597912937.jpg/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2022,
+    "n": "LIFE ON EARTH",
+    "a": "Hurray for the Riff Raff"
    }
   },
   {
@@ -4546,6 +4674,20 @@
    }
   },
   {
+   "artist": "Smashing Pumpkins",
+   "album": "Gish",
+   "y": 1991,
+   "am": {
+    "id": 1470979294,
+    "u": "https://music.apple.com/us/album/gish-remastered/1470979294",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a9/6a/26/a96a262b-a0ec-16db-056f-11f47fd2e3a3/19UMGIM59908.rgb.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1991,
+    "n": "Gish (Remastered)",
+    "a": "The Smashing Pumpkins"
+   }
+  },
+  {
    "artist": "The Smashing Pumpkins",
    "album": "Mellon Collie And The Infinite Sadness (2012 Remastered)",
    "y": 1995,
@@ -4556,6 +4698,20 @@
     "g": "Alternative",
     "y": 1995,
     "n": "Mellon Collie And The Infinite Sadness (2012 Remastered)",
+    "a": "The Smashing Pumpkins"
+   }
+  },
+  {
+   "artist": "The Smashing Pumpkins",
+   "album": "Pisces Iscariot (Remastered)",
+   "y": 1994,
+   "am": {
+    "id": 1471441302,
+    "u": "https://music.apple.com/us/album/pisces-iscariot-remastered/1471441302",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/98/cf/0398cf2c-ee94-0900-ac79-2b1794e99a33/19UMGIM60747.rgb.jpg/300x300bb.jpg",
+    "g": "Hard Rock",
+    "y": 1994,
+    "n": "Pisces Iscariot (Remastered)",
     "a": "The Smashing Pumpkins"
    }
   },
@@ -4703,6 +4859,62 @@
   },
   {
    "artist": "Spoon",
+   "album": "Ga Ga Ga Ga Ga",
+   "y": 2007,
+   "am": {
+    "id": 1586495450,
+    "u": "https://music.apple.com/us/album/ga-ga-ga-ga-ga-2017-remaster/1586495450",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/84/79/7d/84797d8f-d1c0-f728-e578-be00c0e24882/744861129752.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2017,
+    "n": "Ga Ga Ga Ga Ga (2017 Remaster)",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Spoon",
+   "album": "Gimme Fiction",
+   "y": 2005,
+   "am": {
+    "id": 1589245841,
+    "u": "https://music.apple.com/us/album/gimme-fiction/1589245841",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f0/80/47/f0804739-9687-fd37-7167-07cb42cfa6c5/744861066064.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2005,
+    "n": "Gimme Fiction",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Spoon",
+   "album": "Girls Can Tell",
+   "y": 2001,
+   "am": {
+    "id": 1589223833,
+    "u": "https://music.apple.com/us/album/girls-can-tell/1589223833",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/a9/28/58a928ec-8866-e7eb-b2a4-96be65e802bd/191401149365.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2001,
+    "n": "Girls Can Tell",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Spoon",
+   "album": "Kill The Moonlight",
+   "y": 2002,
+   "am": {
+    "id": 1589224458,
+    "u": "https://music.apple.com/us/album/kill-the-moonlight/1589224458",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/81/14/b6811493-0983-809f-419a-ff29778dc8a3/191401149464.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2002,
+    "n": "Kill the Moonlight",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Spoon",
    "album": "Lucifer On the Sofa",
    "y": 2022,
    "am": {
@@ -4712,6 +4924,20 @@
     "g": "Alternative",
     "y": 2022,
     "n": "Lucifer On the Sofa",
+    "a": "Spoon"
+   }
+  },
+  {
+   "artist": "Spoon",
+   "album": "Transference",
+   "y": 2010,
+   "am": {
+    "id": 1589224693,
+    "u": "https://music.apple.com/us/album/transference/1589224693",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/69/78/83697835-d95e-3473-a82c-11abf9759b10/191401149662.png/300x300bb.jpg",
+    "g": "Alternative",
+    "y": 2010,
+    "n": "Transference",
     "a": "Spoon"
    }
   },
@@ -4993,6 +5219,20 @@
     "g": "Alternative",
     "y": 1995,
     "n": "LP2 (Bonus Track Version)",
+    "a": "Sunny Day Real Estate"
+   }
+  },
+  {
+   "artist": "Sunny Day Real Estate",
+   "album": "Rising Tide",
+   "y": 2000,
+   "am": {
+    "id": 1440948831,
+    "u": "https://music.apple.com/us/album/the-rising-tide/1440948831",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a8/4f/7c/a84f7ccc-5f14-5217-636f-04b19365aa1b/00888072373709.rgb.jpg/300x300bb.jpg",
+    "g": "Rock",
+    "y": 2000,
+    "n": "The Rising Tide",
     "a": "Sunny Day Real Estate"
    }
   },
@@ -6692,22 +6932,6 @@
    "p4k": 26
   },
   {
-   "artist": "Built to Spill",
-   "album": "There's Nothing Wrong With Love",
-   "y": 1994,
-   "am": {
-    "id": 41757310,
-    "u": "https://music.apple.com/us/album/theres-nothing-wrong-with-love/41757310",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a9/e9/dd/a9e9ddb0-9bf0-4e16-7b26-4c582a65e913/s05.iqrwugdd.jpg/300x300bb.jpg",
-    "g": "Alternative",
-    "y": 1994,
-    "n": "There's Nothing Wrong with Love",
-    "a": "Built to Spill"
-   },
-   "x": 1,
-   "p4k": 24
-  },
-  {
    "artist": "The Beta Band",
    "album": "The Three EPs",
    "y": 1999,
@@ -6722,22 +6946,6 @@
    },
    "x": 1,
    "p4k": 23
-  },
-  {
-   "artist": "Björk",
-   "album": "Homogenic",
-   "y": 1997,
-   "am": {
-    "id": 20833577,
-    "u": "https://music.apple.com/us/album/homogenic/20833577",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/bd/d0/7fbdd0e0-c588-ef4b-a6dd-4dca21f8b41f/081227607364.jpg/300x300bb.jpg",
-    "g": "Electronic",
-    "y": 1997,
-    "n": "Homogenic",
-    "a": "Björk"
-   },
-   "x": 1,
-   "p4k": 21
   },
   {
    "artist": "Beck",

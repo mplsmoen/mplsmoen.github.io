@@ -15,9 +15,19 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Barlow,system-ui,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:16px 20px 40px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.back{font:600 14px Barlow,sans-serif;color:var(--mute);text-decoration:none}
-.back:hover{color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+/* Same header as the home page: MN SPORTS logo (home link) + team logos, current team outlined */
+.logo{--l1:#c23a55;--l2:#ffcc33;font:italic 700 64px/.9 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:0;white-space:nowrap}
+.logo a{text-decoration:none;color:inherit}
+.logo .l1{color:var(--l1)}.logo .l2{color:var(--l2)}
+:root[data-theme="light"] .logo{--l1:#7a0019;--l2:#b8860b}
+.hrow{display:flex;align-items:center;flex-wrap:wrap;gap:6px 22px;min-width:0}
+.tlogos{display:flex;flex-wrap:wrap;gap:8px}
+.tlogos a{display:block;width:42px;height:42px;border-radius:10px;background:#fff;padding:5px;border:2px solid transparent;transition:transform .12s,border-color .12s}
+.tlogos a:hover,.tlogos a:focus-visible{transform:translateY(-2px);border-color:var(--tc);outline:none}
+.tlogos a[aria-current=page]{border-color:var(--tc);box-shadow:0 0 0 2px var(--tc)}
+.tlogos img{width:100%;height:100%;object-fit:contain;display:block}
+@media (max-width:480px){.logo{font-size:52px}.tlogos{gap:5px}.tlogos a{width:31px;height:31px;padding:3px}}
 .theme{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:18px;cursor:pointer}
 .hero{display:flex;align-items:center;gap:16px;margin:18px 0 20px;padding:16px;background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px}
 .hero img{width:72px;height:72px;border-radius:14px;background:#fff;padding:8px;object-fit:contain}
@@ -64,7 +74,7 @@ footer{color:var(--mute);font-size:13px;margin-top:22px}
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a class="back" href="./">← All Minnesota sports</a><button class="theme" id="theme" aria-label="Switch theme"></button></div>
+  <div class="top"><div class="hrow"><h1 class="logo" id="logo"><a href="./" aria-label="MN Sports home"><span class="l1">MN</span> <span class="l2">Sports</span></a></h1><nav class="tlogos" id="tlogos" aria-label="Teams"></nav></div><button class="theme" id="theme" aria-label="Switch theme"></button></div>
   <div class="hero" id="hero"><div><h1>Loading…</h1></div></div>
   <div class="grid">
     <div class="stack">
@@ -80,16 +90,16 @@ footer{color:var(--mute);font-size:13px;margin-top:22px}
 </div>
 <script>
 const TEAMS={
- vikings:{n:"Minnesota Vikings",s:"football",l:"nfl",id:16,c:"#4F2683"},
- timberwolves:{n:"Minnesota Timberwolves",s:"basketball",l:"nba",id:16,c:"#236192"},
- twins:{n:"Minnesota Twins",s:"baseball",l:"mlb",id:9,c:"#002B5C"},
- wild:{n:"Minnesota Wild",s:"hockey",l:"nhl",id:30,c:"#154734"},
- united:{n:"Minnesota United",s:"soccer",l:"usa.1",id:17362,c:"#8CD2F4"},
- lynx:{n:"Minnesota Lynx",s:"basketball",l:"wnba",id:8,c:"#78BE20"},
+ vikings:{n:"Minnesota Vikings",s:"football",l:"nfl",id:16,c:"#4F2683",c2:"#FFC62F"},
+ timberwolves:{n:"Minnesota Timberwolves",s:"basketball",l:"nba",id:16,c:"#236192",c2:"#0C2340"},
+ twins:{n:"Minnesota Twins",s:"baseball",l:"mlb",id:9,c:"#002B5C",c2:"#D31145"},
+ wild:{n:"Minnesota Wild",s:"hockey",l:"nhl",id:30,c:"#154734",c2:"#A6192E"},
+ united:{n:"Minnesota United",s:"soccer",l:"usa.1",id:17362,c:"#8CD2F4",c2:"#231F20"},
+ lynx:{n:"Minnesota Lynx",s:"basketball",l:"wnba",id:8,c:"#78BE20",c2:"#236192"},
  // PWHL: not on ESPN. News and upcoming games both come from news-extra.json (the Action reads thepwhl.com)
- frost:{n:"Minnesota Frost",s:"hockey",l:"pwhl",id:"frost",c:"#2E1A47",pwhl:1},
+ frost:{n:"Minnesota Frost",s:"hockey",l:"pwhl",id:"frost",c:"#2E1A47",c2:"#A7A8AA",pwhl:1},
  // Gophers: one page for all eight sports (news from all of them, a games card per sport)
- gophers:{n:"Minnesota Golden Gophers",s:"football",l:"college-football",id:135,c:"#7A0019",multi:[
+ gophers:{n:"Minnesota Golden Gophers",s:"football",l:"college-football",id:135,c:"#7A0019",c2:"#FFCC33",multi:[
   ["Football","football","college-football"],["Men's Basketball","basketball","mens-college-basketball"],
   ["Women's Basketball","basketball","womens-college-basketball"],["Men's Hockey","hockey","mens-college-hockey"],
   ["Women's Hockey","hockey","womens-college-hockey"],["Volleyball","volleyball","womens-college-volleyball"],
@@ -107,7 +117,26 @@ const themeBtn=$("theme");
 function applyTheme(t){document.documentElement.setAttribute("data-theme",t);themeBtn.textContent=t==="light"?"☾":"☀︎";const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#f6f4f1":"#000000")}
 let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
 applyTheme(theme);
-themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);try{localStorage.setItem("mn-theme",theme)}catch(e){}};
+themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);buildTeamLogos();paintLogo();try{localStorage.setItem("mn-theme",theme)}catch(e){}};
+
+// ---- Header: team logos (current one outlined) and MN SPORTS in this team's colors ----
+function hexRgb(h){h=h.replace("#","");return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))}
+function lum(c){return c.map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0)}
+function readable(hex,light){
+  const bg=light?[255,255,255]:[0,0,0],to=light?[0,0,0]:[255,255,255],lb=lum(bg);let c=hexRgb(hex);
+  for(let k=0;k<20;k++){const l=lum(c),r=(Math.max(l,lb)+.05)/(Math.min(l,lb)+.05);if(r>=3.6)break;c=c.map((v,i)=>Math.round(v+(to[i]-v)*.12))}
+  return`rgb(${c.join(",")})`;
+}
+function paintLogo(){
+  const el=$("logo");if(!el||!T)return;
+  const light=document.documentElement.dataset.theme==="light";
+  el.style.setProperty("--l1",readable(T.c,light));el.style.setProperty("--l2",readable(T.c2||T.c,light));
+}
+function buildTeamLogos(){
+  const light=document.documentElement.dataset.theme==="light";
+  $("tlogos").innerHTML=Object.entries(TEAMS).map(([k,t])=>`<a href="team.html?team=${k}" style="--tc:${readable(t.c,light)}" title="${esc(t.n)}" aria-label="${esc(t.n)}"${k===KEY?' aria-current="page"':""}><img src="${logoFor(t)}" alt="" onerror="this.style.visibility='hidden'"></a>`).join("");
+}
+buildTeamLogos();paintLogo();
 
 const HEADRX={vikings:/\b(vikings?|minnesota)\b/i,timberwolves:/\b(timberwolves|t-wolves|wolves|minnesota)\b/i,twins:/\b(twins|minnesota)\b/i,wild:/\b(Wild|Minnesota)\b/,united:/\b(mnufc|loons|minnesota united|minnesota)\b/i,lynx:/\b(lynx|minnesota)\b/i,gophers:/\b(gophers?|minnesota)\b/i};
 // ---- News: same sources and filter as the main page (ESPN + news-extra.json), newest 10 ----
