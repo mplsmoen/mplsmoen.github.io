@@ -51,7 +51,9 @@ Big Thief | Capacity | 2017
 Big Thief | Double Infinity | 2025
 Big Thief | Dragon New Warm Mountain I Believe In You | 2022
 Bjork | Debut | 1993
+Bjork | Homogenic | 1997
 Bjork | Post | 1995
+Bjork | Vespertine | 2001
 Blanket | True Blue | 2026
 Bleached | Welcome the Worms | 2016
 Bleachers | Take the Sadness Out of Saturday Night | 2021
@@ -70,8 +72,13 @@ Bonny Light Horseman | Rolling Golden Holy (feat. Anaïs Mitchell, Eric D. Johns
 boygenius | Boygenius - EP | 2018
 boygenius | the record | 2023
 Brian Dunne | Clams Casino | 2025
+Broken Social Scene | Broken Social Scene | 2005
+Broken Social Scene | You Forgot It In People | 2003
 Brother Ali | All the Beauty In This Whole Life | 2017
+Brother Ali | Shadows On The Sun | 2004
+Built To Spill | Keep It Like A Secret | 1999
 Built To Spill | Perfect From Now On | 1997
+Built To Spill | There's Nothing Wrong With Love | 1994
 Bully | Feels Like | 2015
 Bully | Losing | 2017
 Bully | Lucky for You | 2023
@@ -95,7 +102,6 @@ Courtney Barnett | Sometimes I Sit and Think, And Sometimes I Just Sit (Special 
 The Courtneys | The Courtneys II | 2017
 Craig Finn | All These Perfect Crosses | 2021
 Craig Finn | Always Been | 2025
-Craig Finn | Blankets - Single | 2019
 Craig Finn | I Need a New War | 2019
 Craig Finn | Something to Hope For - Single | 2019
 Craig Finn | We All Want the Same Things | 2017
@@ -128,6 +134,8 @@ Dry Cleaning | Secret Love | 2026
 Dwynell Roland | Young Roland | 2018
 Elbow | Little Fictions | 2017
 Elliott Smith | Either/Or | 1997
+Elliott Smith | Elliott Smith | 1995
+Elliott Smith | Figure 8 | 2000
 Elliott Smith | XO | 1998
 Failure | Location Lost | 2026
 Fancy Gap | Fancy Gap | 2024
@@ -183,6 +191,7 @@ Hovvdy | Hovvdy | 2024
 Hum | Downward Is Heavenward | 1997
 Hum | Inlet | 2020
 Hum | You'd Prefer An Astronaut | 1995
+Hurray for the Riff Raff | LIFE ON EARTH | 2022
 Hurray for the Riff Raff | The Past Is Still Alive | 2024
 Hurry | Don't Look Back | 2023
 IDLES | Joy as an Act of Resistance. | 2018
@@ -329,7 +338,9 @@ Slaughter Beach, Dog | Crying, Laughing, Waving, Smiling | 2023
 Sleater-Kinney | No Cities to Love | 2015
 Sleater-Kinney | The Hot Rock | 1999
 Sluice | Companion | 2026
+Smashing Pumpkins | Gish | 1991
 The Smashing Pumpkins | Mellon Collie And The Infinite Sadness (2012 Remastered) | 1995
+The Smashing Pumpkins | Pisces Iscariot (Remastered) | 1994
 Smashing Pumpkins | Siamese Dream | 1993
 Snocaps | Snocaps | 2025
 Soccer Mommy | Clean | 2018
@@ -340,7 +351,12 @@ Soul Asylum | Black Gold: The Best Of Soul Asylum | 2000
 Soul Asylum | Grave Dancers Union (2022 Remaster) | 1992
 Soul Coughing | Irresistable Bliss | 1996
 Soul Coughing | Ruby Vroom | 1994
+Spoon | Ga Ga Ga Ga Ga | 2007
+Spoon | Gimme Fiction | 2005
+Spoon | Girls Can Tell | 2001
+Spoon | Kill The Moonlight | 2002
 Spoon | Lucifer On the Sofa | 2022
+Spoon | Transference | 2010
 St. Vincent | MASSEDUCTION | 2017
 St. Vincent | Strange Mercy | 2011
 Stereolab | Emperor Tomato Ketchup | 1996
@@ -361,6 +377,7 @@ Sufjan Stevens | Javelin | 2023
 Sunny Day Real Estate | Diary | 1994
 Sunny Day Real Estate | How It Feels To Be Something On | 1998
 Sunny Day Real Estate | LP2 | 1995
+Sunny Day Real Estate | Rising Tide | 2000
 Superchunk | Foolish | 1994
 Superchunk | I Hate Music | 2013
 Superchunk | Misfits & Mistakes: Singles, B-sides & Strays 2007–2023 | 2023
