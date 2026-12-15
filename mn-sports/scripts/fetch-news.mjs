@@ -228,6 +228,37 @@ async function fetchStrib(prev, status, items) {
   }
 }
 
+// Star Tribune sports columnists (the user asked for them). Their author pages sit behind the same checkpoint, so their columns
+// come from Google News search feeds (site:startribune.com, last 30 days): only headlines starting with the column's own
+// prefix ("Scoggins: ...") are kept, the prefix and " - Star Tribune" are cut, and each column goes to the team(s) its headline
+// names (STRIB_TEAMS); columns about no tracked team are dropped. Links are Google News redirect links to the article.
+const COLUMNISTS = [
+  {src: "Chip Scoggins", q: "Chip Scoggins", pre: "Scoggins"},
+  {src: "Patrick Reusse", q: "Patrick Reusse", pre: "Reusse"},
+  {src: "La Velle E. Neal III", q: "La Velle E. Neal III", pre: "Neal"},
+  {src: "RandBall (Michael Rand)", q: "Michael Rand", pre: "RandBall"},
+];
+const gnews = q => `https://news.google.com/rss/search?q=${encodeURIComponent(`"${q}" site:startribune.com when:30d`)}&hl=en-US&gl=US&ceid=US:en`;
+async function fetchColumnist(c, prev, status, items, taken) {
+  const old = (prev.items || []).filter(i => i.src === c.src), now = Date.now(), pre = new RegExp(`^${c.pre}\\s*:\\s*`, "i");
+  let fresh = [], err = "";
+  try {
+    const r = await fetch(gnews(c.q), {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    fresh = parseFeed(await r.text()).filter(i => pre.test(i.title))
+      .map(i => ({...i, title: i.title.replace(pre, "").replace(/\s+-\s+Star Tribune\s*$/i, "").trim(), desc: ""}))
+      .filter(i => !taken.has(i.title.toLowerCase())); // same column already in the Star Tribune feed
+  } catch (e) { err = e.message; }
+  for (const [team, rx] of Object.entries(STRIB_TEAMS)) {
+    const mine = fresh.filter(i => rx.test(i.title)).map(i => ({team, src: c.src, ...i})), seen = new Set(mine.map(i => i.url));
+    const keep = [...mine, ...old.filter(i => i.team === team && !seen.has(i.url) && now - Date.parse(i.ts) < 30 * 864e5)]
+      .sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, 10);
+    keep.forEach(i => items.push(i));
+    // listed as a source only for teams it has columns on (or when the feed fails)
+    if (keep.length || err) status[`${team}|${c.src}`] = err ? "error: " + err : `ok ${keep.length} (${mine.length} in the feed now)`;
+  }
+}
+
 async function main() {
   let prev = {items: [], status: {}};
   try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
@@ -283,6 +314,8 @@ async function main() {
     console.log(key, status[key]);
   }));
   await fetchStrib(prev, status, items);
+  const taken = new Set(items.filter(i => i.src === "Star Tribune").map(i => i.title.replace(/^[A-Za-z]+\s*:\s*/, "").toLowerCase()));
+  for (const c of COLUMNISTS) await fetchColumnist(c, prev, status, items, taken);
   // PWHL Minnesota Frost schedule (ESPN doesn't carry the PWHL); kept from the last good run if the page fails
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }

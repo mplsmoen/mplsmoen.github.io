@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-15T20:15:39.864Z",
+ "updated": "2026-12-15T20:40:00.003Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "wild|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|The Athletic": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -29,6 +29,21 @@
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "gophers|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
+  "gophers|Chip Scoggins": "ok 6 (6 in the feed now)",
+  "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
+  "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
+  "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
+  "gophers|Patrick Reusse": "ok 1 (1 in the feed now)",
+  "timberwolves|La Velle E. Neal III": "ok 2 (2 in the feed now)",
+  "twins|La Velle E. Neal III": "ok 2 (2 in the feed now)",
+  "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
+  "gophers|La Velle E. Neal III": "ok 3 (3 in the feed now)",
+  "vikings|RandBall (Michael Rand)": "ok 4 (4 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 4 (4 in the feed now)",
+  "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
+  "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "pwhl|frost": "ok 27 games"
  },
  "frost": {
@@ -376,6 +391,15 @@
  },
  "items": [
   {
+   "team": "lynx",
+   "src": "Lynx",
+   "url": "https://lynx.wnba.com/news/timberwolves-and-lynx-support-trinas-kids-for-holiday-gift-distribution-event",
+   "title": "Timberwolves and Lynx Support Trina's Kids for Holiday Gift Distribution Event",
+   "ts": "2026-12-15T20:19:28.000Z",
+   "desc": "",
+   "img": "https://cdn.wnba.com/sites/1611661324/2026/12/Trinas-Kids-261215.jpg"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader",
@@ -421,6 +445,14 @@
    "ts": "2026-12-15T11:54:59.000Z",
    "desc": "Ball had 29 points and seven assists in his first game back from a sprained left ankle, helping Minnesota hold off the Jazz on Monday.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15063318/2309342474-scaled.jpeg"
+  },
+  {
+   "team": "wild",
+   "src": "RandBall (Michael Rand)",
+   "title": "What does Quinn Hughes want? It’s less clear each time the Wild star talks",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFBOUFpySERqQkdkQUphUDZMXzBsM1NkU1hHWHBLNUxrQTNkMGhaZFYzVzBJdnBPVm1kMlpYVUYwMFlHUVFzaHY1RnpmN1JZTDhwd19BWTRtWEtueWVfUUl5Q0hkZ05vUjNlR0YtN2E5eWRQbjRUUk9PSXFRXy1xaFJDbWc3dDV6cDBkb3NlS192c1FaOTB0MlNob2ZoeDQtREsyZnBsOGVYY3MwNk1DTEpDa01EeGlpOWVrT0FXWkZZR25fTTd6emV2dnlidnNXWEE?oc=5",
+   "ts": "2026-12-15T11:30:00.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -488,6 +520,30 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13181109/AP26346781045183-scaled.jpg"
   },
   {
+   "team": "frost",
+   "src": "Patrick Reusse",
+   "title": "Abbey Murphy brings signature swagger back to Minnesota in PWHL homecoming",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRlSWNVYVhPQVh0aEhNZjFmTldrWjVlcFNmRzlXVFREZERtdG8tM05GMHlwZ0pHWGNnOEZOS09Rb0tFRnFlSEcwNTNxcGRBRjhhckFUcElzVnl4bE5EbXp3S2w5eGdTZU50ZkxySWpyT3lCeWRmTklrZTVTNzdjZzFtMW1JNFU4ekQ1bHFoMkV1X1lLQ19MeGxkTG4xeHJIT3BpbWUxSkVydElmTU5maDhkajB2bnRfVk9vb2dxWFV0ZElOX0JwSzRFSGpfYzQ4?oc=5",
+   "ts": "2026-12-14T11:30:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "timberwolves",
+   "src": "La Velle E. Neal III",
+   "title": "Timberwolves’ Chris Finch is making a strong case for NBA Coach of the Year",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHdmMWd2QzE5VlEtSHp4cHNXc2JTWkFiZlFBWWJuRUYwSnZ2UF8wcWhmWldJeFREREJsTm9uNnQxdm9ESUdteHAzOTN5SmZTbHZRY0lJTVVmQ1lReDhLcWl5alNhSTdlQVlhdFBublVheS1qT1R0VE52OEV1TXNKTTg3b0tVUjdURzFQeVR4QzZDRHNsSUQ3ekdEZHgtY3FRMzVtanZfS0xCaEVqdVN6ZVIyc1VPa2diem5fNlZpU1FSZWozTFFzQUdMa2l6RXhVWmdN?oc=5",
+   "ts": "2026-12-14T11:15:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "vikings",
+   "src": "RandBall (Michael Rand)",
+   "title": "Vikings’ playoff path could run through Sam Darnold or J.J. McCarthy",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzVIVGNxSjRacXNIOXdIQVlUVjBjSHl0Nktqc3hQcHVhLUZUQ01xS0xwMnkyQ3dqaEE4UFc1VTE2TGw2M016bkxsc2pXdmFTc052T3hJQ0FsWk9rVFhDMjc4M0tzZjNpRm1HZFRQdWVlVC1KdXBTRlZOaGc3Q2NHMDg5UWdZT0NnMG8zZE5TNUhjcl8tVld5NmpDdTZhaDUzM2ZSVUFDdE5mNlFnV0VMLWtkdml6VWU2bUpRZjRNTVRoR014eUVTc25XYWJvVC1OR0E?oc=5",
+   "ts": "2026-12-14T10:30:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "vikings",
    "src": "Pioneer Press",
    "title": "How did J.J. McCarthy look for the Giants in the loss to the Seahawks?",
@@ -508,6 +564,14 @@
    "by": "Andy York"
   },
   {
+   "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Gophers men’s hockey is using a book club to build a winning culture",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkJTNUZlZU9FZmtBZXdFeUZsb3NjNWFfbzVSam5XWHBrOFJrOVR0WHVpMnVBaTlTVlpNVTVWZXhERTFwZ2dmZ18tYXhCc0RnenpXbEN5UmJ6Q25nLUpzSWRlR19ibjZpdjd5RlhjQXlMOTZQZmJ4NzAySExKVUZONDhqRjFibGFtOW1OM05HM3hxRERVWjlOdW9EaER1aFQyczZYbVlpVEZGN3BXMEFfLWNZZ1dZN0tTR0x3X1FLbVpEdU04MHFNNmpjTzRqdjNMQ0Y0?oc=5",
+   "ts": "2026-12-13T13:59:03.000Z",
+   "desc": ""
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "With more than $112 million in Timberwolves on the bench, Zyon Pullin stepped up",
@@ -515,6 +579,14 @@
    "ts": "2026-12-13T12:00:49.000Z",
    "desc": "Minnesota continued its season-long resourcefulness, this time led by a two-way player in Pullin, on Saturday night in a win at Phoenix.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13050542/GettyImages-2309602940-1-scaled-e1797156372313.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "Gophers wrestler Brett Swenson back on mat after stroke, brain surgery",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2hnVG5XQ2V5aTVhX1hHX190c0hEcnR2cFJ4cm9SQTFlZWtmeVRQX3o1ek5qcy1SbENFeS13bl9GOWd4anZ5Mk9KQlc2bTRkUlRVbGJuaGZxems2UU5sVEtwR19TOHJGdTVlQmEtRUtmdUFHX214Nmtack0wUGJwUTJaU3hFeDg4a0lCaUZvSTM5RWpnTmZFSVVFaFg3Q0JfU1NtaW9fVUF4ZWZoeVdKVmhDbDM0b3Vv?oc=5",
+   "ts": "2026-12-13T11:15:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -553,6 +625,14 @@
    "desc": "For the first time in the P.J. Fleck era at Minnesota, the offensive coordinator and the quarterbacks coach will not be the same person, as the Golden Gophers are set to bring back former quarterback Tanner Morgan as an assistant coach. Andy Greder of the Pioneer Press was the first to report it. According to […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-1244330878.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Unbeaten Gophers women’s basketball team is making case for top-10 ranking",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0loRDFDeWdyN0d6ekdvUkxBMUdrWkNQRFdzQzJfdm53aEgxREtaR0JydnBydk9oZmloT25MVi13UFR1QmZQNU5NajFobzN1MGdZY2twMF84eDNsdTdDMHM1TVVjT2hNOEpSdGFDUXNVM3llNWpCWFF4SVpnUjNGbFVVS3ZnMFJMZi1UMmxITkpfUm9pNmtMRnZCUklCVC1ZVmlydGRTcXNlYmoyN0VsOVBRU1JCTDRNQlMySE5YM1ZqSHBncF90S3JXbmp2YVZS?oc=5",
+   "ts": "2026-12-13T00:04:40.000Z",
+   "desc": ""
   },
   {
    "team": "frost",
@@ -673,6 +753,22 @@
   },
   {
    "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Gophers women’s basketball remains undefeated, but the real tests are coming",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEItZlVUSDRjOUFKRWNTcU82WmN5cV94UTBnNDU4bDd1Vk1VQmM2Q0FGN3dzdGR3VEF6MzhFZHFrdkI5amw5REhBcjRtdEJQOVhjcEZ3N2FUbzNSZGNNRTNfT0JROVhRaEYyTXF4XzdYNVBfRGxBWDNMb3ZXQ3ZzYnZWQXlpS3VCZ3BZOWl3dXdTdEtHMDNYUVlkVHc5QzFfcXZzZ3hrbUtmNzZ5LVZSQ0xkVm9pZzRhb2tOY3ZfR0hXQXdL?oc=5",
+   "ts": "2026-12-12T11:15:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "vikings",
+   "src": "RandBall (Michael Rand)",
+   "title": "The Vikings’ J.J. McCarthy experiment looks even worse in hindsight",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2hmc19hZXR5RnVuMFN5VTB4eHB6VkNUdEFQVFdMOXNTZlppZjJKUHBJTHJLZEpMbjZxdnU2MjJiYW1pNDlwbDNtbVJ0ci1vdVdwaG5XYW5oRDV0cUVKZGhVM2NoSXdsQ2tGamdPMXRkZ3NxcF9uYUZmT3R3eGdxZnRUeDlNTXVYTnphblpNZGgzTUhhbVRkeUc5YVd5U3BlNE1NbUY0eVN3a0lBTlNJWjlYOGotWnlpc2VGXzlfdFNlTF9ZcW5mSUhoUGV3RnYyRnRXMQ?oc=5",
+   "ts": "2026-12-12T11:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "gophers",
    "src": "The Daily Gopher",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
@@ -736,6 +832,22 @@
    "ts": "2026-12-11T11:00:54.000Z",
    "desc": "Minnesota hasn't had a full practice since Nov. 28. Their physical and mental errors have made the toll clear.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "RandBall (Michael Rand)",
+   "title": "As Wild look for more scoring, be thankful they didn’t land Dylan Larkin",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0xfQ1FDa2VvWlJHZWhtUFlzeC1rTGlxYW9OQV9hX0pYVnFSQUZKbmJKVkJMaUhPVXJnM3p4SGVfZGxtdjFBdlFLTW1qUnJHazZYaXVhczl1ZWs5czk5TDJ4cXhxWTZYbHdHemhvRkpBTE5wQlNESlNfdFRsZWQ1QUw0c3RFc2ZrQzRwbGhLd1NjT3p6VE96UnRnaEQ4NFBpT2NzUDZEbjRXNmF5S3d4MVlTY0NMY0VGa3VyeVdXX2VCR0REM3M2bEJLUjEyZjIwd0pLVA?oc=5",
+   "ts": "2026-12-11T11:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "vikings",
+   "src": "Chip Scoggins",
+   "title": "Vikings escape with a third straight win, but concerning signs emerge",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzFlcmFxR3dRa2FHU2VhaFdRTHlXVGlmblNhM2dla3JET1o3ZG9mY09Cb0g4V2UyTV84LVJhU3hVS1M0b3VQYzNoRFNDeXRUR3E2M3ZvM3dOTXdBOGtMQ2kyWEd2ZVlFOG0wY1pMaVU2WXBhYUc4SnpVUjFNbi1hRGxkZ0pUb0dMRlcxMWFnMW0zTFpYZ1E1cTAxZFBrZ0E4Q0lVSlRBYWE5QUhEazFrWDd1VjdlQWphM3VMc0Jaei1LTGFGVVlqUVZGWDc0ZUgzbVNn?oc=5",
+   "ts": "2026-12-11T07:47:02.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -806,6 +918,14 @@
    "by": "Jon Marthaler"
   },
   {
+   "team": "vikings",
+   "src": "RandBall (Michael Rand)",
+   "title": "Vikings face Patriots amid one of their strangest QB seasons ever",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWdsY2FBWVRxM19NTFk3U2piQnVHeDJvQTV2TEZYRmhpX3JhWlMtSzR3UHFKZlo5UGpkLWc3U1dacU43ZVlRd0ljWnJienk1RHQwZ2FuZjF4S1IwYVlIOGZORW0zX3JtZllnVUczWHVJVTZUVHczNUxiczUwSWpNNDhiZ2FTY1VjaTdQUzgxdjJXQ1Z0VGZFQk1XU3ZJbjdUVlUtS0Q1eXE5ZGlaSUpxTXJFLUxWNF9fbDZIWXktQjRBaHJsTnptMGU5REIzckE?oc=5",
+   "ts": "2026-12-10T11:30:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/10/vegas-holds-off-minnesota-in-2-1-win",
@@ -873,6 +993,14 @@
    "by": "Andy York"
   },
   {
+   "team": "timberwolves",
+   "src": "RandBall (Michael Rand)",
+   "title": "Timberwolves are testing the limits of their depth — and keep winning",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRklPZk5GSTJ0bVcyYU10Slg0MzBkU3BDS2RmejhRRG1RQ2x6dXBEX21ucTF2ZXZSRnB0RUxOOWhUU01DbUN2dFV5OXgxUVVsOHV5RjdVZ0pRUjhwemU3VXUwanZGanJWNzB6T2ZsWWtZODdvRkh1VEJWVWJIcU8wd3FMTkZKQlNzOVdxQnBmTGZqTHowUENVQWhGbnM1TEk0eDlhREdzTExNVlA3cXJvM1FoLTRsYTFLaWV4aUV5ak9JbDhJM2x4ZFVSN2ZuSEpjcElv?oc=5",
+   "ts": "2026-12-09T11:15:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "NHL Playoffs 2026: Latest projections",
@@ -880,6 +1008,22 @@
    "ts": "2026-12-09T10:55:46.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Patrick Reusse",
+   "title": "Wild and Vikings can win it all now. Let’s stop talking about the future.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXpLRjNvbjF2QTNQVmUwbXJLWThQdEJ6aWtLTlFuN0M0aXE2cm4yR2lDY19DN096Qm4ybm9lVEtJMGNfajJiMVJiNzRfRUZHbU42Ul90MGdHcTJWTUFDOUY5QlRzTGFLUWhzM1JEck03WEZRRXRLMzRFZHA3T0FqbElEUjdRckNjWDI4c1p2MnhBdFZHUXptYXczQ01NdTk5ODlFbF9jNGIxcC0wVzk4aHl2SU9YdDNoenNpSDd5ZG1EcnVqTHNoN3FjbjBRS0pfM2Qw?oc=5",
+   "ts": "2026-12-09T10:45:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "wild",
+   "src": "Patrick Reusse",
+   "title": "Wild and Vikings can win it all now. Let’s stop talking about the future.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXpLRjNvbjF2QTNQVmUwbXJLWThQdEJ6aWtLTlFuN0M0aXE2cm4yR2lDY19DN096Qm4ybm9lVEtJMGNfajJiMVJiNzRfRUZHbU42Ul90MGdHcTJWTUFDOUY5QlRzTGFLUWhzM1JEck03WEZRRXRLMzRFZHA3T0FqbElEUjdRckNjWDI4c1p2MnhBdFZHUXptYXczQ01NdTk5ODlFbF9jNGIxcC0wVzk4aHl2SU9YdDNoenNpSDd5ZG1EcnVqTHNoN3FjbjBRS0pfM2Qw?oc=5",
+   "ts": "2026-12-09T10:45:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -929,6 +1073,14 @@
    "desc": "Looking at MLS spending shows that there's really only one place a team can show its commitment to spending money.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/20260919-MNUFCvsLAG--33--X2.jpg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "gophers",
+   "src": "RandBall (Michael Rand)",
+   "title": "P.J. Fleck’s perfect bowl record reveals best and worst of his Gophers",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXRncVhVbnhBNFVGbmRWTFVwSnVCcTV2bDlFQTkxeDQ2NEVRcmlKcGN2Nk5WajBxYU8weEYyWTRjR0xzc1JKVXM3MjlmRkNkVHJ1LTBvSGFkQ2wwVEg0TDQ5YUIzeHdrOWdrT0d1ZnVqZnZ6LS1hLWpwUVN3RUV3TE5MZHlmOTRpa1lsN3VjSjctbTk5Rjh0ZkV0NzFSVXllaS0wVzF5YW1NLWkzY2kwQVZRRk9PYnI2S25LRlZNZ3ZYdzR3TjFtX3oxSTBfWjd5dWdR?oc=5",
+   "ts": "2026-12-08T11:15:00.000Z",
+   "desc": ""
   },
   {
    "team": "twins",
@@ -1012,6 +1164,14 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
   },
   {
+   "team": "vikings",
+   "src": "Chip Scoggins",
+   "title": "The real Justin Jefferson is back, and Vikings have their alpha again",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVBVdE01QUhDQ3RHTVFLeVNOR0t5WXZKUk9yZm5KRlpySF8yNmtuU2tiNDAzUTdGemh0ektsYzFfaXViMGw0ZFRPUlBZTkdpcGotRnVqdGxrdlpvVHI3Zl80S1pqSC10dlU5N3RiTzhMN25mTWNuYTRlUm1CaVZsOEpOSVlfTDdSSFIzb2d6eU85N3c3NEU1TzZvRGRBa2FIWFlBU2FpeWtqZ1praUpfY2RKc1lnT2ttaWcwcjBlajY?oc=5",
+   "ts": "2026-12-06T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "wild",
    "src": "Pioneer Press",
    "title": "Wild score late to survive defensive battle with Philadelphia",
@@ -1079,6 +1239,14 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03194900/GettyImages-2297982222-scaled.jpg"
   },
   {
+   "team": "vikings",
+   "src": "Chip Scoggins",
+   "title": "Vikings defense uses noise as a weapon. This rule almost changed that.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEtFWUxUZlFkMVdQUWRtYTVwTFE2aXRiaGtEQ0lQcG02dEQ4WmRrSXRJYWI3ZVdSTXpTUzJDRHNwSjdMbUF1RFgzSnROZTB3cmJjdVZBMWlpT1I4N1JsTnpkb3c2N2hyZnJ6RllUbGVPdlUyS2RUTWZrVkVGQ1J6RTVKOUdxZ3V6aEg2SExEeDJEMFNMRjdUZXR0MjZWVU1YY0FRZW5kOG1lX3NVN0VKeklSdFNzekhwQ0Y5TjA3QQ?oc=5",
+   "ts": "2026-12-04T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster",
@@ -1105,6 +1273,14 @@
    "ts": "2026-12-03T11:57:24.000Z",
    "desc": "Minnesota went deep into its bench on Wednesday and got a enormous performance from Hyland, whose career was once on the brink.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
+  },
+  {
+   "team": "timberwolves",
+   "src": "RandBall (Michael Rand)",
+   "title": "Timberwolves missed the NBA Cup knockout round yet again. I don’t care.",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODVKcGhoYWMwN3lrOFNOS1lreDhnNnl5eU9uVl9GV2FvYlJHVVRFYnoxSW9kVVdDV241ellGenZFLW9vZEV2ZGE5SnBuMEVaejhnT3BoYzVvX0p1OHd5RTJWU3NBTVZ3Slg1Q2xsSjJ6NFFFZUM0N1NXcnU5Q0Q4Ylk0QWpEaGR5b0RlcUQ4T1NYT0lDaTBjVEVYcURtWm5EbWVOcW1RZk5vbHItR1NEYzdYdURadEhCb3V5bllaR1dGNWw2a1JaQU5Ua3JDNlZJ?oc=5",
+   "ts": "2026-12-03T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "gophers",
@@ -1220,6 +1396,14 @@
    "by": "gophernation"
   },
   {
+   "team": "gophers",
+   "src": "RandBall (Michael Rand)",
+   "title": "What’s the best path forward for Gophers and P.J. Fleck after 6-6 season?",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT0ZDSG5SWFAyOG84SW1kWHd4Sk81bnFibFN5QmdSd3hRdDlDdDd4TXhJRDBBWjNPQzNvT0tuM1NKck5GcnV0enJyOUE3a3NzUFEzeU1ldUdBTUZfUl8tMmxPODhXZTBha2FiMmFoazBUakhobldYajhOanRYRXVCZnRNZW1wR2hlVlZzbXd0UC02c21nYUUyREg4Qmd5OFV4dDh4ek9mVC1BYzBPUVNRZzE2RDl6eW45a2RQMjIzZDY4WHFJVnZuRVZqbjg0LUlYbml3?oc=5",
+   "ts": "2026-12-01T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins' bullpen gets stronger with addition of Steven Okert: Sources",
@@ -1247,6 +1431,14 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30112452/NBA_1130.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "Drake Lindsey’s transfer from Gophers goes deeper than dollars",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdG9sV3dTS21jeExIblhpZldTVURfdmF6cTBLTHVoelM2YUIyNkE1dFp6UTE4Vnotc1ZxZms0akp3YWV1QmoxQms5LW5TbkQyaFFSbkVvOTRUNE16MkY3Mi1sbnNEOFp3dWYycXV4T2tuaXpSb1M0Z3pVMFZGNVZYV2x5cWlFWVItM1hQYzhsV0dXc2RLY2xqNmlOQjY2VVJuejlvVlBhMkhkQnFVdjhDR0hCVHdockFoTkFZMXV2TjZTSTBtYW9NYVV0T0JuUy1a?oc=5",
+   "ts": "2026-11-30T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "timberwolves",
    "src": "Pioneer Press",
    "title": "Timberwolves win big in Sacramento",
@@ -1264,6 +1456,14 @@
    "ts": "2026-11-30T00:00:00.000Z",
    "desc": "ST. PAUL, MN – The Minnesota Frost announced today that the team placed goaltender Marlène Boissonnault on waivers to provide her an opportunity to explore options with another team. Her 2026-27 contract has been claimed by the Vancouver Goldeneyes.Boi...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MIN_Roster_Updates_Header_Graphic?_a=DATAiZUqZAA0"
+  },
+  {
+   "team": "vikings",
+   "src": "Chip Scoggins",
+   "title": "Vikings defense responds from rare poor game with redemptive performance",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTFJPaklQeXRURno0MGJ0bU5razZjMi1YT083RFFSVGhRcmFIVTc2cmxFNEtmd3hHOUJndXdOUVlTeUhHMS1fRzRBbDJqYnBvdVRQZFV6MlZOTW5vZ0VBbW9wUmNHSlhLOFd3YXVsU1ZJUy1mNkJIaV9UbTlCcjRKMWctbTdOeWF1QnZoSzNfOGdUYVlZRXNBYjBCZkQxOHZ6dlo2WFVXVTNQSEpFZUg1TVpERnlnRlhwRlUxd2tCMlkyS29FMkJUejhDRVdXUQ?oc=5",
+   "ts": "2026-11-29T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "twins",
@@ -1293,6 +1493,30 @@
    "desc": "Minnesota went 1-1-1 in the first three games without Hughes in the lineup.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/stp-z-LukeHughes-1108.jpg?w=1400px&#038;strip=all",
    "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "Gophers’ latest letdown vs. Badgers shows this program has serious flaws",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObFRoVXB1cDNTZ1NmWUhBazRtb0o0YktxVHM5bVpGUERFUmhkUmdwS0YxYlBqV2R5X1BoYVR3dDdjZktiOW5iNlAxR1hZQnFwR2RwamlxYUNVRTlucVdBeGFZTWZMTEI5RDFzaThMSVlQMFpWS0dndlNPMmQzODBEV1p3ekQ5S0JfcFgtb0MyNVJJeHdXOTB3YUtJR0hOWkpSdFhiWEg0cWxObFIwMTI4dEdxM0ZXNnhzU3R4eEIxenNyNWhQcVQ3NHlVMWRyeTR4Q3hn?oc=5",
+   "ts": "2026-11-27T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "gophers",
+   "src": "Patrick Reusse",
+   "title": "Gophers men’s basketball has its best coach in more than 25 years",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNamR2dUVUUG5weWNFWWFIUTJxdEhtNkJzTllCSlhacmV1UDk0MlU5aEVtQWZmTTRrc29XekMtZE1SZWlQTGwwRWNhWGx2Xy1RWEtEOHg1X0hUdHY1VjM3YlpVOG1IQ1lMdVp1RkI3dGxYWFQ2YW1xTExSZ1UzVTlOSFhtU25lNFZja3hEMDZIeVFUUUZiRjlXNU5GNDBfVzV0MVVYSi00dHBTc3gxYzU1Y0FlTnpFU2o1dlpSOFFZVTZ5STNjUTFXNWdXbWJjeEJCQ1E?oc=5",
+   "ts": "2026-11-27T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "wild",
+   "src": "La Velle E. Neal III",
+   "title": "Wild are NHL’s most dangerous team — and they haven’t been at their best yet",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWDlVTXpIbjJHb2s4SVlCVnJpcE82azFNVGpOSzlxbFFvVmlJQzZkU2VFcVZRU2RfVEdScVlFeTBTVTQyak0xaXRlOHFyYWtIak1IZDFuZkVPcnY2d0JycEdHV3JDX0pWWUV4a3JLZG5GS1NFS0tWZEJMcVBvUG5NOUxvTWpHdWwxSEZjYjhfZEV5WVc1MzdmQWMxLXhFMWtDb3hpaUl6MW01STlONlBpek16N2dBNXJ6aFRwUFAwbTN6dGROTjBYSWlvV0dNQlF0?oc=5",
+   "ts": "2026-11-27T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "gophers",
@@ -1361,6 +1585,14 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24204153/GettyImages-2288807079-scaled.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "Anthony Smith could have left Gophers for more money. Here’s why he stayed.",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWZWa0syeHJWY1dCbi1zVUJmVndGems3blhjSTdScnZCWjM1MUUtUUZ4VDFfNGdmYUxXVVhka2hmazVhcVkwYnRpYXZEckFwSDlERlRtWGJLY2pGdU5DR2h2bG1OdGY1OWxpdHZmSGtKWjM1VmVUVDdKazRNdThxaGcyZnVRZ2VRZFYzNldYNXZWdlRseG9vak9Xc1hNMlBfbUdmS25zeFMzVGxCMGhiMTh2YzlSZm1rVnNjX05hRXVubjhxQTJ6eUZQNmRXenZGUHc?oc=5",
+   "ts": "2026-11-25T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "The Orioles made a choice with Freddy Peralta. Was it the right call?",
@@ -1388,6 +1620,14 @@
    "desc": "The Minnesota Timberwolves officially announced on Tuesday morning that Donte DiVincenzo has been cleared for team basketball activities. As further detailed by The Athletic’s Jon Krawczynski, a source told him that DiVincenzo is eyeing a return in January 2027. ESPN’s Shams Charania also shared his update on DiVincenzo’s potential timeline, going on record as saying […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/11/gettyimages-2296521894.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,40.29630205922",
    "by": "Leo Sun"
+  },
+  {
+   "team": "wild",
+   "src": "La Velle E. Neal III",
+   "title": "Dylan Larkin is off the board. Wild should look at Nikita Kucherov next.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUjhDNW5LVHhmNzIxV0owZlk2NUh3R0JsZFpiMmtTMC1tSFZwcFhkbGszMWJvcEhPT1laUlU5M0k2NVhGWkNfQnlqcXRQOHhzVG5ERUN5ek93YlpyOXNPa2YtNTZ0Q1NSY0pUYVBZT2tGQjB5bVEteW9Cck8zTjJFSC01WTJhR1ZBcVFqdUllR0NrR3p2S1RrQVBueHhfaWdZOHNQanFYQ2QxUExzaTZxcGVIUVdtR3AwQ0dqSElneTNiVGVIYTVkRHBnQTZIcHZfSjNv?oc=5",
+   "ts": "2026-11-24T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -1419,6 +1659,14 @@
    "by": "Jess Myers"
   },
   {
+   "team": "twins",
+   "src": "RandBall (Michael Rand)",
+   "title": "Twins have one more reason to regret the Louis Varland trade",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDkyaUJOQW5RVjJEeEE0NWxYUDQxS3NtTmtuQXRWTTlXUzc5THJ5OTZUVkdEdWpVNHVZeF8xODNIWHA3SGdoTDlkZ2pMSTUzSklMQmhlN0doQTdBeG9Pbzg3dU1XaWxaR0RHckRiM2taeDQ4UUJtQVN5WUs2RGN4cE81TTNtMDRVejBtb29SSGhuYkc2bFQyOFB5aUUyQVl3VWh3WHRxNXhQR1U0UldIOFZObE1Qck5ZdUhQdFA1M1ZGTEk?oc=5",
+   "ts": "2026-11-23T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "vikings",
    "src": "Pioneer Press",
    "title": "Vikings outclassed by 49ers in humbling loss in Mexico City",
@@ -1427,6 +1675,14 @@
    "desc": "It was a disaster for the Vikings on defense as the 49ers did whatever they wanted.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-SLUG-Vikings49ers-02_73d143.jpg?w=1400px&#038;strip=all",
    "by": "Dane Mizutani"
+  },
+  {
+   "team": "twins",
+   "src": "La Velle E. Neal III",
+   "title": "Twins better have a plan to replace Royce Lewis’ bat after trading him",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0NoVkRDWWVWOGk5ZGNjazFzRDhPdkg3d1JSWURzRDd1WkgtUnlWcjJtWVRHZjYwRVFUQ2hfdTc4Vm5McUFBTFcwSmtqRExyZVE0d0tiNi15VEFzSms5VklVSzVzRUVrZFBqRGxSUXVFVGE4VWxxSUw2cFBucjBDcUNiYkJBMDZpeWs2N05EUEtMcng5bUtteXVuVHAwZkh2c3ZVMzFaeWlUUVplOTg2TzFvNEJDT0JRaXZsbmRQSThDWXh4X2gwdWVscw?oc=5",
+   "ts": "2026-11-22T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -1447,6 +1703,14 @@
    "desc": "Jaden McDaniels scores 25 points to lead Minnesota past Memphis.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-1022.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
+  },
+  {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "P.J. Fleck finally trusted his Gophers — and good things happened",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalczV3QzZ29RdnNOVE45dXlXTmlyMEdtb05USmdzbk5EbVVXdGtYcHBmOWx5V0Z5R1NodUw1RVFLdFlDSkFPOU5GVDN0Zkp6amhBVFIyRUxMa3lGTWttYmgzd0RtaE5VZ1l2alhVcDNkTUt0aFdiTDY4RGc3bVVvSXJvRzd3VzJoVGlGanJPMkgyT3lKRnQtMjkwaW9lbmpWeXRhXzVLaWN4VEw4R0RYck5nS0hiUTNqejA4X2dKZGgtMWROYnB3UmFXZ0k3MGhWRlE?oc=5",
+   "ts": "2026-11-21T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "twins",
@@ -1477,6 +1741,14 @@
    "desc": "Minnesota United dropped their contract decisions for the off-season, so we have plenty to talk about.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4930-X2.jpg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "timberwolves",
+   "src": "RandBall (Michael Rand)",
+   "title": "Wolves are learning there’s no substitute for Anthony Edwards",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkZuTVVkenlVTVNkUTEtTWNpRFRNYWJYRWZaSDVvMXhXaUZnMjkyODRQcE9FSHRzOThUdjlwZE44Ny13Uk9WNXEtMm5feFFCaGhLUG5JaFlsOFduME1Zc1N5MndqbnpYLWowamRGOC1BLTltdjFfVVZUREVHcTNOTlNJajJjeEVkNXRLLU5nb19YSDR1QTBBSC1WenVtTGV5VG1jTHZqVkZ4UjdQTGFzRS03LVN5blEzUXpUcHlSTWtZM0Q1dlJVYW1DbUZpQTBLZXNV?oc=5",
+   "ts": "2026-11-20T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -1524,6 +1796,14 @@
    "desc": ""
   },
   {
+   "team": "timberwolves",
+   "src": "La Velle E. Neal III",
+   "title": "Karl-Anthony Towns returns as NBA champion, but Wolves shouldn’t envy him",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtBdkFKSXNtVlJLbFQyS01odjZnRFdRcERnUWp2eDhuUzU3RVBjVWV0SWNZV0xCdjAtRjZTWEttZEJEeVc2YjdjWmQ1MVFuNTlzYk1tU25ZS0tyM2R4enJubEZ2YjVtRGFjTERjSDFzWHYtMHg4QTNQaXduUXFZRG80dGpvdnlZMGYyV0VLOVVwLWtpa0xmZHBGOFRjeGh5Tk84Y3FmVWpVZzVZVklNWG15Mkt6dTg0ZVZqWWVTOElvZXh5bUVBQjYwLUhrUmVzWDR0Sg?oc=5",
+   "ts": "2026-11-19T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "#17 Golden Gophers Host Kansas",
@@ -1541,6 +1821,30 @@
    "ts": "2026-11-18T16:35:00.000Z",
    "desc": "Khaled El-Ahmad’s seismic exit from the Loons went public on Aug. 20, but the outgoing Chief Soccer Officer did not leave Minnesota under the cloak of darkness. The next day, he was still milling around the club’s training grounds in Blaine. Before United’s training session that morning, El-Ahmad was saying goodbyes to staff, and his parting words came with a hopeful comparison. The Pioneer ...",
    "img": "https://s.yimg.com/lo/mysterio/api/6f163d21ec6f3f3de587897f99f1cc6ec78ef0dd34886e4c3831b1815e5d3b75/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2Ffbcd0a39bb27df2367b79714127c072b.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Patrick Reusse",
+   "title": "Chris Kluwe challenged Vikings, and now he’s taking on California politics",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2FqdUdjUEJEcWlyMXBqOVZfdFZqeGNmNEwzb0ZBNll6MXR2TkxrMWNsaWZhSTFPV3ZvZVdYbnB5QlYyaHNFZzItQU1VcjZ4OVJtbnRkT0d0UFRmSkpwVm1oY0pSMGZuQjA1US1DRG1ZYlRNbXF6bmRzdTNTYkJVbUlUVVZ5bHBwVHVNYjFRZE10SjF3MmM5RGxUdEptNTFtUGZBTVdvTXI4SHB1eFRPM1REYW5haTFhcENGRDhVbk9JcjRGVVBIMy1iSHBkMGZ3WmUw?oc=5",
+   "ts": "2026-11-18T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "twins",
+   "src": "La Velle E. Neal III",
+   "title": "Ryan Jeffers gave the Twins a gift — and now the Pohlads need to capitalize",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0NPMGtSRmZNejh3eXQxU2p1dk1IcF9yczhsQm1IeDhHbGpkN3RrQVdtYUt3bHNoNEZwaXkzNGNsRjZnWmdHTzZrdThsbmVUQjFvX3pvX1k2WEw5QWE1b2RGaVBBT1NUVF9xSWh3a0pCTEdkMXdURG9YbF9ndGk2aVM1MkMtTUlGM19WOUs5ZC0yN3lCUU5SUGZuRW5aeFNoazNPbWU1bm9YVERSMTQ4c3FmdFlvNFJTMzZvbGFaVWJVQ2o3RXpBZ3NuWHM3bUswWUE?oc=5",
+   "ts": "2026-11-18T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "vikings",
+   "src": "RandBall (Michael Rand)",
+   "title": "Kirk Cousins could make NFL history with Vikings, thanks to this quirk",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObUdxckFUMkFVNmNQelkyMUxlRnNsMnlPejJ2TFV6YUxXb3JCRHR6enRhOEhPUllvSGRlN2Y5YW9DVWlhQnFacEU4NkQ4X0dFYTVBQUZnZzZhalNRbzUtZmdGeHdJZ1VUMExyc1dXQi1nQVpJYl9hT1QxQTlhRUFOZjVHOFBzbkpUWS1RdzNZelFhQkptS2ZFWEo5X2dJRWlkVV9abjAydDJ0WS10SW5QV1VQSjcxVWZ4WVZqLXl3QVpmaEFXSlBBVV9ZdnA3MnExZzNKMw?oc=5",
+   "ts": "2026-11-18T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "lynx",
@@ -1570,6 +1874,14 @@
    "by": "Jon Marthaler"
   },
   {
+   "team": "wild",
+   "src": "RandBall (Michael Rand)",
+   "title": "The Wild are showing the emotional maturity of a Stanley Cup contender",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEVBZm5meGwwWkF0R3BuM2dzRFc0RW5LZWdYM19XbEMxQ0FiRjJnVmhBSDZ6TWZDXzhzckZGRkpmZHlrOXNVc0t0R3ZQVC1nQTRCbEJvT0h2Mkw1RVlvb285dUdNYlg0TEFSWGtzc1ZmX0kzNFlCU1ZUSUlyUExWQ0pEcnJPTlF5THd1LTlpR0FQYkhMal9jYlZsNUZTRFFQdU93UEU5eTg5eGtMRTVsUWlOZ0trTzZYNUZWQkdFNDAtdUEzVnpUVWstbzlKZFlIdnhZ?oc=5",
+   "ts": "2026-11-17T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "timberwolves",
    "src": "Pioneer Press",
    "title": "Timberwolves takeaways: Shannon sets career high with 34 points as Wolves pound Portland",
@@ -1595,6 +1907,22 @@
    "ts": "2026-11-16T19:01:00.000Z",
    "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: ExtensionMinnesota United FC have signed goalkeeper Drake Callender to a new contract through the 2028-29 MLS season with an option for 2029-30, the club ann...",
    "img": "https://s.yimg.com/lo/mysterio/api/b67447cfc69a871dfc2f10798ef345e5a6e14b6ab16ec877686055ce8abaeba7/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F289cd2ba3bc49737dd7bef386473956f.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "Chip Scoggins",
+   "title": "Firing Greg Harbaugh Jr. won’t fix Gophers’ biggest problem — P.J. Fleck",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjV4QUZoUGVDaTZYWUJNOU4tbEVnTGdhcGhBM2lsUmpiSzJYeGdqZjMxS1ZwUldqdk51M2NYQmhQaGR3aldDaGpyRmEzNDV0bmVieXBWVzNzbWVqbXY5V0tNWTdrd1dZbGZPYTNjVkVLY1pYUG1ZeGVIMjRYMXgzVExDcnRSaWYwbE1TdTB0Vzl3ODR0M1BWWnRmV3lKMmFCUnVnVGxISnpvdnU5cTM2cG9DOFF3Wk1RNHF6SHVZd2o1MERNeWg3WnJOUDU2YllzSDFB?oc=5",
+   "ts": "2026-11-16T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "timberwolves",
+   "src": "RandBall (Michael Rand)",
+   "title": "Former Wolves assistant has Portland rolling after betting on himself",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjk5dGFwdUpmN1hJZFFUTEVGZGVsTDV6dmdWNE9xXy1HOUN2dUNWSG5xTmtFb2ljc3BHV3lhU0FLZnlKQ1ZyTV9qSDN0MXJMa21ib3k0YlFqVlpJdlhTQ3FzQ3BYb1Iyd0twaU53d0wxUWNkUjI5b2k2a2ZRb0w5RVhmZUZ5VzlBZGJtTGxVM2xmTm9scFZiRE5WVkRZVS1XbHU1RldCaWYzR19BN3BfcVcyZzZpMzhNejRJWm9TMHJiTURNcGRaTjljTXlBMDVy?oc=5",
+   "ts": "2026-11-16T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -1705,14 +2033,6 @@
    "desc": "The Loons came up just short of a playoff berth - and probably wish the sprint season started this week.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-7330-X2.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "lynx",
-   "src": "Lynx",
-   "url": "https://lynx.wnba.com/news/lynx-roster-review-antonia-delaere",
-   "title": "Lynx Roster Review: Antonia Delaere",
-   "ts": "2026-11-09T15:30:05.000Z",
-   "desc": ""
   },
   {
    "team": "united",
@@ -2346,7 +2666,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -2356,7 +2676,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
