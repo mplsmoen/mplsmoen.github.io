@@ -268,7 +268,11 @@ export function parseWikiStandings(html) {
     const t = html.slice(i), tb = t.slice(t.indexOf("<table"), t.indexOf("</table>"));
     const rows = [...tb.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m => m[1].replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, "\t").split("\t").map(x => x.replace(/&#160;|&nbsp;/g, " ").trim()).filter(Boolean))
       .filter(c => /^\d+$/.test(c[0]) && c.length >= 11)
-      .map(c => { const n = c.slice(-9).map(x => x.replace(/[−–]\s*/, "-").replace(/^\+/, "")); return {pos: +c[0], t: dec(c[1]).replace(/\s*\([A-Za-z*]{1,3}\)\s*$/, "").replace(/^Montreal\b/, "Montréal"), gp: +n[0], w: +n[1], otw: +n[2], otl: +n[3], l: +n[4], gf: +n[5], ga: +n[6], pts: +n[8]}; });
+      .map(c => { // pos, team (+ maybe a clinch marker cell), then GP W OTW OTL L GF GA (GD may be split across cells) Pts
+        const rest = c.slice(2); while (rest.length && !/^\d+$/.test(rest[0])) rest.shift();
+        const n = rest.map(Number);
+        return {pos: +c[0], t: dec(c[1]).replace(/\s*\([A-Za-z*]{1,3}\)\s*$/, "").replace(/^Montreal\b/, "Montréal"), gp: n[0], w: n[1], otw: n[2], otl: n[3], l: n[4], gf: n[5], ga: n[6], pts: n[n.length - 1]}; })
+      .filter(x => [x.gp, x.w, x.otw, x.otl, x.l, x.pts].every(Number.isFinite) && x.gp === x.w + x.otw + x.otl + x.l); // sanity check
     return rows.length ? rows : null;
   };
   const upd = (html.match(/Updated to match(?:\(es\)|es)? played on ([A-Z][a-z]+ \d{1,2}, \d{4})/) || [])[1] || "";
