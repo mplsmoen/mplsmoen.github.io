@@ -37,7 +37,9 @@ const FEEDS = [
   ...[["vikings", ["minnesota-vikings", "vikings"], "nfl/minnesota-vikings"], ["timberwolves", ["minnesota-timberwolves", "timberwolves"], "nba/minnesota-timberwolves"],
       ["twins", ["minnesota-twins", "twins"], "mlb/minnesota-twins"], ["wild", ["minnesota-wild", "wild"], "nhl/minnesota-wild"],
       ["lynx", ["minnesota-lynx", "lynx"], "wnba/minnesota-lynx"], ["united", ["minnesota-united", "minnesota-united-fc", "mnufc"], "soccer/minnesota-united-fc"],
-      ["gophers", ["gophers", "university-of-minnesota", "gophers-football"], "college/gophers"]].map(([team, tags, cat]) => ({team, src: "Pioneer Press",
+      ["gophers", ["gophers", "minnesota-gophers", "gophers-football", "gopher-football", "gophers-basketball", "gophers-hockey", "university-of-minnesota"], "college/gophers"]].map(([team, tags, cat]) => ({team, src: "Pioneer Press",
+    // the university-of-minnesota tag is mostly campus/politics news: keep sports stories only
+    ...(team === "gophers" ? {match: /\b(gophers?|fleck|big ten|football|basketball|hockey|volleyball|wrestling|baseball|softball|coach|athletics?|bowl|ncaa)\b/i} : {}),
     urls: [...tags.map(t => `https://www.twincities.com/tag/${t}/feed/`), PP + tags[0] + "/feed/", PP + cat + "/feed/"]})),
 ];
 
