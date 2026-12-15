@@ -322,9 +322,9 @@ async function main() {
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
   { // TEMP probe 6: how the PWHL stats page's own script requests standings
     const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
-    try { const r = await fetch("https://lscluster.hockeytech.com/statview-1.4.1/js/ht-services.r1.js", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
+    try { const r = await fetch("https://lscluster.hockeytech.com/statview-1.4.1/js/ht-controller.r1.js", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
       const ctx = rx => [...h.matchAll(rx)].slice(0, 8).map(m => h.slice(Math.max(0, m.index - 300), m.index + 500).replace(/\s+/g, " ")).join(" @@ ");
-      status["probe|ht-services"] = `${r.status} len ${h.length} ` + [...new Set([...h.matchAll(/view=([A-Za-z]+)/g)].map(m => m[1]))].join(",") + " ||| " + ctx(/view=teams['"]|[Ss]tandings[A-Za-z]*\s*:\s*function/g).slice(0, 7000);
+      status["probe|ht-services"] = `${r.status} len ${h.length} ` + [...new Set([...h.matchAll(/view=([A-Za-z]+)/g)].map(m => m[1]))].join(",") + " ||| " + ctx(/groupTeamsBy|view=teams/g).slice(0, 7000);
     } catch (e) { status["probe|ht"] = "err " + e.message; }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
