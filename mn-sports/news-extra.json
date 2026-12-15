@@ -1,48 +1,35 @@
 {
- "updated": "2026-12-15T20:14:00.800Z",
+ "updated": "2026-12-15T20:15:39.864Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "pwhl|frost": "ok 27 games",
-  "probe|https://www.startribune.com/rss": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|https://www.startribune.com/rss?sf=1&s=/sports": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|https://www.startribune.com/rss?s=/sports/vikings": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|https://www.startribune.com/rss?sf=1&s=/sports/vikings": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|https://www.startribune.com/rss?section=sports": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|https://www.startribune.com/rss/sports/vikings": "404 ",
-  "probe|https://www.startribune.com/rss?s=sports": "200 12-15T19:32 Minnesota prosecutors charge federal agent with murder in Al </pretti-murder-charges/601945185> ~ 12-15T18:33 Minnesota leaders demand answers after Trump administration  </fema-disaster-aid-halt-minnesota-tim-walz-donald-> ~ 12-15T11:30 Mild winters taking a toll on Minnesota’s snowmobile clubs </mild-winters-taking-a-toll-on-minnesotas-snowmobi> ~ 12-15T01:00 Frank Vascellaro and Amelia Santaniello announce they’re lea </frank-vascellaro-and-amelia-santaniello-announce-> ~ 12-15T15:43 3M Open in Blaine gets PGA Tour upgrade and a $20 million mi </minnesota-3m-open-pga-tour-championship-series-20> ~ 12-15T19:35 Lower tax hike, more layoffs: What to know about Minneapolis </minneapolis-city-council-budget/601937103> ~ 12-15T16:29 UnitedHealth Group wins dismissal of a Medicare Advantage wh </unitedhealth-group-wins-dismissal-of-a-medicare-a> ~ 12-15T18:50 Little Falls boys varsity hockey games postponed amid invest </little-falls-boys-varsity-hockey-games-postponed-> ~ 12-15T12:00 How Minnesota lost the $1.8B Niron plant bid to Alabama </niron-magnets-china-sartell-minneapolis-minnesota> ~ 12-15T19:07 Opinion | Please stop turning Craig Bell’s death into anothe </opinion-please-stop-turning-craig-bells-death-int>",
-  "probe|dg": "feed minnesota-football-recruiting minnesota-football minnesota-basketball-recruiting minnesota-hockey-men masthead community-guidelines contact",
-  "probe|https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml": "200 12-12T21:23 Gophers drop another golden resume opportunity, lose in OT 8 <https://www.thedailygopher.com/minnesota-gophers-m> ~ 12-12T18:15 OPEN THREAD: Gophers and SMU in Frisco <https://www.thedailygopher.com/minnesota-gophers-m> ~ 12-11T22:55 3 Keys to beating SMU in Texas and how to watch the Go",
-  "probe|https://www.thedailygopher.com/minnesota-gophers-mens-basketball/rss/index.xml": "404 ",
-  "probe|https://www.thedailygopher.com/minnesota-gophers-mens-basketball/feed": "404 ",
-  "probe|https://www.thedailygopher.com/rss/minnesota-hockey-men/index.xml": "200 ",
-  "probe|https://www.thedailygopher.com/minnesota-hockey-men/rss/index.xml": "404 ",
-  "probe|https://www.thedailygopher.com/minnesota-hockey-men/feed": "404 ",
-  "probe|https://www.thedailygopher.com/rss/minnesota-hockey-women/index.xml": "200 ",
-  "probe|https://www.thedailygopher.com/minnesota-hockey-women/rss/index.xml": "404 ",
-  "probe|https://www.thedailygopher.com/minnesota-hockey-women/feed": "404 ",
-  "probe|https://www.thedailygopher.com/rss/womens-college-basketball-content/index.xml": "200 ",
-  "probe|https://www.thedailygopher.com/womens-college-basketball-content/rss/index.xml": "404 ",
-  "probe|https://www.thedailygopher.com/womens-college-basketball-content/feed": "404 ",
-  "probe|https://www.thedailygopher.com/rss/minnesota-basketball-recruiting/index.xml": "200 11-11T21:31 Four-star forward Isaiah Santos signs with Gopher basketball <https://www.thedailygopher.com/minnesota-gophers-m> ~ 07-29T21:08 Gopher basketball lands 4-star forward Isaiah Santos <https://www.thedailygopher.com/minnesota-basketbal> ~ 05-04T14:17 Villanova’s Malachi Palmer commits to Mi",
-  "probe|https://www.thedailygopher.com/minnesota-basketball-recruiting/rss/index.xml": "404 ",
-  "probe|https://www.thedailygopher.com/minnesota-basketball-recruiting/feed": "404 "
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "pwhl|frost": "ok 27 games"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -626,6 +613,16 @@
    "by": "zipsofakron"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
+   "ts": "2026-12-12T21:23:55.000Z",
+   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "zipsofakron"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Wild place Kirill Kaprizov on injured reserve with lower-body injury",
@@ -655,6 +652,16 @@
    "by": "gophernation"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers and SMU in Frisco",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
+   "ts": "2026-12-12T18:15:00.000Z",
+   "desc": "Is Frisco the new Dunk City?",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY280486811183381965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
    "team": "vikings",
    "src": "Pioneer Press",
    "title": "How frostbite contributed to J.J. McCarthy’s downfall with the Vikings",
@@ -667,6 +674,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
+   "ts": "2026-12-11T22:55:21.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-3KenPom Rank: 37 SMU MustangsRecord: 9-2KenPom Rank: 71 Andy Enfield is in his third season as the head coach of the Mustangs and is looking to improve on last year’s trip to […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -837,6 +854,16 @@
   },
   {
    "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gopher Women Return Home for Final Non-Conference Run",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42166/gopher-womensbasketball-northern-iowa-the-barn",
+   "ts": "2026-12-09T16:30:00.000Z",
+   "desc": "The Minnesota Golden Gophers return home for the next two weeks to close out the remainder of their non-conference season having taken down all comers so far in 2026-27. Minnesota is 10-0 so far this season and the polls are noticing as Minnesota moved up to #14 in the AP poll this week and #12 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-08T173536.576.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
    "src": "The Daily Gopher",
    "title": "2026 Minnesota Golden Gophers in the NFL: Week 13",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42163/2026-minnesota-golden-gophers-in-the-nfl-week-13",
@@ -862,6 +889,36 @@
    "ts": "2026-12-09T05:06:09.000Z",
    "desc": "Part of the pain stems from being dominated by players other than Edmonton's big three of Connor McDavid, Leon Draisaitl and Evan Bouchard.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08235840/2026-12-09T021950Z_1638676027_MT1USATODAY30547138_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "#2 Illinois cruises to a 91-77 win over Minnesota at the Barn",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41909/2-illinois-cruises-to-a-91-77-win-over-minnesota-at-the-barn",
+   "ts": "2026-12-09T03:26:16.000Z",
+   "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
+   "ts": "2026-12-08T23:50:00.000Z",
+   "desc": "A chance to storm the court!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "3 Keys to beating #2 Illinois and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
+   "ts": "2026-12-08T19:31:38.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
   },
   {
    "team": "united",
@@ -1050,6 +1107,26 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03063638/bones.png"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers fall 81-67 at Michigan State",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
+   "ts": "2026-12-03T03:22:30.000Z",
+   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers at Michigan State to open the Big Ten season",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41904/open-thread-gophers-at-michigan-state-to-open-the-big-ten-season",
+   "ts": "2026-12-02T23:15:00.000Z",
+   "desc": "Now with Cade Tyson!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY28266699585931049.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
@@ -1114,6 +1191,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "3 Keys to knocking off #8 Michigan State and how to watch on Wednesday night",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41884/3-keys-to-knocking-off-8-michigan-state-and-how-to-watch-on-wednesday-night",
+   "ts": "2026-12-01T21:00:00.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-1 (0-0)KenPom Rank: 30 Michigan State SpartansRecord: 6-1 (0-0)KenPom Rank: 14 Here we go, nothing like starting the Big Ten schedule with a trip to East Lansing to face the #8 Spartans. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html",
@@ -1121,6 +1208,16 @@
    "ts": "2026-12-01T20:33:00.000Z",
    "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: Re-signedMinnesota United FC have re-signed midfielder Wil Trapp through the 2027-28 season, the club announced Tuesday. Trapp was out of contract after the ...",
    "img": "https://s.yimg.com/lo/mysterio/api/131cf860e22f419239c7aa2a012eb9d632c1f7f26f4db22dbba3fd706ce20141/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F7390a2bc685125497d64557053c1b22b.png_up.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Cade Tyson is temporarily eligible for Gopher basketball",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41944/cade-tyson-is-temporarily-eligible-for-gopher-basketball",
+   "ts": "2026-12-01T17:25:26.000Z",
+   "desc": "Niko Medved and the Gopher basketball program received an early Christmas present as Cade Tyson was granted a temporary restraining order and preliminary injunction in Tippecanoe Superior Court this moring. What does this mean? 1 – Cade Tyson can legally play for the Gophers, starting right now. You can expect to see him playing tomorrow […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2270700689.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
   },
   {
    "team": "twins",
@@ -1196,6 +1293,26 @@
    "desc": "Minnesota went 1-1-1 in the first three games without Hughes in the lineup.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/stp-z-LukeHughes-1108.jpg?w=1400px&#038;strip=all",
    "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
+   "ts": "2026-11-26T16:44:13.000Z",
+   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
+   "ts": "2026-11-26T16:44:13.000Z",
+   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "timberwolves",
@@ -1407,6 +1524,16 @@
    "desc": ""
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "#17 Golden Gophers Host Kansas",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41755/minnesota-golden-gophers-host-kansas-jayhawks-womens-basketball",
+   "ts": "2026-11-18T18:00:00.000Z",
+   "desc": "The Minnesota Golden Gophers have fought through everything that has been sent their way so far in beginning the season with a 4-0 record. They have own at home, they have won on the road, and last Saturday won a tough non-conference neutral site game taking down Kansas State 68-65 in Sioux Falls. Minnesota will […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-17T221939.509.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/khaled-el-ahmad-set-back-163500078.html",
@@ -1534,6 +1661,16 @@
    "desc": ""
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gopher Gymnastics, Soccer and Women’s Basketball Ink Recruits on National Signing Day",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-womens-basketball/41675/minnesota-gophers-gymnastics-soccer-and-womens-basketball-national-signing-day",
+   "ts": "2026-11-12T01:26:57.000Z",
+   "desc": "Wednesday was national signing day for every sport except Football and several different Gophers teams announced their 2026 recruiting classes. Other sports not on this list also inked players today but have not released a full press release with their signing classes. They likely will do so in future days. One Gophers men’s team announced […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/resize-3.webp?quality=90&#038;strip=all&#038;crop=29.759999847412,1.947658889624,34.240006256104,51.865045699683",
+   "by": "Andy York"
+  },
+  {
    "team": "lynx",
    "src": "Lynx",
    "url": "https://lynx.wnba.com/news/112444",
@@ -1607,12 +1744,32 @@
    "by": "Andy Greder"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gopher Women Head to Marquette for First Road Test",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
+   "ts": "2026-11-06T23:00:00.000Z",
+   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
    "title": "How late surge made playoffs possible for Minnesota United",
    "ts": "2026-11-06T21:23:00.000Z",
    "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gopher Men Host #1 Wisconsin in Thursday/ Saturday Series",
+   "url": "https://www.thedailygopher.com/college-hockey/41570/minnesota-gophers-host-wisconsin-in-border-battle-hockey",
+   "ts": "2026-11-05T20:55:30.000Z",
+   "desc": "Two weeks after a highly ranked rival of the Minnesota Golden Gophers men’s hockey team came into 3M Arena and left nursing their wounds, Gophers fan will hope that history repeats itself this weekend. The #1 ranked Wisconsin Badgers come to Minneapolis this weekend looking to remain undefeated and take down the Golden Gophers. Meanwhile […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-05T145314.412.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "timberwolves",
@@ -1679,6 +1836,16 @@
    "img": "https://s.yimg.com/lo/mysterio/api/6c5403cab2be7b72cf27cf80f833f52a97cc855ccd2e9115a1161b35a9b7d572/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fepl_index_articles_253%2F20cef2857460a8ae09a7e24fc2f7ecf9.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gophers Look to Build on Sweep of UND Against Penn State",
+   "url": "https://www.thedailygopher.com/college-hockey/41480/gopher-hockey-sweep-of-north-dakota-penn-state",
+   "ts": "2026-10-30T14:57:22.000Z",
+   "desc": "After a slow start to the season, the Minnesota Golden Gophers found their stride last weekend picking up a huge sweep of #3 North Dakota at 3M Arena at Mariucci. The Gophers will look to build on that at home this weekend as they open the Big Ten portion of their schedule hosting Penn State […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-30T095434.918.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "frost",
    "src": "Pioneer Press",
    "title": "Kendall Coyne Schofield taking PWHL season off after announcing pregnancy",
@@ -1719,6 +1886,16 @@
    "by": "Leo Sun"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Was This the Best Rivalry Weekend Ever for Minnesota?",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41444/best-rivalry-weekend-ever-minnesota-golden-gophers",
+   "ts": "2026-10-27T01:41:51.000Z",
+   "desc": "There is no doubt it was an incredible weekend to be a fan of the Minnesota Golden Gophers. The Gopher football team did enough and picked up their first home win over Iowa since 2014 to keep Floyd in Minneapolis. After two weekends of absolutely dreadful hockey the Gopher men’s hockey team figured something out […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-26T203801.924.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "united",
    "src": "Pioneer Press",
    "title": "Loons, Dynamo slog to a scoreless draw",
@@ -1749,6 +1926,16 @@
    "by": "Jason Beede"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gophers Host #3 North Dakota Looking For First Win of The Season",
+   "url": "https://www.thedailygopher.com/college-hockey/41395/minnesota-gophers-host-north-dakota-hockey-fighting-hawks",
+   "ts": "2026-10-22T20:37:04.000Z",
+   "desc": "The Minnesota Golden Gophers men’s hockey team will again look to pick up the first win of the Brett Larson era against a ranked opponent this weekend. At least this time they will have the home ice to aid them. But, will they have the crowd advantage? That is to be determined as #3 North […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-22T153500.817.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Jaden McDaniels, not a bad defender, inks $40M extension",
@@ -1759,6 +1946,16 @@
    "by": "Leo Sun"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Golden Gophers Weekend Recap",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-sports/41354/golden-gophers-weekend-recap-womens-hockey-mens-golf",
+   "ts": "2026-10-20T01:22:33.000Z",
+   "desc": "The Gopher football team may have been on their bye week, but nearly every other Golden Gopher fall sport and several winter ones were in action this past weekend. We saw some epic wins on the ice and on the course as well as on the volleyball court, and a painful loss on the pitch. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-19T201939.981.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "united",
    "src": "Pioneer Press",
    "title": "Loons’ ‘fantastic’ comeback produces first home win since April",
@@ -1767,6 +1964,26 @@
    "desc": "Kelvin Yeboah scored again to extend his single-season club record to 17.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-l-LoonsWin-1020.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gophers Head Up I-35 to Face #9 UMD Bulldogs",
+   "url": "https://www.thedailygopher.com/college-hockey/41334/gophers-hockey-umd-bulldogs-duluth",
+   "ts": "2026-10-16T15:54:17.000Z",
+   "desc": "After a week off to try and figure out what went wrong in their opening series of the season, the Minnesota Golden Gophers men’s hockey team will take the bus ride up Interstate 35 to face off against a ranked in-state rival. The Gophers will face their second of three straight ranked opponents when they […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-16T105233.586.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gophers Host #1 Ohio State in WCHA Clash",
+   "url": "https://www.thedailygopher.com/womens-hockey/41331/gophers-womens-hockey-ohio-state-buckeyes-wcha",
+   "ts": "2026-10-16T15:20:46.000Z",
+   "desc": "The #3 ranked Minnesota Golden Gophers women’s hockey team will host another leg of the tri-pillars of supremacy in women’s college hockey when the #1 ranked Ohio State Buckeyes come to Ridder Arena this weekend. Both teams are still undefeated on the season with Minnesota sitting at 4-0 and with Ohio State at 6-0. The […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-16T101846.473.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "united",
@@ -1857,6 +2074,26 @@
    "desc": "In the 100th meeting for the Jug, Minnesota snapped a 49-year dry spell without winning it at home since 1977.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-L-jea-15-GOPHERS_MICHIGAN-1003.jpg?w=1400px&#038;strip=all",
    "by": "Andy Greder"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "2026-27 Minnesota Men’s Hockey Season Preview",
+   "url": "https://www.thedailygopher.com/college-hockey/41170/2026-27-minnesota-golden-gophers-mens-hockey-season-preview",
+   "ts": "2026-10-02T20:30:11.000Z",
+   "desc": "The Minnesota Golden Gopher men’s hockey team will take the ice for the first time in the 2026-27 season on Friday night in Houghton, Michigan as they take on the Michigan Tech Huskies in a battle of former WCHA foes. For Minnesota, they hope that the old school matchup brings back old school memories, and […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-02T152922.363.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "2026-27 Minnesota Women’s Hockey Season Preview",
+   "url": "https://www.thedailygopher.com/womens-hockey/41168/2026-27-minnesota-gophers-womens-hockey-season-preview",
+   "ts": "2026-10-01T18:45:41.000Z",
+   "desc": "The University of Minnesota Golden Gophers women’s hockey team opens the 2026-27 season on Friday when they head up to Bemidji for a two game series against the Beavers. It will be a year of transition for Minnesota as they have a new head coach in Boom May, and will need to learn to deal […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gallery_image-2026-10-01T134151.100.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "lynx",
@@ -2190,6 +2427,36 @@
   },
   {
    "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "An Active Transfer Portal for the Gopher Men’s Hockey Team",
+   "url": "https://www.thedailygopher.com/college-hockey/40210/an-active-transfer-portal-for-the-gopher-mens-hockey-team",
+   "ts": "2026-04-15T17:27:46.000Z",
+   "desc": "The 2026 NCAA Men’s Hockey transfer portal officially opened on Monday and it was a busy day across the nation as players from nearly every school in the country jumped in looking for a fresh start. As is expected with a coaching change, the Minnesota Golden Gophers saw many players moving in both directions. In […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/04/gettyimages-2191616814.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "The Hires are Made:  What Comes Next For Both Gopher Hockey Programs",
+   "url": "https://www.thedailygopher.com/college-hockey/40113/the-hires-are-made-what-comes-next-for-both-gopher-hockey-programs",
+   "ts": "2026-03-26T20:09:25.000Z",
+   "desc": "Within a span of 48 hours earlier this week the Minnesota Golden Gophers announced a pair of new hockey coaches for their women’s and men’s programs. On Sunday Minnesota athletic director Mark Coyle announced that Gopher assistant coach Greg “Boom” May would be promised and would take over the Gopher women’s program, and then on […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/03/gallery_image-2026-03-26T150711.746.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gophers Hire Greg “Boom” May as New Women’s Hockey Coach",
+   "url": "https://www.thedailygopher.com/womens-hockey/40090/gophers-hire-greg-boom-may-as-new-womens-hockey-coach",
+   "ts": "2026-03-23T13:53:11.000Z",
+   "desc": "On Sunday afternoon—coincidently during both the emotional aftermath of the Gopher women’s basketball win to advance to the Sweet Sixteen AND in the middle of the NCAA women’s hockey championships game, the University of Minnesota announced that Greg “Boom” May would be the third head coach in the history of the Minnesota Gophers Women’s Hockey […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/03/HECuflTaAAAyT7C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
    "src": "Pioneer Press",
    "title": "NCAA Tournament: Gophers explode in final frame to escape major upset",
    "url": "https://www.twincities.com/2026/03/20/ncaa-tournament-minnesota-gophers-green-bay-phoenix/",
@@ -2200,6 +2467,16 @@
   },
   {
    "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Minnesota Golden Gophers Part Way With Brad Frost",
+   "url": "https://www.thedailygopher.com/womens-hockey/40009/minnesota-golden-gophers-part-way-with-brad-frost",
+   "ts": "2026-03-17T18:59:00.000Z",
+   "desc": "Tuesday afternoon University of Minnesota Athletic Director Mark Coyle announced that there would be a Leadership Change in Women’s Hockey. Minnesota had decided not to extend the expiring contract of head coach Brad Frost, and they will undergo a nationwide search for his replacement. Coyle provided the following statement: “Brad is a great coach and […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/03/frost.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
    "src": "Pioneer Press",
    "title": "Gophers fire women’s hockey coach Brad Frost",
    "url": "https://www.twincities.com/2026/03/17/gophers-fire-womens-hockey-coach-brad-frost/",
@@ -2207,6 +2484,16 @@
    "desc": "UMN athletics director Mark Coyle announced that Frost has been fired after 19 years at the helm of the Gophers program.",
    "img": "https://www.twincities.com/wp-content/uploads/2025/01/STP-L-jea-07-GOPHERS_TOMMIES_WH-0111.jpg?w=1400px&#038;strip=all",
    "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Gopher Women Dominated by Northeastern in NCAA Quarterfinal",
+   "url": "https://www.thedailygopher.com/ncaa-hockey-tournament/39934/gopher-women-dominated-by-northeastern-in-ncaa-quarterfinal",
+   "ts": "2026-03-14T22:04:47.000Z",
+   "desc": "The Minnesota Golden Gophers women’s hockey team got a gift last weekend when UConn defeated Northeastern in the Hockey East Championship game. By that win, the Gophers remained #4 in the NPI rankings and “earned” the chance to host the NCAA Quarterfinal on Saturday afternoon against #5 Northeastern. Unfortunately for the few thousand fans packed […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/03/gallery_image-2026-03-14T170220.573.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "gophers",
