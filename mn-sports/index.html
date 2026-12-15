@@ -191,7 +191,9 @@ a.mk:hover{text-decoration:underline}
 .msg{padding:30px 0;color:var(--mute)}
 #diag{margin-bottom:8px}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-size:13px}
-@media (max-width:480px){.tlogos{gap:6px}.tlogos a{width:36px;height:36px;padding:4px}.game{grid-template-columns:76px 1fr;gap:12px}.logo{font-size:60px}.mag{padding:10px 16px 20px}.mst.feat .mh{font-size:23px}}
+/* Phones: one thin page margin instead of stacked paddings */
+@media (max-width:600px){.layout{padding:0 12px}.tools{padding:8px 0 0}.layout header{padding:8px 0 0}.mag{padding:6px 0 16px}main{padding:0 0 20px}.layout footer{padding:0 0 30px}.game{padding:10px 12px 10px 10px;border-radius:14px}.mst{padding-bottom:14px;margin-bottom:14px}.mcol+.mcol{margin-top:14px;padding-top:14px}}
+@media (max-width:480px){.tlogos{gap:6px}.tlogos a{width:36px;height:36px;padding:4px}.game{grid-template-columns:76px 1fr;gap:12px}.logo{font-size:60px}.mst.feat .mh{font-size:23px}}
 </style>
 </head>
 <body>
