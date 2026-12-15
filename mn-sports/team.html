@@ -164,7 +164,7 @@ async function loadNews(){
       add("ESPN",a.headline,href,ts,a.description);
     })).catch(()=>{e1="failed"})),
     getJSON("news-extra.json?_="+Math.floor(Date.now()/6e5)).then(j=>(status=j.status||{},j.items||[]).forEach(x=>{
-      const ts=Date.parse(x.ts);if(x.team===KEY&&x.title&&x.url&&x.src!=="Star Tribune"&&!isNaN(ts))add(x.src||"News",x.title,x.url,ts,x.desc);
+      const ts=Date.parse(x.ts);if(x.team===KEY&&x.title&&x.url&&!isNaN(ts))add(x.src||"News",x.title,x.url,ts,x.desc);
     })).catch(()=>{e2="not available"})
   ]);
   all.sort((a,b)=>b.ts-a.ts);
@@ -176,7 +176,8 @@ async function loadNews(){
 
 // ---- News sources: ESPN + every feed the Action reads for this team (status keys "team|source"), newest first ----
 const PP="https://www.twincities.com/sports/";
-const SRCURL={ESPN:"https://www.espn.com/","The Daily Gopher":"https://www.thedailygopher.com/","Jon Marthaler":"https://www.jonmarthaler.com/",
+const SRCURL={ESPN:"https://www.espn.com/","The Daily Gopher":"https://www.thedailygopher.com/","Daily Gopher Basketball":"https://www.thedailygopher.com/minnesota-gophers-mens-basketball",
+  "Daily Gopher Hockey":"https://www.thedailygopher.com/minnesota-hockey-men","Star Tribune":"https://www.startribune.com/sports","Jon Marthaler":"https://www.jonmarthaler.com/",
   "Yahoo Sports":"https://sports.yahoo.com/soccer/teams/minnesota/?tab=latest",PWHL:"https://www.thepwhl.com/en/teams/minnesota-frost/news",Lynx:"https://lynx.wnba.com/news",
   "timberwolves|Canis Hoopus":"https://www.canishoopus.com/timberwolves-news","lynx|Canis Hoopus":"https://www.canishoopus.com/lynx-news",
   "twins|The Athletic":"https://www.nytimes.com/athletic/mlb/team/twins/","timberwolves|The Athletic":"https://www.nytimes.com/athletic/nba/team/timberwolves/","wild|The Athletic":"https://www.nytimes.com/athletic/nhl/team/wild/",
