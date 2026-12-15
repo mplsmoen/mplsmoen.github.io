@@ -320,14 +320,14 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  { // TEMP probe 9
-    const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
-    const G = async u => (await fetch(u, {headers: UA, signal: AbortSignal.timeout(20000)})).text();
-    try { for (const u of ["https://www.thepwhl.com/en", "https://www.thepwhl.com/en/teams/minnesota-frost"]) { const h = (await G(u)).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-      status["probe|pts " + u] = [...h.matchAll(/.{0,150}\b(?:PTS|GP|Pts|Points|Record)\b.{0,250}/g)].slice(0, 6).map(m => m[0]).join(" @@ ") || "none"; } } catch (e) { status["probe|pts"] = "err " + e.message; }
-    try { const h = await G("https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season");
-      const i = h.indexOf('id="Overall_Standings"'), t = h.slice(i, i + 40000), tb = t.slice(t.indexOf("<table"), t.indexOf("</table>") + 8);
-      status["probe|wiki"] = tb.replace(/\s+/g, " ").slice(0, 6000);
+  { // TEMP probe 10: Wikipedia standings rows
+    try { const h = await (await fetch("https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)})).text();
+      for (const id of ["Overall_Standings", "Western_Conference_Standings"]) {
+        const i = h.indexOf(`id="${id}"`), t = h.slice(i), tb = t.slice(t.indexOf("<table"), t.indexOf("</table>"));
+        status["probe|wiki " + id] = [...tb.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m => m[1].replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()).join(" | ").slice(0, 2500)
+          + " ||| " + (t.match(/updated?[^<]{0,80}/i) || [""])[0];
+      }
+      status["probe|wiki-rev"] = (h.match(/This page was last edited on[^<]*/) || [""])[0];
     } catch (e) { status["probe|wiki"] = "err " + e.message; }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
