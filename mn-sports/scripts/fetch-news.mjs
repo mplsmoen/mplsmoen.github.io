@@ -259,6 +259,30 @@ async function fetchColumnist(c, prev, status, items, taken) {
   }
 }
 
+// PWHL standings: thepwhl.com draws its standings table in the browser from its stats provider, and that call was not allowed
+// from here, so they come from Wikipedia's season page (server-rendered tables, "Updated to match(es) played on <date>").
+// Season page name follows the schedule's season ("2026-27").
+export function parseWikiStandings(html) {
+  const table = id => {
+    const i = html.indexOf(`id="${id}"`); if (i < 0) return null;
+    const t = html.slice(i), tb = t.slice(t.indexOf("<table"), t.indexOf("</table>"));
+    const rows = [...tb.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m => m[1].replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, "\t").split("\t").map(x => x.replace(/&#160;|&nbsp;/g, " ").trim()).filter(Boolean))
+      .filter(c => /^\d+$/.test(c[0]) && c.length >= 11)
+      .map(c => { const n = c.slice(-9).map(x => x.replace(/[−–]\s*/, "-").replace(/^\+/, "")); return {pos: +c[0], t: dec(c[1]).replace(/\s*\([A-Za-z*]{1,3}\)\s*$/, "").replace(/^Montreal\b/, "Montréal"), gp: +n[0], w: +n[1], otw: +n[2], otl: +n[3], l: +n[4], gf: +n[5], ga: +n[6], pts: +n[8]}; });
+    return rows.length ? rows : null;
+  };
+  const upd = (html.match(/Updated to match(?:\(es\)|es)? played on ([A-Z][a-z]+ \d{1,2}, \d{4})/) || [])[1] || "";
+  const out = {src: "Wikipedia", upd, overall: table("Overall_Standings"), west: table("Western_Conference_Standings"), east: table("Eastern_Conference_Standings")};
+  if (!out.overall && !out.west) throw new Error("no standings table found");
+  return out;
+}
+async function fetchPwhlStandings(season) {
+  const url = `https://en.wikipedia.org/wiki/${season.replace("-", "%E2%80%93")}_PWHL_season`;
+  const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return {...parseWikiStandings(await r.text()), u: url};
+}
+
 async function main() {
   let prev = {items: [], status: {}};
   try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
@@ -320,15 +344,12 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  { // TEMP probe 10: Wikipedia standings rows
-    try { const h = await (await fetch("https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)})).text();
-      for (const id of ["Overall_Standings", "Western_Conference_Standings"]) {
-        const i = h.indexOf(`id="${id}"`), t = h.slice(i), tb = t.slice(t.indexOf("<table"), t.indexOf("</table>"));
-        status["probe|wiki " + id] = [...tb.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(m => m[1].replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()).join(" | ").slice(0, 2500)
-          + " ||| " + (t.match(/updated?[^<]{0,80}/i) || [""])[0];
-      }
-      status["probe|wiki-rev"] = (h.match(/This page was last edited on[^<]*/) || [""])[0];
-    } catch (e) { status["probe|wiki"] = "err " + e.message; }
+  // PWHL standings (kept from the last good run if Wikipedia fails)
+  if (frost) {
+    const prevSt = prev.frost && prev.frost.standings, y = new Date().getUTCFullYear(), m = new Date().getUTCMonth();
+    const season = m >= 6 ? `${y}-${String(y + 1).slice(2)}` : `${y - 1}-${String(y).slice(2)}`; // seasons start in late fall
+    try { frost = {...frost, standings: await fetchPwhlStandings(season)}; status["pwhl|standings"] = `ok ${season}, updated ${frost.standings.upd || "?"}`; }
+    catch (e) { status["pwhl|standings"] = "error: " + e.message; if (prevSt) frost = {...frost, standings: prevSt}; }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
