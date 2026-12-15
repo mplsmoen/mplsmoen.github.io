@@ -25,7 +25,7 @@ Main project: **Minnesota Sports** in `mn-sports/` (https://mplsmoen.github.io/m
 - Scores: today + next 3 days, then "show more" steps of +1 week and +2 weeks. Last night's scores shown until noon local time, hidden after (show/hide link). Page reloads itself hourly (waits while the user is active or a picks sheet is open; keeps scroll via sessionStorage `mn-scroll`). Logo links to home. Finished games show no "FINAL" label.
 - Picks: stored in `localStorage` (`mn-picks`); optional Google sign-in via Firebase Auth + Firestore (`users/{uid}.picksJson`), merged by `u` timestamp with tombstones (`x:1`). Other keys: `mn-theme`, `mn-order`, `mn-sortnew`.
 - Dark theme by default with light/dark toggle (CSS variables, team colors via `color-mix()`). Headline font is Barlow (serif was tried and rejected).
-- Used on desktop mainly, but keep mobile layout working.
+- Used on desktop mainly, but keep mobile layout working. Phones (<=600px) use one thin page margin (12px home, 10px team pages) instead of stacked paddings (the user asked for less padding on mobile).
 
 ## Concert Log (`concerts/`)
 Second, separate project: https://mplsmoen.github.io/concerts/
