@@ -320,14 +320,12 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  { // TEMP probe 5: PWHL standings page internals
+  { // TEMP probe 6: how the PWHL stats page's own script requests standings
     const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
-    try { const r = await fetch("https://www.thepwhl.com/en/stats/standings", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
-      const ctx = rx => [...h.matchAll(rx)].slice(0, 6).map(m => h.slice(Math.max(0, m.index - 200), m.index + 400).replace(/\s+/g, " ")).join(" @@ ");
-      status["probe|pwhl-scripts"] = [...new Set([...h.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => m[1]))].join(" ");
-      status["probe|pwhl-iframes"] = [...h.matchAll(/<iframe[^>]*>/g)].map(m => m[0]).join(" ") + " ||| " + ctx(/hockeytech|lscluster|statviewtype|standings/gi).slice(0, 4000);
-      status["probe|pwhl-data"] = ctx(/"(?:wins|points|gp|games_played|ot_losses)"/gi).slice(0, 2500) + " ||| next:" + /__NEXT_DATA__|self\.__next_f/.test(h);
-    } catch (e) { status["probe|pwhl"] = "err " + e.message; }
+    try { const r = await fetch("https://lscluster.hockeytech.com/statview-1.4.1/js/ht-services.r1.js", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
+      const ctx = rx => [...h.matchAll(rx)].slice(0, 8).map(m => h.slice(Math.max(0, m.index - 300), m.index + 500).replace(/\s+/g, " ")).join(" @@ ");
+      status["probe|ht-services"] = `${r.status} len ${h.length} ` + ctx(/standings|view=teams|groupTeamsBy|statviewfeed|bootstrap/gi).slice(0, 6000);
+    } catch (e) { status["probe|ht"] = "err " + e.message; }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
