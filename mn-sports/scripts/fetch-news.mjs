@@ -32,6 +32,14 @@ const FEEDS = [
   // Lynx official site (no RSS): the news page the user gave, read from its embedded post data
   {team: "lynx", src: "Lynx", urls: [{url: "https://lynx.wnba.com/news", page: wnbaNews}]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
+  // Daily Gopher sections (the user asked for hockey and basketball): feed /rss/<section>/index.xml, else the section page itself.
+  // Men's basketball feed works; the hockey and women's basketball section feeds were empty when checked (Dec 2026).
+  {team: "gophers", src: "Daily Gopher Basketball", all: true, urls: [
+    ["https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml", {url: "https://www.thedailygopher.com/minnesota-gophers-mens-basketball", page: articlesOnPage}],
+    ["https://www.thedailygopher.com/rss/womens-college-basketball-content/index.xml", "https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml", {url: "https://www.thedailygopher.com/womens-college-basketball-content", page: articlesOnPage}]]},
+  {team: "gophers", src: "Daily Gopher Hockey", all: true, urls: [
+    ["https://www.thedailygopher.com/rss/minnesota-hockey-men/index.xml", "https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml", {url: "https://www.thedailygopher.com/minnesota-hockey-men", page: articlesOnPage}],
+    ["https://www.thedailygopher.com/rss/minnesota-hockey-women/index.xml", "https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml", {url: "https://www.thedailygopher.com/minnesota-hockey-women", page: articlesOnPage}]]},
   // Pioneer Press: the old /sports/<league>/<team>/feed/ guesses all answered 403; the Frost tag feed works, so try tag feeds
   // first, then category feeds (tried in order; status says which worked)
   ...[["vikings", ["minnesota-vikings", "vikings"], "nfl/minnesota-vikings"], ["timberwolves", ["minnesota-timberwolves", "timberwolves"], "nba/minnesota-timberwolves"],
@@ -188,6 +196,38 @@ async function fetchPwhl(url) {
   return {src: url, games};
 }
 
+// Star Tribune: one site-wide feed (10 newest stories, any topic; section parameters are ignored and the sports pages sit
+// behind a Vercel bot checkpoint). Stories are sorted into teams by headline (the user's choice) and kept between runs
+// (up to 15 per team, 21 days), since each run only sees a few sports stories.
+const STRIB = "https://www.startribune.com/rss";
+const STRIB_TEAMS = {
+  vikings: /\b(Vikings?|J\.?J\. McCarthy|Kevin O.Connell|Justin Jefferson|Kwesi Adofo-Mensah|U\.S\. Bank Stadium)\b/,
+  timberwolves: /\b(Timberwolves|T-?Wolves|Wolves|Anthony Edwards|Rudy Gobert|Julius Randle|Chris Finch)\b/,
+  twins: /\b(Twins|Target Field)\b/,
+  wild: /\b(Wild|Kirill Kaprizov|Kaprizov|Grand Casino Arena)\b/,
+  united: /\b(Loons|Minnesota United|MNUFC|Allianz Field)\b/,
+  lynx: /\b(Lynx|Napheesa Collier|Cheryl Reeve)\b/,
+  frost: /\b(PWHL|Minnesota Frost)\b/,
+  gophers: /\b(Gophers?|P\.?J\. Fleck|Huskies Arena|Williams Arena|Huntington Bank Stadium)\b/,
+};
+async function fetchStrib(prev, status, items) {
+  const old = (prev.items || []).filter(i => i.src === "Star Tribune"), now = Date.now();
+  let fresh = [], err = "";
+  try {
+    const r = await fetch(STRIB, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    fresh = parseFeed(await r.text());
+    if (!fresh.length) throw new Error("no items found");
+  } catch (e) { err = e.message; }
+  for (const [team, rx] of Object.entries(STRIB_TEAMS)) {
+    const mine = fresh.filter(i => rx.test(i.title)).map(i => ({team, src: "Star Tribune", ...i})), seen = new Set(mine.map(i => i.url));
+    const keep = [...mine, ...old.filter(i => i.team === team && !seen.has(i.url) && now - Date.parse(i.ts) < 21 * 864e5)]
+      .sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, 15);
+    keep.forEach(i => items.push(i));
+    status[`${team}|Star Tribune`] = err ? "error: " + err : `ok ${keep.length} (${mine.length} of ${fresh.length} in the feed now)`;
+  }
+}
+
 async function main() {
   let prev = {items: [], status: {}};
   try { prev = JSON.parse(readFileSync(OUT, "utf8")); } catch {}
@@ -196,19 +236,25 @@ async function main() {
     const key = `${f.team}|${f.src}`;
     try {
       let list = [], note = "", errs = [];
-      for (const entry of f.urls || [f.url]) { // several urls = try each until one gives stories; an entry may be {url, page}
-        const url = entry.url || entry, page = entry.page || (entry.url ? null : f.page);
-        try {
-          const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
-          if (!r.ok) throw new Error("HTTP " + r.status);
-          const txt = await r.text();
-          list = page ? await page(txt, prev, url, f.src) : parseFeed(txt);
-          const n0 = list.length;
-          if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
-          if (!list.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
-          if (f.urls) note = ` from ${url}${f.match ? ` (${list.length} of ${n0} matched)` : ""}`;
-          break;
-        } catch (e) { errs.push((f.urls ? url.replace(/^https:\/\/[^/]+/, "") + " " : "") + e.message); }
+      // f.all: read every entry of urls and merge them (an entry may itself be a list of alternatives); otherwise urls are alternatives
+      const groups = f.all ? f.urls.map(g => [].concat(g)) : [f.urls || [f.url]], seenU = new Set();
+      for (const group of groups) {
+        let got = [];
+        for (const entry of group) { // try each until one gives stories; an entry may be {url, page}
+          const url = entry.url || entry, page = entry.page || (entry.url ? null : f.page);
+          try {
+            const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            const txt = await r.text();
+            got = page ? await page(txt, prev, url, f.src) : parseFeed(txt);
+            const n0 = got.length;
+            if (f.match) got = got.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
+            if (!got.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
+            if (f.urls) note += ` from ${url}${f.match ? ` (${got.length} of ${n0} matched)` : f.all ? ` (${got.length})` : ""}`;
+            break;
+          } catch (e) { errs.push((f.urls ? url.replace(/^https:\/\/[^/]+/, "") + " " : "") + e.message); }
+        }
+        got.forEach(i => { if (!seenU.has(i.url)) { seenU.add(i.url); list.push(i); } });
       }
       if (!list.length) throw new Error(errs.join("; "));
       if (f.authors) { // keep only stories by the listed writers; the author comes from the feed, else from the article page (cached by URL)
@@ -236,6 +282,7 @@ async function main() {
     }
     console.log(key, status[key]);
   }));
+  await fetchStrib(prev, status, items);
   // PWHL Minnesota Frost schedule (ESPN doesn't carry the PWHL); kept from the last good run if the page fails
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
