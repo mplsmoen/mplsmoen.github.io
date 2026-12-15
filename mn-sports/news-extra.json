@@ -1,21 +1,24 @@
 {
- "updated": "2026-12-15T19:09:20.771Z",
+ "updated": "2026-12-15T19:41:06.960Z",
  "status": {
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|Pioneer Press": "error: HTTP 403",
   "wild|Pioneer Press": "error: HTTP 403",
+  "twins|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
   "united|Pioneer Press": "error: HTTP 403",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Lynx": "error: /feed/ HTTP 404; /news/feed/ HTTP 404; /news no items found",
   "pwhl|frost": "ok 27 games"
  },
  "frost": {
@@ -380,6 +383,16 @@
    "desc": "Perennial Sportswriter of the Year candidate Andy Greder joins me, to talk Loons (when I can be distracted from bothering him about Gopher sports, that is.)",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2-1.jpg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Minnesota Lynx Announce 2027 Regular Season Schedule",
+   "url": "https://www.canishoopus.com/minnesota-lynx/73043/wnba-2027-schedule-release-olivia-miles",
+   "ts": "2026-12-15T18:00:00.000Z",
+   "desc": "Though we are still waiting for the calendar to flip to 2027, we’re already looking ahead to the year ahead and the historic WNBA season on the horizon for the Minnesota Lynx and the 14 other teams. The Minnesota Lynx and the rest of the WNBA announced their regular season schedules on Monday, outlining when […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2283939233.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Mitchell Hansen"
   },
   {
    "team": "wild",
@@ -1058,6 +1071,16 @@
    "by": "Jon Marthaler"
   },
   {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Big Ragu Ready to Eat; Donte DiVincenzo Cleared for Practice",
+   "url": "https://www.canishoopus.com/timberwolves-news/72418/nba-injury-update-donte-divincenzo-practice",
+   "ts": "2026-11-24T18:00:00.000Z",
+   "desc": "The Minnesota Timberwolves officially announced on Tuesday morning that Donte DiVincenzo has been cleared for team basketball activities. As further detailed by The Athletic’s Jon Krawczynski, a source told him that DiVincenzo is eyeing a return in January 2027. ESPN’s Shams Charania also shared his update on DiVincenzo’s potential timeline, going on record as saying […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/11/gettyimages-2296521894.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,40.29630205922",
+   "by": "Leo Sun"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "The Twins, bolstered by Sonny Gray's return, aren't done yet. Here are 3 names to watch",
@@ -1141,6 +1164,16 @@
    "img": "https://s.yimg.com/lo/mysterio/api/b67447cfc69a871dfc2f10798ef345e5a6e14b6ab16ec877686055ce8abaeba7/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F289cd2ba3bc49737dd7bef386473956f.jpg"
   },
   {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Jaylen Clark out weeks; Cody Williams time?",
+   "url": "https://www.canishoopus.com/timberwolves-news/72002/nba-injury-update-jaylen-clark-cody-williams",
+   "ts": "2026-11-16T00:25:34.000Z",
+   "desc": "After an abysmal performance against a basement-dwelling Chicago Bulls team on Saturday night, things got worse the next day. The Minnesota Timberwolves officially announced that Jaylen Clark, our favorite try-hard defensive stopper, would miss the next two weeks at minimum with a right hamstring strain. Here’s the play where Clark got injured early in the […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/11/gettyimages-2302801601.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
+  },
+  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "Episode 10: The (Total Lack Of) Matchday Preview Podcast",
@@ -1186,6 +1219,16 @@
    "title": "How late surge made playoffs possible for Minnesota United",
    "ts": "2026-11-06T21:23:00.000Z",
    "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Donte DiVincenzo ahead of schedule, will return this season",
+   "url": "https://www.canishoopus.com/timberwolves-news/71393/nba-donte-divincenzo-injury-update",
+   "ts": "2026-11-02T19:00:00.000Z",
+   "desc": "Donte DiVincenzo will be returning to the court this season. *knocks on wood* Barring any type of setback, there was a very positive update that was provided about his rehab from his Achilles surgery. The Timberwolves have been releasing content on their YouTube page documenting DiVincenzo’s recovery under the series title “Day Zero.” In the […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/11/ddvdoc.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
   },
   {
    "team": "united",
@@ -1240,6 +1283,166 @@
    "desc": "Frost captain expecting her second child, taking leave from hockey.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-KCS-1030.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Anthony Edwards to Miss Two Months With Surgery",
+   "url": "https://www.canishoopus.com/timberwolves-news/71161/anthony-edwards-injury-right-knee-surgery",
+   "ts": "2026-10-27T23:22:32.000Z",
+   "desc": "A day after Anthony Edwards dropped 47 points during the Minnesota Timberwolves first loss of the season, ESPN’s Shams Charania hit us with some devastating news. There were murmurs about the health of Anthony Edwards’ knees heading into this season. After developing “runner’s knee” in his right knee last season, he had to miss a […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/10/gettyimages-2302279135.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Jaden McDaniels, not a bad defender, inks $40M extension",
+   "url": "https://www.canishoopus.com/timberwolves-news/70852/nba-news-extension-jaden-mcdaniels-contract",
+   "ts": "2026-10-20T06:49:17.000Z",
+   "desc": "On the eve of the 2026-27 NBA season, ESPN’s Shams Charania dropped an unexpected piece of Timberwolves-related news. It seems to be the theme of this offseason for Minnesota. They have consistently been in the news with rarely a long break between important roster moves. From sending off two-thirds of their frontcourt for LaMelo Ball, […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/10/gettyimages-2297622585.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Cheryl Reeve Named Exec of the Year, but Should Be Person of the Year",
+   "url": "https://www.canishoopus.com/minnesota-lynx/70510/wnba-cheryl-reeve-olivia-miles-trans-lives",
+   "ts": "2026-10-12T21:17:43.000Z",
+   "desc": "The 2026 Minnesota Lynx season may have been buried a while ago, but they got another nice piece of news in their mailbox before the WNBA Finals begins. For those of you unfamiliar with her game, Reeve is not only arguably the greatest basketball coach of all-time, but she also wears the hat of uber […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/10/gettyimages-2297555182.jpg?quality=90&#038;strip=all&#038;crop=13.201387744056,5.1455676687751,66.444441745334,63.330037911842",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Claim Multiple Awards for Excellent Season (That is Still Worth Celebrating)",
+   "url": "https://www.canishoopus.com/minnesota-lynx/69772/wnba-awards-minnesota-lynx-olivia-miles-cheryl-reeve",
+   "ts": "2026-09-28T17:45:00.000Z",
+   "desc": "The WNBA announced this afternoon that the Minnesota Lynx have not one, but two award winners. Olivia Miles was unanimously voted as the WNBA Rookie of the Year, claiming every single one of the first-place votes in a feat that fails to highlight just how excellent Miles was as a rookie. MVP is the only […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/05/gettyimages-2276786297.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Thilo Latrell Widder"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx to play Liberty in first round of WNBA playoffs",
+   "url": "https://www.canishoopus.com/minnesota-lynx/69527/wnba-playoffs-new-york-liberty",
+   "ts": "2026-09-24T17:00:00.000Z",
+   "desc": "The Minnesota Lynx are wrapping up the regular season tonight, but not already know who they will face when the playoffs begin this weekend. The team will finish the regular season with their final game against the Indiana Fever at home tonight, but when the playoffs begin Sunday, they will welcome the New York Liberty […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2295997883.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Jeremy Brener"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Anthony Edwards Helped Recruit Jonathan Kuminga to Wolves",
+   "url": "https://www.canishoopus.com/timberwolves-news/69382/nba-offseason-jonathan-kuminga-anthony-edwards",
+   "ts": "2026-09-21T14:49:07.000Z",
+   "desc": "The Minnesota Timberwolves made a splash late in the offseason by signing former Golden State Warriors and Atlanta Hawks forward Jonathan Kuminga to a two-year deal worth $12.4 million. Kuminga has a player option for the 2027-28 season and is expected to be the team’s starting power forward going into the year. The Wolves needed […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2215149252.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Jeremy Brener"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Unrivaled Basketball is Coming to Minnesota",
+   "url": "https://www.canishoopus.com/minnesota-lynx/69241/unrivaled-womens-basketball-minnesota-wnba-napheesa-collier-olivia-miles-paige-bueckers",
+   "ts": "2026-09-17T19:00:00.000Z",
+   "desc": "It was announced on Thursday morning that the players-founded Unrivaled basketball league will be arriving to Minnesota for the first time ever. If you are new to women’s basketball, then it’s possible you haven’t heard about what Unrivaled is. Our very own Mitchell Hansen, and resident women’s basketball expert, detailed what exactly it is before […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2198370510.jpg?quality=90&#038;strip=all&#038;crop=25.5,0,53,60.625769027949",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Napheesa Collier & Team USA Dramatically Win Gold",
+   "url": "https://www.canishoopus.com/minnesota-lynx/69083/wnba-team-usa-fiba-world-cup-napheesa-collier-gold-medal",
+   "ts": "2026-09-13T23:00:09.000Z",
+   "desc": "The United States women’s national team hasn’t lost a game in 20 years. It looked like that counter was about to be reset back zero when they found themselves down 14 in the second quarter. Spoiler alert: the ticker will soon be changing to 21 years since their last lost. The epic second half comeback […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2294668393.jpg?quality=90&#038;strip=all&#038;crop=0,4.6398840028999,100,55.681117737682",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "3 Takeaways from Kuminga’s Presser",
+   "url": "https://www.canishoopus.com/timberwolves-news/68983/nba-introduction-press-conference-jonathan-kuminga",
+   "ts": "2026-09-11T17:00:00.000Z",
+   "desc": "Editor’s Note: I want to take this moment to introduce Brandon Mullen, who is joining the staff here at Canis. This is certainly (hopefully) the first of many pieces you’ll be seeing from Brandon, so please join me in welcoming him to the site. The Minnesota Timberwolves formally introduced recently acquired forward Jonathan Kuminga on […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2294002186.jpg?quality=90&#038;strip=all&#038;crop=0,3.3311996459961,100,68.676391601562",
+   "by": "Brandon Mullen"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Roster Complete? Josh Green Swapped for Cody Williams",
+   "url": "https://www.canishoopus.com/timberwolves-news/68624/nba-trade-jonathan-kuminga-josh-green-cody-williams",
+   "ts": "2026-08-29T06:11:50.000Z",
+   "desc": "On another inauspicious evening in the NBA offseason, Minnesota Timberwolves President of Basketball Operations, Tim Connelly, was wide awake. As first reported by ESPN’s Shams Charania, Minnesota traded Josh Green and cash to the Utah Jazz for Cody Williams and John Konchar. Charania followed up by sharing that Konchar, a 30-year-old wing rebounding specialist, will […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2268914611.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Wolves Land Their Power Forward: Jonathan Kuminga",
+   "url": "https://www.canishoopus.com/timberwolves-news/68574/nba-breaking-jonathan-kuminga-anthony-edwards-lamelo-ball",
+   "ts": "2026-08-27T00:06:04.000Z",
+   "desc": "Wednesday afternoon, ESPN’s Shams Charania reported that after months of the Jonathan Kuminga sweepstakes, 23-year-old has decided to join the Minnesota Timberwolves on a two year, $13 million dollar deal. The Timberwolves had long reported interest in Kuminga. According to Charania and The Athletic’s Jon Krawczynski, Anthony Edwards, Chris Finch and Tim Connelly all spoke […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2215157373.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Weekly: Sprinting Through the Tape",
+   "url": "https://www.canishoopus.com/minnesota-lynx/68403/wnba-recap-olivia-miles-kayla-mcbride-injuries",
+   "ts": "2026-08-24T12:00:00.000Z",
+   "desc": "It was just another two-game week for the Minnesota Lynx, but it a critical one at that. Their docket included two playoff bound teams. It opened against a potential finals opponent, the number two ranked Golden State Valkyries, and ended against a potential first round opponent, the number seven seeded Washington Mystics. How did they […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2291483965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
+   "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
+   "ts": "2026-08-21T16:16:46.000Z",
+   "desc": "The Minnesota Timberwolves and Lynx have a new majority owner after founder and partner of the Dragoneer Investment group, Marc Stad, bought majority shares from Marc Lore to become the controlling owner. In a sale that seemingly came out of nowhere in the eyes of the general public, ESPN’s Shams Charania reported that Marc Stad […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2208543526.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
+   "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
+   "ts": "2026-08-21T16:16:46.000Z",
+   "desc": "The Minnesota Timberwolves and Lynx have a new majority owner after founder and partner of the Dragoneer Investment group, Marc Stad, bought majority shares from Marc Lore to become the controlling owner. In a sale that seemingly came out of nowhere in the eyes of the general public, ESPN’s Shams Charania reported that Marc Stad […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2208543526.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Weekly: Honing in on Homecourt",
+   "url": "https://www.canishoopus.com/minnesota-lynx/68377/wnba-playoffs-napheesa-collier-olivia-miles-nia-coffey",
+   "ts": "2026-08-17T12:00:00.000Z",
+   "desc": "The dog days of summer go by a bit faster when you have high-level basketball on the screen. The Minnesota Lynx continue to provide just that. Eight games remain on the WNBA regular season docket and with the Lynx defeating the Las Vegas Aces on Saturday, a win against the Golden State Valkyries this week […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2290747611_699b2c.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Weekly: Kayla McBride, Everyone",
+   "url": "https://www.canishoopus.com/minnesota-lynx/68283/lynx-weekly-kayla-mcbride-everyone",
+   "ts": "2026-08-10T02:04:23.000Z",
+   "desc": "August is somehow already nearing its midway point and the Minnesota State Fair will be here before we know it (IYKYK). What that also means is the WNBA regular season is winding down, with 10 or so games left for the Minnesota Lynx and the rest of the league. However, we do still have nearly […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2289190820.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Mitchell Hansen"
   }
  ]
 }
