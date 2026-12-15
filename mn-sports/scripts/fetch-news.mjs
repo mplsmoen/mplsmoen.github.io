@@ -32,10 +32,15 @@ const FEEDS = [
   // Lynx official site (no RSS): the news page the user gave, read from its embedded post data
   {team: "lynx", src: "Lynx", urls: [{url: "https://lynx.wnba.com/news", page: wnbaNews}]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
-  // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
-  ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
-      ["wild", "nhl/minnesota-wild"], ["lynx", "wnba/minnesota-lynx"], ["united", "soccer/minnesota-united-fc"],
-      ["gophers", "college/gophers"]].map(([team, p]) => ({team, src: "Pioneer Press", url: PP + p + "/feed/"})),
+  // Pioneer Press: the old /sports/<league>/<team>/feed/ guesses all answered 403; the Frost tag feed works, so try tag feeds
+  // first, then category feeds (tried in order; status says which worked)
+  ...[["vikings", ["minnesota-vikings", "vikings"], "nfl/minnesota-vikings"], ["timberwolves", ["minnesota-timberwolves", "timberwolves"], "nba/minnesota-timberwolves"],
+      ["twins", ["minnesota-twins", "twins"], "mlb/minnesota-twins"], ["wild", ["minnesota-wild", "wild"], "nhl/minnesota-wild"],
+      ["lynx", ["minnesota-lynx", "lynx"], "wnba/minnesota-lynx"], ["united", ["minnesota-united", "minnesota-united-fc", "mnufc"], "soccer/minnesota-united-fc"],
+      ["gophers", ["gophers", "minnesota-gophers", "gophers-football", "gopher-football", "gophers-basketball", "gophers-hockey", "university-of-minnesota"], "college/gophers"]].map(([team, tags, cat]) => ({team, src: "Pioneer Press",
+    // the university-of-minnesota tag is mostly campus/politics news: keep sports stories only
+    ...(team === "gophers" ? {match: /\b(gophers?|fleck|big ten|football|basketball|hockey|volleyball|wrestling|baseball|softball|coach|athletics?|bowl|ncaa)\b/i} : {}),
+    urls: [...tags.map(t => `https://www.twincities.com/tag/${t}/feed/`), PP + tags[0] + "/feed/", PP + cat + "/feed/"]})),
 ];
 
 const dec = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"')

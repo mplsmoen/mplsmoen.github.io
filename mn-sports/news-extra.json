@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-15T19:44:34.612Z",
+ "updated": "2026-12-15T20:07:00.700Z",
  "status": {
+  "timberwolves|The Athletic": "ok 15",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "twins|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "timberwolves|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "gophers|Pioneer Press": "error: HTTP 403",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "pwhl|frost": "ok 27 games"
  },
  "frost": {
@@ -385,6 +385,16 @@
    "by": "Jon Marthaler"
   },
   {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Minnesota Lynx Announce 2027 Regular Season Schedule",
+   "url": "https://www.canishoopus.com/minnesota-lynx/73043/wnba-2027-schedule-release-olivia-miles",
+   "ts": "2026-12-15T18:00:00.000Z",
+   "desc": "Though we are still waiting for the calendar to flip to 2027, we’re already looking ahead to the year ahead and the historic WNBA season on the horizon for the Minnesota Lynx and the 14 other teams. The Minnesota Lynx and the rest of the WNBA announced their regular season schedules on Monday, outlining when […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2283939233.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Mitchell Hansen"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Minnesota Wild notebook: Coleman steps in for Kaprizov, solving the power-play rut and more",
@@ -419,6 +429,16 @@
    "ts": "2026-12-15T10:42:00.000Z",
    "desc": "NBA trade season is officially upon us. Why aren't bad teams selling? A look at the changing trade landscape and 20 names to watch.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14202624/GettyImages-2308250566-scaled.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves hang on to win at Utah",
+   "url": "https://www.twincities.com/2026/12/14/timberwolves-hang-on-to-win-at-utah/",
+   "ts": "2026-12-15T04:44:36.000Z",
+   "desc": "LaMello Ball led all scorers with 29 points in his return from a seven-game injury absence.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1215_0aa82c.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "lynx",
@@ -458,6 +478,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13181109/AP26346781045183-scaled.jpg"
   },
   {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "How did J.J. McCarthy look for the Giants in the loss to the Seahawks?",
+   "url": "https://www.twincities.com/2026/12/13/how-did-j-j-mccarthy-look-for-the-giants-in-the-loss-to-the-seahawks/",
+   "ts": "2026-12-14T01:23:22.000Z",
+   "desc": "It was an abject disaster for McCarthy after halftime in the loss.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-SLUG-JJMcCarthy-01_455aef.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "Minnesota Gophers Volleyball Hires Jason Williams",
@@ -484,6 +514,16 @@
    "ts": "2026-12-13T11:13:53.000Z",
    "desc": "The 27-year-old superstar defenseman is a pending UFA this summer and insists \"no decisions have been made\" about what he plans to do.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves make longest shot in team history in win over Phoenix",
+   "url": "https://www.twincities.com/2026/12/12/timberwolves-roll-up-big-lead-to-win-in-phoenix/",
+   "ts": "2026-12-13T04:43:50.000Z",
+   "desc": "Zyon Pullin scores career-high 25 points in reserve role as Minnesota triumphs in desert.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1213.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "wild",
@@ -533,6 +573,26 @@
    "by": "Blake Ruane"
   },
   {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild rally to victory against visiting Winnipeg",
+   "url": "https://www.twincities.com/2026/12/12/much-needed-good-news-as-wild-rally-past-winnipeg/",
+   "ts": "2026-12-12T23:33:56.000Z",
+   "desc": "The game marked the return of forward Danila Yurov and defenseman Olli Maatta, who had missed the previous six and 13 games, respectively.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WILD-FABER-121226-01.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Women’s college basketball: No. 14 Gophers top UMKC, remain unbeaten",
+   "url": "https://www.twincities.com/2026/12/12/womens-college-basketball-no-14-gophers-top-kangaroos-remain-unbeaten/",
+   "ts": "2026-12-12T23:00:45.000Z",
+   "desc": "Tayla Thomas and Leah Harmon combined for 25 points and 16 rebounds in win over Kansas City.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-GOWOHOOP-6-1213.jpg?w=1400px&#038;strip=all",
+   "by": "Ellie Bognar"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
@@ -552,6 +612,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12134256/GettyImages-2307715981-scaled.jpg"
   },
   {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild’s mental health video has more than 30 million views. Here’s the story behind it",
+   "url": "https://www.twincities.com/2026/12/12/the-story-behind-the-wilds-viral-video-on-mental-health/",
+   "ts": "2026-12-12T18:38:28.000Z",
+   "desc": "The viral video was created by Sophie's Squad.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-L-WILDAD-1211-01.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
@@ -560,6 +630,16 @@
    "desc": "Is Frisco the new Dunk City?",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY280486811183381965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "How frostbite contributed to J.J. McCarthy’s downfall with the Vikings",
+   "url": "https://www.twincities.com/2026/12/12/jj-mccarthy-minnesota-vikings-downfall-new-york-giants-trade/",
+   "ts": "2026-12-12T17:03:27.000Z",
+   "desc": "A recent story from The Athletic shed light on McCarthy's time in Minnesota",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-SLUG-JJMcCarthy-02.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
   },
   {
    "team": "gophers",
@@ -618,6 +698,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
   },
   {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves stunned by woeful Kings",
+   "url": "https://www.twincities.com/2026/12/11/timberwolves-stunned-by-woeful-kings/",
+   "ts": "2026-12-11T06:11:55.000Z",
+   "desc": "Sacramento snapped a six-game losing streak.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1211.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
    "team": "frost",
    "src": "Pioneer Press",
    "title": "Frost come up short in Vegas",
@@ -635,6 +725,16 @@
    "ts": "2026-12-11T04:31:45.000Z",
    "desc": "Filip Gustavsson gives up four goals on 10 shots in the first period as Columbus blitzes Minnesota.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10232434/AP26345069985106-scaled.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Vikings escape with ugly 10-9 win over Patriots in primetime",
+   "url": "https://www.twincities.com/2026/12/10/vikings-patriots-thursday-night-football/",
+   "ts": "2026-12-11T04:21:55.000Z",
+   "desc": "It was much closer than it needed to be because of turnovers from Kirk Cousins.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-SLUG-VikingsPatriots-01.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
   },
   {
    "team": "gophers",
@@ -682,6 +782,16 @@
    "ts": "2026-12-10T00:00:00.000Z",
    "desc": "WATCH LIVE: The Spot Vegas 34, FOX 9+, PWHL YouTube & thepwhl.com, More\nJamie Hersch (Play-by-Play), Alison Lukan (Analyst), Stormy Buonantony (Reporter)\nMINNESOTA FROST\nRecord: 1-0-0-0 | 3 PTS | 1ST PLACE TIED (West)\nTop Scorer: Sara Swiderski – 1 GP,...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/v1/Brightcove/videos/images/PWHL-Minnesota-Frost-at-Vegas-Vanguards-December-10-2026-lOkyYteLGTw?_a=DATAiZUqZAA0"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Kirk Cousins understands this might be his best chance with Vikings",
+   "url": "https://www.twincities.com/2026/12/09/vikings-kirk-cousins-super-bowl-contender/",
+   "ts": "2026-12-09T21:54:44.000Z",
+   "desc": "There's been a laser focus to Cousins since being reacquired at the trade deadline.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-COUSINS-1210-03.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
   },
   {
    "team": "wild",
@@ -804,12 +914,32 @@
   },
   {
    "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Bobby Brink’s play may salvage the costly 2024 David Jiricek trade",
+   "url": "https://www.twincities.com/2026/12/06/bobby-brinks-play-may-salvage-the-costly-2024-david-jiricek-trade/",
+   "ts": "2026-12-06T12:01:56.000Z",
+   "desc": "Minnesota-born forward has two goals in Wild's past three games.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/03/STP-Z-Stars-Wild-Hockey_260846718.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
+   "team": "wild",
    "src": "The Athletic",
    "title": "NHL 2026-27: Schedule, game projections and scores",
    "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
    "ts": "2026-12-06T10:54:43.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild score late to survive defensive battle with Philadelphia",
+   "url": "https://www.twincities.com/2026/12/05/wild-score-late-to-survive-defensive-battle-with-philadelphia/",
+   "ts": "2026-12-06T03:45:14.000Z",
+   "desc": "Former Flyer Bobby Brink's third-period goal proves to be game winner.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WILD-1206_835824.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
   },
   {
    "team": "frost",
@@ -876,6 +1006,16 @@
    "ts": "2026-12-04T00:00:00.000Z",
    "desc": "ST. PAUL, MN – The Minnesota Frost have announced their official roster ahead of the 2026-27 Professional Women’s Hockey League (PWHL) season. The full roster has 25 players with 24 active members who will open the season on Saturday. The 25 consists o...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/26.12.4_Frost_Roster?_a=DATAiZUqZAA0"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "St. Paul, Wild begin another run at state funding for Grand Casino Arena renovations",
+   "url": "https://www.twincities.com/2026/12/03/st-paul-wild-begin-another-run-at-state-funding-for-grand-casino-arena-renovations/",
+   "ts": "2026-12-03T21:05:54.000Z",
+   "desc": "The city and Wild are asking for $133.5 million in state funding to renovate the nearly 27-year old arena.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/04/STP-L-RENOVATE-0417_04.jpg?w=1400px&#038;strip=all",
+   "by": "John Shipley"
   },
   {
    "team": "timberwolves",
@@ -987,6 +1127,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30112452/NBA_1130.jpg"
   },
   {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves win big in Sacramento",
+   "url": "https://www.twincities.com/2026/11/29/timberwolves-win-big-in-sacramento/",
+   "ts": "2026-11-30T04:48:02.000Z",
+   "desc": "Ayo Dosunmu scores season-best 34 points as Minnesota surges to victory.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/stp-z-AyoDosunmu-1201-01.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/november/30/minnesota-frost-announce-roster-update-nov-30-2026",
@@ -1003,6 +1153,26 @@
    "ts": "2026-11-29T04:39:10.000Z",
    "desc": "Sosa, who hit .247 with nine home runs and 44 RBIs for the Phillies last season, gives the Twins flexibility on the infield.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/28233449/2026-09-30T210208Z_875578704_MT1USATODAY29960999_RTRMADP_3_MLB-WILDCARD-PHILADELPHIA-PHILLIES-AT-ATLANTA-BRAVES-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins agree to deal with utilityman Ryan Fitzgerald",
+   "url": "https://www.twincities.com/2026/11/28/twins-agree-to-deal-with-utilityman-ryan-fitzgerald/",
+   "ts": "2026-11-28T23:59:01.000Z",
+   "desc": "32-year-old veteran previously played for Minnesota in 2025.",
+   "img": "https://www.twincities.com/wp-content/uploads/2025/08/stp-l-fitzgerad-0811-01.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Quinn Hughes could return during upcoming road trip",
+   "url": "https://www.twincities.com/2026/11/27/quinn-hughes-could-return-on-wilds-west-coast-road-trip/",
+   "ts": "2026-11-27T16:00:17.000Z",
+   "desc": "Minnesota went 1-1-1 in the first three games without Hughes in the lineup.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/stp-z-LukeHughes-1108.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
   },
   {
    "team": "timberwolves",
@@ -1080,6 +1250,16 @@
    "by": "Leo Sun"
   },
   {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Red-hot Kirill Kaprizov leads Wild to 5-2 victory at San Jose",
+   "url": "https://www.twincities.com/2026/11/24/wild-wrap-up-road-trip-with-victory-at-san-jose/",
+   "ts": "2026-11-24T06:08:42.000Z",
+   "desc": "Kirill Kaprizov scored his 19th goal of the season as the Wild extended their points streak to a franchise-best 15 games.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WILD-1124.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "The Twins, bolstered by Sonny Gray's return, aren't done yet. Here are 3 names to watch",
@@ -1087,6 +1267,66 @@
    "ts": "2026-11-24T02:11:20.000Z",
    "desc": "Minnesota is looking to add a right-side infielder and a bullpen arm.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/23203300/GettyImages-2298597028-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Gustavsson’s return coincides with Hughes heading to IR",
+   "url": "https://www.twincities.com/2026/11/23/gustavssons-return-coincides-with-hughes-heading-to-ir/",
+   "ts": "2026-11-23T22:43:40.000Z",
+   "desc": "Wild officially activated Gustavsson from injured reserve on Monday, with his recovery from off-season hip surgery complete.",
+   "img": "https://www.twincities.com/wp-content/uploads/2025/12/STP-Z-WILD-GUST-1209.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Vikings outclassed by 49ers in humbling loss in Mexico City",
+   "url": "https://www.twincities.com/2026/11/22/vikings-get-outclassed-by-49ers-amid-humbling-loss-in-mexico-city/",
+   "ts": "2026-11-23T04:25:04.000Z",
+   "desc": "It was a disaster for the Vikings on defense as the 49ers did whatever they wanted.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-SLUG-Vikings49ers-02_73d143.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild upended by Canucks in shootout loss",
+   "url": "https://www.twincities.com/2026/11/22/wild-upended-by-canucks-in-shootout-loss/",
+   "ts": "2026-11-22T06:36:40.000Z",
+   "desc": "With Hughes out, those traded for him had big night for last-place Vancouver.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WILD-1122JPG.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves hand Grizzlies first road loss of season",
+   "url": "https://www.twincities.com/2026/11/21/timberwolves-hand-grizzlies-first-road-loss-of-season/",
+   "ts": "2026-11-22T03:39:58.000Z",
+   "desc": "Jaden McDaniels scores 25 points to lead Minnesota past Memphis.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-1022.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins move on from trio of veterans as they reshape roster",
+   "url": "https://www.twincities.com/2026/11/20/twins-move-on-from-trio-of-veterans-as-they-reshape-roster/",
+   "ts": "2026-11-21T02:14:27.000Z",
+   "desc": "Minnesota non-tendered outfielders Trevor Larnach and Matt Wallner along with starting pitcher Bailey Ober on Friday.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/04/STP-Z-2272545331_262001394.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Former No. 1 pick Royce Lewis traded to Los Angeles Dodgers",
+   "url": "https://www.twincities.com/2026/11/20/minnesota-twins-royce-lewis-bailey-ober-trevor-larnach/",
+   "ts": "2026-11-20T23:23:27.000Z",
+   "desc": "“I think he was shocked, stunned,” said manager Derek Shelton, who talked to Lewis shortly after the trade.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-2297448537_267240141.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
   },
   {
    "team": "united",
@@ -1097,6 +1337,16 @@
    "desc": "Minnesota United dropped their contract decisions for the off-season, so we have plenty to talk about.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4930-X2.jpg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild run win streak to five games dousing Flames",
+   "url": "https://www.twincities.com/2026/11/19/wild-run-win-streak-to-five-games-dousing-flames/",
+   "ts": "2026-11-20T04:21:15.000Z",
+   "desc": "Minnesota has the best record in the NHL after its three-goal win in Calgary.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WILD-1120.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "united",
@@ -1170,6 +1420,16 @@
    "by": "Jon Marthaler"
   },
   {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves takeaways: Shannon sets career high with 34 points as Wolves pound Portland",
+   "url": "https://www.twincities.com/2026/11/16/timberwolves-takeaways-shannon-ties-career-high-in-wolves-win-over-portland/",
+   "ts": "2026-11-17T03:29:46.000Z",
+   "desc": "The Wolves beat a red-hot Portland team, 106-98, on Monday night at Target Center.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-SHANNON-1117-01.jpg?w=1400px&#038;strip=all",
+   "by": "Jace Frederick"
+  },
+  {
    "team": "lynx",
    "src": "Lynx",
    "url": "https://lynx.wnba.com/news/lynx-roster-review-kayla-mcbride-4",
@@ -1203,6 +1463,16 @@
    "title": "Lynx Roster Review: Courtney Williams",
    "ts": "2026-11-16T00:20:59.000Z",
    "desc": ""
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Bulls not slowed by travel delay, bounce Timberwolves",
+   "url": "https://www.twincities.com/2026/11/14/bulls-not-slowed-by-travel-delay-bounce-timberwolves/",
+   "ts": "2026-11-15T03:46:49.000Z",
+   "desc": "Short-handed Chicago spreads out scoring duties in topping host Minnesota.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-1115.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "united",
@@ -1257,6 +1527,16 @@
    "desc": ""
   },
   {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Adrian Peterson enters the Vikings Ring of Honor to loud roars from the home crowd",
+   "url": "https://www.twincities.com/2026/11/09/adrian-peterson-enters-the-vikings-ring-of-honor-to-loud-roars-from-the-home-crowd/",
+   "ts": "2026-11-10T03:24:21.000Z",
+   "desc": "Peterson sounded the Gjallarhorn and led the fans in the overhead “Skol” clap before kickoff, and he got the star treatment at halftime with a ceremony attended by dozens of former teammates.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-L-jea-26-VIKINGS_BUFFALO-1109.jpg?w=1400px&#038;strip=all",
+   "by": "Dave Campbell"
+  },
+  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "Minnesota 3, San Jose 1: Oh, for one more",
@@ -1276,6 +1556,16 @@
   },
   {
    "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons beat San Jose but miss MLS Cup Playoffs",
+   "url": "https://www.twincities.com/2026/11/07/loons-beat-san-jose-but-are-kept-out-of-mls-cup-playoffs/",
+   "ts": "2026-11-08T02:15:38.000Z",
+   "desc": "United wins third straight but was eliminated from MLS postseason contention when Seattle topped LAFC.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/stp-z-MNUFC-1109-01.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/loons-beat-san-jose-kept-021500158.html",
    "title": "Loons beat San Jose but miss MLS Cup Playoffs",
@@ -1284,12 +1574,32 @@
    "img": "https://s.yimg.com/lo/mysterio/api/24554bd99c470b483aaa92c1ac1c4ff9ee2f42e31b5540531f219baa3a04dc6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2F4162b80994805a5458d08aa964257c45.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "UCLA throws over Gophers’ bad defense in 34-20 win",
+   "url": "https://www.twincities.com/2026/11/07/ucla-throws-over-gophers-poor-defense-in-34-20-win/",
+   "ts": "2026-11-07T20:51:59.000Z",
+   "desc": "Eighth-ranked UCLA threw the ball all around Huntington Bank Stadium and scored touchdowns to remain undefeated.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-L-jea-23-GOPHERS_UCLA-1107.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
    "title": "How late surge made playoffs possible for Minnesota United",
    "ts": "2026-11-06T21:23:00.000Z",
    "desc": "Minnesota United vs. San Jose When: 6 p.m. Saturday Where: Allianz Field Stream: Apple TV Radio: KSTP-AM, 1500 Weather: 47 degrees, overcast, 8 mph east wind Form: MNUFC (10-12-11, 41 points) has won two in a row and is unbeaten in six with a 3-1 win at Los Angeles FC on Sunday. San Jose (14-9-10, 52 points) topped Real Salt Lake 2-1 last weekend to end skid of five without a victory. Recent ..."
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves rally to defeat Rockets",
+   "url": "https://www.twincities.com/2026/11/04/timberwolves-rally-to-defeat-rockets/",
+   "ts": "2026-11-05T04:34:15.000Z",
+   "desc": "Jonathan Kuminga powered a fourth-quarter run that propelled Minnesota to victory.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-1105_f32ddb.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "timberwolves",
@@ -1357,6 +1667,26 @@
   },
   {
    "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves Takeaways: Wolves look lost without Anthony Edwards",
+   "url": "https://www.twincities.com/2026/10/28/timberwolves-takeaways-wolves-fall-in-first-game-without-anthony-edwards/",
+   "ts": "2026-10-29T02:42:34.000Z",
+   "desc": "Steph Curry scored 42 points for Golden State to hand Minnesota second-straight defeat.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-z-timberwolves-1030-02.jpg?w=1400px&#038;strip=all",
+   "by": "Jace Frederick"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons stave off playoff elimination with 3-1 win over Kansas City",
+   "url": "https://www.twincities.com/2026/10/28/loons-stave-off-playoff-elimination-with-3-1-win-over-kansas-city/",
+   "ts": "2026-10-29T02:37:22.000Z",
+   "desc": "Loons keep slim postseason hopes alive by rallying to down Sporting.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-L-jea-10-UNITED_SPORTING_KC-1028.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Anthony Edwards to Miss Two Months With Surgery",
    "url": "https://www.canishoopus.com/timberwolves-news/71161/anthony-edwards-injury-right-knee-surgery",
@@ -1364,6 +1694,36 @@
    "desc": "A day after Anthony Edwards dropped 47 points during the Minnesota Timberwolves first loss of the season, ESPN’s Shams Charania hit us with some devastating news. There were murmurs about the health of Anthony Edwards’ knees heading into this season. After developing “runner’s knee” in his right knee last season, he had to miss a […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/10/gettyimages-2302279135.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Leo Sun"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons, Dynamo slog to a scoreless draw",
+   "url": "https://www.twincities.com/2026/10/24/loons-dynamo-slog-to-a-scoreless-draw/",
+   "ts": "2026-10-25T03:18:09.000Z",
+   "desc": "MNUFC outshoots host Houston 5-1, but can't find goal in earning single point.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-LOONS-1025_f32e56.jpg?w=1400px&#038;strip=all",
+   "by": "Staff and wire reports"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Miles named All-WNBA first team",
+   "url": "https://www.twincities.com/2026/10/24/miles-named-all-wnba-first-team/",
+   "ts": "2026-10-24T21:04:59.000Z",
+   "desc": "Lynx rookie guard caps standout first season with another top honor.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-0809-03.jpg?w=1400px&#038;strip=all",
+   "by": "News Services"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves have little trouble with Magic",
+   "url": "https://www.twincities.com/2026/10/23/timberwolves-have-little-trouble-with-magic/",
+   "ts": "2026-10-24T02:10:17.000Z",
+   "desc": "Anthony Edwards and Jaden McDaniels each scored 15 as the Timberwolves improved to 2-0.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-WOLVES-1024.jpg?w=1400px&#038;strip=all",
+   "by": "Jason Beede"
   },
   {
    "team": "timberwolves",
@@ -1376,6 +1736,56 @@
    "by": "Leo Sun"
   },
   {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons’ ‘fantastic’ comeback produces first home win since April",
+   "url": "https://www.twincities.com/2026/10/17/loons-rally-to-top-city-end-eight-game-winless-skid/",
+   "ts": "2026-10-18T02:38:46.000Z",
+   "desc": "Kelvin Yeboah scored again to extend his single-season club record to 17.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-l-LoonsWin-1020.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Bizarre ending leaves Minnesota United with 2-2 draw at Colorado",
+   "url": "https://www.twincities.com/2026/10/14/bizarre-ending-leaves-minnesota-united-with-2-2-daw-at-colorado/",
+   "ts": "2026-10-15T03:42:07.000Z",
+   "desc": "The draw extends the Loons winless streak to eight matches.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-z-yeboah-1016-01.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Byron Murphy Jr. nabs Vikings’ fourth straight player of the week honor",
+   "url": "https://www.twincities.com/2026/10/14/byron-murphy-jr-nabs-vikings-fourth-straight-player-of-the-week-honor/",
+   "ts": "2026-10-14T22:45:19.000Z",
+   "desc": "Minnesota is the first team to secure a player of the week award in four of the first five weeks of the season since the 1991 Buffalo Bills.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-Vikings-Saints-Football_267789958.jpg?w=1400px&#038;strip=all",
+   "by": "Pioneer Press"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons coach Cameron Knowles responds to questions about job security",
+   "url": "https://www.twincities.com/2026/10/13/loons-coach-cameron-knowles-responds-to-questions-about-job-security/",
+   "ts": "2026-10-13T18:47:47.000Z",
+   "desc": "Since May, the Loons have managed only one win in their last 17 matches.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/03/STP-L-jea-08-UNITED_SEATTLE-0322.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Cheryl Reeve named WNBA Executive of the Year",
+   "url": "https://www.twincities.com/2026/10/12/cheryl-reeve-named-wnba-executive-of-the-year/",
+   "ts": "2026-10-12T22:07:23.000Z",
+   "desc": "Lynx leader sweeps both coach and executive honors for second time.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-REEVE-1013.jpg?w=1400px&#038;strip=all",
+   "by": "News Services"
+  },
+  {
    "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Cheryl Reeve Named Exec of the Year, but Should Be Person of the Year",
@@ -1384,6 +1794,46 @@
    "desc": "The 2026 Minnesota Lynx season may have been buried a while ago, but they got another nice piece of news in their mailbox before the WNBA Finals begins. For those of you unfamiliar with her game, Reeve is not only arguably the greatest basketball coach of all-time, but she also wears the hat of uber […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/10/gettyimages-2297555182.jpg?quality=90&#038;strip=all&#038;crop=13.201387744056,5.1455676687751,66.444441745334,63.330037911842",
    "by": "Leo Sun"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Justin Jefferson active for Vikings against Saints",
+   "url": "https://www.twincities.com/2026/10/11/justin-jefferson-active-for-vikings-against-saints/",
+   "ts": "2026-10-11T15:38:24.000Z",
+   "desc": "Jordan Addison and Odell Beckham Jr. were inactive for the Vikings",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-SLUG-JustinJefferson-01_eebd2b.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons give up late goal, settle for draw with Dynamo",
+   "url": "https://www.twincities.com/2026/10/10/loons-give-up-late-goal-draw-with-dynamo/",
+   "ts": "2026-10-11T02:55:22.000Z",
+   "desc": "Minnesota snapped a five-game pointless streak, but winless streak hits seven games.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-l-KelvinYeboah-1012-01.jpeg?w=1400px&#038;strip=all",
+   "by": "Staff and wire reports"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Vikings game official among 2 suspended after outbursts on a weekend marked by profane flare-ups",
+   "url": "https://www.twincities.com/2026/10/06/nfl-flags-officials-suspending-2-after-outbursts-on-a-weekend-marked-by-profane-flare-ups/",
+   "ts": "2026-10-06T05:11:41.000Z",
+   "desc": "The NFL flagged two officials Monday, suspending line judge Jeff Seeman and referee Adrian Hill for their actions during a wild Week 4 marked by profane flare-ups.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/Cardinals_Giants_Football_1_449_69aee7-1.jpg?w=1400px&#038;strip=all",
+   "by": "Associated Press"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Gophers beat Michigan to win Little Brown Jug at home for first time in nearly 50 years",
+   "url": "https://www.twincities.com/2026/10/03/gophers-beat-michigan-to-win-little-brown-jug-at-home-for-first-time-in-nearly-50-years/",
+   "ts": "2026-10-03T19:26:26.000Z",
+   "desc": "In the 100th meeting for the Jug, Minnesota snapped a 49-year dry spell without winning it at home since 1977.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-L-jea-15-GOPHERS_MICHIGAN-1003.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
   },
   {
    "team": "lynx",
@@ -1396,6 +1846,16 @@
    "by": "Thilo Latrell Widder"
   },
   {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Vikings stay undefeated with ugly win over Buccaneers",
+   "url": "https://www.twincities.com/2026/09/27/vikings-stay-undefeated-with-ugly-win-over-buccaneers/",
+   "ts": "2026-09-27T23:26:47.000Z",
+   "desc": "It was another masterful performance from Brian Flores and the defense.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-SPORTS-0928-02.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
    "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Lynx to play Liberty in first round of WNBA playoffs",
@@ -1404,6 +1864,16 @@
    "desc": "The Minnesota Lynx are wrapping up the regular season tonight, but not already know who they will face when the playoffs begin this weekend. The team will finish the regular season with their final game against the Indiana Fever at home tonight, but when the playoffs begin Sunday, they will welcome the New York Liberty […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2295997883.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Jeremy Brener"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins fall to Giants to open final week of season",
+   "url": "https://www.twincities.com/2026/09/22/twins-fall-to-giants-to-open-final-week-of-season/",
+   "ts": "2026-09-22T05:20:38.000Z",
+   "desc": "Aaron Sabato makes MLB debut with an 0 for 3 night in San Francisco.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-AARON-0922.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "timberwolves",
@@ -1417,6 +1887,86 @@
   },
   {
    "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Olivia Miles breaks WNBA rookie scoring record",
+   "url": "https://www.twincities.com/2026/09/20/olivia-miles-breaks-wnba-rookie-scoring-record/",
+   "ts": "2026-09-20T23:04:51.000Z",
+   "desc": "Miles broke Caitlin Clark's WNBA record for points by a rookie in a season on Sunday in the Minnesota Lynx's 101-89 victory over the Connecticut Sun.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-0809-03.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Lynx struggle past lowly Sun, earn Reeve’s ire",
+   "url": "https://www.twincities.com/2026/09/20/lynx-struggle-past-lowly-sun-earn-reeves-ire/",
+   "ts": "2026-09-20T21:31:15.000Z",
+   "desc": "“It's unacceptable, I think, some of the things that we did,\" said Lynx coach Cheryl Reeve. \"I’m not happy.\"",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-REEVE-0807.jpg?w=1400px&#038;strip=all",
+   "by": "Mike Cook"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins blow late lead, fall to Angels in 11",
+   "url": "https://www.twincities.com/2026/09/20/twins-blow-late-lead-fall-to-angels-in-11/",
+   "ts": "2026-09-20T06:00:38.000Z",
+   "desc": "Minnesota remains technically still in the race for the American League wild card, but has almost no chance.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-TWINS-LEE.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Minnesota United chokes in 3-2 home loss to L.A. Galaxy",
+   "url": "https://www.twincities.com/2026/09/19/minnesota-united-chokes-in-3-2-home-loss-to-l-a-galaxy/",
+   "ts": "2026-09-20T02:39:58.000Z",
+   "desc": "Loons were 15 minutes away from singing “Wonderwall” at Allianz Field for the first time since April.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/05/STP-Z-LOONS-YEBOAH-0517.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Connor Prielipp shines as Twins blank Angels",
+   "url": "https://www.twincities.com/2026/09/18/connor-prielipp-shines-as-twins-blank-angels/",
+   "ts": "2026-09-19T04:30:37.000Z",
+   "desc": "Starter tossed seven two-hit innings; Walker Jenkins hits second homer in as many nights",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-TWINS-PRE-0919.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Liberty defeat Lynx in possible playoff preview",
+   "url": "https://www.twincities.com/2026/09/18/liberty-defeat-lynx-in-possible-playoff-preview/",
+   "ts": "2026-09-19T02:38:26.000Z",
+   "desc": "Despite the loss, Minnesota retained the WNBA’s top seed while the Liberty moved up to sixth.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-LYNX-0919.jpg?w=1400px&#038;strip=all",
+   "by": "Mike Cook"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins’ Byron Buxton undergoes hip surgery",
+   "url": "https://www.twincities.com/2026/09/18/twins-byron-buxton-undergoes-hip-surgery/",
+   "ts": "2026-09-19T01:00:12.000Z",
+   "desc": "Center fielder had multiple procedures on his right hip three weeks after being placed on IL.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-2291911962_265959337.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Twins fall in 10 innings after rallying on Walker Jenkins homer",
+   "url": "https://www.twincities.com/2026/09/17/twins-fall-in-10-after-rallying-on-walker-jenkins-homer/",
+   "ts": "2026-09-18T04:54:31.000Z",
+   "desc": "Angels send Minnesota to fourth loss in past five games.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-TWINS-JENK-0918.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Unrivaled Basketball is Coming to Minnesota",
    "url": "https://www.canishoopus.com/minnesota-lynx/69241/unrivaled-womens-basketball-minnesota-wnba-napheesa-collier-olivia-miles-paige-bueckers",
@@ -1424,6 +1974,16 @@
    "desc": "It was announced on Thursday morning that the players-founded Unrivaled basketball league will be arriving to Minnesota for the first time ever. If you are new to women’s basketball, then it’s possible you haven’t heard about what Unrivaled is. Our very own Mitchell Hansen, and resident women’s basketball expert, detailed what exactly it is before […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2198370510.jpg?quality=90&#038;strip=all&#038;crop=25.5,0,53,60.625769027949",
    "by": "Leo Sun"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Aaron Judge homers, Yankees erupt for six runs in eighth to beat Twins",
+   "url": "https://www.twincities.com/2026/09/14/aaron-judge-homers-yankees-erupt-for-six-runs-in-eighth-to-beat-twins/",
+   "ts": "2026-09-15T02:48:30.000Z",
+   "desc": "Relievers Andrew Morris and A.J. Minter each gave up three runs apiece in the eighth inning.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/STP-Z-TWINS-YANKS-0915.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
   },
   {
    "team": "lynx",
@@ -1436,6 +1996,26 @@
    "by": "Leo Sun"
   },
   {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons fall at St. Louis for third straight defeat",
+   "url": "https://www.twincities.com/2026/09/12/loons-fall-at-st-louis-for-third-straight-defeat/",
+   "ts": "2026-09-13T03:53:23.000Z",
+   "desc": "Minnesota has just one win in its last 13, dating to a 3-2 win at Columbus on May 2.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/07/STP-L-jea-02-CALLENDER-0825.jpg?w=1400px&#038;strip=all",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "twins",
+   "src": "Pioneer Press",
+   "title": "Emmanuel Rodriguez homers in first at-bat as Twins beat Guardians",
+   "url": "https://www.twincities.com/2026/09/12/emmanuel-rodriguez-homers-in-first-at-bat-as-twins-beat-guardians/",
+   "ts": "2026-09-12T23:01:37.000Z",
+   "desc": "The rookie outfielder is first Twin to homer in initial MLB turn at plate since Eddie Rosario in 2015.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/09/AP26255771250063.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
+  },
+  {
    "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "3 Takeaways from Kuminga’s Presser",
@@ -1444,6 +2024,26 @@
    "desc": "Editor’s Note: I want to take this moment to introduce Brandon Mullen, who is joining the staff here at Canis. This is certainly (hopefully) the first of many pieces you’ll be seeing from Brandon, so please join me in welcoming him to the site. The Minnesota Timberwolves formally introduced recently acquired forward Jonathan Kuminga on […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2294002186.jpg?quality=90&#038;strip=all&#038;crop=0,3.3311996459961,100,68.676391601562",
    "by": "Brandon Mullen"
+  },
+  {
+   "team": "united",
+   "src": "Pioneer Press",
+   "title": "Loons’ strikers suddenly scoring, leaving others on outside looking in",
+   "url": "https://www.twincities.com/2026/09/01/loons-strikers-suddenly-scoring-leaving-others-on-outside-looking-in/",
+   "ts": "2026-09-01T21:12:48.000Z",
+   "desc": "With Kelvin Yeboah and Marcus Caldeira finding the net, Maurice Malone and Momo Dieng left waiting.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LOONS-CALD-0830.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Lynx drop second straight; Olivia Miles rises in record books",
+   "url": "https://www.twincities.com/2026/08/30/lynx-drop-second-straight-olivia-miles-rises-in-record-books/",
+   "ts": "2026-08-30T22:08:42.000Z",
+   "desc": "WNBA leaders head into the FIBA World Cup break with a rare losing streak.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-MILES-0831.jpg?w=1400px&#038;strip=all",
+   "by": "Anya Armentrout"
   },
   {
    "team": "timberwolves",
@@ -1477,13 +2077,13 @@
   },
   {
    "team": "lynx",
-   "src": "Canis Hoopus",
-   "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
-   "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
-   "ts": "2026-08-21T16:16:46.000Z",
-   "desc": "The Minnesota Timberwolves and Lynx have a new majority owner after founder and partner of the Dragoneer Investment group, Marc Stad, bought majority shares from Marc Lore to become the controlling owner. In a sale that seemingly came out of nowhere in the eyes of the general public, ESPN’s Shams Charania reported that Marc Stad […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2208543526.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Benny Hughes"
+   "src": "Pioneer Press",
+   "title": "Lynx’s dynamic duo too much for Mystics",
+   "url": "https://www.twincities.com/2026/08/21/lynxs-dynamic-duo-too-much-for-mystics/",
+   "ts": "2026-08-22T02:00:34.000Z",
+   "desc": "Olivia Miles scored 24 points, Natasha Howard added 21 points, Minnesota pulls away late for 16th win in last 17 games.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-OM-0822.jpg?w=1400px&#038;strip=all",
+   "by": "Mike Cook"
   },
   {
    "team": "timberwolves",
@@ -1494,6 +2094,26 @@
    "desc": "The Minnesota Timberwolves and Lynx have a new majority owner after founder and partner of the Dragoneer Investment group, Marc Stad, bought majority shares from Marc Lore to become the controlling owner. In a sale that seemingly came out of nowhere in the eyes of the general public, ESPN’s Shams Charania reported that Marc Stad […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2208543526.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Benny Hughes"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
+   "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
+   "ts": "2026-08-21T16:16:46.000Z",
+   "desc": "The Minnesota Timberwolves and Lynx have a new majority owner after founder and partner of the Dragoneer Investment group, Marc Stad, bought majority shares from Marc Lore to become the controlling owner. In a sale that seemingly came out of nowhere in the eyes of the general public, ESPN’s Shams Charania reported that Marc Stad […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2208543526.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "WNBA: Fans should not have been told to cover XX-XY shirts",
+   "url": "https://www.twincities.com/2026/08/18/wnba-fans-should-not-have-been-told-to-cover-xx-xy-shirts/",
+   "ts": "2026-08-18T17:02:30.000Z",
+   "desc": "At least three fans were asked by WNBA security personnel to cover shirts that had messages about transgender women participating in women’s sports during Sunday’s game at Atlanta between the Dream and the Indiana Fever. The league said in a statement Monday that the fans should have been free to wear the XX-XY Athletics shirts. […]",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/03/WNBA_CBA_Basketball_17843_f500f9.jpg?w=1400px&#038;strip=all",
+   "by": "Doug Feinberg"
   },
   {
    "team": "lynx",
@@ -1517,13 +2137,93 @@
   },
   {
    "team": "lynx",
-   "src": "Canis Hoopus",
-   "title": "Lynx Weekly: Sprinting to the Finish Line",
-   "url": "https://www.canishoopus.com/minnesota-lynx/68201/wnba-recap-cheryl-reeve-trans-rights-napheesa-collier-dorka-juhasz",
-   "ts": "2026-08-03T13:00:00.000Z",
-   "desc": "Coming out of the WNBA All-Star break, Minnesota Lynx Head Coach Cheryl Reeve stated that the mindset of the team should be to sprint to the regular season finish line. That message reverberated with her players. There’s just over a quarter left of the regular season (13 games) and Minnesota comfortably ahead of the league […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/reevetranslives.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Leo Sun"
+   "src": "Pioneer Press",
+   "title": "Lynx get back on track, drop defending champ Aces",
+   "url": "https://www.twincities.com/2026/08/08/lynx-get-back-on-track-drop-defending-champ-aces/",
+   "ts": "2026-08-08T21:04:24.000Z",
+   "desc": "Collier’s layup at the other end put the Lynx up by nine with 65 seconds left Saturday afternoon, ensuring a much better finish for the home team.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-0809-03.jpg?w=1400px&#038;strip=all",
+   "by": "Mike Cook"
+  },
+  {
+   "team": "lynx",
+   "src": "Pioneer Press",
+   "title": "Sparks surge to end Lynx’s 10-game winning streak",
+   "url": "https://www.twincities.com/2026/08/06/sparks-rally-to-end-lynxs-10-game-winning-streak/",
+   "ts": "2026-08-07T03:45:02.000Z",
+   "desc": "WNBA leaders hit second-half wall in home loss to Los Angeles.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-NIA-0807.jpg?w=1400px&#038;strip=all",
+   "by": "Mike Cook"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Gophers’ AD Coyle receives two-year contract extension",
+   "url": "https://www.twincities.com/2026/06/11/gophers-ad-coyle-receives-two-year-contract-extension/",
+   "ts": "2026-06-12T01:05:56.000Z",
+   "desc": "Agreement keeps Coyle under contract as the leader of Gopher athletics through June 2032.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/03/STP-L-jea-02-BRETT_LARSON-0324-.jpg?w=1400px&#038;strip=all",
+   "by": "Brian D. Burnett / University of Minnesota"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "NCAA Tournament: Gophers explode in final frame to escape major upset",
+   "url": "https://www.twincities.com/2026/03/20/ncaa-tournament-minnesota-gophers-green-bay-phoenix/",
+   "ts": "2026-03-21T00:03:26.000Z",
+   "desc": "Let's just say the Gophers weren't head and shoulders better than the Green Bay Phoenix like their 75-58 win might indicate.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/03/STP-L-jea-01-GOPHERS_GREEN_BAY_WBB-0320.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Gophers fire women’s hockey coach Brad Frost",
+   "url": "https://www.twincities.com/2026/03/17/gophers-fire-womens-hockey-coach-brad-frost/",
+   "ts": "2026-03-17T18:28:41.000Z",
+   "desc": "UMN athletics director Mark Coyle announced that Frost has been fired after 19 years at the helm of the Gophers program.",
+   "img": "https://www.twincities.com/wp-content/uploads/2025/01/STP-L-jea-07-GOPHERS_TOMMIES_WH-0111.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Men’s basketball: Gophers lose again in overtime, 82-74 to Ohio State",
+   "url": "https://www.twincities.com/2026/01/20/gophers-lose-again-in-overtime-82-74-to-ohio-state/",
+   "ts": "2026-01-21T01:54:25.000Z",
+   "desc": "The Gophers men’s basketball team forced overtime for the second time in two weeks, but again fell short in the extra five minutes on Tuesday. After losing 70-69 in OT to Southern California at home on Jan. 9, Minnesota dropped another one, 82-74 to Ohio State at Schottenstein Center in Columbus, Ohio. The opening 40 […]",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/01/STP-Z-NIKO-0122-01-e1771417762436.jpg?w=1400px&#038;strip=all",
+   "by": "Andy Greder"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Change in goal for Wolverines as top-ranked Michigan visits Gophers",
+   "url": "https://www.twincities.com/2026/01/15/change-in-goal-for-wolverines-as-top-ranked-michigan-visits-gophers/",
+   "ts": "2026-01-15T21:20:54.000Z",
+   "desc": "“We're not going to change our style of play because a different goalie’s in net,” Wolverines coach Brandon Naurato said this week.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/01/STP-Z-World-Juniors-Canada-Czechia-Hockey_256774086.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Women’s hockey: Gophers shutout Sacred Heart",
+   "url": "https://www.twincities.com/2026/01/02/womens-hockey-gophers-shutout-sacred-heart/",
+   "ts": "2026-01-03T01:32:27.000Z",
+   "desc": "Four goals from four different scorers made for an easy victory for the Gophers women's hockey team against Sacred Heart Friday evening.",
+   "img": "https://www.twincities.com/wp-content/uploads/2016/06/umnbanner.jpg?w=1400px&#038;strip=all",
+   "by": "Pioneer Press"
+  },
+  {
+   "team": "gophers",
+   "src": "Pioneer Press",
+   "title": "Gophers volleyball sweeps Iowa State in NCAAs to move into Sweet 16",
+   "url": "https://www.twincities.com/2025/12/06/gophers-sweep-iowa-state-to-move-into-sweet-16/",
+   "ts": "2025-12-07T03:27:59.000Z",
+   "desc": "Julia Hanson led the Gophers with 23 kills in the three-set sweep.",
+   "img": "https://www.twincities.com/wp-content/uploads/2025/12/STP-L-jea-16-GOPHERS_IOWA_ST_VB-1206.jpg?w=1400px&#038;strip=all",
+   "by": "Betsy Helfand"
   }
  ]
 }
