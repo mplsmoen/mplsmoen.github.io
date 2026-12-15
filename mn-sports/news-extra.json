@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-15T20:15:39.864Z",
+ "updated": "2026-12-15T20:38:47.050Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -29,7 +29,24 @@
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "gophers|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "pwhl|frost": "ok 27 games"
+  "pwhl|frost": "ok 27 games",
+  "probe|https://www.startribune.com/author/chip-scoggins": "429 len 21237 CHECKPOINT <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><link rel",
+  "probe|https://www.startribune.com/chip-scoggins": "429 len 21237 CHECKPOINT <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><link rel",
+  "probe|https://www.startribune.com/rss?author=chip-scoggins": "200 len 8190 2026-12-15 Minnesota prosecutors charge federal agent with murder in Alex Pretti’ <https://www.startribune.com/pretti-murder-charges/601945185> ~ 2026-12-15 Minnesota leaders demand answers after Trump administration halts FEMA <https://www.startribune.com/fema-disaster-aid-halt-minnesota> ~ 2026-12-15 Mild winters taking a toll on Minnesota’s snowmobile clubs <https://www.startribune.com/mild-winters-taking-a-toll-on-mi> ~ 2026-12-15 Frank Vascellaro and Amelia Santaniello announce they’re leaving WCCO- <https://www.startribune.com/frank-vascellaro-and-amelia-sant> ~ 2026-12-15 3M Open in Blaine gets PGA Tour upgrade and a $20 million minimum purs <https://www.startribune.com/minnesota-3m-open-pga-tour-champ> ~ 2026-12-15 Lower tax hike, more layoffs: What to know about Minneapolis’ budget d <https://www.startribune.com/minneapolis-city-council-budget/> ~ 2026-12-15 UnitedHealth Group wins dismissal of a Medicare Advantage whistleblowe <https://www.startribune.com/unitedhealth-group-wins-dismissa> ~ 2026-12-15 Little Falls boys varsity hockey games postponed amid investigation <https://www.startribune.com/little-falls-boys-varsity-hockey>",
+  "probe|https://www.startribune.com/author/chip-scoggins/rss": "429 len 21237 CHECKPOINT <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><link rel",
+  "probe|https://www.startribune.com/sports/columnists": "429 len 21237 CHECKPOINT <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><link rel",
+  "probe|https://www.startribune.com/columnists": "429 len 21237 CHECKPOINT <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><link rel",
+  "probe|https://news.google.com/rss/search?q=%22Chip%20Scoggins%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 54758 2026-12-11 Scoggins: Vikings escape with a third straight win, but concerning sig <https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzFlcmF> ~ 2026-12-10 RandBall: Vikings face Patriots amid one of their strangest QB seasons <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWd> ~ 2026-12-09 Opinion | Reflections from a year of happiness, heartache and Spotify  <https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDhWclR> ~ 2026-12-08 Vikings defense tasked with slowing Patriots QB Tommy DeVito on short  <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFJRcm5> ~ 2026-12-08 Klobuchar says goodbye to the Senate in farewell address - Star Tribun <https://news.google.com/rss/articles/CBMimgFBVV95cUxPTm54LXN> ~ 2026-12-06 Scoggins: The real Justin Jefferson is back, and Vikings have their al <https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVBVdE0> ~ 2026-12-04 Scoggins: Vikings defense uses noise as a weapon. This rule almost cha <https://news.google.com/rss/articles/CBMivwFBVV95cUxPMEtFWUx> ~ 2026-11-30 Scoggins: Drake Lindsey’s transfer from Gophers goes deeper than dolla <https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdG9sV3d>",
+  "probe|https://news.google.com/rss/search?q=%22Patrick%20Reusse%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 61068 2026-12-14 Reusse: Abbey Murphy brings signature swagger back to Minnesota in PWH <https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRlSWN> ~ 2026-12-13 Reusse: St. John’s football still can’t solve its Whitewater playoff p <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0tpZTN> ~ 2026-12-11 From 4 pounds at birth to St. John’s big man: Meet one of D-III’s top  <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV0JmUXU> ~ 2026-12-10 Reusse: Serratore brothers still have hockey stories to tell before re <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRW5rNG1> ~ 2026-12-09 Reusse: Wild and Vikings can win it all now. Let’s stop talking about  <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXpLRjN> ~ 2026-12-09 Some 300 candidates later, Minnesota United hires top executive - Star <https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlFMVlh> ~ 2026-12-08 Tolkkinen: A tragedy that could have happened to us — or any farm fami <https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWmdhZ1g> ~ 2026-12-05 Reusse: MLB lockout could give the St. Paul Saints a chance to steal t <https://news.google.com/rss/articles/CBMiygFBVV95cUxNSnMxZlV>",
+  "probe|https://news.google.com/rss/search?q=%22Jim%20Souhan%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 2782 2026-12-11 - Star Tribune <https://news.google.com/rss/articles/CBMioAJBVV95cUxOOGh0REE>",
+  "probe|https://news.google.com/rss/search?q=%22La%20Velle%20E.%20Neal%20III%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 78720 2026-12-13 Neal: Gophers men’s hockey is using a book club to build a winning cul <https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkJTNUZ> ~ 2026-12-13 Neal: Unbeaten Gophers women’s basketball team is making case for top- <https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0loRDF> ~ 2026-12-12 Neal: Gophers women’s basketball remains undefeated, but the real test <https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEItZlV> ~ 2026-12-14 Neal: Timberwolves’ Chris Finch is making a strong case for NBA Coach  <https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHdmMWd> ~ 2026-12-12 P.J. Fleck hires familiar face as Gophers quarterbacks coach to find n <https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNW85WTZ> ~ 2026-12-11 P.J. Fleck hires new Gophers offensive coordinator, turning spotlight  <https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0d5REx> ~ 2026-12-13 Gophers volleyball hires Jason Williams with Big Ten and national titl <https://news.google.com/rss/articles/CBMi1AFBVV95cUxOekIyM3E> ~ 2026-12-11 Timberwolves’ injury woes might have uncovered their championship form <https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzkza08>",
+  "probe|https://news.google.com/rss/search?q=%22Michael%20Rand%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 129609 2026-12-14 RandBall: Vikings’ playoff path could run through Sam Darnold or J.J.  <https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzVIVGN> ~ 2026-12-15 RandBall: What does Quinn Hughes want? It’s less clear each time the W <https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFBOUFp> ~ 2026-12-12 RandBall: The Vikings’ J.J. McCarthy experiment looks even worse in hi <https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2hmc19> ~ 2026-12-12 Wild place star Kirill Kaprizov on injured reserve, recall forward Tyl <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQemxGYUN> ~ 2026-12-11 Scoggins: Vikings escape with a third straight win, but concerning sig <https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzFlcmF> ~ 2026-12-11 RandBall: As Wild look for more scoring, be thankful they didn’t land  <https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0xfQ1F> ~ 2026-12-15 Vikings lost to the Lions before, but Round 2 looks much different on  <https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDNlUjF> ~ 2026-12-14 The Lynx’s 2027 schedule is here: These five matchups could define the <https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHNocV9>",
+  "probe|https://news.google.com/rss/search?q=%22Mark%20Craig%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 48280 2026-12-11 From 4 pounds at birth to St. John’s big man: Meet one of D-III’s top  <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV0JmUXU> ~ 2026-12-11 Five extra points: Vikings defense gets Kevin O’Connell off the hook f <https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHRaMGV> ~ 2026-12-10 RandBall: Vikings face Patriots amid one of their strangest QB seasons <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWd> ~ 2026-12-09 How the Vikings can build on Justin Jefferson’s big game against the P <https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdThlVVR> ~ 2026-12-08 Vikings defense tasked with slowing Patriots QB Tommy DeVito on short  <https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFJRcm5> ~ 2026-12-08 Vikings lose Andrew Van Ginkel to season-ending injury. Who steps up n <https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVdGbnA> ~ 2026-12-07 Five extra points: Kirk Cousins’ ‘beautiful’ throw in Vikings’ win had <https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWVSYnN> ~ 2026-12-05 This St. John’s QB just might have what it takes to be an NFL draft pr <https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDAwQ1B>",
+  "probe|https://news.google.com/rss/search?q=%22Chris%20Hine%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 1182 <?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"\"Chris Hine\" site:startribune.com w",
+  "probe|https://news.google.com/rss/search?q=%22Kent%20Youngblood%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 1192 <?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"\"Kent Youngblood\" site:startribune.",
+  "probe|https://news.google.com/rss/search?q=%22Randy%20Johnson%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 22674 2026-12-12 P.J. Fleck hires familiar face as Gophers quarterbacks coach to find n <https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNW85WTZ> ~ 2026-12-11 P.J. Fleck hires new Gophers offensive coordinator, turning spotlight  <https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0d5REx> ~ 2026-12-07 Gophers will meet UCF for first time in Cactus Bowl. But a rivalry alr <https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnQtdDB> ~ 2026-12-06 Gophers return to familiar bowl game thanks to Michigan and Ohio State <https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeXR4RDB> ~ 2026-11-28 Gophers, after crushing loss in regular-season finale, search for answ <https://news.google.com/rss/articles/CBMizwFBVV95cUxPRkM1elR> ~ 2026-11-30 Gophers’ 6-6 regular season could lead to new bowl game destination -  <https://news.google.com/rss/articles/CBMi1AFBVV95cUxPemkwX24> ~ 2026-11-30 With Drake Lindsey set to enter transfer portal, who could be Gophers’ <https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWFRibUR> ~ 2026-12-03 With recruits signed, Gophers switch focus to QB search, offensive coo <https://news.google.com/rss/articles/CBMizwFBVV95cUxQR3B4aVd>",
+  "probe|https://news.google.com/rss/search?q=%22Megan%20Ryan%22%20site%3Astartribune.com%20when%3A30d&hl=en-US&gl=US&ceid=US:en": "200 len 1182 <?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"\"Megan Ryan\" site:startribune.com w",
+  "probe|https://www.bing.com/news/search?q=site%3Astartribune.com%20Scoggins&format=rss": "200 len 8605 2026-12-10 Scoggins: Vikings escape with a third straight win, but concerning sig <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2026-12-06 Scoggins: The real Justin Jefferson is back, and Vikings have their al <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2026-12-03 Scoggins: Vikings defense uses noise as a weapon. This rule almost cha <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2026-12-12 Scoggins: Gophers wrestler Brett Swenson back on mat after stroke, bra <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2024-10-07 Football Across Minnesota: Why the Vikings’ victory Sunday was seven m <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2021-09-26 Confident and clicking, Kirk Cousins shows some swag — even without a  <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2026-12-02 Make girls flag football Minnesota’s next high school sport <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6> ~ 2026-12-11 Readers Write: Deportations, killing of Craig Bell, tobacco prices, ba <http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6>"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -376,6 +393,15 @@
  },
  "items": [
   {
+   "team": "lynx",
+   "src": "Lynx",
+   "url": "https://lynx.wnba.com/news/timberwolves-and-lynx-support-trinas-kids-for-holiday-gift-distribution-event",
+   "title": "Timberwolves and Lynx Support Trina's Kids for Holiday Gift Distribution Event",
+   "ts": "2026-12-15T20:19:28.000Z",
+   "desc": "",
+   "img": "https://cdn.wnba.com/sites/1611661324/2026/12/Trinas-Kids-261215.jpg"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader",
@@ -393,16 +419,6 @@
    "desc": "Perennial Sportswriter of the Year candidate Andy Greder joins me, to talk Loons (when I can be distracted from bothering him about Gopher sports, that is.)",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2-1.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "lynx",
-   "src": "Canis Hoopus",
-   "title": "Minnesota Lynx Announce 2027 Regular Season Schedule",
-   "url": "https://www.canishoopus.com/minnesota-lynx/73043/wnba-2027-schedule-release-olivia-miles",
-   "ts": "2026-12-15T18:00:00.000Z",
-   "desc": "Though we are still waiting for the calendar to flip to 2027, we’re already looking ahead to the year ahead and the historic WNBA season on the horizon for the Minnesota Lynx and the 14 other teams. The Minnesota Lynx and the rest of the WNBA announced their regular season schedules on Monday, outlining when […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2283939233.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Mitchell Hansen"
   },
   {
    "team": "wild",
@@ -1707,14 +1723,6 @@
    "by": "Jon Marthaler"
   },
   {
-   "team": "lynx",
-   "src": "Lynx",
-   "url": "https://lynx.wnba.com/news/lynx-roster-review-antonia-delaere",
-   "title": "Lynx Roster Review: Antonia Delaere",
-   "ts": "2026-11-09T15:30:05.000Z",
-   "desc": ""
-  },
-  {
    "team": "united",
    "src": "Pioneer Press",
    "title": "Loons beat San Jose but miss MLS Cup Playoffs",
@@ -2414,6 +2422,16 @@
    "desc": "WNBA leaders hit second-half wall in home loss to Los Angeles.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-NIA-0807.jpg?w=1400px&#038;strip=all",
    "by": "Mike Cook"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Weekly: Sprinting to the Finish Line",
+   "url": "https://www.canishoopus.com/minnesota-lynx/68201/wnba-recap-cheryl-reeve-trans-rights-napheesa-collier-dorka-juhasz",
+   "ts": "2026-08-03T13:00:00.000Z",
+   "desc": "Coming out of the WNBA All-Star break, Minnesota Lynx Head Coach Cheryl Reeve stated that the mindset of the team should be to sprint to the regular season finish line. That message reverberated with her players. There’s just over a quarter left of the regular season (13 games) and Minnesota comfortably ahead of the league […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/reevetranslives.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
   },
   {
    "team": "gophers",
