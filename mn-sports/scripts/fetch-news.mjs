@@ -218,6 +218,12 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
+  try { // TEMP probe: lynx.wnba.com/news structure
+    const r = await fetch("https://lynx.wnba.com/news", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
+    const h = await r.text();
+    const hrefs = [...new Set([...h.matchAll(/href=["']([^"']+)["']/gi)].map(m => m[1]))];
+    status["probe|lynx"] = `${r.status} ${r.url} len ${h.length} next:${/__NEXT_DATA__/.test(h)} ` + hrefs.filter(u => !/\.(css|js|png|svg|ico)/.test(u)).slice(0, 120).join(" ") + " ||| " + [...h.matchAll(/"(?:url|slug|link|permalink)":"([^"]{10,120})"/g)].map(m => m[1]).slice(0, 40).join(" ") + " ||| " + h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ").replace(/\s+/g, " ").slice(0, 1500);
+  } catch (e) { status["probe|lynx"] = "err " + e.message; }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
   if (same) return console.log("No changes");
