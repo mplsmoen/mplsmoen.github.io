@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-15T20:42:57.815Z",
+ "updated": "2026-12-15T20:43:53.212Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "gophers|The Daily Gopher": "ok 10",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "twins|The Athletic": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Yahoo Sports": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -45,9 +45,7 @@
   "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "pwhl|frost": "ok 27 games",
-  "probe|pwhl-scripts": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js https://code.jquery.com/jquery-3.5.1.min.js https://ajax.googleapis.com/ajax/libs/angularjs/1.5.11/angular.min.js https://ajax.googleapis.com/ajax/libs/angularjs/1.5.11/angular-route.min.js https://ajax.googleapis.com/ajax/libs/angularjs/1.5.11/angular-touch.min.js https://lscluster.hockeytech.com/statview-1.4.1/js/ht-libraries.r1.js https://lscluster.hockeytech.com/statview-1.4.1/js/ht-routes.r1.js https://lscluster.hockeytech.com/statview-1.4.1/js/ht-services.r1.js https://lscluster.hockeytech.com/statview-1.4.1/js/ht-controller.r1.js https://lscluster.hockeytech.com/statview-1.4.1/js/ht-directives.r1.js https://static.klaviyo.com/onsite/js/S2rSxq/klaviyo.js /assets/entries/entry-server-routing.CjWgGCLU.js",
-  "probe|pwhl-iframes": " ||| .5.11/angular-route.min.js\" ></script> <script src=\"https://ajax.googleapis.com/ajax/libs/angularjs/1.5.11/angular-touch.min.js\" ></script> <!—- Statview css --> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/stylesheet.r1.css\" rel=\"stylesheet\" /> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/flo-style.r1.css\" rel=\"stylesheet\" /> <link rel=\"preload\" as=\"style\" href=\"/styles/ht_overrides.css\" onload=\"this.rel='stylesheet'\" /> <noscript><link rel=\"stylesheet\" href=\"/styles/ht_overrides.css\" /></noscript> <!-- Base Paths @@ lar-route.min.js\" ></script> <script src=\"https://ajax.googleapis.com/ajax/libs/angularjs/1.5.11/angular-touch.min.js\" ></script> <!—- Statview css --> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/stylesheet.r1.css\" rel=\"stylesheet\" /> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/flo-style.r1.css\" rel=\"stylesheet\" /> <link rel=\"preload\" as=\"style\" href=\"/styles/ht_overrides.css\" onload=\"this.rel='stylesheet'\" /> <noscript><link rel=\"stylesheet\" href=\"/styles/ht_overrides.css\" /></noscript> <!-- Base Paths and Linki @@ angular-touch.min.js\" ></script> <!—- Statview css --> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/stylesheet.r1.css\" rel=\"stylesheet\" /> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/flo-style.r1.css\" rel=\"stylesheet\" /> <link rel=\"preload\" as=\"style\" href=\"/styles/ht_overrides.css\" onload=\"this.rel='stylesheet'\" /> <noscript><link rel=\"stylesheet\" href=\"/styles/ht_overrides.css\" /></noscript> <!-- Base Paths and Linking --> <!-- You can implement/manage link paths by changing the baseRoute in your configuration. -->  @@ uch.min.js\" ></script> <!—- Statview css --> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/stylesheet.r1.css\" rel=\"stylesheet\" /> <link href=\"https://lscluster.hockeytech.com/statview-1.4.1/css/flo-style.r1.css\" rel=\"stylesheet\" /> <link rel=\"preload\" as=\"style\" href=\"/styles/ht_overrides.css\" onload=\"this.rel='stylesheet'\" /> <noscript><link rel=\"stylesheet\" href=\"/styles/ht_overrides.css\" /></noscript> <!-- Base Paths and Linking --> <!-- You can implement/manage link paths by changing the baseRoute in your configuration. --> <base hr @@  the baseRoute in your configuration. --> <base href=\"/en/stats/\" /> <script type=\"text/javascript\"> var appKey = '446521baf8c38984'; var clientCode = 'pwhl'; var prodUrl = 'https://lscluster.hockeytech.com'; var baseRoute = '/en/stats/'; var html5ModeEnabled = true; var html5ModeRequireBase = false; var rewriteLinks = false; var lsp_stats = true; </script> <!-- Statview controller --> <script src=\"https://lscluster.hockeytech.com/statview-1.4.1/js/ht-libraries.r1.js\"></script> <script src=\"https://lscluster.hockeytech.com/statview-1.4.1/js/ht-rout @@ oute in your configuration. --> <base href=\"/en/stats/\" /> <script type=\"text/javascript\"> var appKey = '446521baf8c38984'; var clientCode = 'pwhl'; var prodUrl = 'https://lscluster.hockeytech.com'; var baseRoute = '/en/stats/'; var html5ModeEnabled = true; var html5ModeRequireBase = false; var rewriteLinks = false; var lsp_stats = true; </script> <!-- Statview controller --> <script src=\"https://lscluster.hockeytech.com/statview-1.4.1/js/ht-libraries.r1.js\"></script> <script src=\"https://lscluster.hockeytech.com/statview-1.4.1/js/ht-routes.r1.js\">",
-  "probe|pwhl-data": " ||| next:false"
+  "probe|ht-services": "200 len 424082 RL: firebaseUrl }); } } }; }]); app.factory('HockeyTechService', ['$http', '$location', '$rootScope', function ($http, $location, $rootScope) { return { getCJHLAffiliatedLeagues: function () { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=CJHLAffiliatedLeagues' + '&key=' + appKey + '&client_code=' + clientCode + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getSeasonsByLeagueId: function (leagueId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view= @@ ar promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getSeasonsByLeagueId: function (leagueId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=seasonsForLeague' + '&league=' + leagueId + '&key=' + appKey + '&client_code=' + clientCode + '&site_id=' + site_id + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.seasons; }); return promise; }, getGameTypes: function () {  @@  var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.seasons; }); return promise; }, getGameTypes: function () { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=getGameTypes' + '&key=' + appKey + '&client_code=' + clientCode + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getGameSettings: function (gameId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=getGameSettings' @@  var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getGameSettings: function (gameId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=getGameSettings' + '&key=' + appKey + '&client_code=' + clientCode + '&game_id=' + gameId + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getLeagueIdBySeasonId: function (seasonId) { var url = prodUrl + '/feed @@ r promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data; }); return promise; }, getLeagueIdBySeasonId: function (seasonId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=leagueForSeason' + '&season=' + seasonId + '&key=' + appKey + '&client_code=' + clientCode + '&site_id=' + site_id + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.league_id; }); return promise; }, getPlayoffSeasonsByLeagueId: functi @@ http({method: 'jsonp', url: url}) .then(function (response) { return response.data.league_id; }); return promise; }, getPlayoffSeasonsByLeagueId: function (leagueId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=playoffSeasonsForLeague' + '&league=' + leagueId + '&key=' + appKey + '&client_code=' + clientCode + '&site_id=' + site_id + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.seasons; }); return promise; }, getTeamsBySeasonId: functi @@ mise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.seasons; }); return promise; }, getTeamsBySeasonId: function (seasonId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=teamsForSeason' + '&season=' + seasonId + '&key=' + appKey + '&client_code=' + clientCode + '&site_id=' + site_id + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.teams; }); return promise; }, getTeamsBySeasonIdDivisionId: function @@ {method: 'jsonp', url: url}) .then(function (response) { return response.data.seasons; }); return promise; }, getTeamsBySeasonId: function (seasonId) { var url = prodUrl + '/feed/index.php?feed=statviewfeed&view=teamsForSeason' + '&season=' + seasonId + '&key=' + appKey + '&client_code=' + clientCode + '&site_id=' + site_id + '&callback=JSON_CALLBACK'; var promise = $http({method: 'jsonp', url: url}) .then(function (response) { return response.data.teams; }); return promise; }, getTeamsBySeasonIdDivisionId: function (seasonId, d"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -2669,7 +2667,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -2679,7 +2677,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
