@@ -320,12 +320,15 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  { // TEMP probe 6: how the PWHL stats page's own script requests standings
+  { // TEMP probe 8: server-rendered standings on PWHL pages, or Wikipedia
     const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
-    try { const r = await fetch("https://lscluster.hockeytech.com/statview-1.4.1/js/ht-controller.r1.js", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
-      const ctx = rx => [...h.matchAll(rx)].slice(0, 8).map(m => h.slice(Math.max(0, m.index - 300), m.index + 500).replace(/\s+/g, " ")).join(" @@ ");
-      status["probe|ht-services"] = `${r.status} len ${h.length} ` + [...new Set([...h.matchAll(/view=([A-Za-z]+)/g)].map(m => m[1]))].join(",") + " ||| " + ctx(/groupTeamsBy|view=teams/g).slice(0, 7000);
-    } catch (e) { status["probe|ht"] = "err " + e.message; }
+    for (const u of ["https://www.thepwhl.com/en", "https://www.thepwhl.com/en/teams/minnesota-frost", "https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season"]) {
+      try { const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
+        const t = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ");
+        const i = t.search(/Standings/);
+        status["probe|" + u] = `${r.status} len ${h.length} tables ${(h.match(/<table/g) || []).length} ` + (i >= 0 ? t.slice(i, i + 3000).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ") : "no Standings");
+      } catch (e) { status["probe|" + u] = "err " + e.message; }
+    }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
