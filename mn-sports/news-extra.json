@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15T17:54:08.162Z",
+ "updated": "2026-12-15T19:09:20.771Z",
  "status": {
   "gophers|The Daily Gopher": "ok 10",
-  "wild|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "twins|Pioneer Press": "error: HTTP 403",
+  "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "lynx|Pioneer Press": "error: HTTP 403",
   "gophers|Pioneer Press": "error: HTTP 403",
-  "vikings|Pioneer Press": "error: HTTP 403",
+  "united|Pioneer Press": "error: HTTP 403",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "frost|Pioneer Press": "error: /sports/pwhl/minnesota-frost/feed/ HTTP 403; /sports/minnesota-frost/feed/ HTTP 403; /tag/minnesota-frost/feed/ HTTP 403; /sports/pwhl/feed/ HTTP 403",
-  "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
   "united|Yahoo Sports": "ok 15",
   "pwhl|frost": "ok 27 games"
@@ -362,6 +362,25 @@
   ]
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild sign Arthur Kaliyev to 2-way contract, adding scoring depth with reigning AHL goals leader",
+   "url": "https://www.nytimes.com/athletic/7865905/2026/12/15/wild-sign-arthur-kaliyev/",
+   "ts": "2026-12-15T18:41:51.000Z",
+   "desc": "Kaliyev, 25, has scored 38 goals and 76 points in 204 NHL games across six seasons with the Kings, Rangers and Senators.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15132252/GettyImages-2193183129-scaled-e1797360568508.jpg"
+  },
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 14: Delighted / Terrified, with Andy Greder",
+   "url": "https://www.jonmarthaler.com/episode-14-delighted-terrified-with-andy-greder/",
+   "ts": "2026-12-15T18:08:56.000Z",
+   "desc": "Perennial Sportswriter of the Year candidate Andy Greder joins me, to talk Loons (when I can be distracted from bothering him about Gopher sports, that is.)",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2-1.jpg",
+   "by": "Jon Marthaler"
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -781,15 +800,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest bracket projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/",
-   "ts": "2026-12-06T10:30:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161706/NHL_PlayoffProj_BracketPromo.jpg"
-  },
-  {
    "team": "frost",
    "src": "Pioneer Press",
    "title": "Frost win PWHL season opener at San Jose",
@@ -1168,16 +1178,6 @@
    "ts": "2026-11-08T02:15:00.000Z",
    "desc": "Minnesota United did its part to make the MLS Cup Playoffs over the past three weeks, but the club’s poor performances from May to late September ultimately kept it out of the postseason. A 3-1 win Saturday over San Jose at Allianz Field gave the Loons nine points out of nine when they needed them most at the end of the season, but only nine of a possible 48 points from May to end of September ...",
    "img": "https://s.yimg.com/lo/mysterio/api/24554bd99c470b483aaa92c1ac1c4ff9ee2f42e31b5540531f219baa3a04dc6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpioneer-press-st-paul-minn%2F4162b80994805a5458d08aa964257c45.jpg"
-  },
-  {
-   "team": "united",
-   "src": "Jon Marthaler",
-   "title": "Episode 9: Decision Day",
-   "url": "https://www.jonmarthaler.com/episode-9-decision-day/",
-   "ts": "2026-11-06T23:19:02.000Z",
-   "desc": "The Loons head into what feels like a playoff game, even if it's not in the postseason.",
-   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261028-MNUFCvsSKC-6259-X2.jpg",
-   "by": "Jon Marthaler"
   },
   {
    "team": "united",
