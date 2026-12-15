@@ -24,6 +24,13 @@ const FEEDS = [
   {team: "frost", src: "PWHL", match: /\b(frost|minnesota)\b/i,
     urls: ["https://www.thepwhl.com/en/teams/minnesota-frost/news", "https://www.thepwhl.com/en/teams/minnesota-frost", "https://www.thepwhl.com/en/news"],
     page: (h, prev, url) => linkedArticles(h, prev, url, /href=["']((?:https:\/\/www\.thepwhl\.com)?\/en\/news\/[^"'?#]+)["']/gi, "PWHL")},
+  // Canis Hoopus (SB Nation): the user gave the Wolves and Lynx section pages; feeds tried first, then the page itself
+  {team: "timberwolves", src: "Canis Hoopus", match: /\b(timberwolves|wolves|minnesota|edwards|gobert|randle|mcdaniels|reid|finch)\b/i,
+    urls: ["https://www.canishoopus.com/rss/timberwolves-news/index.xml", "https://www.canishoopus.com/timberwolves-news/rss/index.xml", "https://www.canishoopus.com/rss/index.xml", {url: "https://www.canishoopus.com/timberwolves-news", page: articlesOnPage}]},
+  {team: "lynx", src: "Canis Hoopus", match: /\blynx\b/i,
+    urls: ["https://www.canishoopus.com/rss/lynx-news/index.xml", "https://www.canishoopus.com/lynx-news/rss/index.xml", "https://www.canishoopus.com/rss/index.xml", {url: "https://www.canishoopus.com/lynx-news", page: articlesOnPage}]},
+  // Lynx official site (no RSS): the news page the user gave, read from its embedded post data
+  {team: "lynx", src: "Lynx", urls: [{url: "https://lynx.wnba.com/news", page: wnbaNews}]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -64,6 +71,28 @@ export function articleMeta(html) {
   const img = meta("og:image"), desc = meta("og:description") || meta("description");
   return {title: dec(title), ts: isNaN(d) ? null : d.toISOString(), desc: desc.length > 400 ? desc.slice(0, 400) : desc, ...(/^https:\/\//.test(img) ? {img} : {})};
 }
+// Any listing page: same-site links whose last path part is a long slug (article-like), each opened once for its meta
+function articlesOnPage(html, prev, url, src) {
+  const host = new URL(url).host.replace(/\./g, "\\.");
+  return linkedArticles(html, prev, url, new RegExp(`href=["']((?:https://${host})?/[^"'?#]*?[a-z0-9]+(?:-[a-z0-9]+){3,}/?)["']`, "gi"), src);
+}
+// WNBA team sites (Next.js) have no feed and no dates in article meta; the news page's embedded data holds each post:
+// "title", "permalink", "date", "featuredImage", "excerpt". Read posts around each /news/ permalink.
+function wnbaNews(html, prev, url) {
+  const t = html.replace(/\\"/g, '"').replace(/\\u0026/g, "&"), base = new URL(url).origin;
+  const rx = new RegExp(`"permalink":"(${base.replace(/\./g, "\\.")}/news/[^"]+)"`, "g"), hits = [...t.matchAll(rx)], seen = new Set(), out = [];
+  hits.forEach((m, k) => {
+    const u = m[1]; if (seen.has(u)) return; seen.add(u);
+    const before = t.slice(Math.max(hits[k - 1] ? hits[k - 1].index + hits[k - 1][0].length : 0, m.index - 1500), m.index);
+    const after = t.slice(m.index, hits[k + 1] ? hits[k + 1].index : m.index + 3000);
+    const titles = [...before.matchAll(/"title":"((?:[^"\\]|\\.)*)"/g)];
+    const get = k => (after.match(new RegExp(`"${k}":"((?:[^"\\\\]|\\\\.)*)"`)) || [])[1] || "";
+    const title = titles.length ? titles[titles.length - 1][1] : "", d = new Date(get("date")), img = get("featuredImage");
+    if (!title || isNaN(d)) return;
+    out.push({url: u, title: unshout(dec(title)), ts: d.toISOString(), desc: dec(get("excerpt").replace(/<[^>]+>/g, "")).slice(0, 400), ...(/^https:\/\//.test(img) ? {img} : {})});
+  });
+  return out;
+}
 function yahooTeamPage(html, prev, url) {
   return linkedArticles(html, prev, url, /href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi, "Yahoo Sports");
 }
@@ -84,7 +113,7 @@ export function unshout(t) {
 async function linkedArticles(html, prev, pageUrl, rx, src) {
   const origin = new URL(pageUrl).origin;
   const links = [...new Set([...html.matchAll(rx)].map(m => m[1].startsWith("/") ? origin + m[1] : m[1]))]
-    .filter(u => !/\/en\/news\/?$/.test(u)).slice(0, 20);
+    .filter(u => !/\/en\/news\/?$/.test(u) && u.replace(/\/$/, "") !== pageUrl.replace(/\/$/, "")).slice(0, 25);
   const old = new Map((prev.items || []).filter(i => i.src === src).map(i => [i.url, i]));
   const out = await Promise.all(links.map(async url => {
     if (old.has(url)) { const {team, src, ...i} = old.get(url); return {...i, title: unshout(i.title)}; }
@@ -162,12 +191,13 @@ async function main() {
     const key = `${f.team}|${f.src}`;
     try {
       let list = [], note = "", errs = [];
-      for (const url of f.urls || [f.url]) { // several urls = try each until one gives stories
+      for (const entry of f.urls || [f.url]) { // several urls = try each until one gives stories; an entry may be {url, page}
+        const url = entry.url || entry, page = entry.page || (entry.url ? null : f.page);
         try {
           const r = await fetch(url, {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)", accept: "application/rss+xml, application/xml, text/xml, */*"}, signal: AbortSignal.timeout(20000)});
           if (!r.ok) throw new Error("HTTP " + r.status);
           const txt = await r.text();
-          list = f.page ? await f.page(txt, prev, url) : parseFeed(txt);
+          list = page ? await page(txt, prev, url, f.src) : parseFeed(txt);
           const n0 = list.length;
           if (f.match) list = list.filter(i => f.match.test(i.title + " " + i.desc + " " + i.url.replace(/[-_/]/g, " ")));
           if (!list.length) throw new Error(n0 ? `none of ${n0} matched` : "no items found");
