@@ -29,8 +29,8 @@ const FEEDS = [
     urls: ["https://www.canishoopus.com/rss/timberwolves-news/index.xml", "https://www.canishoopus.com/timberwolves-news/rss/index.xml", "https://www.canishoopus.com/rss/index.xml", {url: "https://www.canishoopus.com/timberwolves-news", page: articlesOnPage}]},
   {team: "lynx", src: "Canis Hoopus", match: /\blynx\b/i,
     urls: ["https://www.canishoopus.com/rss/lynx-news/index.xml", "https://www.canishoopus.com/lynx-news/rss/index.xml", "https://www.canishoopus.com/rss/index.xml", {url: "https://www.canishoopus.com/lynx-news", page: articlesOnPage}]},
-  // Lynx official site: feed guesses, then the news page the user gave
-  {team: "lynx", src: "Lynx", urls: ["https://lynx.wnba.com/feed/", "https://lynx.wnba.com/news/feed/", {url: "https://lynx.wnba.com/news", page: articlesOnPage}]},
+  // Lynx official site (no RSS): the news page the user gave, read from its embedded post data
+  {team: "lynx", src: "Lynx", urls: [{url: "https://lynx.wnba.com/news", page: wnbaNews}]},
   {team: "gophers", src: "The Daily Gopher", url: "https://www.thedailygopher.com/rss/index.xml"}, // if this fails, try /rss/current
   // Pioneer Press addresses below are best guesses: check the Actions log and fix any that fail.
   ...[["vikings", "nfl/minnesota-vikings"], ["timberwolves", "nba/minnesota-timberwolves"], ["twins", "mlb/minnesota-twins"],
@@ -75,6 +75,23 @@ export function articleMeta(html) {
 function articlesOnPage(html, prev, url, src) {
   const host = new URL(url).host.replace(/\./g, "\\.");
   return linkedArticles(html, prev, url, new RegExp(`href=["']((?:https://${host})?/[^"'?#]*?[a-z0-9]+(?:-[a-z0-9]+){3,}/?)["']`, "gi"), src);
+}
+// WNBA team sites (Next.js) have no feed and no dates in article meta; the news page's embedded data holds each post:
+// "title", "permalink", "date", "featuredImage", "excerpt". Read posts around each /news/ permalink.
+function wnbaNews(html, prev, url) {
+  const t = html.replace(/\\"/g, '"').replace(/\\u0026/g, "&"), base = new URL(url).origin;
+  const rx = new RegExp(`"permalink":"(${base.replace(/\./g, "\\.")}/news/[^"]+)"`, "g"), hits = [...t.matchAll(rx)], seen = new Set(), out = [];
+  hits.forEach((m, k) => {
+    const u = m[1]; if (seen.has(u)) return; seen.add(u);
+    const before = t.slice(Math.max(hits[k - 1] ? hits[k - 1].index + hits[k - 1][0].length : 0, m.index - 1500), m.index);
+    const after = t.slice(m.index, hits[k + 1] ? hits[k + 1].index : m.index + 3000);
+    const titles = [...before.matchAll(/"title":"((?:[^"\\]|\\.)*)"/g)];
+    const get = k => (after.match(new RegExp(`"${k}":"((?:[^"\\\\]|\\\\.)*)"`)) || [])[1] || "";
+    const title = titles.length ? titles[titles.length - 1][1] : "", d = new Date(get("date")), img = get("featuredImage");
+    if (!title || isNaN(d)) return;
+    out.push({url: u, title: unshout(dec(title)), ts: d.toISOString(), desc: dec(get("excerpt").replace(/<[^>]+>/g, "")).slice(0, 400), ...(/^https:\/\//.test(img) ? {img} : {})});
+  });
+  return out;
 }
 function yahooTeamPage(html, prev, url) {
   return linkedArticles(html, prev, url, /href=["']((?:https:\/\/sports\.yahoo\.com)?\/(?:[a-z-]+\/)*articles\/[^"'?#]+\.html)["']/gi, "Yahoo Sports");
@@ -218,12 +235,6 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  try { // TEMP probe: lynx.wnba.com/news structure
-    const r = await fetch("https://lynx.wnba.com/news/lynx-roster-review-olivia-miles", {headers: {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"}, signal: AbortSignal.timeout(20000)});
-    const h = await r.text();
-    const hrefs = [...new Set([...h.matchAll(/href=["']([^"']+)["']/gi)].map(m => m[1]))];
-    status["probe|lynx"] = [...h.matchAll(/.{0,120}(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}, 20\d\d|20\d\d-\d\d-\d\dT\d\d:\d\d|[Dd]ate\\?"|featured_?[Ii]mage|"image\\?").{0,160}/g)].map(m => m[0]).slice(0, 25).join(" @@ ") + " ||| " + [...h.matchAll(/<meta[^>]*>|<time[^>]*>|"date[A-Za-z]*"\s*:\s*"[^"]*"|class="[^"]*date[^"]*"[^>]*>[^<]{0,60}/gi)].map(m => m[0]).slice(0, 60).join(" ") + " ||| " + `${r.status} ${r.url} len ${h.length} next:${/__NEXT_DATA__/.test(h)} ` + hrefs.filter(u => !/\.(css|js|png|svg|ico)/.test(u)).slice(0, 120).join(" ") + " ||| " + [...h.matchAll(/"(?:url|slug|link|permalink)":"([^"]{10,120})"/g)].map(m => m[1]).slice(0, 40).join(" ") + " ||| " + h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ").replace(/\s+/g, " ").slice(0, 1500);
-  } catch (e) { status["probe|lynx"] = "err " + e.message; }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
   if (same) return console.log("No changes");
