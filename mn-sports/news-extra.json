@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-15T20:48:44.207Z",
+ "updated": "2026-12-15T20:50:13.735Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "twins|The Athletic": "ok 15",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "timberwolves|The Athletic": "ok 15",
+  "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "gophers|The Daily Gopher": "ok 10",
   "united|Yahoo Sports": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -45,9 +45,7 @@
   "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "pwhl|frost": "ok 27 games",
-  "probe|wiki Overall_Standings": "Pos Team v t e Pld W OTW OTL L GF GA GD Pts | 1 Montreal Victoire 2 2 0 0 0 5 0 +5 6 | 2 Vancouver Goldeneyes 2 2 0 0 0 5 2 +3 6 | 3 Seattle Torrent 3 2 0 0 1 12 5 +7 6 | 4 Toronto Sceptres 3 1 1 1 0 14 6 +8 6 | 5 Vegas Vanguards 3 1 1 0 1 7 7 0 5 | 6 Boston Fleet 3 1 1 0 1 7 6 +1 5 | 7 Detroit Clutch 2 1 0 1 0 7 7 0 4 | 8 Minnesota Frost 3 1 0 0 2 5 8 − 3 3 | 9 New York Sirens 2 1 0 0 1 5 4 +1 3 | 10 Ottawa Charge 3 0 1 1 1 7 9 − 2 3 | 11 Hamilton Havoc 3 0 0 1 2 4 14 − 10 1 | 12 San Jose Sea Lions 3 0 0 0 3 2 12 − 10 0 ||| Updated to match(es) played on December 13, 2026. Source: ",
-  "probe|wiki Western_Conference_Standings": "Pos Team v t e Pld W OTW OTL L GF GA GD Pts | 1 Vancouver Goldeneyes 2 2 0 0 0 5 2 +3 6 | 2 Seattle Torrent 3 2 0 0 1 12 5 +7 6 | 3 Vegas Vanguards 3 1 1 0 1 7 7 0 5 | 4 Detroit Clutch 2 1 0 1 0 7 7 0 4 | 5 Minnesota Frost 3 1 0 0 2 5 8 − 3 3 | 6 San Jose Sea Lions 3 0 0 0 3 2 12 − 10 0 ||| Updated to match(es) played on December 13, 2026. Source: ",
-  "probe|wiki-rev": "This page was last edited on 15 December 2026, at 00:55"
+  "pwhl|standings": "ok 2026-27, updated December 13, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -390,7 +388,306 @@
     ],
     "u": "https://www.thepwhl.com/en/stats/game-center/538"
    }
-  ]
+  ],
+  "standings": {
+   "src": "Wikipedia",
+   "upd": "December 13, 2026",
+   "overall": [
+    {
+     "pos": 1,
+     "t": "Montréal Victoire",
+     "gp": 2,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 0,
+     "gf": 5,
+     "ga": 0,
+     "pts": 6
+    },
+    {
+     "pos": 2,
+     "t": "Vancouver Goldeneyes",
+     "gp": 2,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 0,
+     "gf": 5,
+     "ga": 2,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "t": "Seattle Torrent",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 12,
+     "ga": 5,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "t": "Toronto Sceptres",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 1,
+     "l": 0,
+     "gf": 14,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "pos": 5,
+     "t": "Vegas Vanguards",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 7,
+     "pts": 5
+    },
+    {
+     "pos": 6,
+     "t": "Boston Fleet",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 5
+    },
+    {
+     "pos": 7,
+     "t": "Detroit Clutch",
+     "gp": 2,
+     "w": 1,
+     "otw": 0,
+     "otl": 1,
+     "l": 0,
+     "gf": 7,
+     "ga": 7,
+     "pts": 4
+    },
+    {
+     "pos": 8,
+     "t": "Minnesota Frost",
+     "gp": 1,
+     "w": 0,
+     "otw": 0,
+     "otl": 2,
+     "l": 5,
+     "gf": 8,
+     "ga": null,
+     "pts": 3
+    },
+    {
+     "pos": 9,
+     "t": "New York Sirens",
+     "gp": 2,
+     "w": 1,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "pts": 3
+    },
+    {
+     "pos": 10,
+     "t": "Ottawa Charge",
+     "gp": 0,
+     "w": 1,
+     "otw": 1,
+     "otl": 1,
+     "l": 7,
+     "gf": 9,
+     "ga": null,
+     "pts": 3
+    },
+    {
+     "pos": 11,
+     "t": "Hamilton Havoc",
+     "gp": 0,
+     "w": 0,
+     "otw": 1,
+     "otl": 2,
+     "l": 4,
+     "gf": 14,
+     "ga": null,
+     "pts": 1
+    },
+    {
+     "pos": 12,
+     "t": "San Jose Sea Lions",
+     "gp": 0,
+     "w": 0,
+     "otw": 0,
+     "otl": 3,
+     "l": 2,
+     "gf": 12,
+     "ga": null,
+     "pts": 0
+    }
+   ],
+   "west": [
+    {
+     "pos": 1,
+     "t": "Vancouver Goldeneyes",
+     "gp": 2,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 0,
+     "gf": 5,
+     "ga": 2,
+     "pts": 6
+    },
+    {
+     "pos": 2,
+     "t": "Seattle Torrent",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 12,
+     "ga": 5,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "t": "Vegas Vanguards",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 7,
+     "pts": 5
+    },
+    {
+     "pos": 4,
+     "t": "Detroit Clutch",
+     "gp": 2,
+     "w": 1,
+     "otw": 0,
+     "otl": 1,
+     "l": 0,
+     "gf": 7,
+     "ga": 7,
+     "pts": 4
+    },
+    {
+     "pos": 5,
+     "t": "Minnesota Frost",
+     "gp": 1,
+     "w": 0,
+     "otw": 0,
+     "otl": 2,
+     "l": 5,
+     "gf": 8,
+     "ga": null,
+     "pts": 3
+    },
+    {
+     "pos": 6,
+     "t": "San Jose Sea Lions",
+     "gp": 0,
+     "w": 0,
+     "otw": 0,
+     "otl": 3,
+     "l": 2,
+     "gf": 12,
+     "ga": null,
+     "pts": 0
+    }
+   ],
+   "east": [
+    {
+     "pos": 1,
+     "t": "Montréal Victoire",
+     "gp": 2,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 0,
+     "gf": 5,
+     "ga": 0,
+     "pts": 6
+    },
+    {
+     "pos": 2,
+     "t": "Toronto Sceptres",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 1,
+     "l": 0,
+     "gf": 14,
+     "ga": 6,
+     "pts": 6
+    },
+    {
+     "pos": 3,
+     "t": "Boston Fleet",
+     "gp": 3,
+     "w": 1,
+     "otw": 1,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "pts": 5
+    },
+    {
+     "pos": 4,
+     "t": "New York Sirens",
+     "gp": 2,
+     "w": 1,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "pts": 3
+    },
+    {
+     "pos": 5,
+     "t": "Ottawa Charge",
+     "gp": 0,
+     "w": 1,
+     "otw": 1,
+     "otl": 1,
+     "l": 7,
+     "gf": 9,
+     "ga": null,
+     "pts": 3
+    },
+    {
+     "pos": 6,
+     "t": "Hamilton Havoc",
+     "gp": 0,
+     "w": 0,
+     "otw": 1,
+     "otl": 2,
+     "l": 5,
+     "gf": 14,
+     "ga": null,
+     "pts": 1
+    }
+   ],
+   "u": "https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season"
+  }
  },
  "items": [
   {
@@ -687,7 +984,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -697,7 +994,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -726,7 +1023,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -736,7 +1033,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -772,7 +1069,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -782,7 +1079,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -967,7 +1264,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gopher Women Return Home for Final Non-Conference Run",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42166/gopher-womensbasketball-northern-iowa-the-barn",
    "ts": "2026-12-09T16:30:00.000Z",
@@ -977,7 +1274,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women Return Home for Final Non-Conference Run",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42166/gopher-womensbasketball-northern-iowa-the-barn",
    "ts": "2026-12-09T16:30:00.000Z",
