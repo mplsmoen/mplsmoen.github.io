@@ -324,7 +324,7 @@ async function main() {
     const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
     try { const r = await fetch("https://lscluster.hockeytech.com/statview-1.4.1/js/ht-services.r1.js", {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text();
       const ctx = rx => [...h.matchAll(rx)].slice(0, 8).map(m => h.slice(Math.max(0, m.index - 300), m.index + 500).replace(/\s+/g, " ")).join(" @@ ");
-      status["probe|ht-services"] = `${r.status} len ${h.length} ` + ctx(/standings|view=teams|groupTeamsBy|statviewfeed|bootstrap/gi).slice(0, 6000);
+      status["probe|ht-services"] = `${r.status} len ${h.length} ` + ctx(/getStandings|view=teams&|groupTeamsBy|view=bootstrap/g).slice(0, 7000);
     } catch (e) { status["probe|ht"] = "err " + e.message; }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
