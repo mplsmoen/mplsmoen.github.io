@@ -240,17 +240,17 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
-  { // TEMP probe: Star Tribune feeds, Daily Gopher sections
+  { // TEMP probe 2
     const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
     const P = async u => { try { const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text(); return {r, h}; } catch (e) { return {r: {status: e.message, url: u}, h: ""}; } };
-    for (const u of ["https://www.startribune.com/sports/rss", "https://www.startribune.com/rss/sports", "https://www.startribune.com/sports/feed", "https://www.startribune.com/rss/?sf=1&s=/sports", "https://www.startribune.com/sports", "https://www.startribune.com/sports/vikings", "https://www.startribune.com/rss", "https://www.startribune.com/feed", "https://www.startribune.com/sitemap.xml", "https://www.startribune.com/news-sitemap.xml"]) {
-      const {r, h} = await P(u);
-      status["probe|" + u] = `${r.status} ${r.url} len ${h.length} items ${(h.match(/<item[\s>]/g) || []).length} ` + [...new Set([...h.matchAll(/(?:href=["']|<loc>)((?:https:\/\/www\.startribune\.com)?\/[^"'<]{8,})/g)].map(m => m[1]))].slice(0, 40).join(" ") + " ||| " + h.slice(0, 300).replace(/\s+/g, " ");
+    const T = h => parseFeed(h).map(i => i.ts.slice(5, 16) + " " + i.title.slice(0, 60) + " <" + i.url.replace("https://www.startribune.com", "").slice(0, 50) + ">").join(" ~ ");
+    for (const u of ["https://www.startribune.com/rss", "https://www.startribune.com/rss?sf=1&s=/sports", "https://www.startribune.com/rss?s=/sports/vikings", "https://www.startribune.com/rss?sf=1&s=/sports/vikings", "https://www.startribune.com/rss?section=sports", "https://www.startribune.com/rss/sports/vikings", "https://www.startribune.com/rss?s=sports"]) {
+      const {r, h} = await P(u); status["probe|" + u] = `${r.status} ` + T(h).slice(0, 1600);
     }
     const {r, h} = await P("https://www.thedailygopher.com/");
-    status["probe|dg"] = `${r.status} ` + [...new Set([...h.matchAll(/href=["']([^"']*(?:hockey|basketball|bball|feed|rss)[^"']*)["']/gi)].map(m => m[1]))].slice(0, 60).join(" ");
-    for (const u of ["https://www.thedailygopher.com/rss/minnesota-gophers-hockey/index.xml", "https://www.thedailygopher.com/rss/minnesota-gophers-basketball/index.xml", "https://www.thedailygopher.com/rss/gopher-hockey/index.xml", "https://www.thedailygopher.com/rss/gopher-basketball/index.xml"]) {
-      const x = await P(u); status["probe|" + u] = `${x.r.status} items ${(x.h.match(/<item[\s>]/g) || []).length}`;
+    status["probe|dg"] = [...new Set([...h.matchAll(/href=["'](?:https?:\/\/www\.thedailygopher\.com)?\/([a-z0-9-]+)\/?["']/gi)].map(m => m[1]))].join(" ");
+    for (const sec of ["minnesota-gophers-mens-basketball", "minnesota-hockey-men", "minnesota-hockey-women", "womens-college-basketball-content", "minnesota-basketball-recruiting"]) for (const u of [`https://www.thedailygopher.com/rss/${sec}/index.xml`, `https://www.thedailygopher.com/${sec}/rss/index.xml`, `https://www.thedailygopher.com/${sec}/feed`]) {
+      const x = await P(u); status["probe|" + u] = `${x.r.status} ` + T(x.h).slice(0, 300);
     }
   }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
