@@ -287,6 +287,16 @@ async function main() {
   let frost = prev.frost || null;
   try { frost = await fetchPwhl(PWHL_URL); status["pwhl|frost"] = "ok " + frost.games.length + " games"; }
   catch (e) { status["pwhl|frost"] = "error: " + e.message; }
+  { // TEMP probe 3: Star Tribune columnists
+    const UA = {"user-agent": "Mozilla/5.0 (compatible; mn-sports-headlines/1.0)"};
+    const P = async u => { try { const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(20000)}); const h = await r.text(); return {r, h}; } catch (e) { return {r: {status: e.message, url: u}, h: ""}; } };
+    const T = h => parseFeed(h).slice(0, 8).map(i => i.ts.slice(0, 10) + " " + i.title.slice(0, 70) + " <" + i.url.slice(0, 60) + ">").join(" ~ ");
+    const S = "https://www.startribune.com";
+    const urls = [S + "/author/chip-scoggins", S + "/chip-scoggins", S + "/rss?author=chip-scoggins", S + "/author/chip-scoggins/rss", S + "/sports/columnists", S + "/columnists",
+      ...["Chip Scoggins", "Patrick Reusse", "Jim Souhan", "La Velle E. Neal III", "Michael Rand", "Mark Craig", "Chris Hine", "Kent Youngblood", "Randy Johnson", "Megan Ryan"].map(n => `https://news.google.com/rss/search?q=${encodeURIComponent(`"${n}" site:startribune.com when:30d`)}&hl=en-US&gl=US&ceid=US:en`),
+      `https://www.bing.com/news/search?q=${encodeURIComponent("site:startribune.com Scoggins")}&format=rss`];
+    for (const u of urls) { const {r, h} = await P(u); status["probe|" + u.slice(0, 140)] = `${r.status} len ${h.length} ${/Vercel Security Checkpoint/.test(h) ? "CHECKPOINT " : ""}` + (T(h) || h.slice(0, 200).replace(/\s+/g, " ")).slice(0, 1200); }
+  }
   items.sort((a, b) => b.ts.localeCompare(a.ts));
   const same = JSON.stringify({items, status, frost}) === JSON.stringify({items: prev.items, status: prev.status, frost: prev.frost});
   if (same) return console.log("No changes");
