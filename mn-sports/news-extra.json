@@ -1,25 +1,26 @@
 {
- "updated": "2026-12-15T19:41:06.960Z",
+ "updated": "2026-12-15T19:41:55.161Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "vikings|Pioneer Press": "error: HTTP 403",
   "timberwolves|Pioneer Press": "error: HTTP 403",
-  "wild|Pioneer Press": "error: HTTP 403",
   "twins|Pioneer Press": "error: HTTP 403",
-  "lynx|Pioneer Press": "error: HTTP 403",
-  "united|Pioneer Press": "error: HTTP 403",
-  "gophers|Pioneer Press": "error: HTTP 403",
+  "wild|Pioneer Press": "error: HTTP 403",
   "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "wild|The Athletic": "ok 15",
+  "united|Pioneer Press": "error: HTTP 403",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "lynx|Pioneer Press": "error: HTTP 403",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Pioneer Press": "error: HTTP 403",
+  "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Lynx": "error: /feed/ HTTP 404; /news/feed/ HTTP 404; /news no items found",
-  "pwhl|frost": "ok 27 games"
+  "pwhl|frost": "ok 27 games",
+  "probe|lynx": "200 https://lynx.wnba.com/news len 405176 next:false https://cdn.wnba.com/sites/1611661324/2026/12/LY27-MKTG-ScheduleRelease_AppCard_1920x1080_Final.jpg?im=AspectCrop=(16, 9),xPosition=.5,yPosition=.5 /images/placeholder_16x9.jpg https://lynx.wnba.com/news https://lynx.wnba.com https://lynx.wnba.com/tickets https://lynx.wnba.com/memberships https://lynx.wnba.com/groups https://lynx.wnba.com/premium https://map.3ddigitalvenue.com/lynx-3d-enhanced https://events.wolveslynx.com/members-only https://tickets.lynxbasketball.com/auth/sign-in https://lynx.wnba.com/roster/ https://lynx.wnba.com/roster https://www.wnba.com/standings https://stats.wnba.com/team/1611661324/players-traditional/ https://stats.wnba.com/team/1611661324/advanced/ https://lynx.wnba.com/basketball-operations https://lynx.wnba.com/communications https://lynx.wnba.com/game-notes https://lynx.wnba.com/schedule https://lynx.wnba.com/schedule?season=2027&amp;month=all&amp;location=all&amp;opponent=all https://lynx.wnba.com/schedule/download https://cdn.wolveslynx.com/lynx/calendar/LY27_Calendar_Full_Final.pdf https://lynx.wnba.com/broadcast https://lynx.wnba.com/broadcast-partners https://lynx.wnba.com/videos https://www.lynxteamstore.com/en/ https://www.lynxteamstore.com/en/minnesota-lynx-new-arrivals/t-47210132+c-09121020+z-88-1810385095 https://www.lynxteamstore.com/en/minnesota-lynx-jerseys/t-14871265+d-7805394183+z-95-2286069694 https://www.lynxteamstore.com/en/minnesota-lynx-t-shirts/t-14652376+d-9094528088+z-98-4016694883 https://www.lynxteamstore.com/en/minnesota-lynx-hats/t-36768998+d-2349178140+z-8-2685847509 https://www.lynxteamstore.com/en/minnesota-lynx-kids/t-36325698+ga-58+z-979910-4279441781 https://www.lynxteamstore.com/en/minnesota-lynx-accessories/t-36328965+d-1216051896+z-91-1684501872 https://lynx.wnba.com/fans https://lynx.wnba.com/mobile-app https://lynx.wnba.com/fans/backgrounds-wallpapers http://lynxbasketball.com/community https://lynx.wnba.com/changemakers https://go.lynxbasketball.com/community/packtickets https://go.lynxbasketball.com/community/donations https://www.timberwolvesbasketballacademy.com/ https://cdn.wolveslynx.com/timberwolves/community/reports/2025-26.pdf https://www.targetcenter.com/ https://lynx.wnba.com/know-before-you-go https://lynx.wnba.com/directions https://www.targetcenter.com/events/all https://www.nba.com/timberwolves/careers https://go.lynxbasketball.com/entertainment # https://dream.wnba.com/ https://sky.wnba.com/ https://wings.wnba.com/ https://valkyries.wnba.com/ https://comets.wnba.com/ https://fever.wnba.com/ https://aces.wnba.com/ https://sparks.wnba.com/ https://lynx.wnba.com/ https://liberty.wnba.com/ https://mercury.wnba.com/ https://fire.wnba.com/ https://storm.wnba.com/ https://tempo.wnba.com/ https://mystics.wnba.com/ https://wnbacleveland.com/ https://www.wnba.com/leaguepass https://www.wnba.com/ https://lynx.wnba.com/news/minnesota-lynx-announce-2027-regular-season-schedule /news/category/news https://lynx.wnba.com/news/lynx-roster-review-olivia-miles https://lynx.wnba.com/news/lynx-roster-review-napheesa-collier-4 https://lynx.wnba.com/news/lynx-roster-review-kayla-mcbride-4 https://lynx.wnba.com/news/lynx-roster-review-courtney-williams-3 https://lynx.wnba.com/news/lynx-roster-review-natasha-howard https://lynx.wnba.com/news/lynx-roster-review-maya-caldwell https://lynx.wnba.com/news/112444 https://lynx.wnba.com/news/lynx-roster-review-dorka-juhasz-3 https://lynx.wnba.com/news/lynx-roster-review-antonia-delaere https://www.instagram.com/minnesotalynx/ https://www.tiktok.com/@minnesotalynx https://twitter.com/minnesotalynx https://www.youtube.com/minnesotalynx https://www.facebook.com/minnesotalynx https://stats.wnba.com/team/1611661324/?Season=2025 https://minnesotatimberwolves.formstack.com/forms/lynx_partnerships_inquiries https://go.lynxbasketball.com/tickets/single https://go.lynxbasketball.com/tickets/flex https://events.wolveslynx.com/membership https://go.lynxbasketball.com/promotions https://lynx.wnba.com/ticket-terms https://apps.apple.com/us/app/minnesota-lynx/id1113759270 https://play.google.com/store/apps/details?id=com.yinzcam.wnba.lynx&amp;amp;hl=en&amp;amp;pli=1 https://www.nba.com/privacy-policy https://www.nba.com/caprivacy https://www.nba.com/coprivacy https://www.nba.com/eeaukprivacy https://www.nba.com/brazilprivacy https://www.wnba.com/terms-of-use https://www.wnba.com/leaguepass/terms-of-use https://www.nba.com/accessibility https://www.nba.com/cookiepolicy https://www.wnba.com/leaguepass/ https://www.nba.com/ https://2kleague.nba.com/ https://bal.nba.com/ https://gleague.nba.com/ |||  |||  News - Minnesota Lynx - WNBA Tickets Memberships Group Tickets Suites &amp; Premium Experiences 3D Seat Viewer Members Only Fan Account Team Roster Standings Stats Advanced Stats Basketball Operations Communications 2026 Game Notes Schedule 2027 Schedule Schedule Download Printable Schedule Broadcast Info Broadcast Partners News &amp; Media Team News Videos &amp; Highlights Shop New Arrivals Jerseys Shirts Hats Kids Accessories Fans Mobile App Wallpapers Community Changemakers Pack Tickets Donation Requests Basketball Academy Annual Report Arena Target Center Know Before You Go Directions Upcoming Events Careers Entertainment Ticket Shop Atlanta Dream Chicago Sky Dallas Wings Golden State Valkyries Houston Comets Indiana Fever Las Vegas Aces Los Angeles Sparks Minnesota Lynx New York Liberty Phoenix Mercury Portland Fire Seattle Storm Toronto Tempo Washington Mystics Tipping off soon 2028 Cleveland Sirens League Pass WNBA Tickets Caret Down Tickets Memberships Group Tickets Suites &amp; Premium Experiences 3D Seat Viewer Members Only Fan Account Team Caret Down Team Roster Standings Stats Advanced Stats Basketball Operations Communications 2026 Game Notes Schedule Caret Down Schedule 2027 Schedule Schedule Download Printable Schedule Broadcast Info Broadcast Partners News &amp; Media Caret Down News &amp; Media Team News Videos &amp; Highlights Shop Caret Down Shop New Arrivals Jerseys Shirts Hats Kids Accessories Fans Caret Down Fans Mobile App Wallpapers Community Caret Do"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -383,16 +384,6 @@
    "desc": "Perennial Sportswriter of the Year candidate Andy Greder joins me, to talk Loons (when I can be distracted from bothering him about Gopher sports, that is.)",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2-1.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "lynx",
-   "src": "Canis Hoopus",
-   "title": "Minnesota Lynx Announce 2027 Regular Season Schedule",
-   "url": "https://www.canishoopus.com/minnesota-lynx/73043/wnba-2027-schedule-release-olivia-miles",
-   "ts": "2026-12-15T18:00:00.000Z",
-   "desc": "Though we are still waiting for the calendar to flip to 2027, we’re already looking ahead to the year ahead and the historic WNBA season on the horizon for the Minnesota Lynx and the 14 other teams. The Minnesota Lynx and the rest of the WNBA announced their regular season schedules on Monday, outlining when […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/09/gettyimages-2283939233.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Mitchell Hansen"
   },
   {
    "team": "wild",
@@ -1443,6 +1434,16 @@
    "desc": "August is somehow already nearing its midway point and the Minnesota State Fair will be here before we know it (IYKYK). What that also means is the WNBA regular season is winding down, with 10 or so games left for the Minnesota Lynx and the rest of the league. However, we do still have nearly […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2289190820.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Mitchell Hansen"
+  },
+  {
+   "team": "lynx",
+   "src": "Canis Hoopus",
+   "title": "Lynx Weekly: Sprinting to the Finish Line",
+   "url": "https://www.canishoopus.com/minnesota-lynx/68201/wnba-recap-cheryl-reeve-trans-rights-napheesa-collier-dorka-juhasz",
+   "ts": "2026-08-03T13:00:00.000Z",
+   "desc": "Coming out of the WNBA All-Star break, Minnesota Lynx Head Coach Cheryl Reeve stated that the mindset of the team should be to sprint to the regular season finish line. That message reverberated with her players. There’s just over a quarter left of the regular season (13 games) and Minnesota comfortably ahead of the league […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/reevetranslives.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Leo Sun"
   }
  ]
 }
