@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T03:34:22.586Z",
+ "updated": "2026-12-16T04:37:54.720Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "timberwolves|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Yahoo Sports": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -693,10 +693,10 @@
   {
    "team": "wild",
    "src": "Star Tribune",
-   "title": "Live: Wild trail Maple Leafs at Grand Casino Arena",
+   "title": "Live: Wild rally to win in overtime against Maple Leafs",
    "url": "https://www.startribune.com/minnesota-wild-toronto-maple-leafs-score-today-live-quinn-hughes-stats-kirill-kaprizov-injury-update/601918917",
    "ts": "2026-12-15T23:33:45.000Z",
-   "desc": "Jesper Wallstedt is in net with Minnesota’s top six defensemen playing for only the second time this season."
+   "desc": "The Wild scored early and then stalled until late in the third period."
   },
   {
    "team": "gophers",
@@ -711,6 +711,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
+   "ts": "2026-12-15T21:29:19.000Z",
+   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -2372,16 +2382,6 @@
    "by": "Andy Greder"
   },
   {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gopher Women Head to Marquette for First Road Test",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
-   "ts": "2026-11-06T23:00:00.000Z",
-   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
@@ -2974,7 +2974,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -2984,7 +2984,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
