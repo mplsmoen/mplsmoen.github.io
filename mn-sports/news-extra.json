@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-16T11:37:50.233Z",
+ "updated": "2026-12-16T12:41:45.914Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "gophers|The Daily Gopher": "ok 10",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "twins|The Athletic": "ok 15",
+  "united|Yahoo Sports": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Star Tribune": "ok 1 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "wild|Star Tribune": "ok 1 (1 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 1 (0 of 10 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 1 (1 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 5 (5 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -43,7 +43,7 @@
   "timberwolves|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "gophers|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "pwhl|frost": "ok 27 games",
   "pwhl|standings": "ok 2026-27, updated December 15, 2026"
  },
@@ -691,6 +691,22 @@
  },
  "items": [
   {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "These two Vikings defenders have shown they’re worthy of contract extensions",
+   "url": "https://www.startribune.com/minnesota-vikings-free-agency-2027-blake-cashman-contract-extension-brian-flores-defense-nfl-week-15/601942832",
+   "ts": "2026-12-16T11:45:00.000Z",
+   "desc": "Jalen Redmond is the NFL’s highest-graded defensive tackle against the run, and Blake Cashman could lead the Vikings in tackles for a third consecutive season."
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "RandBall: P.J. Fleck’s $22.8 million buyout reflects a college football dilemma",
+   "url": "https://www.startribune.com/pj-fleck-buyout-minnesota-gophers-football-coach-contract-coaching-carousel-big-ten-revenue-sharing/601944273",
+   "ts": "2026-12-16T11:30:00.000Z",
+   "desc": "College football coaches have gained considerable leverage in contract negotiations, even as rising costs and tighter athletic department budgets make firing them increasingly difficult to justify."
+  },
+  {
    "team": "gophers",
    "src": "RandBall (Michael Rand)",
    "title": "P.J. Fleck’s $22.8 million buyout reflects a college football dilemma",
@@ -737,6 +753,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
+   "ts": "2026-12-15T21:29:19.000Z",
+   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -2364,16 +2390,6 @@
    "by": "Andy Greder"
   },
   {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gopher Women Head to Marquette for First Road Test",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
-   "ts": "2026-11-06T23:00:00.000Z",
-   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/surge-made-playoffs-possible-minnesota-212300268.html",
@@ -2966,7 +2982,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -2976,7 +2992,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
