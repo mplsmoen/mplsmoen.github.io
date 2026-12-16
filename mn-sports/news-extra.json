@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T04:37:54.720Z",
+ "updated": "2026-12-16T05:33:57.060Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "timberwolves|The Athletic": "ok 15",
+  "united|Yahoo Sports": "ok 15",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -692,8 +692,26 @@
  "items": [
   {
    "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild dominate Maple Leafs but still need Coleman's OT winner: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7866887/2026/12/16/wild-maple-leafs-coleman-overtime-hartman/",
+   "ts": "2026-12-16T05:12:52.000Z",
+   "desc": "The Wild outshot the Leafs by 30 and out-attempted them 85-25 but still needed overtime for a win.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16000850/2026-12-16T024630Z_820137026_MT1USATODAY30599110_RTRMADP_3_NHL-TORONTO-MAPLE-LEAFS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Ryan Hartman says comment on William Nylander cheating behind defense was 'nothing against him'",
+   "url": "https://www.nytimes.com/athletic/7867220/2026/12/15/ryan-hartman-william-nylander-maple-leafs-wild/",
+   "ts": "2026-12-16T04:47:34.000Z",
+   "desc": "“(I) could have named a couple of (their players),” Hartman said postgame. “I was just speaking of what I saw during the game.”",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15231224/GettyImages-2309456520-scaled-e1797394558721.jpg"
+  },
+  {
+   "team": "wild",
    "src": "Star Tribune",
-   "title": "Live: Wild rally to win in overtime against Maple Leafs",
+   "title": "Minnesota Wild rally to win in overtime against Maple Leafs",
    "url": "https://www.startribune.com/minnesota-wild-toronto-maple-leafs-score-today-live-quinn-hughes-stats-kirill-kaprizov-injury-update/601918917",
    "ts": "2026-12-15T23:33:45.000Z",
    "desc": "The Wild scored early and then stalled until late in the third period."
@@ -1436,15 +1454,6 @@
    "desc": "Minnesota United left back Anthony Markanich received a call-up Monday to participate in the U.S. men’s national team’s December training camp. The defender from Bourbonnais, Ill., has been an outstanding goal-scorer in MLS over the past two seasons, registering nine goals in each of the 2025 and 2026 seasons. Last summer, his prowess in front of goal, especially on set pieces, earned him a ..."
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "After thriving on the road, Wild welcome an extended stretch at home",
-   "url": "https://www.nytimes.com/athletic/7841273/2026/12/07/minnesota-wild-homestand-travel-recovery/",
-   "ts": "2026-12-07T12:01:16.000Z",
-   "desc": "The Wild have already played half of their road games for the season. Now they need to prepare for a different kind of challenge.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/06181422/2026-12-06T031646Z_579703866_MT1USATODAY30524123_RTRMADP_3_NHL-PHILADELPHIA-FLYERS-AT-MINNESOTA-WILD-1-scaled.jpg"
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins roster projection 1.0: Only one big vacancy in lineup after a flurry of moves",
@@ -1471,15 +1480,6 @@
    "desc": "Minnesota-born forward has two goals in Wild's past three games.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/03/STP-Z-Stars-Wild-Hockey_260846718.jpg?w=1400px&#038;strip=all",
    "by": "Jess Myers"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL 2026-27: Schedule, game projections and scores",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
-   "ts": "2026-12-06T10:54:43.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
   },
   {
    "team": "vikings",
