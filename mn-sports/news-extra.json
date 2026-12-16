@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T13:47:35.931Z",
+ "updated": "2026-12-16T14:42:44.889Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Yahoo Sports": "ok 15",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 1 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -717,6 +717,33 @@
   {
    "team": "wild",
    "src": "The Athletic",
+   "title": "NHL Playoffs 2026: Latest projections",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
+   "ts": "2026-12-16T10:55:46.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL 2026-27: Schedule, game projections and scores",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
+   "ts": "2026-12-16T10:54:43.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL Playoffs 2026: Latest bracket projections",
+   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/",
+   "ts": "2026-12-16T10:30:46.000Z",
+   "desc": "",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161706/NHL_PlayoffProj_BracketPromo.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
    "title": "Wild dominate Maple Leafs but still need Blake Coleman's OT winner: Takeaways",
    "url": "https://www.nytimes.com/athletic/7866887/2026/12/16/wild-maple-leafs-coleman-overtime-hartman/",
    "ts": "2026-12-16T05:12:52.000Z",
@@ -1334,15 +1361,6 @@
    "by": "Dane Mizutani"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "With Cup aspirations, Wild begin laying groundwork to add secondary scoring by trade deadline",
-   "url": "https://www.nytimes.com/athletic/7849327/2026/12/09/wild-trade-deadline-plan-bill-guerin/",
-   "ts": "2026-12-09T16:30:52.000Z",
-   "desc": "The Wild are holding pro scouting meetings this week to prepare Bill Guerin's trade-deadline shopping list.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/09112932/2025-12-13T185300Z_1747392164_MT1USATODAY27808211_RTRMADP_3_NHL-OTTAWA-SENATORS-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
    "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Gopher Women Return Home for Final Non-Conference Run",
@@ -1361,15 +1379,6 @@
    "desc": ""
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
-   "ts": "2026-12-09T10:55:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
-  },
-  {
    "team": "vikings",
    "src": "Patrick Reusse",
    "title": "Wild and Vikings can win it all now. Let’s stop talking about the future.",
@@ -1384,15 +1393,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXpLRjNvbjF2QTNQVmUwbXJLWThQdEJ6aWtLTlFuN0M0aXE2cm4yR2lDY19DN096Qm4ybm9lVEtJMGNfajJiMVJiNzRfRUZHbU42Ul90MGdHcTJWTUFDOUY5QlRzTGFLUWhzM1JEck03WEZRRXRLMzRFZHA3T0FqbElEUjdRckNjWDI4c1p2MnhBdFZHUXptYXczQ01NdTk5ODlFbF9jNGIxcC0wVzk4aHl2SU9YdDNoenNpSDd5ZG1EcnVqTHNoN3FjbjBRS0pfM2Qw?oc=5",
    "ts": "2026-12-09T10:45:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild’s top line struggles, team no-shows in loss to Oilers: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7848944/2026/12/09/wild-oilers-top-line-takeaways/",
-   "ts": "2026-12-09T05:06:09.000Z",
-   "desc": "Part of the pain stems from being dominated by players other than Edmonton's big three of Connor McDavid, Leon Draisaitl and Evan Bouchard.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08235840/2026-12-09T021950Z_1638676027_MT1USATODAY30547138_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MINNESOTA-WILD-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -1862,7 +1862,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1872,7 +1872,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
