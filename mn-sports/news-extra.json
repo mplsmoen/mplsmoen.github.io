@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16T02:39:39.024Z",
+ "updated": "2026-12-16T03:34:22.586Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "timberwolves|Pioneer Press": "error: /tag/minnesota-timberwolves/feed/ HTTP 403; /tag/timberwolves/feed/ HTTP 403; /sports/minnesota-timberwolves/feed/ HTTP 403; /sports/nba/minnesota-timberwolves/feed/ HTTP 403",
-  "twins|Pioneer Press": "error: /tag/minnesota-twins/feed/ HTTP 403; /tag/twins/feed/ HTTP 403; /sports/minnesota-twins/feed/ HTTP 403; /sports/mlb/minnesota-twins/feed/ HTTP 403",
-  "wild|Pioneer Press": "error: /tag/minnesota-wild/feed/ HTTP 403; /tag/wild/feed/ HTTP 403; /sports/minnesota-wild/feed/ HTTP 403; /sports/nhl/minnesota-wild/feed/ HTTP 403",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "error: /tag/minnesota-united/feed/ HTTP 403; /tag/minnesota-united-fc/feed/ HTTP 403; /tag/mnufc/feed/ no items found; /sports/minnesota-united/feed/ HTTP 403; /sports/soccer/minnesota-united-fc/feed/ HTTP 403",
+  "united|Yahoo Sports": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "lynx|Pioneer Press": "error: /tag/minnesota-lynx/feed/ HTTP 403; /tag/lynx/feed/ no items found; /sports/minnesota-lynx/feed/ HTTP 403; /sports/wnba/minnesota-lynx/feed/ HTTP 403",
   "vikings|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -45,7 +45,7 @@
   "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "pwhl|frost": "ok 27 games",
-  "pwhl|standings": "ok 2026-27, updated December 13, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 15, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -391,7 +391,7 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 13, 2026",
+   "upd": "December 15, 2026",
    "overall": [
     {
      "pos": 1,
@@ -467,6 +467,18 @@
     },
     {
      "pos": 7,
+     "t": "Ottawa Charge",
+     "gp": 4,
+     "w": 0,
+     "otw": 2,
+     "otl": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 11,
+     "pts": 5
+    },
+    {
+     "pos": 8,
      "t": "Detroit Clutch",
      "gp": 2,
      "w": 1,
@@ -476,18 +488,6 @@
      "gf": 7,
      "ga": 7,
      "pts": 4
-    },
-    {
-     "pos": 8,
-     "t": "Minnesota Frost",
-     "gp": 3,
-     "w": 1,
-     "otw": 0,
-     "otl": 0,
-     "l": 2,
-     "gf": 5,
-     "ga": 8,
-     "pts": 3
     },
     {
      "pos": 9,
@@ -503,14 +503,14 @@
     },
     {
      "pos": 10,
-     "t": "Ottawa Charge",
+     "t": "Minnesota Frost",
      "gp": 3,
-     "w": 0,
-     "otw": 1,
-     "otl": 1,
-     "l": 1,
-     "gf": 7,
-     "ga": 9,
+     "w": 1,
+     "otw": 0,
+     "otl": 0,
+     "l": 2,
+     "gf": 5,
+     "ga": 8,
      "pts": 3
     },
     {
@@ -528,14 +528,14 @@
     {
      "pos": 12,
      "t": "San Jose Sea Lions",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
      "otw": 0,
-     "otl": 0,
+     "otl": 1,
      "l": 3,
-     "gf": 2,
-     "ga": 12,
-     "pts": 0
+     "gf": 4,
+     "ga": 15,
+     "pts": 1
     }
    ],
    "west": [
@@ -602,14 +602,14 @@
     {
      "pos": 6,
      "t": "San Jose Sea Lions",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
      "otw": 0,
-     "otl": 0,
+     "otl": 1,
      "l": 3,
-     "gf": 2,
-     "ga": 12,
-     "pts": 0
+     "gf": 4,
+     "ga": 15,
+     "pts": 1
     }
    ],
    "east": [
@@ -651,6 +651,18 @@
     },
     {
      "pos": 4,
+     "t": "Ottawa Charge",
+     "gp": 4,
+     "w": 0,
+     "otw": 2,
+     "otl": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 11,
+     "pts": 5
+    },
+    {
+     "pos": 5,
      "t": "New York Sirens",
      "gp": 2,
      "w": 1,
@@ -659,18 +671,6 @@
      "l": 1,
      "gf": 5,
      "ga": 4,
-     "pts": 3
-    },
-    {
-     "pos": 5,
-     "t": "Ottawa Charge",
-     "gp": 3,
-     "w": 0,
-     "otw": 1,
-     "otl": 1,
-     "l": 1,
-     "gf": 7,
-     "ga": 9,
      "pts": 3
     },
     {
@@ -711,16 +711,6 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
-   "ts": "2026-12-15T21:29:19.000Z",
-   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1838,7 +1828,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1848,7 +1838,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -2380,6 +2370,16 @@
    "desc": "Eighth-ranked UCLA threw the ball all around Huntington Bank Stadium and scored touchdowns to remain undefeated.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-L-jea-23-GOPHERS_UCLA-1107.jpg?w=1400px&#038;strip=all",
    "by": "Andy Greder"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gopher Women Head to Marquette for First Road Test",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
+   "ts": "2026-11-06T23:00:00.000Z",
+   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "united",
