@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-16T14:42:44.889Z",
+ "updated": "2026-12-16T15:33:41.585Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 13 matched)",
+  "twins|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Yahoo Sports": "ok 15",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 1 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -691,6 +691,16 @@
  },
  "items": [
   {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Ten years in, MNUFC is still waiting to launch",
+   "url": "https://www.jonmarthaler.com/ten-years-in-mnufc-is-still-waiting-to-launch/",
+   "ts": "2026-12-16T15:33:21.000Z",
+   "desc": "At the end of Minnesota United's decade celebration, a reflection on the first ten MLS years of the Loons.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_0071-X5-1.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
    "team": "vikings",
    "src": "Star Tribune",
    "title": "These two Vikings defenders have shown they’re worthy of contract extensions",
@@ -780,16 +790,6 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
-   "ts": "2026-12-15T21:29:19.000Z",
-   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1862,7 +1862,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1872,7 +1872,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -2352,16 +2352,6 @@
   },
   {
    "team": "united",
-   "src": "Jon Marthaler",
-   "title": "Minnesota 3, San Jose 1: Oh, for one more",
-   "url": "https://www.jonmarthaler.com/minnesota-3-san-jose-1-oh-for-one-more/",
-   "ts": "2026-11-09T17:43:48.000Z",
-   "desc": "The Loons came up just short of a playoff berth - and probably wish the sprint season started this week.",
-   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-7330-X2.jpg",
-   "by": "Jon Marthaler"
-  },
-  {
-   "team": "united",
    "src": "Pioneer Press",
    "title": "Loons beat San Jose but miss MLS Cup Playoffs",
    "url": "https://www.twincities.com/2026/11/07/loons-beat-san-jose-but-are-kept-out-of-mls-cup-playoffs/",
@@ -2388,6 +2378,16 @@
    "desc": "Eighth-ranked UCLA threw the ball all around Huntington Bank Stadium and scored touchdowns to remain undefeated.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-L-jea-23-GOPHERS_UCLA-1107.jpg?w=1400px&#038;strip=all",
    "by": "Andy Greder"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gopher Women Head to Marquette for First Road Test",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
+   "ts": "2026-11-06T23:00:00.000Z",
+   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "united",
