@@ -18,7 +18,7 @@ export const TEAMS = [
   { id: 'rsb',  name: 'Roosevelt',         short: 'ROOS',  g: 'Boys',  s: 'basketball', c: '#8F0018', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/schedule/' },
   { id: 'rsg',  name: 'Roosevelt',         short: 'ROOS',  g: 'Girls', s: 'basketball', c: '#C8880A', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/girls/schedule/' },
   { id: 'rich', name: 'Richfield',         short: 'RICH',  g: 'Boys',  s: 'basketball', c: '#CC0022', school: '/mn/richfield/richfield-spartans/',                 path: 'basketball/schedule/' },
-  { id: 'wash', name: 'Washburn',          short: 'WASH',  g: 'Boys',  s: 'basketball', c: '#034CB2', school: '/mn/minneapolis/washburn-millers/',                 path: 'basketball/schedule/' },
+  { id: 'wash', name: 'Washburn',          short: 'WASH',  g: 'Boys',  s: 'basketball', c: '#FF7A00', school: '/mn/minneapolis/washburn-millers/',                 path: 'basketball/schedule/' },
 ];
 
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
