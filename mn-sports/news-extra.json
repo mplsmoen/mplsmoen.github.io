@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T11:28:45.088Z",
+ "updated": "2026-12-17T12:08:13.859Z",
  "status": {
-  "twins|The Athletic": "ok 15",
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "twins|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "united|Yahoo Sports": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "united|Yahoo Sports": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "vikings|Star Tribune": "ok 2 (0 of 13 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (1 of 13 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 13 in the feed now)",
@@ -691,6 +691,15 @@
   }
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Trey Lyles gives Timberwolves a different look at center vs. Lakers",
+   "url": "https://www.nytimes.com/athletic/7869646/2026/12/17/trey-lyles-timberwolves-center-lakers/",
+   "ts": "2026-12-17T12:06:39.000Z",
+   "desc": "\"We just had to kind of switch as much as we can — just kind of slow them down,\" coach Chris Finch said",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17025645/2026-12-17T023215Z_470801150_MT1USATODAY30609138_RTRMADP_3_NBA-LOS-ANGELES-LAKERS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
+  },
   {
    "team": "timberwolves",
    "src": "The Athletic",
@@ -1914,16 +1923,6 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
-   "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
-   "ts": "2026-11-26T16:44:13.000Z",
-   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
@@ -1933,13 +1932,14 @@
    "by": "Andy York"
   },
   {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
-   "url": "https://www.nytimes.com/athletic/7813840/2026/11/26/jaden-mcdaniels-timberwolves-nba-all-star-thunder/",
-   "ts": "2026-11-26T12:00:54.000Z",
-   "desc": "The Wolves had not been able to put away OKC. The answer was McDaniels, who finished with 32 points, 10 rebounds and five assists.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26052400/GettyImages-2306361398-scaled.jpg"
+   "team": "gophers",
+   "src": "Daily Gopher Hockey",
+   "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
+   "ts": "2026-11-26T16:44:13.000Z",
+   "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
   },
   {
    "team": "twins",
@@ -3007,7 +3007,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3017,7 +3017,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
