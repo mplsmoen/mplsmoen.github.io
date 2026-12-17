@@ -146,6 +146,17 @@ teams.push(...manual.teams);
 games.push(...manual.games);
 console.log(`hockey.txt: ${manual.teams.length} teams, ${manual.games.length} games`);
 
+// MaxPreps sometimes lists one game twice (two contest ids, same team, time and opponent): keep one, the scored one if any
+{
+  const seen = new Map();
+  for (const g of games) {
+    const k = `${g.t}|${g.d}|${g.o}`, prev = seen.get(k);
+    if (!prev || (!prev.r && g.r)) seen.set(k, g);
+  }
+  if (seen.size < games.length) console.log(`dropped ${games.length - seen.size} duplicate game(s)`);
+  games.splice(0, games.length, ...seen.values());
+}
+
 games.sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t));
 const out = { updated: new Date().toISOString(), teams, games };
 await writeFile(OUT, JSON.stringify(out, null, 0).replace(/\},\{"t"/g, '},\n{"t"') + '\n');
