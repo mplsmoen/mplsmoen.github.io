@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T07:50:54.676Z",
+ "updated": "2026-12-17T08:42:19.173Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "gophers|The Daily Gopher": "ok 10",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "united|Yahoo Sports": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 2 (0 of 13 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (1 of 13 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 13 in the feed now)",
@@ -40,9 +40,9 @@
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (0 in the feed now)",
-  "wild|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
+  "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
   "pwhl|frost": "ok 27 games",
   "pwhl|standings": "ok 2026-27, updated December 16, 2026"
@@ -701,16 +701,6 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "OPEN THREAD: Gophers and Texas Southern",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
-   "ts": "2026-12-17T01:20:00.000Z",
-   "desc": "End the streak!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574560851679665.jpg?quality=90&#038;strip=all&#038;crop=16.4,5.7043674062954,80,87.690575596941",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and Texas Southern",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
@@ -737,7 +727,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -747,7 +737,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -854,7 +844,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -864,7 +854,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1166,7 +1156,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -1176,7 +1166,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -1205,7 +1195,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -1215,7 +1205,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -1251,7 +1241,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -1261,7 +1251,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -1772,6 +1762,16 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "3 Keys to knocking off #8 Michigan State and how to watch on Wednesday night",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41884/3-keys-to-knocking-off-8-michigan-state-and-how-to-watch-on-wednesday-night",
+   "ts": "2026-12-01T21:00:00.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-1 (0-0)KenPom Rank: 30 Michigan State SpartansRecord: 6-1 (0-0)KenPom Rank: 14 Here we go, nothing like starting the Big Ten schedule with a trip to East Lansing to face the #8 Spartans. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html",
@@ -2257,14 +2257,6 @@
    "desc": "The Loons have most of their core under team control, but will start making contract decisions this week.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-6361-X2.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "wild",
-   "src": "RandBall (Michael Rand)",
-   "title": "The Wild are showing the emotional maturity of a Stanley Cup contender",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEVBZm5meGwwWkF0R3BuM2dzRFc0RW5LZWdYM19XbEMxQ0FiRjJnVmhBSDZ6TWZDXzhzckZGRkpmZHlrOXNVc0t0R3ZQVC1nQTRCbEJvT0h2Mkw1RVlvb285dUdNYlg0TEFSWGtzc1ZmX0kzNFlCU1ZUSUlyUExWQ0pEcnJPTlF5THd1LTlpR0FQYkhMal9jYlZsNUZTRFFQdU93UEU5eTg5eGtMRTVsUWlOZ0trTzZYNUZWQkdFNDAtdUEzVnpUVWstbzlKZFlIdnhZ?oc=5",
-   "ts": "2026-11-17T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "timberwolves",
