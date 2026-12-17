@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-17T06:43:28.168Z",
+ "updated": "2026-12-17T07:50:54.676Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "wild|The Athletic": "ok 15",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "united|Yahoo Sports": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 2 (0 of 13 in the feed now)",
@@ -40,7 +40,7 @@
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (0 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
@@ -694,14 +694,24 @@
   {
    "team": "timberwolves",
    "src": "Star Tribune",
-   "title": "Live: Lakers nip Wolves late in playoff-like atmosphere at Target Center",
+   "title": "Lakers nip Wolves late in playoff-like atmosphere at Target Center",
    "url": "https://www.startribune.com/minnesota-timberwolves-los-angeles-lakers-score-today-live-lamelo-ball-ayo-dosunmu-stats-nba/601938950",
-   "ts": "2026-12-17T05:15:12.000Z",
+   "ts": "2026-12-17T07:02:07.000Z",
    "desc": "The Timberwolves, who sit one spot behind second-place L.A. in the Western Conference standings, ran into some stiff competition at Target Center."
   },
   {
    "team": "gophers",
    "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers and Texas Southern",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
+   "ts": "2026-12-17T01:20:00.000Z",
+   "desc": "End the streak!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574560851679665.jpg?quality=90&#038;strip=all&#038;crop=16.4,5.7043674062954,80,87.690575596941",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and Texas Southern",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
    "ts": "2026-12-17T01:20:00.000Z",
@@ -727,7 +737,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -737,7 +747,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -844,7 +854,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -854,7 +864,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1156,7 +1166,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -1166,7 +1176,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
    "ts": "2026-12-12T21:23:55.000Z",
@@ -1195,7 +1205,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -1205,7 +1215,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and SMU in Frisco",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
    "ts": "2026-12-12T18:15:00.000Z",
@@ -1241,7 +1251,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -1251,7 +1261,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
    "ts": "2026-12-11T22:55:21.000Z",
@@ -1267,16 +1277,6 @@
    "ts": "2026-12-11T15:00:55.000Z",
    "desc": "We’ve got the official breakdown of the NHL's naughty and nice lists, plus surges from the Atlantic Division.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11094842/1211_nhlpowerrankings.png"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Gophers to hire Luke Schleusner as offensive coordinator",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42189/minnesota-football-gophers-to-hire-luke-schleusner-as-offensive-coordinator",
-   "ts": "2026-12-11T14:02:09.000Z",
-   "desc": "Luke Schleusner will be the new offensive coordinator and quarterbacks coach for the Minnesota Golden Gophers, replacing Greg Harbaugh Jr. after he was fired midseason. Pete Thamel was the first to report it. For the past five years, Schleusner has served as the offensive coordinator and quarterbacks coach under head coach Jason Eck, first at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Schleusner.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -3015,7 +3015,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3025,7 +3025,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
