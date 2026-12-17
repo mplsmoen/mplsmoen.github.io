@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T08:42:19.173Z",
+ "updated": "2026-12-17T09:39:27.808Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "wild|The Athletic": "ok 15",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "vikings|Star Tribune": "ok 2 (0 of 13 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (1 of 13 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 13 in the feed now)",
@@ -728,16 +728,6 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "3 Keys Gophers beating Texas Southern and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
-   "ts": "2026-12-16T19:05:09.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-4KenPom Rank: 38 Texas Southern TigersRecord: 1-9KenPom Rank: 337 In the midst of a four-game losing streak, the Gophers are facing the first of three non-conference games against low-major opponents. The Texas […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -1782,6 +1772,16 @@
   },
   {
    "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Cade Tyson is temporarily eligible for Gopher basketball",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41944/cade-tyson-is-temporarily-eligible-for-gopher-basketball",
+   "ts": "2026-12-01T17:25:26.000Z",
+   "desc": "Niko Medved and the Gopher basketball program received an early Christmas present as Cade Tyson was granted a temporary restraining order and preliminary injunction in Tippecanoe Superior Court this moring. What does this mean? 1 – Cade Tyson can legally play for the Gophers, starting right now. You can expect to see him playing tomorrow […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2270700689.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
    "src": "RandBall (Michael Rand)",
    "title": "What’s the best path forward for Gophers and P.J. Fleck after 6-6 season?",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT0ZDSG5SWFAyOG84SW1kWHd4Sk81bnFibFN5QmdSd3hRdDlDdDd4TXhJRDBBWjNPQzNvT0tuM1NKck5GcnV0enJyOUE3a3NzUFEzeU1ldUdBTUZfUl8tMmxPODhXZTBha2FiMmFoazBUakhobldYajhOanRYRXVCZnRNZW1wR2hlVlZzbXd0UC02c21nYUUyREg4Qmd5OFV4dDh4ek9mVC1BYzBPUVNRZzE2RDl6eW45a2RQMjIzZDY4WHFJVnZuRVZqbjg0LUlYbml3?oc=5",
@@ -1905,7 +1905,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1915,7 +1915,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -3007,7 +3007,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3017,7 +3017,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
