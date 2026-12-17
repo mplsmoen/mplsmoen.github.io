@@ -121,6 +121,8 @@ const ICON = {
 };
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Only http(s) links (relative ones too) go into an href; a "javascript:" or "data:" link from a feed becomes "#"
+const url=s=>{try{return/^https?:$/.test(new URL(s,location.href).protocol)?esc(s):"#"}catch{return"#"}};
 
 // theme
 const root = document.documentElement;
@@ -157,7 +159,7 @@ function row(g, team) {
   const res = g.x ? `<span class="na">${g.x}</span>`
     : g.r ? `<span class="${g.r === 'T' ? '' : g.r}">${g.r}</span> ${g.s}`
     : d < Date.now() - 3 * 3600e3 ? '<span class="na">no score</span>' : '';
-  return `<a class="g ${g.x ? 'x' : ''}" href="${esc(g.u)}" target="_blank" rel="noopener">
+  return `<a class="g ${g.x ? 'x' : ''}" href="${url(g.u)}" target="_blank" rel="noopener">
     ${ICON[team.s] || '<span></span>'}
     <span class="time">${g.nt ? '' : fmtTime(d)}</span>
     <span class="badge">${esc(team.name)}<small>${team.g}</small></span>
@@ -210,7 +212,7 @@ fetch('schedule.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
   const up = new Date(d.updated);
   $('#foot').innerHTML = `Basketball schedules and scores from MaxPreps, updated ${fmtDay(up)} at ${fmtTime(up)}. `
     + `Minneapolis hockey from Star Tribune Varsity, entered by hand. Times are Central.<br>`
-    + d.teams.map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)} ${t.g.toLowerCase()} ${t.s || ''}</a>`).join(' · ');
+    + d.teams.map(t => `<a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.name)} ${t.g.toLowerCase()} ${t.s || ''}</a>`).join(' · ');
 }).catch(e => { $('#sched').innerHTML = `<p class="empty">Couldn't load the schedule (${esc(e.message)}).</p>`; });
 </script>
 </body>

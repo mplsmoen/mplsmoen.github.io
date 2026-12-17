@@ -129,6 +129,8 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+// Only http(s) links (relative ones too) go into an href; a "javascript:" or "data:" link from a feed becomes "#"
+const url=s=>{try{return/^https?:$/.test(new URL(s,location.href).protocol)?esc(s):"#"}catch{return"#"}};
 const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 const applyTheme = t => document.documentElement.setAttribute("data-theme", t);
@@ -147,7 +149,7 @@ const best = (a, ss) => Math.min(...ss.filter(s => s.ranked !== false && a.ranks
 function renderControls() {
   $("srcrow").innerHTML = "<h3>Lists</h3>" + D.sources.map(s => `<span class="src">
     <button class="pill${off.has(s.id) ? "" : " on"}" data-s="${s.id}" aria-pressed="${!off.has(s.id)}"><span class="ck">${off.has(s.id) ? "" : "✓"}</span>${esc(s.name)} <span class="n">${s.n}</span></button>
-    <a class="ext" href="${esc(s.url)}" target="_blank" rel="noopener" title="Read the ${esc(s.name)} list" aria-label="Read the ${esc(s.name)} list">↗</a></span>`).join("");
+    <a class="ext" href="${url(s.url)}" target="_blank" rel="noopener" title="Read the ${esc(s.name)} list" aria-label="Read the ${esc(s.name)} list">↗</a></span>`).join("");
   $("viewrow").innerHTML = "<h3>View</h3>" + [{id: "all", name: "Combined"}, ...D.sources].map(s =>
     `<button class="pill${view === s.id ? " on" : ""}" data-v="${s.id}">${esc(s.id === "all" ? s.name : s.name + " list")}</button>`).join("");
   document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
@@ -196,7 +198,7 @@ function render() {
     const ph = `<div class="art ph" aria-hidden="true">${esc((a.album[0] || "?").toUpperCase())}</div>`;
     const art = a.am?.art ? `<img class="art" src="${esc(a.am.art)}" alt="" loading="lazy" width="64" height="64" onerror="this.outerHTML=this.nextElementSibling.innerHTML"><template>${ph}</template>` : ph;
     const link = a.am?.u
-      ? `<a class="am" href="${esc(a.am.u)}" target="_blank" rel="noopener">▶ Apple Music</a>`
+      ? `<a class="am" href="${url(a.am.u)}" target="_blank" rel="noopener">▶ Apple Music</a>`
       : `<a class="am s" href="https://music.apple.com/us/search?term=${encodeURIComponent(a.artist + " " + a.album)}" target="_blank" rel="noopener">Search Apple Music</a>`;
     return `<li class="al"><div class="rk">${combined || D.sources.find(s => s.id === view).ranked !== false ? x.rank : "•"}</div>${art}
       <div class="ti"><div class="t">${esc(a.album)}</div><div class="a">${esc(a.artist)}${a.am?.g ? ` <span class="g">· ${esc(a.am.g)}</span>` : ""}</div><div class="tags">${every}${tags}</div></div>

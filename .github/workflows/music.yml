@@ -15,14 +15,17 @@ on:
       - ".github/workflows/music.yml"
 permissions:
   contents: write
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Fetch lists and match Apple Music
         run: node Music/scripts/aoty.mjs
         env:

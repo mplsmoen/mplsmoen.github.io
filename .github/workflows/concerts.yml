@@ -9,14 +9,17 @@ on:
       - ".github/workflows/concerts.yml"
 permissions:
   contents: write
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Download spreadsheet
         run: |
           cd concerts/scripts && npm install --no-save --no-package-lock exceljs@4.4.0
