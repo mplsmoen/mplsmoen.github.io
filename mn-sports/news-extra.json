@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T14:40:11.538Z",
+ "updated": "2026-12-17T15:31:34.342Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "timberwolves|The Athletic": "ok 15",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 3 (1 of 12 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 12 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
@@ -748,6 +748,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers and Texas Southern",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
+   "ts": "2026-12-17T01:20:00.000Z",
+   "desc": "End the streak!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574560851679665.jpg?quality=90&#038;strip=all&#038;crop=16.4,5.7043674062954,80,87.690575596941",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and Texas Southern",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
    "ts": "2026-12-17T01:20:00.000Z",
@@ -1786,16 +1796,6 @@
    "ts": "2026-12-02T05:02:30.000Z",
    "desc": "A decades-old fight over a salary cap has reignited, with profound consequences for the sport and no clear timetable for baseball's return.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "3 Keys to knocking off #8 Michigan State and how to watch on Wednesday night",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41884/3-keys-to-knocking-off-8-michigan-state-and-how-to-watch-on-wednesday-night",
-   "ts": "2026-12-01T21:00:00.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-1 (0-0)KenPom Rank: 30 Michigan State SpartansRecord: 6-1 (0-0)KenPom Rank: 14 Here we go, nothing like starting the Big Ten schedule with a trip to East Lansing to face the #8 Spartans. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "united",
@@ -3015,7 +3015,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3025,7 +3025,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
