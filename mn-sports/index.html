@@ -46,10 +46,12 @@ header p{margin:0;color:var(--mute)}
 .sbtn{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:7px 14px;font:600 14px Barlow,sans-serif;cursor:pointer}
 .sbtn:hover{border-color:var(--mute)}
 .sbtn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 12px;border-radius:999px;font:500 14px Barlow,sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--maroon);border-color:var(--maroon);color:#fff}
-.chip.g[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#4a0010}
-.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tck{display:flex;align-items:center;gap:8px;padding:4px 2px;font:500 14px/1.2 Barlow,sans-serif;color:var(--ink);cursor:pointer}
+.tck input{width:16px;height:16px;margin:0;accent-color:var(--maroon);cursor:pointer;flex:none}
+.tck.tgh{font-weight:700}
+.tcols{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin-top:4px}
+.tgrp .tck:not(.tgh){padding-left:24px}
+#chips{display:block;align-self:stretch}
 main{padding:0 20px 50px 0}
 h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mute);letter-spacing:.03em}
 .game{--tc:color-mix(in srgb,var(--c),var(--ink) var(--lift));display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:7px 12px 7px 11px;margin-bottom:6px;transition:border-color .15s}
@@ -241,7 +243,9 @@ const TEAMS=[
 
 const ESPNN=TEAMS.filter(t=>!t.static).length;
 const URL_=t=>`https://site.api.espn.com/apis/site/v2/sports/${t.s}/${t.l}/teams/${t.id}/schedule`;
-let games=[],recent=[],failed=[],diag=[],days=3,diagMN="",allGames=[],newsDiag="",filter="all";
+let games=[],recent=[],failed=[],diag=[],days=3,diagMN="",allGames=[],newsDiag="";
+let OFF=new Set();try{OFF=new Set(JSON.parse(localStorage.getItem("mn-teams-off")||"[]"))}catch(e){}
+const teamOn=n=>!OFF.has(n);
 const out=document.getElementById("out"),chips=document.getElementById("chips");
 
 function parse(t,ev){
@@ -319,20 +323,25 @@ function buildTeamLogos(){
     return `<a href="team.html?team=${x.id}" style="--c:${t.c}" title="${esc(x.n)}" aria-label="${esc(x.n)}">${img}</a>`;
   }).join("");
 }
+// Team filter: a checkbox per team (several can be on), grouped Pros / Gophers; unchecked teams are remembered
 function buildChips(){
-  const opts=[["all","All"],["pro","Pros"],["gopher","Gophers"],...TEAMS.map(t=>[t.n,t.n.replace("Gophers ",""),t.c])];
-  chips.innerHTML="";
   buildTeamLogos();
-  document.getElementById("fsum").innerHTML='<span class="gear">\u2699\uFE0F</span>'+(filter==="all"?"":" "+esc((opts.find(o=>o[0]===filter)||opts[0])[1]));
-  opts.forEach(([k,label,col])=>{
-    const b=document.createElement("button");
-    b.className="chip"+(k==="gopher"||k.startsWith("Gophers")?" g":"");
-    b.textContent=label;if(col)b.style.borderLeft="5px solid "+col;b.setAttribute("aria-pressed",String(filter===k));
-    b.onclick=()=>{filter=k;buildChips();render();document.getElementById("filters").open=false};
-    chips.appendChild(b);
-  });
+  const pros=TEAMS.filter(t=>t.g!=="gopher"),gs=TEAMS.filter(t=>t.g==="gopher"),on=TEAMS.filter(t=>!OFF.has(t.n));
+  const sum=on.length===TEAMS.length?"":on.length===1?" "+esc(on[0].n):` ${on.length} of ${TEAMS.length}`;
+  document.getElementById("fsum").innerHTML='<span class="gear">\u2699\uFE0F</span>'+sum;
+  const box=(k,label,chk,mix,cls="")=>`<label class="tck${cls}"><input type="checkbox" data-k="${esc(k)}"${chk?" checked":""}${mix?" data-mix":""}> <span>${esc(label)}</span></label>`;
+  const grp=(k,label,list)=>{const n=list.filter(t=>!OFF.has(t.n)).length;
+    return `<div class="tgrp">${box(k,label,n===list.length,n&&n<list.length," tgh")}${list.map(t=>box(t.n,t.n.replace(/^(Minnesota|Gophers) /,""),!OFF.has(t.n))).join("")}</div>`};
+  chips.innerHTML=box("all","All teams",!OFF.size,OFF.size&&OFF.size<TEAMS.length," tgh")+`<div class="tcols">${grp("pro","Pros",pros)}${grp("gopher","Gophers",gs)}</div>`;
+  chips.querySelectorAll("input[data-mix]").forEach(i=>i.indeterminate=true);
 }
-
+chips.addEventListener("change",e=>{
+  const i=e.target.closest("input[data-k]");if(!i)return;
+  const k=i.dataset.k,list=k==="all"?TEAMS:k==="pro"?TEAMS.filter(t=>t.g!=="gopher"):k==="gopher"?TEAMS.filter(t=>t.g==="gopher"):TEAMS.filter(t=>t.n===k);
+  list.forEach(t=>i.checked?OFF.delete(t.n):OFF.add(t.n));
+  try{localStorage.setItem("mn-teams-off",JSON.stringify([...OFF]))}catch(x){}
+  buildChips();render();
+});
 const dayFmt=new Intl.DateTimeFormat(undefined,{weekday:"long",month:"short",day:"numeric"});
 const timeFmt=new Intl.DateTimeFormat(undefined,{hour:"numeric",minute:"2-digit"});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -531,7 +540,7 @@ async function loadNews(){
   newsDiag=`News: ${got} ESPN articles (${ESPNN-fail}/${ESPNN} teams)`+(extra?`; other feeds ${st.length-bad.length}/${st.length} ok${bad.length?" (failing: "+bad.slice(0,4).join(", ")+(bad.length>4?"\u2026":"")+")":""}`:"; other sources not set up yet");
   showDiag();renderNews();
 }
-const secShown=x=>filter==="all"||filter===x.id||(filter==="pro"&&x.id!=="gophers")||(filter==="gopher"&&x.id==="gophers")||x.teams.includes(filter);
+const secShown=x=>x.teams.some(teamOn);
 // Desktop layout: newest story featured in the middle, the next two on the left, the next five as a list on the right
 function renderMag(){
   const el=document.getElementById("mag");if(!el)return;
@@ -566,7 +575,7 @@ function renderNews(){
   renderMag();paintLogo();
   const el=document.getElementById("newslist");if(!el)return;
   const show=secShown;
-  const all=orderedSections(),ro=reorder&&filter==="all"&&!SORTNEW;
+  const all=orderedSections(),ro=reorder&&!OFF.size&&!SORTNEW;
   el.innerHTML=all.filter(show).map(x=>{
     const t=TEAMS.find(y=>y.n===x.teams[0]),items=NEWS.filter(n=>n.sid===x.id),lim=MORE.has(x.id)?8:3,i=all.indexOf(x);
     const rows=items.slice(0,lim).map((n,i)=>`<a class="nrow${i?" sm":""}" href="${url(n.href)}" target="_blank" rel="noopener"><span class="nt">${esc(n.h)}</span>${!i&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<span class="nd">${esc(n.d)}</span>`:""}<span class="nm"><b>${esc(n.src)}</b> \u00b7 ${relTime(n.ts)}</span></a>`).join("");
@@ -602,7 +611,7 @@ function card(g,mode){
 // Last night's scores show until noon local time, then start hidden
 let recapShow=new Date().getHours()<12;
 function render(){
-  const ok=g=>filter==="all"||filter===g.t.g||filter===g.t.n;
+  const ok=g=>teamOn(g.t.n);
   const cap=new Date();cap.setHours(0,0,0,0);cap.setDate(cap.getDate()+15);
   const all=games.filter(g=>ok(g)&&g.date<cap),rec=recent.filter(ok);
   const cut=new Date();cut.setHours(0,0,0,0);cut.setDate(cut.getDate()+days+1);
