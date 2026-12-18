@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T00:48:03.039Z",
+ "updated": "2026-12-18T01:46:43.673Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 15 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "wild|The Athletic": "ok 15",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "vikings|Star Tribune": "ok 3 (0 of 14 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 14 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 14 in the feed now)",
@@ -693,16 +693,6 @@
  "items": [
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
-   "ts": "2026-12-17T19:47:38.000Z",
-   "desc": "After a very rocky start, the Minnesota Gophers played a strong second half and pulled away from the Texas Southern Tigers to win 72-55. Trailing by seven at halftime and shooting just 27% at halftime, the Gophers figured things out in the second half and pulled away in the last 10 minutes to secure the […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574562659639615.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
@@ -1238,6 +1228,16 @@
    "desc": "Tayla Thomas and Leah Harmon combined for 25 points and 16 rebounds in win over Kansas City.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-GOWOHOOP-6-1213.jpg?w=1400px&#038;strip=all",
    "by": "Ellie Bognar"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
+   "ts": "2026-12-12T21:23:55.000Z",
+   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "zipsofakron"
   },
   {
    "team": "gophers",
