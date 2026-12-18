@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T16:04:02.406Z",
+ "updated": "2026-12-18T17:03:48.065Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "twins|The Athletic": "ok 15",
+  "united|Yahoo Sports": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "timberwolves|The Athletic": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 4 (1 of 12 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 12 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
@@ -29,27 +29,21 @@
   "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "gophers|Star Tribune": "ok 2 (0 of 12 in the feed now)",
-  "vikings|Chip Scoggins": "error: HTTP 429",
-  "timberwolves|Chip Scoggins": "error: HTTP 429",
-  "twins|Chip Scoggins": "error: HTTP 429",
-  "wild|Chip Scoggins": "error: HTTP 429",
-  "united|Chip Scoggins": "error: HTTP 429",
-  "lynx|Chip Scoggins": "error: HTTP 429",
-  "frost|Chip Scoggins": "error: HTTP 429",
-  "gophers|Chip Scoggins": "error: HTTP 429",
+  "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
+  "gophers|Chip Scoggins": "ok 5 (4 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
   "gophers|Patrick Reusse": "ok 1 (1 in the feed now)",
   "timberwolves|La Velle E. Neal III": "ok 2 (2 in the feed now)",
-  "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
+  "twins|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
-  "gophers|La Velle E. Neal III": "ok 4 (3 in the feed now)",
-  "vikings|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
+  "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
+  "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (0 in the feed now)",
-  "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
-  "gophers|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
+  "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
   "pwhl|frost": "ok 26 games",
   "pwhl|standings": "ok 2026-27, updated December 17, 2026"
  },
@@ -684,16 +678,6 @@
  },
  "items": [
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Big Ten Bowl Watching Power Rankings",
-   "url": "https://www.thedailygopher.com/big-ten-football/42260/big-ten-bowls-cfp-rankings-predictions",
-   "ts": "2026-12-18T15:01:47.000Z",
-   "desc": "The 2026 College Football Bowl Season is underway. It’s been pretty underwhelming so far, but the opening round of the College Football Playoff will usher in the peak of bowl season beginning this weekend. A total of 12 Big Ten teams will play in the postseason after Michigan and Ohio State took their ball and […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30522983842897520.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "wild",
    "src": "The Athletic",
    "title": "NHL Power Rankings: Can anyone challenge the Carolina Hurricanes?",
@@ -734,6 +718,15 @@
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-sunday-night-football-nfl-week-15-new-nike-nfl-rivalries-uniforms/601946262",
    "ts": "2026-12-18T10:45:00.000Z",
    "desc": "From Norse mythology to a secret photo shoot at Black Beach on Minnesota’s North Shore, here’s how the NFL Rivalries uniforms came together ahead of their debut against the Lions on “Sunday Night Football.”"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
+   "url": "https://www.nytimes.com/athletic/7687434/2026/12/18/minnesota-wild-news-schedule/",
+   "ts": "2026-12-18T10:25:03.000Z",
+   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
   },
   {
    "team": "gophers",
@@ -1263,6 +1256,16 @@
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/copy_of_20260111_min_v_sea_-_2nd_take_-082?_a=DATAiZUqZAA0"
   },
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football: Greg Johnson declares for the NFL Draft",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42215/minnesota-football-greg-johnson-declares-for-the-nfl-draft",
+   "ts": "2026-12-12T23:57:02.000Z",
+   "desc": "Minnesota Golden Gophers offensive lineman Greg Johnson announced Saturday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, which the Gophers will have to play without their first-, second-, or third-string center. A three-year starter, the Prior […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302923386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
    "team": "wild",
    "src": "Pioneer Press",
    "title": "Wild rally to victory against visiting Winnipeg",
@@ -1386,15 +1389,6 @@
   },
   {
    "team": "wild",
-   "src": "The Athletic",
-   "title": "The Wild have seven games at home to find the team they were on the road",
-   "url": "https://www.nytimes.com/athletic/7854457/2026/12/11/minnesota-wild-home-games-versus-road/",
-   "ts": "2026-12-11T11:00:54.000Z",
-   "desc": "Minnesota hasn't had a full practice since Nov. 28. Their physical and mental errors have made the toll clear.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10235816/2026-12-11T003111Z_1267427248_MT1USATODAY30560358_RTRMADP_3_NHL-MINNESOTA-WILD-AT-COLUMBUS-BLUE-JACKETS-scaled.jpg"
-  },
-  {
-   "team": "wild",
    "src": "RandBall (Michael Rand)",
    "title": "As Wild look for more scoring, be thankful they didn’t land Dylan Larkin",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0xfQ1FDa2VvWlJHZWhtUFlzeC1rTGlxYW9OQV9hX0pYVnFSQUZKbmJKVkJMaUhPVXJnM3p4SGVfZGxtdjFBdlFLTW1qUnJHazZYaXVhczl1ZWs5czk5TDJ4cXhxWTZYbHdHemhvRkpBTE5wQlNESlNfdFRsZWQ1QUw0c3RFc2ZrQzRwbGhLd1NjT3p6VE96UnRnaEQ4NFBpT2NzUDZEbjRXNmF5S3d4MVlTY0NMY0VGa3VyeVdXX2VCR0REM3M2bEJLUjEyZjIwd0pLVA?oc=5",
@@ -1443,17 +1437,17 @@
   },
   {
    "team": "vikings",
-   "src": "RandBall (Michael Rand)",
-   "title": "Vikings face Patriots amid one of their strangest QB seasons ever",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWdsY2FBWVRxM19NTFk3U2piQnVHeDJvQTV2TEZYRmhpX3JhWlMtSzR3UHFKZlo5UGpkLWc3U1dacU43ZVlRd0ljWnJienk1RHQwZ2FuZjF4S1IwYVlIOGZORW0zX3JtZllnVUczWHVJVTZUVHczNUxiczUwSWpNNDhiZ2FTY1VjaTdQUzgxdjJXQ1Z0VGZFQk1XU3ZJbjdUVlUtS0Q1eXE5ZGlaSUpxTXJFLUxWNF9fbDZIWXktQjRBaHJsTnptMGU5REIzckE?oc=5",
-   "ts": "2026-12-10T11:30:00.000Z",
+   "src": "Chip Scoggins",
+   "title": "Vikings escape with a third straight win, but concerning signs emerge",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzFlcmFxR3dRa2FHU2VhaFdRTHlXVGlmblNhM2dla3JET1o3ZG9mY09Cb0g4V2UyTV84LVJhU3hVS1M0b3VQYzNoRFNDeXRUR3E2M3ZvM3dOTXdBOGtMQ2kyWEd2ZVlFOG0wY1pMaVU2WXBhYUc4SnpVUjFNbi1hRGxkZ0pUb0dMRlcxMWFnMW0zTFpYZ1E1cTAxZFBrZ0E4Q0lVSlRBYWE5QUhEazFrWDd1VjdlQWphM3VMc0Jaei1LTGFGVVlqUVZGWDc0ZUgzbVNn?oc=5",
+   "ts": "2026-12-10T08:00:00.000Z",
    "desc": ""
   },
   {
    "team": "vikings",
-   "src": "Chip Scoggins",
-   "title": "Vikings escape with a third straight win, but concerning signs emerge",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzFlcmFxR3dRa2FHU2VhaFdRTHlXVGlmblNhM2dla3JET1o3ZG9mY09Cb0g4V2UyTV84LVJhU3hVS1M0b3VQYzNoRFNDeXRUR3E2M3ZvM3dOTXdBOGtMQ2kyWEd2ZVlFOG0wY1pMaVU2WXBhYUc4SnpVUjFNbi1hRGxkZ0pUb0dMRlcxMWFnMW0zTFpYZ1E1cTAxZFBrZ0E4Q0lVSlRBYWE5QUhEazFrWDd1VjdlQWphM3VMc0Jaei1LTGFGVVlqUVZGWDc0ZUgzbVNn?oc=5",
+   "src": "RandBall (Michael Rand)",
+   "title": "Vikings face Patriots amid one of their strangest QB seasons ever",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWdsY2FBWVRxM19NTFk3U2piQnVHeDJvQTV2TEZYRmhpX3JhWlMtSzR3UHFKZlo5UGpkLWc3U1dacU43ZVlRd0ljWnJienk1RHQwZ2FuZjF4S1IwYVlIOGZORW0zX3JtZllnVUczWHVJVTZUVHczNUxiczUwSWpNNDhiZ2FTY1VjaTdQUzgxdjJXQ1Z0VGZFQk1XU3ZJbjdUVlUtS0Q1eXE5ZGlaSUpxTXJFLUxWNF9fbDZIWXktQjRBaHJsTnptMGU5REIzckE?oc=5",
    "ts": "2026-12-10T08:00:00.000Z",
    "desc": ""
   },
@@ -1496,14 +1490,6 @@
    "by": "Andy York"
   },
   {
-   "team": "timberwolves",
-   "src": "RandBall (Michael Rand)",
-   "title": "Timberwolves are testing the limits of their depth — and keep winning",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRklPZk5GSTJ0bVcyYU10Slg0MzBkU3BDS2RmejhRRG1RQ2x6dXBEX21ucTF2ZXZSRnB0RUxOOWhUU01DbUN2dFV5OXgxUVVsOHV5RjdVZ0pRUjhwemU3VXUwanZGanJWNzB6T2ZsWWtZODdvRkh1VEJWVWJIcU8wd3FMTkZKQlNzOVdxQnBmTGZqTHowUENVQWhGbnM1TEk0eDlhREdzTExNVlA3cXJvM1FoLTRsYTFLaWV4aUV5ak9JbDhJM2x4ZFVSN2ZuSEpjcElv?oc=5",
-   "ts": "2026-12-09T11:15:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "vikings",
    "src": "Patrick Reusse",
    "title": "Wild and Vikings can win it all now. Let’s stop talking about the future.",
@@ -1516,6 +1502,14 @@
    "src": "Patrick Reusse",
    "title": "Wild and Vikings can win it all now. Let’s stop talking about the future.",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXpLRjNvbjF2QTNQVmUwbXJLWThQdEJ6aWtLTlFuN0M0aXE2cm4yR2lDY19DN096Qm4ybm9lVEtJMGNfajJiMVJiNzRfRUZHbU42Ul90MGdHcTJWTUFDOUY5QlRzTGFLUWhzM1JEck03WEZRRXRLMzRFZHA3T0FqbElEUjdRckNjWDI4c1p2MnhBdFZHUXptYXczQ01NdTk5ODlFbF9jNGIxcC0wVzk4aHl2SU9YdDNoenNpSDd5ZG1EcnVqTHNoN3FjbjBRS0pfM2Qw?oc=5",
+   "ts": "2026-12-09T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "timberwolves",
+   "src": "RandBall (Michael Rand)",
+   "title": "Timberwolves are testing the limits of their depth — and keep winning",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRklPZk5GSTJ0bVcyYU10Slg0MzBkU3BDS2RmejhRRG1RQ2x6dXBEX21ucTF2ZXZSRnB0RUxOOWhUU01DbUN2dFV5OXgxUVVsOHV5RjdVZ0pRUjhwemU3VXUwanZGanJWNzB6T2ZsWWtZODdvRkh1VEJWVWJIcU8wd3FMTkZKQlNzOVdxQnBmTGZqTHowUENVQWhGbnM1TEk0eDlhREdzTExNVlA3cXJvM1FoLTRsYTFLaWV4aUV5ak9JbDhJM2x4ZFVSN2ZuSEpjcElv?oc=5",
    "ts": "2026-12-09T08:00:00.000Z",
    "desc": ""
   },
@@ -1821,6 +1815,14 @@
    "ts": "2026-12-02T10:30:51.000Z",
    "desc": "Which teams took care of business in this rushed free agency period, and which teams flopped?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02030644/GettyImages-2307746792-1-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "La Velle E. Neal III",
+   "title": "MLB owners and players are fighting, and Twins fans get a lump of coal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNellrbEVZVURKcW9tU2J6OGk1Wk1KNG0wd09IRUpKWGlJdUhULW1KOFlLNjBkV2N1Y3BESExBekVOZm8wWllzcHRKLURJMlIyRm9Ea0VkUTM4VDdDV0t0V3dsZE5PNDNJSzFEWEMyVERTbVNiX29naFZjOWJHWHdoTllJODI0WDgxakx3R2puYVdWejE0bGgxRExhdGlCQ3ZuNGJ3QWNVb2FZREJSdVIxckQ1Ym5QZHNzWDJF?oc=5",
+   "ts": "2026-12-02T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "twins",
@@ -3025,7 +3027,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3035,7 +3037,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
