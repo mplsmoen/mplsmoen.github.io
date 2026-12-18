@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T02:38:10.602Z",
+ "updated": "2026-12-18T03:38:58.100Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "lynx|Lynx": "error: /news fetch failed",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|The Daily Gopher": "ok 10",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed/",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "twins|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|The Athletic": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 15 matched)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 3 (0 of 14 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 14 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 14 in the feed now)",
@@ -45,23 +45,19 @@
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
   "pwhl|frost": "ok 27 games",
-  "pwhl|standings": "ok 2026-27, updated December 16, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 17, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
   "games": [
    {
     "id": "385",
-    "d": "2026-12-17T23:00:00.000Z",
+    "d": "2026-12-17T17:00:00.000Z",
+    "tbd": 1,
     "home": 1,
     "opp": "Vancouver Goldeneyes",
-    "venue": "Grand Casino Arena | St. Paul, MN",
-    "tv": [
-     "Sportsnet Pacific",
-     "Scripps Fast Channel",
-     "FOX 9+",
-     "Youtube Ch.2"
-    ],
+    "venue": "",
+    "tv": [],
     "u": "https://www.thepwhl.com/en/stats/game-center/385"
    },
    {
@@ -392,7 +388,7 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 16, 2026",
+   "upd": "December 17, 2026",
    "overall": [
     {
      "pos": 1,
@@ -408,18 +404,6 @@
     },
     {
      "pos": 2,
-     "t": "Vancouver Goldeneyes",
-     "gp": 2,
-     "w": 2,
-     "otw": 0,
-     "otl": 0,
-     "l": 0,
-     "gf": 5,
-     "ga": 2,
-     "pts": 6
-    },
-    {
-     "pos": 3,
      "t": "Seattle Torrent",
      "gp": 3,
      "w": 2,
@@ -431,7 +415,7 @@
      "pts": 6
     },
     {
-     "pos": 4,
+     "pos": 3,
      "t": "Montréal Victoire",
      "gp": 3,
      "w": 2,
@@ -440,6 +424,18 @@
      "l": 1,
      "gf": 7,
      "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 4,
+     "t": "Vancouver Goldeneyes",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
      "pts": 6
     },
     {
@@ -456,6 +452,18 @@
     },
     {
      "pos": 6,
+     "t": "Minnesota Frost",
+     "gp": 4,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 2,
+     "gf": 7,
+     "ga": 8,
+     "pts": 6
+    },
+    {
+     "pos": 7,
      "t": "Vegas Vanguards",
      "gp": 3,
      "w": 1,
@@ -467,7 +475,7 @@
      "pts": 5
     },
     {
-     "pos": 7,
+     "pos": 8,
      "t": "Ottawa Charge",
      "gp": 4,
      "w": 0,
@@ -479,7 +487,7 @@
      "pts": 5
     },
     {
-     "pos": 8,
+     "pos": 9,
      "t": "Detroit Clutch",
      "gp": 2,
      "w": 1,
@@ -491,7 +499,7 @@
      "pts": 4
     },
     {
-     "pos": 9,
+     "pos": 10,
      "t": "New York Sirens",
      "gp": 2,
      "w": 1,
@@ -503,57 +511,33 @@
      "pts": 3
     },
     {
-     "pos": 10,
-     "t": "Minnesota Frost",
-     "gp": 3,
-     "w": 1,
-     "otw": 0,
-     "otl": 0,
-     "l": 2,
-     "gf": 5,
-     "ga": 8,
-     "pts": 3
-    },
-    {
      "pos": 11,
      "t": "Hamilton Havoc",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
-     "otw": 0,
+     "otw": 1,
      "otl": 1,
      "l": 2,
-     "gf": 4,
-     "ga": 14,
-     "pts": 1
+     "gf": 7,
+     "ga": 16,
+     "pts": 3
     },
     {
      "pos": 12,
      "t": "San Jose Sea Lions",
-     "gp": 4,
+     "gp": 5,
      "w": 0,
      "otw": 0,
-     "otl": 1,
+     "otl": 2,
      "l": 3,
-     "gf": 4,
-     "ga": 15,
-     "pts": 1
+     "gf": 6,
+     "ga": 18,
+     "pts": 2
     }
    ],
    "west": [
     {
      "pos": 1,
-     "t": "Vancouver Goldeneyes",
-     "gp": 2,
-     "w": 2,
-     "otw": 0,
-     "otl": 0,
-     "l": 0,
-     "gf": 5,
-     "ga": 2,
-     "pts": 6
-    },
-    {
-     "pos": 2,
      "t": "Seattle Torrent",
      "gp": 3,
      "w": 2,
@@ -565,7 +549,31 @@
      "pts": 6
     },
     {
+     "pos": 2,
+     "t": "Vancouver Goldeneyes",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "pts": 6
+    },
+    {
      "pos": 3,
+     "t": "Minnesota Frost",
+     "gp": 4,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 2,
+     "gf": 7,
+     "ga": 8,
+     "pts": 6
+    },
+    {
+     "pos": 4,
      "t": "Vegas Vanguards",
      "gp": 3,
      "w": 1,
@@ -577,7 +585,7 @@
      "pts": 5
     },
     {
-     "pos": 4,
+     "pos": 5,
      "t": "Detroit Clutch",
      "gp": 2,
      "w": 1,
@@ -589,28 +597,16 @@
      "pts": 4
     },
     {
-     "pos": 5,
-     "t": "Minnesota Frost",
-     "gp": 3,
-     "w": 1,
-     "otw": 0,
-     "otl": 0,
-     "l": 2,
-     "gf": 5,
-     "ga": 8,
-     "pts": 3
-    },
-    {
      "pos": 6,
      "t": "San Jose Sea Lions",
-     "gp": 4,
+     "gp": 5,
      "w": 0,
      "otw": 0,
-     "otl": 1,
+     "otl": 2,
      "l": 3,
-     "gf": 4,
-     "ga": 15,
-     "pts": 1
+     "gf": 6,
+     "ga": 18,
+     "pts": 2
     }
    ],
    "east": [
@@ -677,14 +673,14 @@
     {
      "pos": 6,
      "t": "Hamilton Havoc",
-     "gp": 3,
+     "gp": 4,
      "w": 0,
-     "otw": 0,
+     "otw": 1,
      "otl": 1,
      "l": 2,
-     "gf": 5,
-     "ga": 14,
-     "pts": 1
+     "gf": 7,
+     "ga": 16,
+     "pts": 3
     }
    ],
    "u": "https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season"
@@ -693,7 +689,7 @@
  "items": [
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
    "ts": "2026-12-17T19:47:38.000Z",
@@ -703,7 +699,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
    "ts": "2026-12-17T19:47:38.000Z",
@@ -767,7 +763,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and Texas Southern",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
    "ts": "2026-12-17T01:20:00.000Z",
@@ -777,7 +773,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and Texas Southern",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
    "ts": "2026-12-17T01:20:00.000Z",
@@ -812,7 +808,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -822,7 +818,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys Gophers beating Texas Southern and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
    "ts": "2026-12-16T19:05:09.000Z",
@@ -929,7 +925,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "The Daily Gopher",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -939,7 +935,7 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1940,7 +1936,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1950,7 +1946,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
