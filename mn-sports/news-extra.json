@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-18T13:27:05.374Z",
+ "updated": "2026-12-18T14:18:28.573Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "united|Yahoo Sports": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
@@ -709,15 +709,6 @@
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-sunday-night-football-nfl-week-15-new-nike-nfl-rivalries-uniforms/601946262",
    "ts": "2026-12-18T10:45:00.000Z",
    "desc": "From Norse mythology to a secret photo shoot at Black Beach on Minnesota’s North Shore, here’s how the NFL Rivalries uniforms came together ahead of their debut against the Lions on “Sunday Night Football.”"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Did the Capitals win the Forsberg-for-Erat swap? NHL Trade Court is now in session",
-   "url": "https://www.nytimes.com/athletic/7871085/2026/12/18/nhl-trade-court-review-quinn-hughes-wild-canucks/",
-   "ts": "2026-12-18T10:44:58.000Z",
-   "desc": "Welcome to Trade Court, a new feature where you send me your best argument about why your team’s allegedly bad trade was actually good.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17165955/GettyImages-1180317222-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -1414,6 +1405,15 @@
    "desc": "Grace Zumwinkle scored, and Maddie Rooney made 39 saves for Minnesota.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/stp-z-PHWL-1212-01.jpg?w=1400px&#038;strip=all",
    "by": "Staff and wire reports"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Seven cannon blasts, 1 ugly start as the Wild's comeback falls short in Columbus: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7853961/2026/12/10/wild-blue-jackets-seven-goals-takeaways-score-result/",
+   "ts": "2026-12-11T04:31:45.000Z",
+   "desc": "Filip Gustavsson gives up four goals on 10 shots in the first period as Columbus blitzes Minnesota.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10232434/AP26345069985106-scaled.jpg"
   },
   {
    "team": "vikings",
