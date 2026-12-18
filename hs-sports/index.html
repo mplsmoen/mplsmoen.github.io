@@ -73,7 +73,7 @@ a.g:hover{background:var(--panel2)}
 .opp{min-width:0}
 .opp b{font-weight:600}
 .opp .va{color:var(--ink3);margin-right:5px;font-size:13px}
-.opp .conf{color:var(--accent);font-weight:700;margin-left:2px}
+#sched{margin-top:18px}
 .res{font:700 16px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 .res .W{color:var(--win)} .res .L{color:var(--loss)}
 .res .na{font:500 12.5px/1 Barlow,sans-serif;color:var(--ink3)}
@@ -108,7 +108,6 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 </div></header>
 
 <main class="wrap">
-  <p class="hint"><span style="color:var(--accent)">*</span> = conference game</p>
   <div id="sched"><p class="empty">Loading…</p></div>
   <footer id="foot"></footer>
 </main>
@@ -163,7 +162,7 @@ function row(g, team) {
     ${ICON[team.s] || '<span></span>'}
     <span class="time">${g.nt ? '' : fmtTime(d)}</span>
     <span class="badge">${esc(team.name)}<small>${team.g}</small></span>
-    <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b>${g.c ? '<span class="conf">*</span>' : ''}</span>
+    <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b></span>
     <span class="res">${res}</span>
   </a>`;
 }
