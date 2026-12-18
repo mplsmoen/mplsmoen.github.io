@@ -49,10 +49,8 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .teams .all{flex-basis:100%;display:flex;gap:12px;font-size:13px;color:var(--ink2)}
 .teams .all button{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .chip{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px 5px 9px;cursor:pointer;font-size:14px;font-weight:600}
-.chip i{width:11px;height:11px;border-radius:50%;background:var(--c)}
 .chip small{color:var(--ink3);font-weight:500}
 .chip.off{opacity:.4}
-.chip.off i{background:none;box-shadow:inset 0 0 0 1.5px var(--c)}
 .chip:hover{background:var(--panel2)}
 .hint{color:var(--ink3);font-size:12.5px;margin:18px 0 14px}
 
@@ -75,7 +73,7 @@ a.g:hover{background:var(--panel2)}
 .opp{min-width:0}
 .opp b{font-weight:600}
 .opp .va{color:var(--ink3);margin-right:5px;font-size:13px}
-.opp .conf{color:var(--accent);font-weight:700;margin-left:2px}
+#sched{margin-top:18px}
 .res{font:700 16px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 .res .W{color:var(--win)} .res .L{color:var(--loss)}
 .res .na{font:500 12.5px/1 Barlow,sans-serif;color:var(--ink3)}
@@ -110,7 +108,6 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 </div></header>
 
 <main class="wrap">
-  <p class="hint"><span style="color:var(--accent)">*</span> = conference game</p>
   <div id="sched"><p class="empty">Loading…</p></div>
   <footer id="foot"></footer>
 </main>
@@ -123,6 +120,8 @@ const ICON = {
 };
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Only http(s) links (relative ones too) go into an href; a "javascript:" or "data:" link from a feed becomes "#"
+const url=s=>{try{return/^https?:$/.test(new URL(s,location.href).protocol)?esc(s):"#"}catch{return"#"}};
 
 // theme
 const root = document.documentElement;
@@ -142,8 +141,8 @@ function teamChips() {
   $('#fsum').textContent = 'Teams: ' + (on.length === data.teams.length ? 'All'
     : on.length === 1 ? `${on[0].name} ${on[0].g}` : `${on.length} of ${data.teams.length}`);
   $('#teams').innerHTML = `<div class="all"><button data-all="1">Show all</button><span>Click a team to hide or show it</span></div>` + data.teams.map(t => `
-    <button class="chip ${off.has(t.id) ? 'off' : ''}" data-id="${t.id}" style="--c:${t.c}">
-      <i></i>${ICON[t.s] || ''}${esc(t.name)} <small>${t.g}</small>
+    <button class="chip ${off.has(t.id) ? 'off' : ''}" data-id="${t.id}">
+      ${ICON[t.s] || ''}${esc(t.name)} <small>${t.g}</small>
     </button>`).join('');
   $('[data-all]').onclick = () => { off.clear(); localStorage.setItem('hoops-off', '[]'); render(); };
   document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
@@ -159,11 +158,11 @@ function row(g, team) {
   const res = g.x ? `<span class="na">${g.x}</span>`
     : g.r ? `<span class="${g.r === 'T' ? '' : g.r}">${g.r}</span> ${g.s}`
     : d < Date.now() - 3 * 3600e3 ? '<span class="na">no score</span>' : '';
-  return `<a class="g ${g.x ? 'x' : ''}" href="${esc(g.u)}" target="_blank" rel="noopener">
+  return `<a class="g ${g.x ? 'x' : ''}" href="${url(g.u)}" target="_blank" rel="noopener">
     ${ICON[team.s] || '<span></span>'}
     <span class="time">${g.nt ? '' : fmtTime(d)}</span>
     <span class="badge">${esc(team.name)}<small>${team.g}</small></span>
-    <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b>${g.c ? '<span class="conf">*</span>' : ''}</span>
+    <span class="opp"><span class="va">${g.h ? 'vs' : '@'}</span><b>${esc(g.o)}</b></span>
     <span class="res">${res}</span>
   </a>`;
 }
@@ -212,7 +211,7 @@ fetch('schedule.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
   const up = new Date(d.updated);
   $('#foot').innerHTML = `Basketball schedules and scores from MaxPreps, updated ${fmtDay(up)} at ${fmtTime(up)}. `
     + `Minneapolis hockey from Star Tribune Varsity, entered by hand. Times are Central.<br>`
-    + d.teams.map(t => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)} ${t.g.toLowerCase()} ${t.s || ''}</a>`).join(' · ');
+    + d.teams.map(t => `<a href="${url(t.url)}" target="_blank" rel="noopener">${esc(t.name)} ${t.g.toLowerCase()} ${t.s || ''}</a>`).join(' · ');
 }).catch(e => { $('#sched').innerHTML = `<p class="empty">Couldn't load the schedule (${esc(e.message)}).</p>`; });
 </script>
 </body>

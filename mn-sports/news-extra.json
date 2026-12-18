@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-16T18:42:28.141Z",
+ "updated": "2026-12-18T00:48:03.039Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "twins|The Athletic": "ok 15",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "twins|The Athletic": "ok 15",
+  "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 15 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Star Tribune": "ok 1 (0 of 12 in the feed now)",
-  "timberwolves|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "wild|Star Tribune": "ok 1 (0 of 12 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "gophers|Star Tribune": "ok 1 (1 of 12 in the feed now)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Star Tribune": "ok 3 (0 of 14 in the feed now)",
+  "timberwolves|Star Tribune": "ok 1 (0 of 14 in the feed now)",
+  "twins|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "wild|Star Tribune": "ok 1 (0 of 14 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "gophers|Star Tribune": "ok 2 (0 of 14 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
-  "gophers|Chip Scoggins": "ok 5 (5 in the feed now)",
+  "gophers|Chip Scoggins": "ok 5 (4 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
@@ -38,14 +38,14 @@
   "timberwolves|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "twins|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
-  "gophers|La Velle E. Neal III": "ok 3 (3 in the feed now)",
-  "vikings|RandBall (Michael Rand)": "ok 4 (4 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
-  "wild|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "gophers|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
+  "gophers|La Velle E. Neal III": "ok 4 (3 in the feed now)",
+  "vikings|RandBall (Michael Rand)": "ok 4 (2 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
+  "twins|RandBall (Michael Rand)": "ok 1 (0 in the feed now)",
+  "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 3 (0 in the feed now)",
   "pwhl|frost": "ok 27 games",
-  "pwhl|standings": "ok 2026-27, updated December 15, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 16, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -59,7 +59,8 @@
     "tv": [
      "Sportsnet Pacific",
      "Scripps Fast Channel",
-     "FOX 9+"
+     "FOX 9+",
+     "Youtube Ch.2"
     ],
     "u": "https://www.thepwhl.com/en/stats/game-center/385"
    },
@@ -391,19 +392,19 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 15, 2026",
+   "upd": "December 16, 2026",
    "overall": [
     {
      "pos": 1,
-     "t": "Montréal Victoire",
-     "gp": 2,
+     "t": "Boston Fleet",
+     "gp": 4,
      "w": 2,
-     "otw": 0,
+     "otw": 1,
      "otl": 0,
-     "l": 0,
-     "gf": 5,
-     "ga": 0,
-     "pts": 6
+     "l": 1,
+     "gf": 10,
+     "ga": 8,
+     "pts": 8
     },
     {
      "pos": 2,
@@ -431,6 +432,18 @@
     },
     {
      "pos": 4,
+     "t": "Montréal Victoire",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 5,
      "t": "Toronto Sceptres",
      "gp": 3,
      "w": 1,
@@ -442,7 +455,7 @@
      "pts": 6
     },
     {
-     "pos": 5,
+     "pos": 6,
      "t": "Vegas Vanguards",
      "gp": 3,
      "w": 1,
@@ -451,18 +464,6 @@
      "l": 1,
      "gf": 7,
      "ga": 7,
-     "pts": 5
-    },
-    {
-     "pos": 6,
-     "t": "Boston Fleet",
-     "gp": 3,
-     "w": 1,
-     "otw": 1,
-     "otl": 0,
-     "l": 1,
-     "gf": 7,
-     "ga": 6,
      "pts": 5
     },
     {
@@ -615,18 +616,30 @@
    "east": [
     {
      "pos": 1,
-     "t": "Montréal Victoire",
-     "gp": 2,
+     "t": "Boston Fleet",
+     "gp": 4,
      "w": 2,
-     "otw": 0,
+     "otw": 1,
      "otl": 0,
-     "l": 0,
-     "gf": 5,
-     "ga": 0,
-     "pts": 6
+     "l": 1,
+     "gf": 10,
+     "ga": 8,
+     "pts": 8
     },
     {
      "pos": 2,
+     "t": "Montréal Victoire",
+     "gp": 3,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 3,
+     "pts": 6
+    },
+    {
+     "pos": 3,
      "t": "Toronto Sceptres",
      "gp": 3,
      "w": 1,
@@ -636,18 +649,6 @@
      "gf": 14,
      "ga": 6,
      "pts": 6
-    },
-    {
-     "pos": 3,
-     "t": "Boston Fleet",
-     "gp": 3,
-     "w": 1,
-     "otw": 1,
-     "otl": 0,
-     "l": 1,
-     "gf": 7,
-     "ga": 6,
-     "pts": 5
     },
     {
      "pos": 4,
@@ -690,6 +691,145 @@
   }
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
+   "ts": "2026-12-17T19:47:38.000Z",
+   "desc": "After a very rocky start, the Minnesota Gophers played a strong second half and pulled away from the Texas Southern Tigers to win 72-55. Trailing by seven at halftime and shooting just 27% at halftime, the Gophers figured things out in the second half and pulled away in the last 10 minutes to secure the […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574562659639615.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
+   "ts": "2026-12-17T19:47:38.000Z",
+   "desc": "After a very rocky start, the Minnesota Gophers played a strong second half and pulled away from the Texas Southern Tigers to win 72-55. Trailing by seven at halftime and shooting just 27% at halftime, the Gophers figured things out in the second half and pulled away in the last 10 minutes to secure the […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574562659639615.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "How a Daily Gopher article sparked the hiring of a Big Ten offensive coordinator",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42263/how-a-daily-gopher-article-sparked-the-hiring-of-a-big-ten-offensive-coordinator",
+   "ts": "2026-12-17T13:10:00.000Z",
+   "desc": "I was at Chicago’s Music Box Theatre on Wednesday night for a reparatory screening of Stanley Kubrick’s Barry Lyndon when I checked my phone at the intermission and saw I had been tagged in a Slack message by fellow Daily Gopher site manager and contributor Andy York: “Uhh… Blake might be responsible for [Minnesota] hiring […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Luke_Schleusner.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 14",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42255/2026-minnesota-golden-gophers-in-the-nfl-week-14",
+   "ts": "2026-12-17T12:15:00.000Z",
+   "desc": "Week 14 was again was full of injuries and inactives. Boye Mafe added another sack to tie for the NFL season lead, Blake Cashman came back from injury and returned right to his star self, and Jordan Howden made a season high 15 tackles…because the rest of the Saints defense was so bad against Carolina. […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2309401842.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "What Trey Lyles showed the Wolves when Chris Finch moved him to center",
+   "url": "https://www.nytimes.com/athletic/7869646/2026/12/17/trey-lyles-timberwolves-center-lakers/",
+   "ts": "2026-12-17T12:06:39.000Z",
+   "desc": "\"We just had to kind of switch as much as we can — just kind of slow them down,\" coach Chris Finch said",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17025645/2026-12-17T023215Z_470801150_MT1USATODAY30609138_RTRMADP_3_NBA-LOS-ANGELES-LAKERS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Luka Dončić and Austin Reaves combined for 77, but JJ Redick saved the Lakers' day",
+   "url": "https://www.nytimes.com/athletic/7869693/2026/12/17/luka-doncic-reaves-lakers-redick-nba-score/",
+   "ts": "2026-12-17T11:26:43.000Z",
+   "desc": "“It was going on gut and instinct,” Redick said after the Lakers beat the Timberwolves on the road.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17022414/AP26351196196958-scaled.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Vikings’ crowded salary-cap picture has many veterans facing uncertain futures",
+   "url": "https://www.startribune.com/minnesota-vikings-blake-cashman-contract-kirk-cousins-nfl-salary-cap-detroit-lions-game-week-15/601946239",
+   "ts": "2026-12-17T11:15:00.000Z",
+   "desc": "Linebackers Blake Cashman and Andrew Van Ginkel are two of the many key pending free agents Minnesota will have this offseason."
+  },
+  {
+   "team": "timberwolves",
+   "src": "Star Tribune",
+   "title": "Lakers nip Wolves late in playoff-like atmosphere at Target Center",
+   "url": "https://www.startribune.com/minnesota-timberwolves-los-angeles-lakers-score-today-live-lamelo-ball-ayo-dosunmu-stats-nba/601938950",
+   "ts": "2026-12-17T07:02:07.000Z",
+   "desc": "The Timberwolves, who sit one spot behind second-place L.A. in the Western Conference standings, ran into some stiff competition at Target Center."
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers and Texas Southern",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
+   "ts": "2026-12-17T01:20:00.000Z",
+   "desc": "End the streak!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574560851679665.jpg?quality=90&#038;strip=all&#038;crop=16.4,5.7043674062954,80,87.690575596941",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers and Texas Southern",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42250/open-thread-gophers-and-texas-southern",
+   "ts": "2026-12-17T01:20:00.000Z",
+   "desc": "End the streak!",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574560851679665.jpg?quality=90&#038;strip=all&#038;crop=16.4,5.7043674062954,80,87.690575596941",
+   "by": "gophernation"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/17/dec-17-vancouver-at-minnesota-pregame-primer",
+   "title": "Dec. 17: Vancouver at Minnesota Pregame Primer",
+   "ts": "2026-12-17T00:00:00.000Z",
+   "desc": "WATCH LIVE: FOX 9+, Scripps FAST Channel, Sportsnet Pacific, PWHL YouTube & thepwhl.com (U.S. / International), More\nDavid Brown (Play-by-Play), Julie Friend (Analyst), Taylor Budge (Reporter)VANCOUVER GOLDENEYES   \n2-0-0-0 | 6 PTS | 1ST PLACE TIED (We...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/20260128_MIN_v_VAN_-_2nd_Take-122?_a=DATAiZUqZAA0"
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "Danny Collins stays to lead Gophers’ defense, but holes remain on P.J. Fleck’s staff",
+   "url": "https://www.startribune.com/minnesota-gophers-football-pj-fleck-coaching-staff-danny-collins-daniel-da-prato-eric-koehler-buyout/601947161",
+   "ts": "2026-12-16T22:30:43.000Z",
+   "desc": "Special teams coordinator Daniel Da Prato and tight ends coach Eric Koehler are leaving the Minnesota program for other opportunities."
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Vikings-Lions injury updates: Will help arrive for ‘Sunday Night Football?’",
+   "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-injury-report-nfl-week-15-isaiah-rodgers-myles-price-jahmyr-gibbs/601945213",
+   "ts": "2026-12-16T19:45:46.000Z",
+   "desc": "The Vikings are monitoring the statuses of Isaiah Rodgers and Myles Price before this week’s home game. Get the latest injury and availability news below."
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys Gophers beating Texas Southern and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
+   "ts": "2026-12-16T19:05:09.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-4KenPom Rank: 38 Texas Southern TigersRecord: 1-9KenPom Rank: 337 In the midst of a four-game losing streak, the Gophers are facing the first of three non-conference games against low-major opponents. The Texas […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "3 Keys Gophers beating Texas Southern and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
+   "ts": "2026-12-16T19:05:09.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-4KenPom Rank: 38 Texas Southern TigersRecord: 1-9KenPom Rank: 337 In the midst of a four-game losing streak, the Gophers are facing the first of three non-conference games against low-major opponents. The Texas […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
   {
    "team": "united",
    "src": "Jon Marthaler",
@@ -790,6 +930,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
+   "ts": "2026-12-15T21:29:19.000Z",
+   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
    "ts": "2026-12-15T21:29:19.000Z",
@@ -1091,16 +1241,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
-   "ts": "2026-12-12T21:23:55.000Z",
-   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "zipsofakron"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
@@ -1127,16 +1267,6 @@
    "desc": "The viral video was created by Sophie's Squad.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-L-WILDAD-1211-01.jpg?w=1400px&#038;strip=all",
    "by": "Dane Mizutani"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers and SMU in Frisco",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
-   "ts": "2026-12-12T18:15:00.000Z",
-   "desc": "Is Frisco the new Dunk City?",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY280486811183381965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "gophers",
@@ -1176,16 +1306,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
-   "ts": "2026-12-11T22:55:21.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-3KenPom Rank: 37 SMU MustangsRecord: 9-2KenPom Rank: 71 Andy Enfield is in his third season as the head coach of the Mustangs and is looking to improve on last year’s trip to […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating SMU in Texas and how to watch the Gophers",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42148/3-keys-to-beating-smu-in-texas-and-how-to-watch-the-gophers",
@@ -1202,16 +1322,6 @@
    "ts": "2026-12-11T15:00:55.000Z",
    "desc": "We’ve got the official breakdown of the NHL's naughty and nice lists, plus surges from the Atlantic Division.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11094842/1211_nhlpowerrankings.png"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Gophers to hire Luke Schleusner as offensive coordinator",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42189/minnesota-football-gophers-to-hire-luke-schleusner-as-offensive-coordinator",
-   "ts": "2026-12-11T14:02:09.000Z",
-   "desc": "Luke Schleusner will be the new offensive coordinator and quarterbacks coach for the Minnesota Golden Gophers, replacing Greg Harbaugh Jr. after he was fired midseason. Pete Thamel was the first to report it. For the past five years, Schleusner has served as the offensive coordinator and quarterbacks coach under head coach Jason Eck, first at […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Schleusner.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "timberwolves",
@@ -1294,16 +1404,6 @@
    "desc": "It was much closer than it needed to be because of turnovers from Kirk Cousins.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-SLUG-VikingsPatriots-01.jpg?w=1400px&#038;strip=all",
    "by": "Dane Mizutani"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: John Nestor declares for the NFL Draft",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42182/minnesota-football-john-nestor-declares-for-the-nfl-draft",
-   "ts": "2026-12-10T19:16:49.000Z",
-   "desc": "Minnesota Golden Gophers cornerback John Nestor announced Thursday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, so fans have likely seen Nestor play his last game in maroon and gold. The former Iowa transfer started 11 […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302449360.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "wild",
@@ -1589,6 +1689,14 @@
    "desc": ""
   },
   {
+   "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Gophers women’s hockey is a title contender because of players like this",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHZiZ0JDYUZDLVp6QmQ5U1Q1djZEUTlBbzhHV2d3cmR5bnY4cTZTOUZsXzlFTUVrNF9rcWh1SWJKVlF2ZWd3WWhYQWNuYWl0WmtIcVJsaV9KcFFSUGJFNG90ODJ5Mm9qcTljM0VGcGZCREFKaUltTGVoS0YwRVlXWmtPcGFqRXktVUtyZE5oVmQyXzJZN1RjU243aHdkdjFiMThXcEgyWXpXaVZJWVMzMWVsRTNGQno0YXB2dTlxNUM3SEoxaWpJSlFwT2c3bVJ2?oc=5",
+   "ts": "2026-12-04T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "frost",
    "src": "PWHL",
    "url": "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster",
@@ -1632,16 +1740,6 @@
    "ts": "2026-12-03T03:22:30.000Z",
    "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "OPEN THREAD: Gophers at Michigan State to open the Big Ten season",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41904/open-thread-gophers-at-michigan-state-to-open-the-big-ten-season",
-   "ts": "2026-12-02T23:15:00.000Z",
-   "desc": "Now with Cade Tyson!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY28266699585931049.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
   },
   {
@@ -1709,16 +1807,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/01233741/GettyImages-2291590474-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "3 Keys to knocking off #8 Michigan State and how to watch on Wednesday night",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41884/3-keys-to-knocking-off-8-michigan-state-and-how-to-watch-on-wednesday-night",
-   "ts": "2026-12-01T21:00:00.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-1 (0-0)KenPom Rank: 30 Michigan State SpartansRecord: 6-1 (0-0)KenPom Rank: 14 Here we go, nothing like starting the Big Ten schedule with a trip to East Lansing to face the #8 Spartans. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-sign-midfielder-wil-203300847.html",
@@ -1726,16 +1814,6 @@
    "ts": "2026-12-01T20:33:00.000Z",
    "desc": "By MLSsoccer staffTRANSFER TRACKER STATUS: Re-signedMinnesota United FC have re-signed midfielder Wil Trapp through the 2027-28 season, the club announced Tuesday. Trapp was out of contract after the ...",
    "img": "https://s.yimg.com/lo/mysterio/api/131cf860e22f419239c7aa2a012eb9d632c1f7f26f4db22dbba3fd706ce20141/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F7390a2bc685125497d64557053c1b22b.png_up.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Cade Tyson is temporarily eligible for Gopher basketball",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41944/cade-tyson-is-temporarily-eligible-for-gopher-basketball",
-   "ts": "2026-12-01T17:25:26.000Z",
-   "desc": "Niko Medved and the Gopher basketball program received an early Christmas present as Cade Tyson was granted a temporary restraining order and preliminary injunction in Tippecanoe Superior Court this moring. What does this mean? 1 – Cade Tyson can legally play for the Gophers, starting right now. You can expect to see him playing tomorrow […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2270700689.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "gophers",
@@ -1879,24 +1957,6 @@
    "desc": "While Thanksgiving weekend is often a chance for many of us to relax and take some time to be with our families and eat some glorious food, it often is not in the college athletics world. The Minnesota Golden Gophers have a robust weekend of action beginning Thursday night and extending through the NCAA Volleyball […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-26T103855.505.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Andy York"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Jaden McDaniels shrugs off All-Star buzz after silencing Thunder: 'It’s just another day'",
-   "url": "https://www.nytimes.com/athletic/7813840/2026/11/26/jaden-mcdaniels-timberwolves-nba-all-star-thunder/",
-   "ts": "2026-11-26T12:00:54.000Z",
-   "desc": "The Wolves had not been able to put away OKC. The answer was McDaniels, who finished with 32 points, 10 rebounds and five assists.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/26052400/GettyImages-2306361398-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "LaMelo Ball injures left ankle in win over Thunder, in good spirits afterward",
-   "url": "https://www.nytimes.com/athletic/7813533/2026/11/25/lamelo-ball-left-ankle-timberwolves-thunder-nba/",
-   "ts": "2026-11-26T04:56:39.000Z",
-   "desc": "\"He means a lot to us,\" Rudy Gobert said. \"Obviously, we're just hoping it was nothing too serious. Hopefully, he will be back soon.\"",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/25234525/2026-11-26T025332Z_2067927417_MT1USATODAY30449871_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-OKLAHOMA-CITY-THUNDER-scaled.jpg"
   },
   {
    "team": "twins",
@@ -2216,14 +2276,6 @@
    "by": "Jon Marthaler"
   },
   {
-   "team": "wild",
-   "src": "RandBall (Michael Rand)",
-   "title": "The Wild are showing the emotional maturity of a Stanley Cup contender",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEVBZm5meGwwWkF0R3BuM2dzRFc0RW5LZWdYM19XbEMxQ0FiRjJnVmhBSDZ6TWZDXzhzckZGRkpmZHlrOXNVc0t0R3ZQVC1nQTRCbEJvT0h2Mkw1RVlvb285dUdNYlg0TEFSWGtzc1ZmX0kzNFlCU1ZUSUlyUExWQ0pEcnJPTlF5THd1LTlpR0FQYkhMal9jYlZsNUZTRFFQdU93UEU5eTg5eGtMRTVsUWlOZ0trTzZYNUZWQkdFNDAtdUEzVnpUVWstbzlKZFlIdnhZ?oc=5",
-   "ts": "2026-11-17T08:00:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "timberwolves",
    "src": "Pioneer Press",
    "title": "Timberwolves takeaways: Shannon sets career high with 34 points as Wolves pound Portland",
@@ -2378,16 +2430,6 @@
    "desc": "Eighth-ranked UCLA threw the ball all around Huntington Bank Stadium and scored touchdowns to remain undefeated.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-L-jea-23-GOPHERS_UCLA-1107.jpg?w=1400px&#038;strip=all",
    "by": "Andy Greder"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gopher Women Head to Marquette for First Road Test",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/41578/gopher-women-basketball-marquette-golden-eagles",
-   "ts": "2026-11-06T23:00:00.000Z",
-   "desc": "The #17/18 Golden Gopher women’s basketball team will take to the road for the first time in the 2026-27 season on Saturday when they face the Marquette Golden Eagles in Milwaukee. Minnesota will look to equal their effort against Marquette a season ago when they blew out the Golden Eagles 90-47 at The Barn last […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gallery_image-2026-11-06T145418.715.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "united",

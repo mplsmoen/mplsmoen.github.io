@@ -159,7 +159,9 @@ if (ICS || process.env.ICS_SRC) {
       .sort((x, y) => (x.d < y.d ? -1 : x.d > y.d ? 1 : 0));
     console.log(`Calendar feed: ${upcoming.length} upcoming shows`);
   } catch (e) {
-    console.log(`Calendar feed failed (${e.message}); keeping the previous upcoming list`);
+    // The repo (and so its Action logs) is public: never print the feed address, which holds a private token
+    const msg = ICS ? String(e.message).split(ICS.trim()).join("[feed]").replace(/(?:https?|webcal):\/\/\S+/gi, "[feed]") : e.message;
+    console.log(`Calendar feed failed (${msg}); keeping the previous upcoming list`);
   }
 }
 

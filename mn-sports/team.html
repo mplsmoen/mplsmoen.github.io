@@ -123,6 +123,8 @@ const TEAMS={
 const KEY=(new URLSearchParams(location.search).get("team")||"").toLowerCase();
 const T=TEAMS[KEY],$=id=>document.getElementById(id),diag=[];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Only http(s) links (relative ones too) go into an href; a "javascript:" or "data:" link from a feed becomes "#"
+const url=s=>{try{return/^https?:$/.test(new URL(s,location.href).protocol)?esc(s):"#"}catch{return"#"}};
 const API="https://site.api.espn.com/apis/site/v2/sports/";
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
 const dayFmt=new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric"}),timeFmt=new Intl.DateTimeFormat(undefined,{hour:"numeric",minute:"2-digit"});
@@ -177,7 +179,7 @@ async function loadNews(){
   const top=all.slice(0,10);
   renderSources(all,status,e1);
   const pic=(n,i)=>i<3&&n.img?`<img class="nimg" src="${esc(n.img)}" alt="" referrerpolicy="no-referrer"${i?' loading="lazy"':""} onerror="this.parentNode.classList.remove('th');this.remove()">`:"";
-  $("news").innerHTML=top.length?top.map((n,i)=>`<a class="nrow${i&&i<3&&n.img?" th":""}" href="${esc(n.href)}" target="_blank" rel="noopener">${pic(n,i)}<span class="nt">${esc(n.h)}</span>${!i&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<span class="nd">${esc(n.d)}</span>`:""}<span class="nm"><b>${esc(n.src)}</b> · ${relTime(n.ts)}</span></a>`).join(""):`<div class="msg">No headlines found right now.</div>`;
+  $("news").innerHTML=top.length?top.map((n,i)=>`<a class="nrow${i&&i<3&&n.img?" th":""}" href="${url(n.href)}" target="_blank" rel="noopener">${pic(n,i)}<span class="nt">${esc(n.h)}</span>${!i&&n.d&&n.d.toLowerCase()!==n.h.toLowerCase()?`<span class="nd">${esc(n.d)}</span>`:""}<span class="nm"><b>${esc(n.src)}</b> · ${relTime(n.ts)}</span></a>`).join(""):`<div class="msg">No headlines found right now.</div>`;
   diag.push(`News: ESPN ${T.pwhl?"n/a":e1}, other feeds ${e2}, ${top.length} shown`);
 }
 
@@ -199,7 +201,7 @@ function renderSources(all,status,espn){
   $("srcs").innerHTML=rows.map(r=>{
     const tag=r.c?`${r.c} ${r.c>1?"stories":"story"} · newest ${relTime(r.ts)}`:(r.n==="ESPN"?espn==="ok":/^ok/.test(status[KEY+"|"+r.n]||""))?"no recent stories":"not loading right now";
     const inner=`<b>${esc(r.n)}</b><span>${tag}</span>`;
-    return r.u?`<a class="src${r.c?"":" down"}" href="${esc(r.u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="src${r.c?"":" down"}">${inner}</div>`;
+    return r.u?`<a class="src${r.c?"":" down"}" href="${url(r.u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="src${r.c?"":" down"}">${inner}</div>`;
   }).join("")||`<div class="msg">No sources found.</div>`;
 }
 
@@ -263,7 +265,7 @@ async function loadGames(T=TEAMS[KEY],el=$("games"),nLast=5,nNext=3){
   const row=(g,fin)=>{
     const r=fin?(g.win===true?"w":g.win===false?"l":""):"";
     const res=fin?`${r?(r==="w"?"W ":"L "):""}${esc(g.my??"")}–${esc(g.their??"")}`:(g.state==="in"?"LIVE":timeFmt.format(g.date));
-    return `<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&!fin?` <span class="gd">· ${esc(g.tv)}</span>`:""}<a class="gl" href="${esc(fin?g.link:g.link)}" target="_blank" rel="noopener">${fin?"Recap":g.state==="in"?"Live":"Preview"}</a>${fin?`<a class="gl" href="${esc(g.box)}" target="_blank" rel="noopener">Box score</a>`:""}</span><span class="gr ${r}">${res}</span></div>`};
+    return `<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&!fin?` <span class="gd">· ${esc(g.tv)}</span>`:""}<a class="gl" href="${url(g.link)}" target="_blank" rel="noopener">${fin?"Recap":g.state==="in"?"Live":"Preview"}</a>${fin?`<a class="gl" href="${url(g.box)}" target="_blank" rel="noopener">Box score</a>`:""}</span><span class="gr ${r}">${res}</span></div>`};
   el.innerHTML=`<h3 style="margin-top:0">Last ${done.length||nLast}</h3>${done.length?done.map(g=>row(g,1)).join(""):`<div class="msg">No recent games.</div>`}<h3>Next ${next.length||nNext}</h3>${next.length?next.map(g=>row(g,0)).join(""):`<div class="msg">No upcoming games scheduled right now.</div>`}`;
   diag.push(`Games${T.multi||!TEAMS[KEY].multi?"":" ("+T.n+")"}: ${src.join(", ")}, ${done.length} past, ${next.length} upcoming`);
   return {done,next};
@@ -320,7 +322,7 @@ function renderPwhlStandings(st){
   const short=d=>{const x=new Date(d);return isNaN(x)?d:x.toLocaleDateString([],{month:"short",day:"numeric"})};
   el.innerHTML=`<h3 style="margin-top:0">${st.west?"Western Conference":"PWHL"}</h3><div class="scroll"><table><thead><tr><th></th><th>Team</th><th title="Games played">GP</th><th title="Wins (regulation)">W</th><th title="Overtime/shootout wins">OTW</th><th title="Overtime/shootout losses">OTL</th><th title="Losses (regulation)">L</th><th title="Points">Pts</th></tr></thead><tbody>${rows.map(x=>`<tr class="${me.test(x.t)?"me":""}"><td>${x.pos}</td><td>${esc(x.t)}</td><td>${x.gp}</td><td>${x.w}</td><td>${x.otw}</td><td>${x.otl}</td><td>${x.l}</td><td><b>${x.pts}</b></td></tr>`).join("")}</tbody></table></div>`
     +(ov&&st.west?`<div class="msg">League-wide: ${ov.pos} of ${st.overall.length}</div>`:"")
-    +`<div class="msg">Via <a href="${esc(st.u||"https://en.wikipedia.org/")}" target="_blank" rel="noopener">Wikipedia</a>${st.upd?`, through games of ${esc(short(st.upd))}`:""}</div>`;
+    +`<div class="msg">Via <a href="${url(st.u||"https://en.wikipedia.org/")}" target="_blank" rel="noopener">Wikipedia</a>${st.upd?`, through games of ${esc(short(st.upd))}`:""}</div>`;
   diag.push(`Standings: PWHL ${rows.length} teams${st.upd?" (through "+st.upd+")":""}`);
 }
 
@@ -331,7 +333,7 @@ async function loadPwhl(){
     const j=await getJSON("news-extra.json?_="+Math.floor(Date.now()/6e5));
     renderPwhlStandings(j.frost&&j.frost.standings);
     const next=((j.frost&&j.frost.games)||[]).map(x=>({...x,date:new Date(x.d)})).filter(x=>x.date>Date.now()-4*36e5).sort((a,b)=>a.date-b.date).slice(0,5);
-    el.innerHTML=`<h3 style="margin-top:0">Next ${next.length||5}</h3>`+(next.length?next.map(g=>`<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&g.tv.length?` <span class="gd">· ${esc(g.tv.slice().sort((a,b)=>/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(b)-/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(a)).slice(0,2).join(", "))}</span>`:""}<a class="gl" href="${esc(g.u)}" target="_blank" rel="noopener">Game center</a></span><span class="gr">${g.tbd?"TBD":timeFmt.format(g.date)}</span></div>`).join(""):`<div class="msg">No upcoming games listed right now.</div>`)
+    el.innerHTML=`<h3 style="margin-top:0">Next ${next.length||5}</h3>`+(next.length?next.map(g=>`<div class="g"><span class="gd">${dayFmt.format(g.date)}</span><span>${g.home?"vs":"at"} ${esc(g.opp)}${g.tv&&g.tv.length?` <span class="gd">· ${esc(g.tv.slice().sort((a,b)=>/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(b)-/FOX 9|KARE|WCCO|KSTP|KMSP|FanDuel|North|Minnesota|Twin Cities/i.test(a)).slice(0,2).join(", "))}</span>`:""}<a class="gl" href="${url(g.u)}" target="_blank" rel="noopener">Game center</a></span><span class="gr">${g.tbd?"TBD":timeFmt.format(g.date)}</span></div>`).join(""):`<div class="msg">No upcoming games listed right now.</div>`)
       +`<div class="msg">Scores and standings: <a href="https://www.thepwhl.com/en/teams/minnesota-frost/schedule" target="_blank" rel="noopener">thepwhl.com</a></div>`;
     diag.push(`Games: PWHL ${next.length} upcoming`);
   }catch(e){el.innerHTML=`<div class="msg">Schedule isn't available right now.</div>`;diag.push("Games: PWHL failed");renderPwhlStandings(null)}

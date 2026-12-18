@@ -18,6 +18,7 @@ export const TEAMS = [
   { id: 'rsb',  name: 'Roosevelt',         short: 'ROOS',  g: 'Boys',  s: 'basketball', c: '#8F0018', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/schedule/' },
   { id: 'rsg',  name: 'Roosevelt',         short: 'ROOS',  g: 'Girls', s: 'basketball', c: '#C8880A', school: '/mn/minneapolis/roosevelt-teddies/',                path: 'basketball/girls/schedule/' },
   { id: 'rich', name: 'Richfield',         short: 'RICH',  g: 'Boys',  s: 'basketball', c: '#CC0022', school: '/mn/richfield/richfield-spartans/',                 path: 'basketball/schedule/' },
+  { id: 'wash', name: 'Washburn',          short: 'WASH',  g: 'Boys',  s: 'basketball', c: '#FF7A00', school: '/mn/minneapolis/washburn-millers/',                 path: 'basketball/schedule/' },
 ];
 
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
@@ -144,6 +145,17 @@ const manual = parseManual(await readFile(MANUAL, 'utf8'));
 teams.push(...manual.teams);
 games.push(...manual.games);
 console.log(`hockey.txt: ${manual.teams.length} teams, ${manual.games.length} games`);
+
+// MaxPreps sometimes lists one game twice (two contest ids, same team, time and opponent): keep one, the scored one if any
+{
+  const seen = new Map();
+  for (const g of games) {
+    const k = `${g.t}|${g.d}|${g.o}`, prev = seen.get(k);
+    if (!prev || (!prev.r && g.r)) seen.set(k, g);
+  }
+  if (seen.size < games.length) console.log(`dropped ${games.length - seen.size} duplicate game(s)`);
+  games.splice(0, games.length, ...seen.values());
+}
 
 games.sort((a, b) => a.d.localeCompare(b.d) || a.t.localeCompare(b.t));
 const out = { updated: new Date().toISOString(), teams, games };
