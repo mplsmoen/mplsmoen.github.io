@@ -1,9 +1,11 @@
 name: Update HS sports schedules
 on:
   schedule:
-    # 6:00 am Central Standard Time (12:00 UTC). GitHub runs scheduled jobs late at busy times.
-    # After daylight saving starts (Mar 14, 2027) this is 7:00 am CDT; use "0 11 * * *" then.
+    # 6:00 am and noon Central Standard Time (12:00 and 18:00 UTC); the noon run catches scores
+    # coaches enter on MaxPreps after 6 am. GitHub runs scheduled jobs late at busy times.
+    # After daylight saving starts (Mar 14, 2027) these are 7 am / 1 pm CDT; use 11 and 17 then.
     - cron: "0 12 * * *"
+    - cron: "0 18 * * *"
   workflow_dispatch:
   push:
     branches: [main]
