@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:03:48.065Z",
+ "updated": "2026-12-18T17:57:35.330Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
@@ -8,19 +8,19 @@
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|The Athletic": "ok 15",
   "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "vikings|Star Tribune": "ok 4 (1 of 12 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 12 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
@@ -40,10 +40,10 @@
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
-  "twins|RandBall (Michael Rand)": "ok 1 (0 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
+  "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
-  "gophers|RandBall (Michael Rand)": "ok 3 (1 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "pwhl|frost": "ok 26 games",
   "pwhl|standings": "ok 2026-27, updated December 17, 2026"
  },
@@ -678,6 +678,16 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Big Ten Bowl Watching Power Rankings",
+   "url": "https://www.thedailygopher.com/big-ten-football/42260/big-ten-bowls-cfp-rankings-predictions",
+   "ts": "2026-12-18T15:01:47.000Z",
+   "desc": "The 2026 College Football Bowl Season is underway. It’s been pretty underwhelming so far, but the opening round of the College Football Playoff will usher in the peak of bowl season beginning this weekend. A total of 12 Big Ten teams will play in the postseason after Michigan and Ohio State took their ball and […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30522983842897520.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "NHL Power Rankings: Can anyone challenge the Carolina Hurricanes?",
@@ -1254,16 +1264,6 @@
    "ts": "2026-12-13T00:00:00.000Z",
    "desc": "WATCH LIVE: FOX 9+, FOX 13+, Sportsnet ONE, PWHL YouTube & thepwhl.com (U.S. / International), More\nSam Ekstrom (Play-by-Play), Julie Friend (Analyst), Kevin Gorg (Reporter)SEATTLE TORRENT                      \nRecord: 1-0-0-1 | 3 PTS | 4TH PLACE TIED ...",
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/copy_of_20260111_min_v_sea_-_2nd_take_-082?_a=DATAiZUqZAA0"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: Greg Johnson declares for the NFL Draft",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42215/minnesota-football-greg-johnson-declares-for-the-nfl-draft",
-   "ts": "2026-12-12T23:57:02.000Z",
-   "desc": "Minnesota Golden Gophers offensive lineman Greg Johnson announced Saturday that he will forego his final year of eligibility and declare for the NFL Draft. This means he is unlikely to participate in the upcoming Cactus Bowl, which the Gophers will have to play without their first-, second-, or third-string center. A three-year starter, the Prior […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2302923386.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "wild",
