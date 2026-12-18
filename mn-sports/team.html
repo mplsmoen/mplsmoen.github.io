@@ -95,9 +95,9 @@ a.src:hover b{text-decoration:underline}
       <div class="card"><h2>News</h2><div id="news"><div class="msg">Loading headlines…</div></div></div>
     </div>
     <div class="stack" id="side">
-      <div class="card" id="srccard"><h2>News sources</h2><div id="srcs"><div class="msg">Loading…</div></div></div>
       <div class="card"><h2>Division standings</h2><div id="stand"><div class="msg">Loading…</div></div></div>
       <div class="card"><h2>Games</h2><div id="games"><div class="msg">Loading…</div></div></div>
+      <div class="card" id="srccard"><h2>News sources</h2><div id="srcs"><div class="msg">Loading…</div></div></div>
       <div class="card"><h2>Team leaders</h2><div id="leaders"><div class="msg">Loading…</div></div></div>
     </div>
   </div>
@@ -297,7 +297,7 @@ async function loadLeaders(){
 async function loadSports(){
   const box=$("side");
   box.querySelectorAll(".card:not(#srccard)").forEach(c=>c.remove());
-  box.insertAdjacentHTML("beforeend",T.multi.map((t,i)=>`<div class="card" id="sp${i}"><h2>${esc(t.n)} <span class="rec" id="rec${i}"></span></h2><div id="g${i}"><div class="msg">Loading…</div></div></div>`).join(""));
+  $("srccard").insertAdjacentHTML("beforebegin",T.multi.map((t,i)=>`<div class="card" id="sp${i}"><h2>${esc(t.n)} <span class="rec" id="rec${i}"></span></h2><div id="g${i}"><div class="msg">Loading…</div></div></div>`).join(""));
   const res=await Promise.all(T.multi.map(async(t,i)=>{
     const [g]=await Promise.all([
       loadGames(t,$("g"+i),3,2).catch(()=>({done:[],next:[]})),
@@ -309,7 +309,7 @@ async function loadSports(){
     return {i,active,soon:nxt?+nxt.date:Infinity,recent:last?+last.date:0};
   }));
   res.sort((a,b)=>(b.active-a.active)||(a.soon-b.soon)||(b.recent-a.recent)).forEach(x=>{
-    const c=$("sp"+x.i);box.appendChild(c);
+    const c=$("sp"+x.i);box.insertBefore(c,$("srccard"));
     if(!x.active)c.classList.add("off");
   });
 }
