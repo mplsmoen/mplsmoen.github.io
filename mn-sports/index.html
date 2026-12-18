@@ -196,12 +196,11 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--mute);font-
 <div class="tools">
   <div class="trow">
   <button class="picksbtn" id="picksbtn"></button>
+  <button class="picksbtn" id="authbtn" hidden></button>
   <details class="filters" id="filters"><summary id="fsum" aria-label="Settings" title="Settings"><span class="gear">⚙️</span></summary>
     <div class="setp">
       <div class="slab">Appearance</div>
       <button class="sbtn" id="theme" aria-label="Switch to light mode">☀︎ Light mode</button>
-      <div class="slab" id="acclab" hidden>Account</div>
-      <button class="sbtn" id="authbtn" hidden></button>
       <div class="slab">Teams</div>
       <div class="chips" id="chips"></div>
     </div>
@@ -697,7 +696,7 @@ function onUser(u){
 }
 function initAuth(){
   if(!SYNC_ON)return;
-  authBtn.hidden=false;document.getElementById("acclab").hidden=false;setAuthBtn();
+  authBtn.hidden=false;setAuthBtn();
   const v="https://www.gstatic.com/firebasejs/10.14.1/";
   loadScript(v+"firebase-app-compat.js").then(()=>Promise.all([loadScript(v+"firebase-auth-compat.js"),loadScript(v+"firebase-firestore-compat.js")])).then(()=>{
     firebase.initializeApp(FIREBASE_CONFIG);fbAuth=firebase.auth();fbDb=firebase.firestore();
