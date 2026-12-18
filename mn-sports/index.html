@@ -578,7 +578,7 @@ function card(g,mode){
   const live=g.state==="in",done=mode==="final";
   const [tm,ap]=tparts(g.date);
   const r=done?(g.win===true?"w":g.win===false?"l":""):"";
-  // Bottom line: time (or score) | links | TV / status
+  // Bottom line: time (or score) | links
   const bits=[];
   const det=(live||done)&&g.detail&&g.detail!=="Final"?` <span class="det">${esc(g.detail.replace(/^Final\//,""))}</span>`:"";
   if(done){if(g.my!=null||g.their!=null)bits.push(`<span class="nw"><b class="res ${r}">${r?(r==="w"?"W ":"L "):""}${esc(g.my??"")}–${esc(g.their??"")}</b>${det}</span>`)}
@@ -586,7 +586,6 @@ function card(g,mode){
   else bits.push(`<b class="when">${g.tbd?"TBD":esc(tm+ap.toLowerCase().replace(/\./g,""))}</b>`);
   const lks=done?[[g.prev,"Recap"],[g.box,"Box score"]]:live?[[g.prev,"Live"]]:[[g.prev,"Preview"]];
   lks.filter(x=>x[0]).forEach(x=>bits.push(`<a class="lk" href="${url(x[0])}" target="_blank" rel="noopener">${x[1]}</a>`));
-  if(!live&&!done&&g.tv)bits.push(`<span class="tvl">${esc(g.tv)}</span>`);
   return `<div class="game" style="--c:${g.t.c};--c2:${g.t.c2}">
     <div class="vs"><span>${nameRec(g.t.n,recFor(g,"m"))}</span></div>
     <div class="opp"><em>${g.home?"vs":"at"}</em>${nameRec(g.opp,recFor(g,"o"))}</div>
