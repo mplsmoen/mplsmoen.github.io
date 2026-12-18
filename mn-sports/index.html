@@ -434,8 +434,8 @@ function pickStats(){
   return {gr,w,l:gr.length-w,pct:gr.length?Math.round(100*w/gr.length):0,st};
 }
 function updateBadge(){
-  const s=pickStats(),b=document.getElementById("picksbtn"),n=livePicks().length;
-  b.textContent="\u{1F3C6} "+(s.gr.length?`Picks ${s.w}\u2013${s.l} \u00b7 ${s.pct}%${s.st?` \u00b7 ${s.st>0?"W":"L"}${Math.abs(s.st)}`:""}`:n?"Picks: waiting on results":"Picks: none yet");
+  // Button stays plain (the user's choice): record, win % and streak only show in the My picks sheet
+  document.getElementById("picksbtn").textContent="\u{1F3C6} Picks";
 }
 function paintPicks(){
   const s=pickStats(),pend=livePicks().filter(p=>!p.r).length,by={};
