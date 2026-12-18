@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-18T10:36:00.249Z",
+ "updated": "2026-12-18T11:29:55.989Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "wild|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 3 (0 of 14 in the feed now)",
   "timberwolves|Star Tribune": "ok 1 (0 of 14 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 14 in the feed now)",
@@ -677,6 +677,15 @@
   }
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Did the Capitals win the Forsberg-for-Erat swap? NHL Trade Court is now in session",
+   "url": "https://www.nytimes.com/athletic/7871085/2026/12/18/nhl-trade-court-review-quinn-hughes-wild-canucks/",
+   "ts": "2026-12-18T10:44:58.000Z",
+   "desc": "Welcome to Trade Court, a new feature where you send me your best argument about why your team’s allegedly bad trade was actually good.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17165955/GettyImages-1180317222-scaled.jpg"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -1393,15 +1402,6 @@
    "by": "Dane Mizutani"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild owner Craig Leipold on Quinn Hughes extension: 'We’ll take as long as we can get'",
-   "url": "https://www.nytimes.com/athletic/7853077/2026/12/10/quinn-hughes-wild-extension-craig-leipold/",
-   "ts": "2026-12-10T18:02:57.000Z",
-   "desc": "Leipold says that \"everything that (GM Bill Guerin) says makes me feel good about the opportunities that we have going forward with Quinn.\"",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10130027/GettyImages-2301957262-scaled.jpg"
-  },
-  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "In Grétar Rafn Steinsson, Minnesota United hopes to have a sporting director who can think differently about MLS",
@@ -1935,7 +1935,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -1945,7 +1945,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
