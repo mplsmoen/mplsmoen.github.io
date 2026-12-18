@@ -94,33 +94,28 @@ h2{font:600 20px "Barlow Condensed",sans-serif;margin:26px 0 8px;color:var(--mut
 .picksbtn{margin-top:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 14px Barlow,sans-serif;cursor:pointer}
 .picksbtn+.picksbtn{margin-left:8px}
 .picksbtn:hover{border-color:var(--mute)}
-.picks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px}
-.pklab{font:600 11px Barlow,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin-right:2px}
-.pkdd{position:relative;flex:1;max-width:200px}
-.pkdd.open{z-index:6}
-.pkbtn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;padding:6px 10px;font:600 13px Barlow,sans-serif;cursor:pointer;text-align:left}
-.pkbtn.empty{color:var(--mute)}
-.pkbtn:hover,.pkdd.open .pkbtn{border-color:var(--mute)}
-.pkbtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pkmenu{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.pkopt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 10px;font:500 13px Barlow,sans-serif;cursor:pointer;text-align:left}
-.pkopt:first-child{border-top:0}
-.pkopt:hover{background:color-mix(in srgb,var(--c) 16%,transparent)}
-.pkopt.on{background:color-mix(in srgb,var(--c) 28%,var(--panel))}
-.pkopt.clr{color:var(--mute)}
-.pk{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:5px 13px;font:600 13px Barlow,sans-serif;cursor:pointer;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pk:hover{border-color:var(--mute)}
-.pk.on{background:color-mix(in srgb,var(--c) 30%,var(--panel));border-color:var(--tc)}
-.pk.on::before{content:"\2713 "}
-.pill.pick{font-weight:700}
-.pill.pick.w{background:rgba(61,220,132,.16);color:#2fbf71}
-.pill.pick.l{background:rgba(255,77,94,.16);color:var(--live)}
+.pkhint{font:500 12px Barlow,sans-serif;letter-spacing:0;text-transform:none;color:var(--mute);margin-left:6px}
+.pkday{font:600 11px Barlow,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:12px 0 2px}
+.pkday:first-child{margin-top:2px}
+.pkg{display:grid;grid-template-columns:72px minmax(0,1fr);gap:2px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.pkday+.pkg{border-top:0}
+.pkw{font:600 13px Barlow,sans-serif;color:var(--mute);white-space:nowrap}
+.pkm{font:600 15px Barlow,sans-serif;min-width:0}
+.pkm em{font-style:normal;color:var(--mute);font-weight:500}
+.pkseg{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.pkopt{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:5px 12px;font:600 13px Barlow,sans-serif;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pkopt:hover{border-color:var(--mute)}
+.pkopt.on{background:color-mix(in srgb,var(--c) 45%,var(--panel));border-color:color-mix(in srgb,var(--c) 70%,var(--ink));color:#fff}
+:root[data-theme="light"] .pkopt.on{background:var(--c)}
+.pkopt.on::after{content:" \2713"}
+@media (max-width:480px){.pkg{grid-template-columns:minmax(0,1fr)}.pkseg{grid-column:1}.pkw{font-size:12px}}
 .sheet{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:10;display:flex;align-items:center;justify-content:center;padding:20px}
 .sheet[hidden]{display:none}
 .sheetp{width:100%;max-width:640px;max-height:86vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 20px 22px}
 .sheetx{float:right;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:16px;cursor:pointer}
 .shtitle{font:700 28px "Barlow Condensed",sans-serif;margin-bottom:12px}
-.big{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:6px}
+.big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:6px}
+@media (max-width:560px){.big{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 .big div{border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .big b{display:block;font:700 28px/1 "Barlow Condensed",sans-serif}
 .big span{font:600 11px Barlow,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
@@ -401,20 +396,27 @@ function mergeP(a,b){
   return out;
 }
 const shortName=n=>n.startsWith("Gophers")?"Gophers":n.replace("Minnesota ","");
-let OPENPK=null;
 const pickKey=g=>g.t.n+"|"+g.eid;
 const dayShort=new Intl.DateTimeFormat(undefined,{month:"short",day:"numeric"});
-function pickUI(g){
-  if(g.t.static||!g.eid)return {pill:"",row:""};
-  const k=pickKey(g),p=livePick(k);
-  if(g.state==="pre"&&g.date.getTime()>Date.now()){
-    const opt=(side,txt)=>`<button class="pkopt${p&&p.p===side?" on":""}" data-k="${esc(k)}" data-p="${side}">${esc(txt)}${p&&p.p===side?"<span>\u2713</span>":""}</button>`;
-    const lab=p?(p.p==="m"?shortName(g.t.n):p.p==="o"?g.opp:"Draw"):"Choose winner",open=OPENPK===k;
-    return {pill:"",row:`<div class="picks"><span class="pklab">Your pick</span><div class="pkdd${open?" open":""}"><button class="pkbtn${p?"":" empty"}" data-tog="${esc(k)}" aria-expanded="${open}"><span>${esc(lab)}</span><span>${open?"\u25B4":"\u25BE"}</span></button>${open?`<div class="pkmenu">${opt("m",shortName(g.t.n))}${g.t.s==="soccer"?opt("d","Draw"):""}${opt("o",g.opp)}${p?`<button class="pkopt clr" data-k="${esc(k)}" data-p="${p.p}">Clear pick</button>`:""}</div>`:""}</div></div>`};
-  }
-  if(!p)return {pill:"",row:""};
-  const lab=p.p==="m"?shortName(g.t.n):p.p==="o"?g.opp:"Draw";
-  return {pill:`<span class="pill pick ${p.r||""}">Pick: ${esc(lab)}${p.r==="w"?" \u2713":p.r==="l"?" \u2717":""}</span>`,row:""};
+const dayLong=new Intl.DateTimeFormat(undefined,{weekday:"long",month:"short",day:"numeric"});
+// Games that can still be picked: not started, within today + the next 3 days (same window as the scores list)
+function pickable(){
+  const cut=new Date();cut.setHours(0,0,0,0);cut.setDate(cut.getDate()+4);
+  return allGames.filter(g=>!g.t.static&&g.eid&&g.state==="pre"&&g.date.getTime()>Date.now()&&g.date<cut).sort((a,b)=>a.date-b.date);
+}
+function pickRows(){
+  const list=pickable();
+  if(!list.length)return `<div class="stmsg">No games to pick in the next 3 days.</div>`;
+  const t0=new Date();t0.setHours(0,0,0,0);let last="",html="";
+  list.forEach(g=>{
+    const d=new Date(g.date);d.setHours(0,0,0,0);const n=Math.round((d-t0)/864e5);
+    const day=n===0?"Today":n===1?"Tomorrow":dayLong.format(g.date);
+    if(day!==last){html+=`<div class="pkday">${day}</div>`;last=day}
+    const k=pickKey(g),p=livePick(k),[tm,ap]=tparts(g.date);
+    const opt=(side,txt)=>`<button class="pkopt${p&&p.p===side?" on":""}" data-k="${esc(k)}" data-p="${side}" aria-pressed="${!!(p&&p.p===side)}">${esc(txt)}</button>`;
+    html+=`<div class="pkg" style="--c:${g.t.c}"><div class="pkw">${g.tbd?"TBD":tm+" "+ap}</div><div class="pkm">${esc(shortName(g.t.n))} <em>${g.home?"vs":"at"}</em> ${esc(g.opp)}</div><div class="pkseg">${opt("m",shortName(g.t.n))}${g.t.s==="soccer"?opt("d","Draw"):""}${opt("o",g.opp)}</div></div>`;
+  });
+  return html;
 }
 function gradeAll(){
   let ch=false;
@@ -446,8 +448,9 @@ function paintPicks(){
     return `<tr><td>${dayShort.format(new Date(p.d))}</td><td>${esc(shortName(p.t))} vs ${esc(p.opp)}</td><td>${esc(lab)}</td><td class="hr ${p.r||""}">${p.r==="w"?"\u2713 "+esc(p.sc||""):p.r==="l"?"\u2717 "+esc(p.sc||""):"pending"}</td></tr>`}).join("");
   document.getElementById("picksp").innerHTML=`<button class="sheetx" id="px" aria-label="Close">\u2715</button><div class="shtitle">My picks</div>
   <div class="big"><div><b>${s.w}\u2013${s.l}</b><span>Record</span></div><div><b>${s.pct}%</b><span>Win rate</span></div><div><b>${s.st?(s.st>0?"W":"L")+Math.abs(s.st):"\u2013"}</b><span>Streak</span></div><div><b>${pend}</b><span>Pending</span></div></div>
+  <div class="sthead" style="margin-top:14px">Make your picks <span class="pkhint">next 3 days · tap again to clear</span></div><div class="pklist">${pickRows()}</div>
   ${teams?`<div class="sthead" style="margin-top:14px">By team</div><div class="stscroll"><table class="stt"><thead><tr><th>Team</th><th>Record</th><th>Win %</th></tr></thead><tbody>${teams}</tbody></table></div>`:""}
-  ${hist?`<div class="sthead" style="margin-top:14px">History</div><div class="stscroll"><table class="stt"><thead><tr><th>Date</th><th>Game</th><th>Pick</th><th>Result</th></tr></thead><tbody>${hist}</tbody></table></div>`:`<div class="stmsg">No picks yet. Tap a team under "Your pick" on any upcoming game.</div>`}
+  ${hist?`<div class="sthead" style="margin-top:14px">History</div><div class="stscroll"><table class="stt"><thead><tr><th>Date</th><th>Game</th><th>Pick</th><th>Result</th></tr></thead><tbody>${hist}</tbody></table></div>`:`<div class="stmsg">No picks yet. Pick a winner above.</div>`}
   <div class="pbtns"><button id="pexp">Export</button><button id="pimp">Import</button><button id="prst">Reset all</button></div>`;
 }
 function exportPicks(){
@@ -585,11 +588,10 @@ function card(g,mode){
   const lks=done?[[g.prev,"Recap"],[g.box,"Box score"]]:live?[[g.prev,"Live"]]:[[g.prev,"Preview"]];
   const link=lks.filter(x=>x[0]).map(x=>`<a class="lkbox" href="${url(x[0])}" target="_blank" rel="noopener">${x[1]}</a>`).join("");
   const extra=(live||done)&&g.detail&&g.detail!=="Final"?`<span class="pill">${esc(g.detail)}</span>`:"";
-  const pk=pickUI(g);
   return `<div class="game" style="--c:${g.t.c};--c2:${g.t.c2}"><div class="lcol">${when}${score}${link}</div>
     <div><div class="vs"><span>${nameRec(g.t.n,recFor(g,"m"))}</span></div>
     <div class="opp"><em>${g.home?"vs":"at"}</em>${nameRec(g.opp,recFor(g,"o"))}</div>
-    <div class="sub">${extra}${pk.pill}</div>${pk.row}</div></div>`;
+    <div class="sub">${extra}</div></div></div>`;
 }
 // Last night's scores show until noon local time, then start hidden
 let recapShow=new Date().getHours()<12;
@@ -637,16 +639,14 @@ function applyTheme(t){
 let theme="dark";try{theme=localStorage.getItem("mn-theme")||"dark"}catch(e){}
 applyTheme(theme);
 themeBtn.onclick=()=>{theme=theme==="light"?"dark":"light";applyTheme(theme);paintLogo();try{localStorage.setItem("mn-theme",theme)}catch(e){}};
-out.addEventListener("click",e=>{
-  const tg=e.target.closest("[data-tog]");
-  if(tg){OPENPK=OPENPK===tg.dataset.tog?null:tg.dataset.tog;render();return}
+// Picking happens in the My picks sheet: tap a side to pick it, tap it again to clear
+document.getElementById("picksp").addEventListener("click",e=>{
   const b=e.target.closest(".pkopt");if(!b)return;
-  OPENPK=null;
   const k=b.dataset.k,side=b.dataset.p,g=allGames.find(x=>x.eid&&pickKey(x)===k);
-  if(!g||g.date.getTime()<=Date.now())return;
+  if(!g||g.date.getTime()<=Date.now()){paintPicks();return}
   const cur=livePick(k);
   if(cur&&cur.p===side)PICKS[k]={x:1,u:Date.now()};else PICKS[k]={p:side,t:g.t.n,opp:g.opp,d:g.date.getTime(),u:Date.now()};
-  savePicks();render();
+  savePicks();paintPicks();
 });
 // ---- Optional sign-in (Firebase) so picks follow you across devices ----
 // Paste your Firebase web app config here. Until you do, sign-in stays hidden and picks stay in this browser.
@@ -708,8 +708,7 @@ psheet.addEventListener("click",e=>{
   else if(id==="pimp")importPicks();
   else if(id==="prst"&&confirm("Erase all picks and results? This can't be undone.")){Object.keys(PICKS).forEach(k=>{PICKS[k]={x:1,u:Date.now()}});savePicks();render();paintPicks()}
 });
-document.addEventListener("click",e=>{if(OPENPK&&!e.target.closest(".pkdd")){OPENPK=null;render()}});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){OPENPK=null;psheet.hidden=true;document.getElementById("filters").open=false}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){psheet.hidden=true;document.getElementById("filters").open=false}});
 document.addEventListener("click",e=>{const f=document.getElementById("filters");if(f.open&&!f.contains(e.target))f.open=false});
 document.getElementById("newslist").addEventListener("click",e=>{
   const mv=e.target.closest("[data-mv]"),mo=e.target.closest("[data-more]");
