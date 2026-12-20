@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:34:16.801Z",
+ "updated": "2026-12-20T19:47:33.390Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
@@ -8,20 +8,20 @@
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "twins|The Athletic": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Yahoo Sports": "ok 15",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 5 (0 of 10 in the feed now)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Star Tribune": "ok 5 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "wild|Star Tribune": "ok 4 (0 of 10 in the feed now)",
@@ -680,6 +680,26 @@
  "items": [
   {
    "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
+   "ts": "2026-12-20T18:50:00.000Z",
+   "desc": "Who needs football?",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
+   "ts": "2026-12-20T18:50:00.000Z",
+   "desc": "Who needs football?",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
    "src": "Star Tribune",
    "title": "How the Protect College Sports Act could reshape Gophers athletics",
    "url": "https://www.startribune.com/minnesota-gophers-football-nil-protect-college-sports-act-vote-pj-fleck-buyout-ncaa-revenue-sharing/601948312",
@@ -1301,16 +1321,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Gophers Volleyball Hires Jason Williams",
-   "url": "https://www.thedailygopher.com/womens-volleyball/42225/minnesota-gophers-volleyball-hires-jason-williams-tcu",
-   "ts": "2026-12-13T22:35:14.000Z",
-   "desc": "Sunday morning the Minnesota Golden Gophers announced that they had officially hired a new volleyball coach. The coach is Jason Williams who comes to the Gophers after spending the past five seasons as the head coach at TCU. He will be awarded a five year contract pending Board of Regents approval and the completion of […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2292314322.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
    "src": "La Velle E. Neal III",
    "title": "Gophers men’s hockey is using a book club to build a winning culture",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkJTNUZlZU9FZmtBZXdFeUZsb3NjNWFfbzVSam5XWHBrOFJrOVR0WHVpMnVBaTlTVlpNVTVWZXhERTFwZ2dmZ18tYXhCc0RnenpXbEN5UmJ6Q25nLUpzSWRlR19ibjZpdjd5RlhjQXlMOTZQZmJ4NzAySExKVUZONDhqRjFibGFtOW1OM05HM3hxRERVWjlOdW9EaER1aFQyczZYbVlpVEZGN3BXMEFfLWNZZ1dZN0tTR0x3X1FLbVpEdU04MHFNNmpjTzRqdjNMQ0Y0?oc=5",
@@ -1609,16 +1619,6 @@
    "ts": "2026-12-08T23:50:00.000Z",
    "desc": "A chance to storm the court!",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "3 Keys to beating #2 Illinois and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
-   "ts": "2026-12-08T19:31:38.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
   },
   {
