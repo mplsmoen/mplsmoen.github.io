@@ -681,7 +681,7 @@ const loadScript=src=>new Promise((ok,no)=>{const e=document.createElement("scri
 function schedulePush(){
   if(!fbUser||!fbDb)return;
   clearTimeout(pushT);
-  pushT=setTimeout(()=>{fbDb.doc("users/"+fbUser.uid).set({picksJson:JSON.stringify(PICKS),updated:Date.now()}).catch(()=>{authBtn.textContent="\u26A0 Sync failed"})},500);
+  pushT=setTimeout(()=>{fbDb.doc("users/"+fbUser.uid).set({picksJson:JSON.stringify(PICKS),updated:Date.now()},{merge:true}).catch(()=>{authBtn.textContent="\u26A0 Sync failed"})},500);
 }
 function onRemote(snap){
   let remote={};try{remote=JSON.parse((snap.data()||{}).picksJson||"{}")}catch(e){}

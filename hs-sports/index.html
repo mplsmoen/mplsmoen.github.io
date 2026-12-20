@@ -79,6 +79,8 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .sbtn[aria-pressed="true"] .s{color:#1c1b1a}
 .sbtn small{font-weight:500;opacity:.75}
 .bar .tip{color:var(--ink3);font-size:12.5px}
+.authbtn{margin-left:auto;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;cursor:pointer;font:600 14px/1.1 Barlow,sans-serif;white-space:nowrap}
+.authbtn:hover{background:var(--panel2)}
 .sp{width:18px;height:18px;display:block}
 .chip .sp{width:15px;height:15px}
 .time{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:14px}
@@ -122,7 +124,7 @@ footer a{text-decoration:underline;text-underline-offset:2px}
 </div></header>
 
 <main class="wrap">
-  <div class="bar"><button class="sbtn" id="staronly" aria-pressed="false"><span class="s">★</span>Starred only <small id="nstar"></small></button><span class="tip" id="startip">Tap ☆ on a game you might go to</span></div>
+  <div class="bar"><button class="sbtn" id="staronly" aria-pressed="false"><span class="s">★</span>Starred only <small id="nstar"></small></button><span class="tip" id="startip">Tap ☆ on a game you might go to</span><button class="authbtn" id="authbtn" hidden></button></div>
   <div id="sched"><p class="empty">Loading…</p></div>
   <footer id="foot"></footer>
 </main>
@@ -146,10 +148,19 @@ $('#theme').onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : '
 
 let data, showAll = false;
 // starred games (ones the user might go to): MaxPreps contest id, or team|time for hand-kept hockey games
-let stars = new Set(JSON.parse(localStorage.getItem('hoops-stars') || '[]'));
+// STARS: {key: {s: 1 starred / 0 unstarred, u: time changed}}; unstars are kept so they sync too.
+let STARS = {};
+try {
+  const raw = JSON.parse(localStorage.getItem('hoops-stars') || '{}');
+  if (Array.isArray(raw)) raw.forEach(k => { STARS[k] = { s: 1, u: Date.now() }; });  // older list format
+  else if (raw && typeof raw === 'object') STARS = raw;
+} catch {}
+const isStar = k => STARS[k]?.s === 1;
+const nStars = () => Object.values(STARS).filter(v => v.s === 1).length;
 let starOnly = localStorage.getItem('hoops-staronly') === '1';
 const gkey = g => (String(g.u || '').match(/[?&]c=([0-9a-f-]{36})/i) || [])[1] || `${g.t}|${g.d}`;
-const saveStars = () => localStorage.setItem('hoops-stars', JSON.stringify([...stars]));
+const saveLocal = () => localStorage.setItem('hoops-stars', JSON.stringify(STARS));
+const saveStars = () => { saveLocal(); schedulePush(); };
 let off = new Set(JSON.parse(localStorage.getItem('hoops-off') || '[]'));
 
 const dayKey = d => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
@@ -178,7 +189,7 @@ function row(g, team) {
   const res = g.x ? `<span class="na">${g.x}</span>`
     : g.r ? `<span class="${g.r === 'T' ? '' : g.r}">${g.r}</span> ${g.s}`
     : d < Date.now() - 3 * 3600e3 ? '<span class="na">no score</span>' : '';
-  const k = gkey(g), on = stars.has(k);
+  const k = gkey(g), on = isStar(k);
   return `<div class="g ${g.x ? 'x' : ''} ${on ? 'starred' : ''}"><a class="gl" href="${url(g.u)}" target="_blank" rel="noopener">
     ${ICON[team.s] || '<span></span>'}
     <span class="time">${g.nt ? '' : fmtTime(d)}</span>
@@ -191,14 +202,15 @@ function row(g, team) {
 function render() {
   teamChips();
   const teams = Object.fromEntries(data.teams.map(t => [t.id, t]));
-  const games = data.games.filter(g => !off.has(g.t) && (!starOnly || stars.has(gkey(g))));
+  const games = data.games.filter(g => !off.has(g.t) && (!starOnly || isStar(gkey(g))));
   // drop stars for games no longer in the schedule
   const live = new Set(data.games.map(gkey));
-  for (const k of stars) if (!live.has(k)) stars.delete(k);
-  saveStars();
+  for (const k in STARS) if (!live.has(k)) delete STARS[k];
+  saveLocal();
+  const n = nStars();
   $('#staronly').setAttribute('aria-pressed', starOnly);
-  $('#nstar').textContent = stars.size ? `(${stars.size})` : '';
-  $('#startip').hidden = stars.size > 0 || starOnly;
+  $('#nstar').textContent = n ? `(${n})` : '';
+  $('#startip').hidden = n > 0 || starOnly;
   const now = new Date();
   const today = dayKey(now), tomorrow = dayKey(new Date(now.getTime() + 864e5));
 
@@ -227,7 +239,7 @@ function render() {
   $('#sched').innerHTML = html || `<p class="empty">${starOnly ? 'No starred games yet. Turn off “Starred only” and tap ☆ on a game you might go to.' : 'No games.'}</p>`;
   document.querySelectorAll('.star').forEach(b => b.onclick = () => {
     const k = b.dataset.k;
-    stars.has(k) ? stars.delete(k) : stars.add(k);
+    STARS[k] = { s: isStar(k) ? 0 : 1, u: Date.now() };
     saveStars();
     render();
   });
@@ -239,6 +251,70 @@ $('#staronly').onclick = () => {
   localStorage.setItem('hoops-staronly', starOnly ? '1' : '0');
   render();
 };
+
+// ---- Sign-in (same Google login and Firebase project as mn-sports) so stars follow you across devices ----
+// Stars go in the same Firestore doc as mn-sports picks (users/{uid}), field hsStarsJson, written with merge
+// so neither page overwrites the other's field.
+const FIREBASE_CONFIG = {
+  apiKey: 'AIzaSyA-_abQAmVnF-4QMCJ2PPWJLozkNUlfbzI',
+  authDomain: 'mnsports-fa0a0.firebaseapp.com',
+  projectId: 'mnsports-fa0a0',
+  storageBucket: 'mnsports-fa0a0.firebasestorage.app',
+  messagingSenderId: '833038553674',
+  appId: '1:833038553674:web:75e84a2eecc41f8d460cb3',
+};
+let fbUser = null, fbDb = null, fbAuth = null, fbUnsub = null, pushT = null;
+const authBtn = $('#authbtn');
+const setAuthBtn = () => { authBtn.textContent = fbUser ? '☁ ' + (fbUser.displayName || fbUser.email || 'Signed in').split(' ')[0] + ' · Sign out' : 'Sign in to sync'; };
+const loadScript = src => new Promise((ok, no) => { const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = no; document.head.appendChild(e); });
+const sig = o => JSON.stringify(Object.keys(o).sort().map(k => [k, o[k].s, o[k].u]));
+function mergeStars(a, b) {
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b || {})) if (v && (!out[k] || (v.u || 0) > (out[k].u || 0))) out[k] = { s: v.s ? 1 : 0, u: v.u || 0 };
+  return out;
+}
+function schedulePush() {
+  if (!fbUser || !fbDb) return;
+  clearTimeout(pushT);
+  pushT = setTimeout(() => {
+    fbDb.doc('users/' + fbUser.uid).set({ hsStarsJson: JSON.stringify(STARS), hsUpdated: Date.now() }, { merge: true })
+      .catch(() => { authBtn.textContent = '⚠ Sync failed'; });
+  }, 500);
+}
+function onRemote(snap) {
+  let remote = {};
+  try { remote = JSON.parse((snap.data() || {}).hsStarsJson || '{}'); } catch {}
+  const merged = mergeStars(STARS, remote);
+  if (sig(merged) !== sig(STARS)) { STARS = merged; saveLocal(); if (data) render(); }
+  if (sig(merged) !== sig(remote)) schedulePush();
+}
+function onUser(u) {
+  fbUser = u; setAuthBtn();
+  if (fbUnsub) { fbUnsub(); fbUnsub = null; }
+  if (u) fbUnsub = fbDb.doc('users/' + u.uid).onSnapshot(onRemote, () => { authBtn.textContent = '⚠ Sync failed'; });
+}
+(function initAuth() {
+  authBtn.hidden = false; setAuthBtn();
+  const v = 'https://www.gstatic.com/firebasejs/10.14.1/';
+  loadScript(v + 'firebase-app-compat.js')
+    .then(() => Promise.all([loadScript(v + 'firebase-auth-compat.js'), loadScript(v + 'firebase-firestore-compat.js')]))
+    .then(() => {
+      firebase.initializeApp(FIREBASE_CONFIG); fbAuth = firebase.auth(); fbDb = firebase.firestore();
+      fbAuth.onAuthStateChanged(onUser);
+    })
+    .catch(() => { authBtn.textContent = 'Sync unavailable'; });
+  authBtn.onclick = () => {
+    if (!fbAuth) return;
+    if (fbUser) {
+      if (confirm('Sign out? Your starred games stay saved in your account.'))
+        fbAuth.signOut().then(() => { STARS = {}; saveLocal(); if (data) render(); });
+      return;
+    }
+    fbAuth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(e => {
+      if (e && e.code === 'auth/popup-blocked') fbAuth.signInWithRedirect(new firebase.auth.GoogleAuthProvider());
+    });
+  };
+})();
 
 // close the team menu on a click outside it or Escape
 // (composedPath: a clicked chip is re-rendered, so it is no longer inside the menu by the time this runs)
