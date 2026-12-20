@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-20T19:47:33.390Z",
+ "updated": "2026-12-20T23:04:29.254Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "united|Yahoo Sports": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Star Tribune": "ok 5 (1 of 10 in the feed now)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Star Tribune": "ok 6 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "wild|Star Tribune": "ok 4 (0 of 10 in the feed now)",
@@ -52,16 +52,12 @@
   "games": [
    {
     "id": "388",
-    "d": "2026-12-20T18:00:00.000Z",
+    "d": "2026-12-20T17:00:00.000Z",
+    "tbd": 1,
     "home": 1,
     "opp": "Montréal Victoire",
-    "venue": "Grand Casino Arena | St. Paul, MN",
-    "tv": [
-     "TSN",
-     "RDS (FR)",
-     "FOX 9+",
-     "Youtube Ch.3"
-    ],
+    "venue": "",
+    "tv": [],
     "u": "https://www.thepwhl.com/en/stats/game-center/388"
    },
    {
@@ -679,6 +675,42 @@
  },
  "items": [
   {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Live: Vikings look to clinch playoff berth vs. Lions on ‘Sunday Night Football’",
+   "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-score-today-nfl-week-15-live-updates-kirk-cousins-stats-playoffs/601942833",
+   "ts": "2026-12-20T23:00:00.000Z",
+   "desc": "A win over Detroit will send the Vikings to the postseason for the third time in five seasons under Kevin O’Connell. Follow live updates and analysis from U.S. Bank Stadium."
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "How the Protect College Sports Act could reshape Gophers athletics",
+   "url": "https://www.startribune.com/minnesota-gophers-football-nil-protect-college-sports-act-vote-pj-fleck-buyout-ncaa-revenue-sharing/601948312",
+   "ts": "2026-12-20T22:51:57.000Z",
+   "desc": "From a potential $49 million athlete compensation cap to limits on coaching buyouts, here’s what federal legislation could mean for the Minnesota Gophers’ finances, recruiting and ability to compete in the Big Ten."
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Gophers put a beatdown on Alcorn State 113-59",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42257/gophers-put-a-beatdown-on-alcorn-state-113-59",
+   "ts": "2026-12-20T21:03:56.000Z",
+   "desc": "The Gophers absolutely throttled the Alcorn State Braves 113-59 on Sunday afternoon at the Barn. Minnesota hit 100 points for the first time since 2023 with a balanced attack, with four guys scoring 15 or more. Malick Kordel continued to hurt the rim with thunderous dunks as he scored 17. Jaylen Crocker-Johnson continued his dominance, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY27946977925350805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers put a beatdown on Alcorn State 113-59",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42257/gophers-put-a-beatdown-on-alcorn-state-113-59",
+   "ts": "2026-12-20T21:03:56.000Z",
+   "desc": "The Gophers absolutely throttled the Alcorn State Braves 113-59 on Sunday afternoon at the Barn. Minnesota hit 100 points for the first time since 2023 with a balanced attack, with four guys scoring 15 or more. Malick Kordel continued to hurt the rim with thunderous dunks as he scored 17. Jaylen Crocker-Johnson continued his dominance, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY27946977925350805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
@@ -697,14 +729,6 @@
    "desc": "Who needs football?",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Star Tribune",
-   "title": "How the Protect College Sports Act could reshape Gophers athletics",
-   "url": "https://www.startribune.com/minnesota-gophers-football-nil-protect-college-sports-act-vote-pj-fleck-buyout-ncaa-revenue-sharing/601948312",
-   "ts": "2026-12-20T11:00:00.000Z",
-   "desc": "From a potential $49 million athlete compensation cap to limits on coaching buyouts, here’s what federal legislation could mean for the Minnesota Gophers’ finances, recruiting and ability to compete in the Big Ten."
   },
   {
    "team": "wild",
@@ -1147,16 +1171,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Gopher Women’s Basketball Hosts Mercyhurst",
-   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
-   "ts": "2026-12-15T21:29:19.000Z",
-   "desc": "The Minnesota Golden Gophers women’s basketball team will look to keep their unbeaten streak alive when they host the Mercyhurst Lakers at The Barn on Tuesday night at 7 PM. The game will stream on B1G+ and air locally on the radio on 96.7 FM or the I Heart Radio App. Minnesota currently is 12-0 […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-15T152758.406.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
@@ -1453,7 +1467,7 @@
    "src": "RandBall (Michael Rand)",
    "title": "The Vikings’ J.J. McCarthy experiment looks even worse in hindsight",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2hmc19hZXR5RnVuMFN5VTB4eHB6VkNUdEFQVFdMOXNTZlppZjJKUHBJTHJLZEpMbjZxdnU2MjJiYW1pNDlwbDNtbVJ0ci1vdVdwaG5XYW5oRDV0cUVKZGhVM2NoSXdsQ2tGamdPMXRkZ3NxcF9uYUZmT3R3eGdxZnRUeDlNTXVYTnphblpNZGgzTUhhbVRkeUc5YVd5U3BlNE1NbUY0eVN3a0lBTlNJWjlYOGotWnlpc2VGXzlfdFNlTF9ZcW5mSUhoUGV3RnYyRnRXMQ?oc=5",
-   "ts": "2026-12-12T11:00:00.000Z",
+   "ts": "2026-12-12T08:00:00.000Z",
    "desc": ""
   },
   {
@@ -1609,16 +1623,6 @@
    "ts": "2026-12-09T03:26:16.000Z",
    "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
-   "ts": "2026-12-08T23:50:00.000Z",
-   "desc": "A chance to storm the court!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
   },
   {
