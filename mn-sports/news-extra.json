@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-20T09:55:40.094Z",
+ "updated": "2026-12-20T15:34:16.801Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 5 (0 of 15 in the feed now)",
-  "timberwolves|Star Tribune": "ok 3 (0 of 15 in the feed now)",
-  "twins|Star Tribune": "ok 0 (0 of 15 in the feed now)",
-  "wild|Star Tribune": "ok 4 (1 of 15 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 15 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 15 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 15 in the feed now)",
-  "gophers|Star Tribune": "ok 2 (0 of 15 in the feed now)",
+  "vikings|Star Tribune": "ok 5 (0 of 10 in the feed now)",
+  "timberwolves|Star Tribune": "ok 3 (0 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 4 (0 of 10 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 3 (1 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
-  "gophers|Chip Scoggins": "ok 5 (5 in the feed now)",
+  "gophers|Chip Scoggins": "ok 5 (4 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
@@ -679,6 +679,14 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "How the Protect College Sports Act could reshape Gophers athletics",
+   "url": "https://www.startribune.com/minnesota-gophers-football-nil-protect-college-sports-act-vote-pj-fleck-buyout-ncaa-revenue-sharing/601948312",
+   "ts": "2026-12-20T11:00:00.000Z",
+   "desc": "From a potential $49 million athlete compensation cap to limits on coaching buyouts, here’s what federal legislation could mean for the Minnesota Gophers’ finances, recruiting and ability to compete in the Big Ten."
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Dylan Larkin, the Minnesota Wild and the one who got away: 'A lot of emotions'",
@@ -705,6 +713,15 @@
    "desc": "The Wild’s leading scorer had two goals after coming back from a lower-body injury, but a former trade target of the team provided the winning goal for Montreal."
   },
   {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/20/dec-20-montreal-at-minnesota-pregame-primer",
+   "title": "Dec. 20: Montréal at Minnesota Pregame Primer",
+   "ts": "2026-12-20T00:00:00.000Z",
+   "desc": "WATCH LIVE: FOX 9+, TSN 5, TSN.ca, RDS 2, PWHL YouTube & thepwhl.com (U.S. / International), More\nEN: David Brown (Play-by-Play), Julie Friend (Analyst), Kevin Gorg (Reporter);\nFR: Claudine Douville (Play-by-Play), Isabelle Leclaire (Analyst), Luc Géli...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/CREDIT_PWHL_-_MTL_at_MIN_-_May_7_2026_19?_a=DATAiZl2ZAA0"
+  },
+  {
    "team": "wild",
    "src": "Pioneer Press",
    "title": "Wild activate Kirill Kaprizov off injured reserve, forward to play Saturday",
@@ -717,6 +734,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
+   "ts": "2026-12-19T17:14:04.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 8-4KenPom Rank: 40 Alcorn State BravesRecord: 0-12KenPom Rank: 354 And we get another team near the bottom of D1 basketball. A chance for another win and more importantly a chance to work […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
    "ts": "2026-12-19T17:14:04.000Z",
@@ -1521,15 +1548,6 @@
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MINvsVGS_rf_2026-12-10_0433?_a=DATAiZUqZAA0"
   },
   {
-   "team": "frost",
-   "src": "PWHL",
-   "url": "https://www.thepwhl.com/en/news/2026/december/10/dec-10-minnesota-at-vegas-pregame-primer",
-   "title": "Dec. 10: Minnesota at Vegas Pregame Primer",
-   "ts": "2026-12-10T00:00:00.000Z",
-   "desc": "WATCH LIVE: The Spot Vegas 34, FOX 9+, PWHL YouTube & thepwhl.com, More\nJamie Hersch (Play-by-Play), Alison Lukan (Analyst), Stormy Buonantony (Reporter)\nMINNESOTA FROST\nRecord: 1-0-0-0 | 3 PTS | 1ST PLACE TIED (West)\nTop Scorer: Sara Swiderski – 1 GP,...",
-   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/v1/Brightcove/videos/images/PWHL-Minnesota-Frost-at-Vegas-Vanguards-December-10-2026-lOkyYteLGTw?_a=DATAiZUqZAA0"
-  },
-  {
    "team": "vikings",
    "src": "Pioneer Press",
    "title": "Kirk Cousins understands this might be his best chance with Vikings",
@@ -1810,16 +1828,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODVKcGhoYWMwN3lrOFNOS1lreDhnNnl5eU9uVl9GV2FvYlJHVVRFYnoxSW9kVVdDV241ellGenZFLW9vZEV2ZGE5SnBuMEVaejhnT3BoYzVvX0p1OHd5RTJWU3NBTVZ3Slg1Q2xsSjJ6NFFFZUM0N1NXcnU5Q0Q4Ylk0QWpEaGR5b0RlcUQ4T1NYT0lDaTBjVEVYcURtWm5EbWVOcW1RZk5vbHItR1NEYzdYdURadEhCb3V5bllaR1dGNWw2a1JaQU5Ua3JDNlZJ?oc=5",
    "ts": "2026-12-03T08:00:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gophers fall 81-67 at Michigan State",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
-   "ts": "2026-12-03T03:22:30.000Z",
-   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
-   "by": "gophernation"
   },
   {
    "team": "twins",
@@ -3052,7 +3060,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3062,7 +3070,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
