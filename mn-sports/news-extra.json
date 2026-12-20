@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T03:43:57.156Z",
+ "updated": "2026-12-20T09:55:40.094Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "twins|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Yahoo Sports": "ok 15",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 5 (0 of 15 in the feed now)",
   "timberwolves|Star Tribune": "ok 3 (0 of 15 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 15 in the feed now)",
@@ -40,7 +40,7 @@
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
@@ -680,6 +680,24 @@
  "items": [
   {
    "team": "wild",
+   "src": "The Athletic",
+   "title": "Dylan Larkin, the Minnesota Wild and the one who got away: 'A lot of emotions'",
+   "url": "https://www.nytimes.com/athletic/7876071/2026/12/20/dylan-larkin-wild-canadiens-nhl/",
+   "ts": "2026-12-20T05:19:35.000Z",
+   "desc": "Larkin scored a world-class overtime winner for the Canadiens and gave the Wild a painful reminder of why they tried so hard to acquire him.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20001530/AP26354111177233-scaled-e1797743760150.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild do everything but win in Kirill Kaprizov’s 2-goal return against Canadiens: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7875765/2026/12/19/wild-canadiens-kirill-kaprizov-dylan-larkin/",
+   "ts": "2026-12-20T04:08:17.000Z",
+   "desc": "Kaprizov, in his return from a lower-body injury, scored two power-play goals, including the one to force overtime.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19225906/2026-12-20T011723Z_2093109742_MT1USATODAY30631572_RTRMADP_3_NHL-MONTREAL-CANADIENS-AT-MINNESOTA-WILD-scaled-e1797739221520.jpg"
+  },
+  {
+   "team": "wild",
    "src": "Star Tribune",
    "title": "Dylan Larkin lifts Canadiens over Wild despite Kirill Kaprizov’s impressive return",
    "url": "https://www.startribune.com/minnesota-wild-montreal-canadiens-score-today-live-kirill-kaprizov-stats-quinn-hughes-contract-news/601918919",
@@ -699,16 +717,6 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
-   "ts": "2026-12-19T17:14:04.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 8-4KenPom Rank: 40 Alcorn State BravesRecord: 0-12KenPom Rank: 354 And we get another team near the bottom of D1 basketball. A chance for another win and more importantly a chance to work […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
    "ts": "2026-12-19T17:14:04.000Z",
@@ -1231,15 +1239,6 @@
    "by": "Jon Marthaler"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "How Jesper Wallstedt has handled the ups and downs of being No. 1 goalie",
-   "url": "https://www.nytimes.com/athletic/7859906/2026/12/14/wild-jesper-wallstedt-goalie/",
-   "ts": "2026-12-14T12:00:18.000Z",
-   "desc": "Wallstedt brings a swagger that feeds into the rest of the team, but he knows he can play even better.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/13181109/AP26346781045183-scaled.jpg"
-  },
-  {
    "team": "frost",
    "src": "Patrick Reusse",
    "title": "Abbey Murphy brings signature swagger back to Minnesota in PWHL homecoming",
@@ -1307,15 +1306,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2hnVG5XQ2V5aTVhX1hHX190c0hEcnR2cFJ4cm9SQTFlZWtmeVRQX3o1ek5qcy1SbENFeS13bl9GOWd4anZ5Mk9KQlc2bTRkUlRVbGJuaGZxems2UU5sVEtwR19TOHJGdTVlQmEtRUtmdUFHX214Nmtack0wUGJwUTJaU3hFeDg4a0lCaUZvSTM5RWpnTmZFSVVFaFg3Q0JfU1NtaW9fVUF4ZWZoeVdKVmhDbDM0b3Vv?oc=5",
    "ts": "2026-12-13T11:15:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "A year after blockbuster trade, Quinn Hughes remains noncommittal about Wild future",
-   "url": "https://www.nytimes.com/athletic/7857989/2026/12/13/quinn-hughes-wild-contract-trade-future/",
-   "ts": "2026-12-13T11:13:53.000Z",
-   "desc": "The 27-year-old superstar defenseman is a pending UFA this summer and insists \"no decisions have been made\" about what he plans to do.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
   },
   {
    "team": "timberwolves",
@@ -1822,6 +1812,16 @@
    "desc": ""
   },
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers fall 81-67 at Michigan State",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42102/gophers-fall-81-67-at-michigan-state",
+   "ts": "2026-12-03T03:22:30.000Z",
+   "desc": "Michigan State opened Big Ten play taking down Minnesota 81-67 in East Lansing. After a competitive first half, the Spartans outscored the Gophers by 20 in the second to pull away with a 14-point win. Four Spartans were in double figures with starters Jeremy Fears and Coen Carr with 13 and 10, respectively. And Carlos […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307388965.jpg?quality=90&#038;strip=all&#038;crop=1.733332824707,4.7999998535156,94.800004577637,94.199987969971",
+   "by": "gophernation"
+  },
+  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins were one of MLB's most aggressive teams before the lockout. Where can they go after?",
@@ -2221,14 +2221,6 @@
    "desc": "Minnesota United dropped their contract decisions for the off-season, so we have plenty to talk about.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4930-X2.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "timberwolves",
-   "src": "RandBall (Michael Rand)",
-   "title": "Wolves are learning there’s no substitute for Anthony Edwards",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkZuTVVkenlVTVNkUTEtTWNpRFRNYWJYRWZaSDVvMXhXaUZnMjkyODRQcE9FSHRzOThUdjlwZE44Ny13Uk9WNXEtMm5feFFCaGhLUG5JaFlsOFduME1Zc1N5MndqbnpYLWowamRGOC1BLTltdjFfVVZUREVHcTNOTlNJajJjeEVkNXRLLU5nb19YSDR1QTBBSC1WenVtTGV5VG1jTHZqVkZ4UjdQTGFzRS03LVN5blEzUXpUcHlSTWtZM0Q1dlJVYW1DbUZpQTBLZXNV?oc=5",
-   "ts": "2026-11-20T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "united",
