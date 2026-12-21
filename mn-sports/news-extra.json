@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-21T09:28:12.395Z",
+ "updated": "2026-12-21T19:21:39.204Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "wild|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "twins|The Athletic": "ok 15",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "timberwolves|The Athletic": "ok 15",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Yahoo Sports": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Yahoo Sports": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "vikings|Star Tribune": "ok 7 (2 of 10 in the feed now)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
+  "vikings|Star Tribune": "ok 8 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "wild|Star Tribune": "ok 4 (0 of 10 in the feed now)",
@@ -38,28 +38,18 @@
   "timberwolves|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "twins|La Velle E. Neal III": "ok 2 (2 in the feed now)",
   "wild|La Velle E. Neal III": "ok 2 (2 in the feed now)",
-  "gophers|La Velle E. Neal III": "ok 4 (2 in the feed now)",
+  "gophers|La Velle E. Neal III": "ok 4 (3 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "twins|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
-  "pwhl|frost": "ok 26 games",
+  "pwhl|frost": "ok 25 games",
   "pwhl|standings": "ok 2026-27, updated December 20, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
   "games": [
-   {
-    "id": "388",
-    "d": "2026-12-20T17:00:00.000Z",
-    "tbd": 1,
-    "home": 1,
-    "opp": "Montréal Victoire",
-    "venue": "",
-    "tv": [],
-    "u": "https://www.thepwhl.com/en/stats/game-center/388"
-   },
    {
     "id": "397",
     "d": "2026-12-27T23:00:00.000Z",
@@ -674,6 +664,33 @@
   }
  },
  "items": [
+  {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "New Aurora president Andrea Lepore's job is either the hardest, or best, in Minnesota",
+   "url": "https://www.jonmarthaler.com/new-aurora-president-andrea-lepores-job-is-either-the-hardest-or-best-in-minnesota/",
+   "ts": "2026-12-21T17:17:54.000Z",
+   "desc": "It's great to have a fanbase like Aurora fans. It's difficult to sell lower-division soccer anywhere in the world. Andrea Lepore's new job includes both.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/Andrea-L-Headshot-1-680x1024-2.jpg",
+   "by": "Jon Marthaler"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "NBA Power Rankings: Celtics are red-hot and No. 1; Lakers enter contenders tier",
+   "url": "https://www.nytimes.com/athletic/7880746/2026/12/21/nba-power-rankings-celtics-lakers-contenders/",
+   "ts": "2026-12-21T16:58:16.000Z",
+   "desc": "In October, we had a list of one big question for each of the 30 NBA teams. 'Tis the season for Santa Law to check that list twice.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21094647/NBA_PRs_1221.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Five extra points: One player made the difference in Vikings’ two losses to Lions",
+   "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-game-jahmyr-gibbs-kirk-cousins-stats-brian-flores-defense-nfl-scores/601945146",
+   "ts": "2026-12-21T11:00:00.000Z",
+   "desc": "The biggest disparity between the Vikings and Detroit in both of their meetings this season was running back Jahmyr Gibbs, who tortured Brian Flores’ defense."
+  },
   {
    "team": "vikings",
    "src": "Chip Scoggins",
@@ -1369,14 +1386,6 @@
    "by": "Dane Mizutani"
   },
   {
-   "team": "gophers",
-   "src": "La Velle E. Neal III",
-   "title": "Gophers men’s hockey is using a book club to build a winning culture",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkJTNUZlZU9FZmtBZXdFeUZsb3NjNWFfbzVSam5XWHBrOFJrOVR0WHVpMnVBaTlTVlpNVTVWZXhERTFwZ2dmZ18tYXhCc0RnenpXbEN5UmJ6Q25nLUpzSWRlR19ibjZpdjd5RlhjQXlMOTZQZmJ4NzAySExKVUZONDhqRjFibGFtOW1OM05HM3hxRERVWjlOdW9EaER1aFQyczZYbVlpVEZGN3BXMEFfLWNZZ1dZN0tTR0x3X1FLbVpEdU04MHFNNmpjTzRqdjNMQ0Y0?oc=5",
-   "ts": "2026-12-13T13:59:03.000Z",
-   "desc": ""
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "With more than $112 million in Timberwolves on the bench, Zyon Pullin stepped up",
@@ -1394,6 +1403,14 @@
    "desc": ""
   },
   {
+   "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Gophers men’s hockey is using a book club to build a winning culture",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVkJTNUZlZU9FZmtBZXdFeUZsb3NjNWFfbzVSam5XWHBrOFJrOVR0WHVpMnVBaTlTVlpNVTVWZXhERTFwZ2dmZ18tYXhCc0RnenpXbEN5UmJ6Q25nLUpzSWRlR19ibjZpdjd5RlhjQXlMOTZQZmJ4NzAySExKVUZONDhqRjFibGFtOW1OM05HM3hxRERVWjlOdW9EaER1aFQyczZYbVlpVEZGN3BXMEFfLWNZZ1dZN0tTR0x3X1FLbVpEdU04MHFNNmpjTzRqdjNMQ0Y0?oc=5",
+   "ts": "2026-12-13T08:00:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "timberwolves",
    "src": "Pioneer Press",
    "title": "Timberwolves make longest shot in team history in win over Phoenix",
@@ -1402,14 +1419,6 @@
    "desc": "Zyon Pullin scores career-high 25 points in reserve role as Minnesota triumphs in desert.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1213.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
-  },
-  {
-   "team": "gophers",
-   "src": "La Velle E. Neal III",
-   "title": "Unbeaten Gophers women’s basketball team is making case for top-10 ranking",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0loRDFDeWdyN0d6ekdvUkxBMUdrWkNQRFdzQzJfdm53aEgxREtaR0JydnBydk9oZmloT25MVi13UFR1QmZQNU5NajFobzN1MGdZY2twMF84eDNsdTdDMHM1TVVjT2hNOEpSdGFDUXNVM3llNWpCWFF4SVpnUjNGbFVVS3ZnMFJMZi1UMmxITkpfUm9pNmtMRnZCUklCVC1ZVmlydGRTcXNlYmoyN0VsOVBRU1JCTDRNQlMySE5YM1ZqSHBncF90S3JXbmp2YVZS?oc=5",
-   "ts": "2026-12-13T00:04:40.000Z",
-   "desc": ""
   },
   {
    "team": "frost",
@@ -1495,6 +1504,14 @@
    "title": "Gophers women’s basketball remains undefeated, but the real tests are coming",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEItZlVUSDRjOUFKRWNTcU82WmN5cV94UTBnNDU4bDd1Vk1VQmM2Q0FGN3dzdGR3VEF6MzhFZHFrdkI5amw5REhBcjRtdEJQOVhjcEZ3N2FUbzNSZGNNRTNfT0JROVhRaEYyTXF4XzdYNVBfRGxBWDNMb3ZXQ3ZzYnZWQXlpS3VCZ3BZOWl3dXdTdEtHMDNYUVlkVHc5QzFfcXZzZ3hrbUtmNzZ5LVZSQ0xkVm9pZzRhb2tOY3ZfR0hXQXdL?oc=5",
    "ts": "2026-12-12T11:15:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "gophers",
+   "src": "La Velle E. Neal III",
+   "title": "Unbeaten Gophers women’s basketball team is making case for top-10 ranking",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0loRDFDeWdyN0d6ekdvUkxBMUdrWkNQRFdzQzJfdm53aEgxREtaR0JydnBydk9oZmloT25MVi13UFR1QmZQNU5NajFobzN1MGdZY2twMF84eDNsdTdDMHM1TVVjT2hNOEpSdGFDUXNVM3llNWpCWFF4SVpnUjNGbFVVS3ZnMFJMZi1UMmxITkpfUm9pNmtMRnZCUklCVC1ZVmlydGRTcXNlYmoyN0VsOVBRU1JCTDRNQlMySE5YM1ZqSHBncF90S3JXbmp2YVZS?oc=5",
+   "ts": "2026-12-12T08:00:00.000Z",
    "desc": ""
   },
   {
@@ -1877,15 +1894,6 @@
    "desc": "Nothing is official yet on the MNUFC chief soccer officer front - but that doesn't mean the key questions he's facing have changed.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/DSC_4207-X2.jpg",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "The Timberwolves are 13-5 without Anthony Edwards. How are they doing it?",
-   "url": "https://www.nytimes.com/athletic/7828694/2026/12/02/timberwolves-win-contenders-blazers/",
-   "ts": "2026-12-02T12:50:08.000Z",
-   "desc": "Missing Anthony Edwards and LaMelo Ball, Minnesota got contributions up and down the roster — again — in an impressive win in Portland.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02071910/GettyImages-2307790039-scaled-e1796213978746.jpg"
   },
   {
    "team": "twins",
@@ -2407,16 +2415,6 @@
    "desc": ""
   },
   {
-   "team": "united",
-   "src": "Jon Marthaler",
-   "title": "My 2026 MLS awards ballot",
-   "url": "https://www.jonmarthaler.com/my-2026-mls-awards-ballot/",
-   "ts": "2026-11-12T16:03:16.000Z",
-   "desc": "Here's my picks for the best of MLS in 2026.",
-   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261107-MNUFCvsSJE-6738-X2.jpg",
-   "by": "Jon Marthaler"
-  },
-  {
    "team": "lynx",
    "src": "Lynx",
    "url": "https://lynx.wnba.com/news/lynx-roster-review-maya-caldwell",
@@ -2557,14 +2555,6 @@
   {
    "team": "united",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/articles/loons-ceo-misses-mark-fan-182300411.html",
-   "title": "Loons new CEO misses mark on fan question about club roster spending",
-   "ts": "2026-10-31T18:23:00.000Z",
-   "desc": "Minnesota United at Los Angeles FC When: 7:30 p.m. CT Sunday Where: BMO Stadium, Los Angeles Stream: Apple TV Radio: KSTP-AM 1500 Weather: 67 degrees, overcast, 2 mph south wind Form: MNUFC (9-12-11, 38 points) has two wins in its last three matches with a 3-1 comeback over Sporting KC on Wednesday. LAFC (12-9-11, 47 points) is unbeaten in four with a 2-2 derby draw with L.A. Galaxy last ..."
-  },
-  {
-   "team": "united",
-   "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/everton-leading-race-sign-26-165000818.html",
    "title": "Everton are leading the race to sign 26-year-old forward",
    "ts": "2026-10-31T16:50:00.000Z",
@@ -2590,6 +2580,15 @@
    "desc": "Frost captain expecting her second child, taking leave from hockey.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-KCS-1030.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
+  },
+  {
+   "team": "united",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/nac-breda-defender-earns-club-104900518.html",
+   "title": "NAC Breda defender earns club healthy sum as move to Minnesota United becomes permanent",
+   "ts": "2026-10-29T10:49:00.000Z",
+   "desc": "As reported by VI, NAC Breda defender Cherrion Valerius has made his loan move to MLS side Minnesota United permanent. Valerius had been with Minnesota United since leaving NAC Breda in the summer. Va...",
+   "img": "https://s.yimg.com/lo/mysterio/api/2da3c1ded1fa63cb7e5d7dc5124e7a22be4a3da25d2ac7d4441fbb5ec6a211e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fget_belgian_and_dutch_football_news_262%2F803ab2a2f54aa7f489cbff432ee6d51b.jpg"
   },
   {
    "team": "timberwolves",
