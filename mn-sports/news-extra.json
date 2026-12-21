@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T23:04:29.254Z",
+ "updated": "2026-12-21T02:27:37.168Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "wild|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "twins|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 6 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -28,7 +28,7 @@
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 3 (1 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 5 (4 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -675,11 +675,21 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "What is the Protect College Sports Act?",
+   "url": "https://www.thedailygopher.com/general/42306/what-is-the-protect-college-sports-act",
+   "ts": "2026-12-21T02:12:36.000Z",
+   "desc": "In the early morning hours of Sunday, Dec. 20, the U.S. Senate passed the Protect College Sports Act by a bipartisan 71-27 vote. Earlier in the week, the bill cleared the U.S. House by a much narrower 218-205 vote. It now goes to the desk of President Donald Trump to be signed into law in […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2295062472.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
    "team": "vikings",
    "src": "Star Tribune",
-   "title": "Live: Vikings look to clinch playoff berth vs. Lions on ‘Sunday Night Football’",
+   "title": "Live: Vikings trading blows with Lions as they look to secure playoff berth",
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-score-today-nfl-week-15-live-updates-kirk-cousins-stats-playoffs/601942833",
-   "ts": "2026-12-20T23:00:00.000Z",
+   "ts": "2026-12-21T01:56:47.000Z",
    "desc": "A win over Detroit will send the Vikings to the postseason for the third time in five seasons under Kevin O’Connell. Follow live updates and analysis from U.S. Bank Stadium."
   },
   {
@@ -755,6 +765,15 @@
    "url": "https://www.startribune.com/minnesota-wild-montreal-canadiens-score-today-live-kirill-kaprizov-stats-quinn-hughes-contract-news/601918919",
    "ts": "2026-12-20T02:52:31.000Z",
    "desc": "The Wild’s leading scorer had two goals after coming back from a lower-body injury, but a former trade target of the team provided the winning goal for Montreal."
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/20/minnesota-prevails-in-5-3-win-over-montr-al",
+   "title": "Minnesota Prevails in 5-3 Win Over Montréal",
+   "ts": "2026-12-20T00:00:00.000Z",
+   "desc": "Highlights and Press Conferences available on Minnesota and Montréal YouTube channels  ST. PAUL, MN – In the PWHL’s first-ever matchup between two Walter Cup champions, Minnesota closed out its first homestand with a 5-3 victory over its 2026 Walter Cu...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/12.20.26_MN_Win_Shot?_a=DATAiZl2ZAA0"
   },
   {
    "team": "frost",
@@ -1161,16 +1180,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Report: LSU targets Minnesota special teams coordinator Daniel Da Prato",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42232/report-lsu-targets-minnesota-special-teams-coordinator-daniel-da-prato",
-   "ts": "2026-12-15T23:30:49.000Z",
-   "desc": "LSU is close to hiring Minnesota special teams coordinator Daniel Da Prato after a one-year stint in the Twin Cities, according to a report by Matt Zenitz, Ryan Burns, and Chris Hummer of 247 Sports. His departure would be disappointing and discouraging news for Gopher fans after Da Prato transformed Minnesota’s special teams units in […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/DDP.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Gopher Women’s Basketball Hosts Mercyhurst",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42231/minnesota-gophers-womens-basketball-hosts-mercyhurst-lakers",
@@ -1561,15 +1570,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG8yVWdsY2FBWVRxM19NTFk3U2piQnVHeDJvQTV2TEZYRmhpX3JhWlMtSzR3UHFKZlo5UGpkLWc3U1dacU43ZVlRd0ljWnJienk1RHQwZ2FuZjF4S1IwYVlIOGZORW0zX3JtZllnVUczWHVJVTZUVHczNUxiczUwSWpNNDhiZ2FTY1VjaTdQUzgxdjJXQ1Z0VGZFQk1XU3ZJbjdUVlUtS0Q1eXE5ZGlaSUpxTXJFLUxWNF9fbDZIWXktQjRBaHJsTnptMGU5REIzckE?oc=5",
    "ts": "2026-12-10T08:00:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "frost",
-   "src": "PWHL",
-   "url": "https://www.thepwhl.com/en/news/2026/december/10/vegas-holds-off-minnesota-in-2-1-win",
-   "title": "Vegas Holds Off Minnesota in 2-1 Win",
-   "ts": "2026-12-10T00:00:00.000Z",
-   "desc": "LAS VEGAS, NV – The Vegas Vanguards outlasted the Minnesota Frost in a 2-1 victory on Wednesday night at T-Mobile Arena, picking up their second straight win to open their inaugural PWHL season. The Frost suffered their first loss in two games of the n...",
-   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MINvsVGS_rf_2026-12-10_0433?_a=DATAiZUqZAA0"
   },
   {
    "team": "vikings",
@@ -3064,7 +3064,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3074,7 +3074,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
