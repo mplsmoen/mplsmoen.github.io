@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-22T16:06:14.721Z",
+ "updated": "2026-12-22T21:37:51.254Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "twins|The Athletic": "ok 15",
+  "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "twins|The Athletic": "ok 15",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "timberwolves|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Star Tribune": "ok 8 (0 of 12 in the feed now)",
-  "timberwolves|Star Tribune": "ok 4 (0 of 12 in the feed now)",
-  "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "wild|Star Tribune": "ok 4 (0 of 12 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "gophers|Star Tribune": "ok 3 (0 of 12 in the feed now)",
+  "vikings|Star Tribune": "ok 8 (0 of 10 in the feed now)",
+  "timberwolves|Star Tribune": "ok 4 (0 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 4 (0 of 10 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 4 (3 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -665,6 +665,16 @@
  },
  "items": [
   {
+   "team": "united",
+   "src": "Jon Marthaler",
+   "title": "Episode 15: USMNT: Doomsday, with Jonathan Harrison",
+   "url": "https://www.jonmarthaler.com/episode-15-usmnt-doomsday-with-jonathan-harrison/",
+   "ts": "2026-12-22T17:41:09.000Z",
+   "desc": "Jonathan Harrison joins the podcast, which at least in theory is about the USMNT, the new Loons sporting director, and the MLS SuperDraft.",
+   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/Screenshot-2026-12-22-at-11.19.58---AM-1.png",
+   "by": "Jon Marthaler"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "Minnesota Football: RoWINg to UCF – Opponent Preview",
@@ -677,6 +687,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Big Ten Hoops predictions",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41317/big-ten-hoops-predictions",
+   "ts": "2026-12-22T13:00:00.000Z",
+   "desc": "The early Big Ten season has come and gone with all teams having played twice before the holidays. Now everyone returns to some non-conference action before the new year and 18 more conference games to decide everyone’s postseason fate. Unfortunately for the Gophers, they got the two best teams in the league for their December […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30437135738923827.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "Big Ten Hoops predictions",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41317/big-ten-hoops-predictions",
    "ts": "2026-12-22T13:00:00.000Z",
@@ -837,7 +857,27 @@
   },
   {
    "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers put a beatdown on Alcorn State 113-59",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42257/gophers-put-a-beatdown-on-alcorn-state-113-59",
+   "ts": "2026-12-20T21:03:56.000Z",
+   "desc": "The Gophers absolutely throttled the Alcorn State Braves 113-59 on Sunday afternoon at the Barn. Minnesota hit 100 points for the first time since 2023 with a balanced attack, with four guys scoring 15 or more. Malick Kordel continued to hurt the rim with thunderous dunks as he scored 17. Jaylen Crocker-Johnson continued his dominance, […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY27946977925350805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
+   "ts": "2026-12-20T18:50:00.000Z",
+   "desc": "Who needs football?",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
    "ts": "2026-12-20T18:50:00.000Z",
@@ -1683,36 +1723,6 @@
    "desc": ""
   },
   {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "#2 Illinois cruises to a 91-77 win over Minnesota at the Barn",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41909/2-illinois-cruises-to-a-91-77-win-over-minnesota-at-the-barn",
-   "ts": "2026-12-09T03:26:16.000Z",
-   "desc": "The Fighting Illini jumped on the Gophers early and cruised to a 91-77 win in Minneapolis. Stefan Vaaks came off the bench for Illinois and was on fire, scoring 24 points on 6/11 from three-point range. He was a problem that Minnesota could not figure out. And in the second half, Andre Stojakovic carried the […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY305468531433549677.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "OPEN THREAD: Gophers hosting #2 Illinois",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42152/open-thread-gophers-hosting-2-illinois",
-   "ts": "2026-12-08T23:50:00.000Z",
-   "desc": "A chance to storm the court!",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2308325737.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "3 Keys to beating #2 Illinois and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41955/3-keys-to-beating-2-illinois-and-how-to-watch",
-   "ts": "2026-12-08T19:31:38.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-2 (0-1)KenPom Rank: 34 Illinois Fighting IlliniRecord: 8-1 (1-0)KenPom Rank: 2 The brutal start to the Big Ten season continues for the Gophers as they get to host #2 Illinois for their […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "What we talk about when we talk about being cheap in MLS",
@@ -2099,7 +2109,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Basketball",
+   "src": "Daily Gopher Hockey",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -2109,7 +2119,7 @@
   },
   {
    "team": "gophers",
-   "src": "Daily Gopher Hockey",
+   "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
    "ts": "2026-11-26T16:44:13.000Z",
@@ -2403,16 +2413,6 @@
    "desc": "Short-handed Chicago spreads out scoring duties in topping host Minnesota.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WOLVES-1115.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
-  },
-  {
-   "team": "united",
-   "src": "Jon Marthaler",
-   "title": "Episode 10: The (Total Lack Of) Matchday Preview Podcast",
-   "url": "https://www.jonmarthaler.com/episode-10-the-total-lack-of-matchday-preview-podcast/",
-   "ts": "2026-11-13T19:03:17.000Z",
-   "desc": "The Loons season may be over, but there's no reason the podcast has to be. This week, I'm joined by Loons radio color announcer and podcast host Jonathan Harrison, who not only took this week's Fifty Hats Games Loons quiz, but also looked back on the Minnesota United season that was.",
-   "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261028-MNUFCvsSKC-6259-X2-1.jpg",
-   "by": "Jon Marthaler"
   },
   {
    "team": "lynx",
@@ -3079,7 +3079,7 @@
    "by": "Mike Cook"
   },
   {
-   "team": "timberwolves",
+   "team": "lynx",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
@@ -3089,7 +3089,7 @@
    "by": "Benny Hughes"
   },
   {
-   "team": "lynx",
+   "team": "timberwolves",
    "src": "Canis Hoopus",
    "title": "Major Timberwolves/Lynx Ownership Shift: Marc Lore to Marc Stad",
    "url": "https://www.canishoopus.com/timberwolves-news/68456/nba-sale-timberwolves-lynx-ownership-marc-lore-elisa-stad-alex-rodriguez",
