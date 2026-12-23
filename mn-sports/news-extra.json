@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-23T08:31:31.725Z",
+ "updated": "2026-12-23T16:18:49.826Z",
  "status": {
-  "wild|The Athletic": "ok 15",
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "twins|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Yahoo Sports": "ok 15",
   "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 8 (0 of 11 in the feed now)",
+  "vikings|Star Tribune": "ok 9 (1 of 11 in the feed now)",
   "timberwolves|Star Tribune": "ok 4 (0 of 11 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "wild|Star Tribune": "ok 5 (1 of 11 in the feed now)",
+  "wild|Star Tribune": "ok 5 (0 of 11 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 11 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
@@ -664,6 +664,33 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 15",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42326/2026-minnesota-golden-gophers-in-the-nfl-week-15",
+   "ts": "2026-12-23T13:30:00.000Z",
+   "desc": "Week 15 was a week of new injuries and a week of resurgence. Daniel Faalele and Justin Walley both went down with injuries and did not return. But John-Michael Schmitz started for the first tie in over two months and helped the Giants to a huge win over the Browns. Jack Gibbons played a huge […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306300841325530348.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "The Vikings and Kirk Cousins have a pressure problem they need to solve. Fast.",
+   "url": "https://www.startribune.com/minnesota-vikings-offense-kirk-cousins-stats-kevin-oconnell-pressure-stats-washington-commanders/601948125",
+   "ts": "2026-12-23T11:15:00.000Z",
+   "desc": "The Vikings offense has allowed its three highest pressure rates within the last five weeks, including Sunday’s loss to Detroit when Cousins was sacked seven times."
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "MLB's Strange But True 2026: Feats and teams of the year — plus ABS oddities",
+   "url": "https://www.nytimes.com/athletic/7881637/2026/12/23/mlb-2026-season-wild-facts-highlights/",
+   "ts": "2026-12-23T10:30:22.000Z",
+   "desc": "Already sick of the lockout and nostalgic for what made you love baseball? It's your lucky day. Here's part one of our SBT review of 2026.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21171636/GettyImages-2302548180-scaled.jpg"
+  },
+  {
    "team": "wild",
    "src": "Star Tribune",
    "title": "Wild set franchise record for goals against at home in 9-3 loss to Kings",
@@ -1135,16 +1162,6 @@
    "by": "Blake Ruane"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "2026 Minnesota Golden Gophers in the NFL: Week 14",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42255/2026-minnesota-golden-gophers-in-the-nfl-week-14",
-   "ts": "2026-12-17T12:15:00.000Z",
-   "desc": "Week 14 was again was full of injuries and inactives. Boye Mafe added another sack to tie for the NFL season lead, Blake Cashman came back from injury and returned right to his star self, and Jordan Howden made a season high 15 tackles…because the rest of the Saints defense was so bad against Carolina. […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2309401842.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "What Trey Lyles showed the Wolves when Chris Finch moved him to center",
@@ -1423,14 +1440,6 @@
    "by": "Jon Marthaler"
   },
   {
-   "team": "frost",
-   "src": "Patrick Reusse",
-   "title": "Abbey Murphy brings signature swagger back to Minnesota in PWHL homecoming",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRlSWNVYVhPQVh0aEhNZjFmTldrWjVlcFNmRzlXVFREZERtdG8tM05GMHlwZ0pHWGNnOEZOS09Rb0tFRnFlSEcwNTNxcGRBRjhhckFUcElzVnl4bE5EbXp3S2w5eGdTZU50ZkxySWpyT3lCeWRmTklrZTVTNzdjZzFtMW1JNFU4ekQ1bHFoMkV1X1lLQ19MeGxkTG4xeHJIT3BpbWUxSkVydElmTU5maDhkajB2bnRfVk9vb2dxWFV0ZElOX0JwSzRFSGpfYzQ4?oc=5",
-   "ts": "2026-12-14T11:30:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "timberwolves",
    "src": "La Velle E. Neal III",
    "title": "Timberwolves’ Chris Finch is making a strong case for NBA Coach of the Year",
@@ -1444,6 +1453,14 @@
    "title": "Vikings’ playoff path could run through Sam Darnold or J.J. McCarthy",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzVIVGNxSjRacXNIOXdIQVlUVjBjSHl0Nktqc3hQcHVhLUZUQ01xS0xwMnkyQ3dqaEE4UFc1VTE2TGw2M016bkxsc2pXdmFTc052T3hJQ0FsWk9rVFhDMjc4M0tzZjNpRm1HZFRQdWVlVC1KdXBTRlZOaGc3Q2NHMDg5UWdZT0NnMG8zZE5TNUhjcl8tVld5NmpDdTZhaDUzM2ZSVUFDdE5mNlFnV0VMLWtkdml6VWU2bUpRZjRNTVRoR014eUVTc25XYWJvVC1OR0E?oc=5",
    "ts": "2026-12-14T10:30:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "frost",
+   "src": "Patrick Reusse",
+   "title": "Abbey Murphy brings signature swagger back to Minnesota in PWHL homecoming",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRlSWNVYVhPQVh0aEhNZjFmTldrWjVlcFNmRzlXVFREZERtdG8tM05GMHlwZ0pHWGNnOEZOS09Rb0tFRnFlSEcwNTNxcGRBRjhhckFUcElzVnl4bE5EbXp3S2w5eGdTZU50ZkxySWpyT3lCeWRmTklrZTVTNzdjZzFtMW1JNFU4ekQ1bHFoMkV1X1lLQ19MeGxkTG4xeHJIT3BpbWUxSkVydElmTU5maDhkajB2bnRfVk9vb2dxWFV0ZElOX0JwSzRFSGpfYzQ4?oc=5",
+   "ts": "2026-12-14T08:00:00.000Z",
    "desc": ""
   },
   {
@@ -2169,15 +2186,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWZWa0syeHJWY1dCbi1zVUJmVndGems3blhjSTdScnZCWjM1MUUtUUZ4VDFfNGdmYUxXVVhka2hmazVhcVkwYnRpYXZEckFwSDlERlRtWGJLY2pGdU5DR2h2bG1OdGY1OWxpdHZmSGtKWjM1VmVUVDdKazRNdThxaGcyZnVRZ2VRZFYzNldYNXZWdlRseG9vak9Xc1hNMlBfbUdmS25zeFMzVGxCMGhiMTh2YzlSZm1rVnNjX05hRXVubjhxQTJ6eUZQNmRXenZGUHc?oc=5",
    "ts": "2026-11-25T08:00:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "The Orioles made a choice with Freddy Peralta. Was it the right call?",
-   "url": "https://www.nytimes.com/athletic/7810545/2026/11/24/orioles-freddy-peralta-trevor-rogers-mlb-free-agency/",
-   "ts": "2026-11-25T02:39:56.000Z",
-   "desc": "Plus: What's next for Baltimore, comparing Kevin Gausman and Sonny Gray and more news and notes.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24212240/GettyImages-2301064022-scaled.jpg"
   },
   {
    "team": "united",
