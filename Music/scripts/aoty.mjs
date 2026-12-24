@@ -16,6 +16,7 @@ const SOURCES = {
     {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
     {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
     {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
+    {id: "magnet", name: "Magnet", short: "Magnet", url: "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/"},
     {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", ranked: false,
      url: "https://www.albumoftheyear.org/list/2695-pitchforks-30-best-rock-albums-of-2026/?s=asc"}, // Pitchfork's list as mirrored by Album of the Year
 
@@ -40,6 +41,12 @@ export const PARSERS = {
   "thelineofbestfit.com": html => [...html.matchAll(/<h2[^>]*>\s*<div[^>]*rounded-full[^>]*>\s*(\d+)\s*<\/div>\s*<div>([\s\S]*?)<\/div>/g)]
     .map(m => { const t = dec(m[2]), i = t.lastIndexOf(" by "); return {rank: +m[1], artist: t.slice(i + 4), album: t.slice(0, i)}; }),
   // Pitchfork lists: <h2>Artist: <em>Album</em></h2>, sometimes numbered ("30. Artist: Album"), often unranked
+  // Magnet: <strong>1) The Tubs</strong> <em>Hard Life</em> (Merge)<br> ... (number and artist sometimes in separate <strong>s)
+  "magnetmagazine.com": html => html.split(/<br\s*\/?>|<\/p>/i).map(c => {
+    const m = c.match(/^([\s\S]*?)<em>([\s\S]*?)<\/em>/i);
+    const a = m && dec(m[1].replace(/^[\s\S]*<p\b[^>]*>/i, "")).match(/^(\d{1,3})\)\s*(.+)$/);
+    return a && {rank: +a[1], artist: a[2].trim(), album: dec(m[2])};
+  }).filter(Boolean),
   // Album of the Year list pages: <div class="albumListRow"> ... <span itemprop="position">1</span> ... <h2 class="albumListTitle"><a>Artist - Album</a></h2>
   "albumoftheyear.org": html => {
     const rows = html.split(/class="albumListRow\b/).slice(1);
