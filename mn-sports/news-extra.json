@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-24T15:49:50.764Z",
+ "updated": "2026-12-24T21:00:56.052Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (10 of 10 matched)",
-  "gophers|The Daily Gopher": "ok 10",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|The Athletic": "ok 15",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "gophers|The Daily Gopher": "ok 10",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|The Athletic": "ok 15",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "united|Yahoo Sports": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Star Tribune": "ok 9 (0 of 12 in the feed now)",
-  "timberwolves|Star Tribune": "ok 6 (1 of 12 in the feed now)",
-  "twins|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "wild|Star Tribune": "ok 5 (0 of 12 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "gophers|Star Tribune": "ok 3 (0 of 12 in the feed now)",
+  "vikings|Star Tribune": "ok 9 (0 of 11 in the feed now)",
+  "timberwolves|Star Tribune": "ok 8 (2 of 11 in the feed now)",
+  "twins|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "wild|Star Tribune": "ok 5 (0 of 11 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "gophers|Star Tribune": "ok 3 (0 of 11 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 4 (3 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -44,7 +44,7 @@
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
   "pwhl|frost": "ok 25 games",
-  "pwhl|standings": "ok 2026-27, updated December 22, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 23, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -365,31 +365,31 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 22, 2026",
+   "upd": "December 23, 2026",
    "overall": [
     {
      "pos": 1,
-     "t": "Boston Fleet",
-     "gp": 5,
-     "w": 3,
-     "otw": 1,
-     "otl": 0,
-     "l": 1,
-     "gf": 12,
-     "ga": 9,
-     "pts": 11
-    },
-    {
-     "pos": 2,
      "t": "Seattle Torrent",
-     "gp": 4,
-     "w": 3,
+     "gp": 5,
+     "w": 4,
      "otw": 0,
      "otl": 0,
      "l": 1,
-     "gf": 16,
+     "gf": 21,
      "ga": 6,
-     "pts": 9
+     "pts": 12
+    },
+    {
+     "pos": 2,
+     "t": "Boston Fleet",
+     "gp": 6,
+     "w": 3,
+     "otw": 1,
+     "otl": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 14,
+     "pts": 11
     },
     {
      "pos": 3,
@@ -418,17 +418,29 @@
     {
      "pos": 5,
      "t": "Detroit Clutch",
-     "gp": 3,
+     "gp": 4,
      "w": 2,
      "otw": 0,
-     "otl": 1,
+     "otl": 2,
      "l": 0,
-     "gf": 9,
-     "ga": 8,
-     "pts": 7
+     "gf": 12,
+     "ga": 12,
+     "pts": 8
     },
     {
      "pos": 6,
+     "t": "Ottawa Charge",
+     "gp": 6,
+     "w": 0,
+     "otw": 3,
+     "otl": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 16,
+     "pts": 7
+    },
+    {
+     "pos": 7,
      "t": "Montréal Victoire",
      "gp": 4,
      "w": 2,
@@ -440,7 +452,7 @@
      "pts": 6
     },
     {
-     "pos": 7,
+     "pos": 8,
      "t": "New York Sirens",
      "gp": 4,
      "w": 2,
@@ -452,7 +464,7 @@
      "pts": 6
     },
     {
-     "pos": 8,
+     "pos": 9,
      "t": "Vancouver Goldeneyes",
      "gp": 5,
      "w": 2,
@@ -464,7 +476,7 @@
      "pts": 6
     },
     {
-     "pos": 9,
+     "pos": 10,
      "t": "Vegas Vanguards",
      "gp": 4,
      "w": 1,
@@ -473,18 +485,6 @@
      "l": 2,
      "gf": 8,
      "ga": 11,
-     "pts": 5
-    },
-    {
-     "pos": 10,
-     "t": "Ottawa Charge",
-     "gp": 5,
-     "w": 0,
-     "otw": 2,
-     "otl": 1,
-     "l": 2,
-     "gf": 10,
-     "ga": 13,
      "pts": 5
     },
     {
@@ -516,14 +516,14 @@
     {
      "pos": 1,
      "t": "Seattle Torrent",
-     "gp": 4,
-     "w": 3,
+     "gp": 5,
+     "w": 4,
      "otw": 0,
      "otl": 0,
      "l": 1,
-     "gf": 16,
+     "gf": 21,
      "ga": 6,
-     "pts": 9
+     "pts": 12
     },
     {
      "pos": 2,
@@ -540,14 +540,14 @@
     {
      "pos": 3,
      "t": "Detroit Clutch",
-     "gp": 3,
+     "gp": 4,
      "w": 2,
      "otw": 0,
-     "otl": 1,
+     "otl": 2,
      "l": 0,
-     "gf": 9,
-     "ga": 8,
-     "pts": 7
+     "gf": 12,
+     "ga": 12,
+     "pts": 8
     },
     {
      "pos": 4,
@@ -590,13 +590,13 @@
     {
      "pos": 1,
      "t": "Boston Fleet",
-     "gp": 5,
+     "gp": 6,
      "w": 3,
      "otw": 1,
      "otl": 0,
-     "l": 1,
+     "l": 2,
      "gf": 12,
-     "ga": 9,
+     "ga": 14,
      "pts": 11
     },
     {
@@ -613,6 +613,18 @@
     },
     {
      "pos": 3,
+     "t": "Ottawa Charge",
+     "gp": 6,
+     "w": 0,
+     "otw": 3,
+     "otl": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 16,
+     "pts": 7
+    },
+    {
+     "pos": 4,
      "t": "Montréal Victoire",
      "gp": 4,
      "w": 2,
@@ -624,7 +636,7 @@
      "pts": 6
     },
     {
-     "pos": 4,
+     "pos": 5,
      "t": "New York Sirens",
      "gp": 4,
      "w": 2,
@@ -634,18 +646,6 @@
      "gf": 9,
      "ga": 8,
      "pts": 6
-    },
-    {
-     "pos": 5,
-     "t": "Ottawa Charge",
-     "gp": 5,
-     "w": 0,
-     "otw": 2,
-     "otl": 1,
-     "l": 2,
-     "gf": 10,
-     "ga": 13,
-     "pts": 5
     },
     {
      "pos": 6,
@@ -664,6 +664,32 @@
   }
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "Star Tribune",
+   "title": "Wolves get Donte DiVincenzo back for Christmas, giving team needed boost",
+   "url": "https://www.startribune.com/donte-divincenzo-injury-news-minnesota-timberwolves-oklahoma-city-thunder-nba-christmas-day-schedule/601954192",
+   "ts": "2026-12-24T20:34:23.000Z",
+   "desc": "DiVincenzo, who tore his right Achilles tendon during the playoffs, is expected to play Friday against the Oklahoma City Thunder at Target Center."
+  },
+  {
+   "team": "timberwolves",
+   "src": "Star Tribune",
+   "title": "Timberwolves star covered expenses for slain police chief’s funeral",
+   "url": "https://www.startribune.com/lamelo-ball-craig-bell-police-chief-funeral/601954285",
+   "ts": "2026-12-24T19:58:31.000Z",
+   "desc": "LaMelo Ball gave a “substantial gift” to pay the bills so the family of the Elko New Market police chief wouldn’t have to."
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "How can the Vikings can be better against the blitz? Justin Jefferson explains",
+   "url": "https://www.twincities.com/2026/12/24/minnnesota-vikings-kirk-cousins-justin-jefferson-struggling-against-blitz/",
+   "ts": "2026-12-24T19:23:18.000Z",
+   "desc": "It's going to be opponent's plan of attack until Vikings prove they can beat it.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-SLUG-JustinJefferson-02.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
   {
    "team": "gophers",
    "src": "The Daily Gopher",
@@ -2813,16 +2839,6 @@
    "desc": "Minnesota snapped a five-game pointless streak, but winless streak hits seven games.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-l-KelvinYeboah-1012-01.jpeg?w=1400px&#038;strip=all",
    "by": "Staff and wire reports"
-  },
-  {
-   "team": "vikings",
-   "src": "Pioneer Press",
-   "title": "Vikings game official among 2 suspended after outbursts on a weekend marked by profane flare-ups",
-   "url": "https://www.twincities.com/2026/10/06/nfl-flags-officials-suspending-2-after-outbursts-on-a-weekend-marked-by-profane-flare-ups/",
-   "ts": "2026-10-06T05:11:41.000Z",
-   "desc": "The NFL flagged two officials Monday, suspending line judge Jeff Seeman and referee Adrian Hill for their actions during a wild Week 4 marked by profane flare-ups.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/10/Cardinals_Giants_Football_1_449_69aee7-1.jpg?w=1400px&#038;strip=all",
-   "by": "Associated Press"
   },
   {
    "team": "gophers",
