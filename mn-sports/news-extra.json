@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-25T01:32:02.557Z",
+ "updated": "2026-12-25T08:35:51.894Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|The Athletic": "ok 15",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "timberwolves|The Athletic": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 9 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 8 (1 of 10 in the feed now)",
   "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -30,7 +30,7 @@
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "gophers|Star Tribune": "ok 3 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
-  "gophers|Chip Scoggins": "ok 4 (3 in the feed now)",
+  "gophers|Chip Scoggins": "ok 3 (2 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
@@ -38,8 +38,8 @@
   "timberwolves|La Velle E. Neal III": "ok 1 (0 in the feed now)",
   "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "wild|La Velle E. Neal III": "ok 1 (1 in the feed now)",
-  "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
-  "vikings|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
+  "gophers|La Velle E. Neal III": "ok 5 (3 in the feed now)",
+  "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
@@ -664,6 +664,15 @@
   }
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "NBA Christmas Day watch guide: Records, odds for every holiday matchup",
+   "url": "https://www.nytimes.com/athletic/7881563/2026/12/25/nba-christmas-espn-schedule-76ers-lakers-spurs-knicks/",
+   "ts": "2026-12-25T05:00:04.000Z",
+   "desc": "Jingle Hoops, Jingle Hoops. The NBA's annual five-game Christmas lineup is upon us.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21143243/GettyImages-2280591208-scaled.jpg"
+  },
   {
    "team": "timberwolves",
    "src": "Star Tribune",
@@ -1852,15 +1861,6 @@
    "img": "https://s.yimg.com/lo/mysterio/api/3810d66a9bccc63a156bf51356e9a62bb0e21acec34f5badb0a7df400ac29d48/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbringmethesports_121%2F8bdec29c1f6c378a7454974b2169c7cb.jpg"
   },
   {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "NBA Power Rankings: Rockets, Spurs and Lakers get our top first-quarter grades",
-   "url": "https://www.nytimes.com/athletic/7844869/2026/12/07/nba-power-rankings-rockets-spurs-lakers/",
-   "ts": "2026-12-07T16:59:17.000Z",
-   "desc": "Every team has passed the 20-games played milestone this season. That means it's time for us to hand out our marks for the first quarter.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07103401/261207-Kevin-Durant-scaled-e1796657728710.jpg"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/soccer/articles/minnesota-united-defender-anthony-markanich-163800193.html",
@@ -2229,14 +2229,6 @@
    "ts": "2026-11-25T12:00:24.000Z",
    "desc": "The Southern California native is excited to head home, while recognizing his connection to the Twins, who picked him No. 1 in 2017.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24204153/GettyImages-2288807079-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "Chip Scoggins",
-   "title": "Anthony Smith could have left Gophers for more money. Here’s why he stayed.",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWZWa0syeHJWY1dCbi1zVUJmVndGems3blhjSTdScnZCWjM1MUUtUUZ4VDFfNGdmYUxXVVhka2hmazVhcVkwYnRpYXZEckFwSDlERlRtWGJLY2pGdU5DR2h2bG1OdGY1OWxpdHZmSGtKWjM1VmVUVDdKazRNdThxaGcyZnVRZ2VRZFYzNldYNXZWdlRseG9vak9Xc1hNMlBfbUdmS25zeFMzVGxCMGhiMTh2YzlSZm1rVnNjX05hRXVubjhxQTJ6eUZQNmRXenZGUHc?oc=5",
-   "ts": "2026-11-25T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "united",
