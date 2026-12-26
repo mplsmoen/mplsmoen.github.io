@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-26T07:45:08.501Z",
+ "updated": "2026-12-26T14:41:29.408Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "twins|The Athletic": "ok 15",
   "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
@@ -10,25 +11,24 @@
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "timberwolves|The Athletic": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "twins|The Athletic": "ok 15",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
   "united|Yahoo Sports": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "vikings|Star Tribune": "ok 10 (1 of 10 in the feed now)",
+  "vikings|Star Tribune": "ok 10 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 9 (1 of 10 in the feed now)",
-  "twins|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 1 (1 of 10 in the feed now)",
   "wild|Star Tribune": "ok 5 (0 of 10 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 3 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 4 (1 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 3 (2 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -665,12 +665,56 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football vs. UCF: Staff Predictions",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42334/minnesota-football-vs-ucf-staff-predictions",
+   "ts": "2026-12-26T13:55:00.000Z",
+   "desc": "The Minnesota Golden Gophers (6-6) will close out the 2026 season against the UCF Knights (6-6) in the Cactus Bowl today at 6:30 p.m. CST. The game will be televised on ESPN. This Week’s Thoughts: GopherNation: This is when P.J. Fleck loves to actually unleash an offense. Bowl games and spring games. It throws off opposing […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/chorus/uploads/chorus_asset/file/13131413/TDG_Predictions_Crystal_Ball_smaller.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Donte DiVincenzo is back: The emotions, the work and the emoji behind his fast return",
+   "url": "https://www.nytimes.com/athletic/7884187/2026/12/26/donte-divincenzo-returns-wolves-rehab-nba/",
+   "ts": "2026-12-26T12:00:12.000Z",
+   "desc": "DiVincenzo received major roars from the Target Center crowd on Christmas in his return from a devastating Achilles injury.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26032207/GettyImages-2311726807-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "Star Tribune",
+   "title": "Reusse: Twins need to celebrate Rod Carew’s 50-year-old heroics ... if they play",
+   "url": "https://www.startribune.com/minnesota-twins-schedule-2027-mlb-lockout-rod-carew-target-field-cleveland-guardians-patrick-reusse/601947157",
+   "ts": "2026-12-26T11:45:00.000Z",
+   "desc": "Ten years after his heart transplant, Twins legend Rod Carew recalls one of the greatest games in franchise history. A 50th anniversary celebration could hinge on MLB labor negotiations."
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "Empty seats amid rising costs: Gophers need more fans to keep pace in Big Ten",
+   "url": "https://www.startribune.com/minnesota-gophers-football-season-ticket-sales-pj-fleck-recruiting-big-ten-nil-ncaa-revenue-sharing/601941209",
+   "ts": "2026-12-26T11:15:00.000Z",
+   "desc": "Minnesota’s athletics ticket revenue has fallen 37% over the past decade when adjusted for inflation, leaving officials searching for ways to attract and retain fans as the Gophers prepare to spend more on athletes."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL trade matchmaker: Predicting where top targets go by the deadline, Part 2",
+   "url": "https://www.nytimes.com/athletic/7886137/2026/12/26/nhl-trade-board-matchmaker-malkin-zacha-rakell/",
+   "ts": "2026-12-26T10:35:29.000Z",
+   "desc": "Could the Wild make a play for Evgeni Malkin and potentially more? Our insiders play deadline matchmaker.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23161732/GettyImages-2306347763-1-scaled.jpg"
+  },
+  {
    "team": "timberwolves",
    "src": "Star Tribune",
-   "title": "Donte DiVincenzo electrifies Target Center, but Wolves’ Christmas ends in defeat",
+   "title": "Donte DiVincenzo gives Wolves fans reason to celebrate despite Christmas Day loss",
    "url": "https://www.startribune.com/minnesota-timberwolves-thunder-score-today-nba-christmas-day-results-donte-divincenzo-injury-return/601946208",
-   "ts": "2026-12-26T03:54:49.000Z",
-   "desc": "Eight months after tearing his Achilles, DiVincenzo made an impressive return as the Timberwolves fell to the Oklahoma City Thunder in their first-ever Christmas Day home game."
+   "ts": "2026-12-26T09:56:34.000Z",
+   "desc": "Eight months after tearing his Achilles tendon, DiVincenzo scored 13 points in an emotional return as the Timberwolves lost to the Oklahoma City Thunder in their first-ever Christmas Day game at Target Center."
   },
   {
    "team": "vikings",
@@ -1257,16 +1301,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
-   "ts": "2026-12-17T19:47:38.000Z",
-   "desc": "After a very rocky start, the Minnesota Gophers played a strong second half and pulled away from the Texas Southern Tigers to win 72-55. Trailing by seven at halftime and shooting just 27% at halftime, the Gophers figured things out in the second half and pulled away in the last 10 minutes to secure the […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30574562659639615.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42169/after-a-slow-start-the-gophers-pulled-away-from-texas-southern-72-55",
@@ -1414,15 +1448,6 @@
    "ts": "2026-12-16T10:54:43.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest bracket projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/",
-   "ts": "2026-12-16T10:30:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161706/NHL_PlayoffProj_BracketPromo.jpg"
   },
   {
    "team": "wild",
@@ -1724,15 +1749,6 @@
    "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-3KenPom Rank: 37 SMU MustangsRecord: 9-2KenPom Rank: 71 Andy Enfield is in his third season as the head coach of the Mustangs and is looking to improve on last year’s trip to […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "Mike Woodson reminds the Kings how to light Sacramento's beam once again",
-   "url": "https://www.nytimes.com/athletic/7854811/2026/12/11/sacramento-kings-timberwolves-beam-woodson-nba/",
-   "ts": "2026-12-11T13:15:41.000Z",
-   "desc": "“We had nowhere to go but up,” the new Kings coach said.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11032025/2026-12-11T023537Z_1903097967_MT1USATODAY30563598_RTRMADP_3_NBA-MINNESOTA-TIMBERWOLVES-AT-SACRAMENTO-KINGS-scaled.jpg"
   },
   {
    "team": "wild",
