@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-27T02:17:49.515Z",
+ "updated": "2026-12-27T09:12:52.692Z",
  "status": {
-  "twins|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
+  "timberwolves|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "twins|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "vikings|Star Tribune": "ok 11 (1 of 11 in the feed now)",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Star Tribune": "ok 12 (1 of 11 in the feed now)",
   "timberwolves|Star Tribune": "ok 9 (0 of 11 in the feed now)",
   "twins|Star Tribune": "ok 1 (1 of 11 in the feed now)",
   "wild|Star Tribune": "ok 5 (0 of 11 in the feed now)",
@@ -30,14 +30,12 @@
   "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
   "gophers|Star Tribune": "ok 5 (1 of 11 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
-  "gophers|Chip Scoggins": "ok 3 (2 in the feed now)",
+  "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
-  "gophers|Patrick Reusse": "ok 1 (1 in the feed now)",
   "timberwolves|La Velle E. Neal III": "ok 1 (0 in the feed now)",
   "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
-  "wild|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
@@ -665,12 +663,59 @@
  },
  "items": [
   {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Vikings’ credentials as NFC contenders seem as dubious as ever after Commanders loss",
+   "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-score-nfl-week-16-kirk-cousins-kevin-oconnell-offense/601948136",
+   "ts": "2026-12-27T08:24:39.000Z",
+   "desc": "The loss eliminated the Vikings from the NFC North race and ensured they will not play a home playoff game at U.S. Bank Stadium for the fourth straight year."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Wild’s comeback undone by late short-handed dagger from Jets: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7890082/2026/12/26/wild-jets-takeaways-morgan-barron/",
+   "ts": "2026-12-27T04:23:52.000Z",
+   "desc": "Morgan Barron scored a third-period short-handed breakaway after taking advantage of a pass from Kyle Connor to give the Jets a 3-2 win.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/26231333/2026-12-27T013849Z_882733325_MT1USATODAY30664939_RTRMADP_3_NHL-WINNIPEG-JETS-AT-MINNESOTA-WILD-e1798344831627.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Cactus Bowl goes to UCF as they beat Minnesota 24-3",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42343/cactus-bowl-goes-to-ucf-as-they-beat-minnesota-24-3",
+   "ts": "2026-12-27T04:18:05.000Z",
+   "desc": "The struggles of the Minnesota offense continued and the UCF Knights managed to overcome the three points scored by Minnesota to claim the Cactus Bowl 24-3. With Drake Linsey jumping into the portal, the Gopher offense was turned over to Max Shikenjanski and the results were no different for the Minnesota offense. The senior was […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30663902461583229.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "vikings",
+   "src": "Pioneer Press",
+   "title": "Vikings show their true colors in embarrassing loss to Commanders",
+   "url": "https://www.twincities.com/2026/12/26/minnesota-vikings-lose-to-washington-commanders/",
+   "ts": "2026-12-27T04:10:14.000Z",
+   "desc": "They could have clinched a playoff berth with a win. They failed to get the job done.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-L-jea-14-VIKINGS_COMMANDERS-1226.jpg?w=1400px&#038;strip=all",
+   "by": "Dane Mizutani"
+  },
+  {
    "team": "gophers",
    "src": "Star Tribune",
-   "title": "Live: Gophers trail UCF at halftime of Cactus Bowl with several new faces playing",
+   "title": "Gophers’ bowl winning streak ends with loss to UCF in Cactus Bowl",
    "url": "https://www.startribune.com/minnesota-ucf-football-cactus-bowl-score-how-to-watch-gophers-golden-knights-live-updates-stats/601939310",
-   "ts": "2026-12-27T02:02:43.000Z",
-   "desc": "P.J. Fleck is 7-0 in bowl games at Minnesota, but his team is struggling today with a number of key absences. Follow live updates below."
+   "ts": "2026-12-27T03:48:18.000Z",
+   "desc": "P.J. Fleck won his first seven bowl games at Minnesota, but the absences of several key players on both sides of the ball proved too much to overcome Saturday."
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Wild comeback falls short in home loss to Winnipeg",
+   "url": "https://www.twincities.com/2026/12/26/wild-comeback-falls-short-in-home-loss-to-winnipeg/",
+   "ts": "2026-12-27T03:02:18.000Z",
+   "desc": "Stuart Skinner had 29 saves for the Jets, who host Minnesota on Jan. 19 to close out their season series.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/stp-z-marioferraro-1227-01.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
   },
   {
    "team": "vikings",
@@ -1188,16 +1233,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
-   "ts": "2026-12-19T17:14:04.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 8-4KenPom Rank: 40 Alcorn State BravesRecord: 0-12KenPom Rank: 354 And we get another team near the bottom of D1 basketball. A chance for another win and more importantly a chance to work […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "3 Keys to beating Alcorn State and how to watch Sunday’s game",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42244/3-keys-to-beating-alcorn-state-and-how-to-watch-saturdays-game",
@@ -1465,15 +1500,6 @@
    "ts": "2026-12-16T10:55:46.000Z",
    "desc": "",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL 2026-27: Schedule, game projections and scores",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
-   "ts": "2026-12-16T10:54:43.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs.jpg"
   },
   {
    "team": "wild",
@@ -2228,30 +2254,6 @@
   },
   {
    "team": "gophers",
-   "src": "Chip Scoggins",
-   "title": "Gophers’ latest letdown vs. Badgers shows this program has serious flaws",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObFRoVXB1cDNTZ1NmWUhBazRtb0o0YktxVHM5bVpGUERFUmhkUmdwS0YxYlBqV2R5X1BoYVR3dDdjZktiOW5iNlAxR1hZQnFwR2RwamlxYUNVRTlucVdBeGFZTWZMTEI5RDFzaThMSVlQMFpWS0dndlNPMmQzODBEV1p3ekQ5S0JfcFgtb0MyNVJJeHdXOTB3YUtJR0hOWkpSdFhiWEg0cWxObFIwMTI4dEdxM0ZXNnhzU3R4eEIxenNyNWhQcVQ3NHlVMWRyeTR4Q3hn?oc=5",
-   "ts": "2026-11-27T08:00:00.000Z",
-   "desc": ""
-  },
-  {
-   "team": "gophers",
-   "src": "Patrick Reusse",
-   "title": "Gophers men’s basketball has its best coach in more than 25 years",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNamR2dUVUUG5weWNFWWFIUTJxdEhtNkJzTllCSlhacmV1UDk0MlU5aEVtQWZmTTRrc29XekMtZE1SZWlQTGwwRWNhWGx2Xy1RWEtEOHg1X0hUdHY1VjM3YlpVOG1IQ1lMdVp1RkI3dGxYWFQ2YW1xTExSZ1UzVTlOSFhtU25lNFZja3hEMDZIeVFUUUZiRjlXNU5GNDBfVzV0MVVYSi00dHBTc3gxYzU1Y0FlTnpFU2o1dlpSOFFZVTZ5STNjUTFXNWdXbWJjeEJCQ1E?oc=5",
-   "ts": "2026-11-27T08:00:00.000Z",
-   "desc": ""
-  },
-  {
-   "team": "wild",
-   "src": "La Velle E. Neal III",
-   "title": "Wild are NHL’s most dangerous team — and they haven’t been at their best yet",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWDlVTXpIbjJHb2s4SVlCVnJpcE82azFNVGpOSzlxbFFvVmlJQzZkU2VFcVZRU2RfVEdScVlFeTBTVTQyak0xaXRlOHFyYWtIak1IZDFuZkVPcnY2d0JycEdHV3JDX0pWWUV4a3JLZG5GS1NFS0tWZEJMcVBvUG5NOUxvTWpHdWwxSEZjYjhfZEV5WVc1MzdmQWMxLXhFMWtDb3hpaUl6MW01STlONlBpek16N2dBNXJ6aFRwUFAwbTN6dGROTjBYSWlvV0dNQlF0?oc=5",
-   "ts": "2026-11-27T08:00:00.000Z",
-   "desc": ""
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "Minnesota Golden Gophers Thanksgiving Weekend Viewing Guide",
    "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41881/minnesota-golden-gophers-thanksgiving-weekend-viewing-guide",
@@ -2327,16 +2329,6 @@
    "desc": "Kirill Kaprizov scored his 19th goal of the season as the Wild extended their points streak to a franchise-best 15 games.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WILD-1124.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
-  },
-  {
-   "team": "wild",
-   "src": "Pioneer Press",
-   "title": "Gustavsson’s return coincides with Hughes heading to IR",
-   "url": "https://www.twincities.com/2026/11/23/gustavssons-return-coincides-with-hughes-heading-to-ir/",
-   "ts": "2026-11-23T22:43:40.000Z",
-   "desc": "Wild officially activated Gustavsson from injured reserve on Monday, with his recovery from off-season hip surgery complete.",
-   "img": "https://www.twincities.com/wp-content/uploads/2025/12/STP-Z-WILD-GUST-1209.jpg?w=1400px&#038;strip=all",
-   "by": "Jess Myers"
   },
   {
    "team": "vikings",
@@ -2847,16 +2839,6 @@
    "desc": "The draw extends the Loons winless streak to eight matches.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-z-yeboah-1016-01.jpg?w=1400px&#038;strip=all",
    "by": "Andy Greder"
-  },
-  {
-   "team": "vikings",
-   "src": "Pioneer Press",
-   "title": "Byron Murphy Jr. nabs Vikings’ fourth straight player of the week honor",
-   "url": "https://www.twincities.com/2026/10/14/byron-murphy-jr-nabs-vikings-fourth-straight-player-of-the-week-honor/",
-   "ts": "2026-10-14T22:45:19.000Z",
-   "desc": "Minnesota is the first team to secure a player of the week award in four of the first five weeks of the season since the 1991 Buffalo Bills.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-Vikings-Saints-Football_267789958.jpg?w=1400px&#038;strip=all",
-   "by": "Pioneer Press"
   },
   {
    "team": "united",
