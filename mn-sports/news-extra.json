@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-27T09:12:52.692Z",
+ "updated": "2026-12-27T16:28:23.337Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
-  "timberwolves|The Athletic": "ok 15",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|The Athletic": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
+  "twins|The Athletic": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 12 (1 of 11 in the feed now)",
-  "timberwolves|Star Tribune": "ok 9 (0 of 11 in the feed now)",
-  "twins|Star Tribune": "ok 1 (1 of 11 in the feed now)",
-  "wild|Star Tribune": "ok 5 (0 of 11 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "gophers|Star Tribune": "ok 5 (1 of 11 in the feed now)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "wild|The Athletic": "ok 15",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "vikings|Star Tribune": "ok 13 (1 of 13 in the feed now)",
+  "timberwolves|Star Tribune": "ok 9 (0 of 13 in the feed now)",
+  "twins|Star Tribune": "ok 1 (0 of 13 in the feed now)",
+  "wild|Star Tribune": "ok 5 (0 of 13 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 13 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 13 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 13 in the feed now)",
+  "gophers|Star Tribune": "ok 5 (1 of 13 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -42,7 +42,7 @@
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
   "pwhl|frost": "ok 25 games",
-  "pwhl|standings": "ok 2026-27, updated December 23, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 26, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -363,7 +363,7 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 23, 2026",
+   "upd": "December 26, 2026",
    "overall": [
     {
      "pos": 1,
@@ -380,17 +380,29 @@
     {
      "pos": 2,
      "t": "Boston Fleet",
-     "gp": 6,
+     "gp": 7,
      "w": 3,
      "otw": 1,
-     "otl": 0,
+     "otl": 1,
      "l": 2,
-     "gf": 12,
-     "ga": 14,
-     "pts": 11
+     "gf": 13,
+     "ga": 16,
+     "pts": 12
     },
     {
      "pos": 3,
+     "t": "Toronto Sceptres",
+     "gp": 6,
+     "w": 2,
+     "otw": 2,
+     "otl": 1,
+     "l": 1,
+     "gf": 24,
+     "ga": 15,
+     "pts": 11
+    },
+    {
+     "pos": 4,
      "t": "Minnesota Frost",
      "gp": 5,
      "w": 3,
@@ -402,19 +414,19 @@
      "pts": 9
     },
     {
-     "pos": 4,
-     "t": "Toronto Sceptres",
-     "gp": 5,
-     "w": 2,
-     "otw": 1,
+     "pos": 5,
+     "t": "Ottawa Charge",
+     "gp": 7,
+     "w": 0,
+     "otw": 4,
      "otl": 1,
-     "l": 1,
-     "gf": 21,
-     "ga": 13,
+     "l": 2,
+     "gf": 17,
+     "ga": 18,
      "pts": 9
     },
     {
-     "pos": 5,
+     "pos": 6,
      "t": "Detroit Clutch",
      "gp": 4,
      "w": 2,
@@ -426,31 +438,31 @@
      "pts": 8
     },
     {
-     "pos": 6,
-     "t": "Ottawa Charge",
-     "gp": 6,
-     "w": 0,
-     "otw": 3,
+     "pos": 7,
+     "t": "Montréal Victoire",
+     "gp": 5,
+     "w": 2,
+     "otw": 0,
      "otl": 1,
      "l": 2,
-     "gf": 14,
-     "ga": 16,
+     "gf": 12,
+     "ga": 11,
      "pts": 7
     },
     {
-     "pos": 7,
-     "t": "Montréal Victoire",
-     "gp": 4,
-     "w": 2,
-     "otw": 0,
+     "pos": 8,
+     "t": "Vegas Vanguards",
+     "gp": 5,
+     "w": 1,
+     "otw": 2,
      "otl": 0,
      "l": 2,
      "gf": 10,
-     "ga": 8,
-     "pts": 6
+     "ga": 12,
+     "pts": 7
     },
     {
-     "pos": 8,
+     "pos": 9,
      "t": "New York Sirens",
      "gp": 4,
      "w": 2,
@@ -462,7 +474,7 @@
      "pts": 6
     },
     {
-     "pos": 9,
+     "pos": 10,
      "t": "Vancouver Goldeneyes",
      "gp": 5,
      "w": 2,
@@ -472,18 +484,6 @@
      "gf": 7,
      "ga": 8,
      "pts": 6
-    },
-    {
-     "pos": 10,
-     "t": "Vegas Vanguards",
-     "gp": 4,
-     "w": 1,
-     "otw": 1,
-     "otl": 0,
-     "l": 2,
-     "gf": 8,
-     "ga": 11,
-     "pts": 5
     },
     {
      "pos": 11,
@@ -500,14 +500,14 @@
     {
      "pos": 12,
      "t": "Hamilton Havoc",
-     "gp": 4,
+     "gp": 5,
      "w": 0,
      "otw": 1,
-     "otl": 1,
+     "otl": 2,
      "l": 2,
-     "gf": 7,
-     "ga": 16,
-     "pts": 3
+     "gf": 9,
+     "ga": 19,
+     "pts": 4
     }
    ],
    "west": [
@@ -549,6 +549,18 @@
     },
     {
      "pos": 4,
+     "t": "Vegas Vanguards",
+     "gp": 5,
+     "w": 1,
+     "otw": 2,
+     "otl": 0,
+     "l": 2,
+     "gf": 10,
+     "ga": 12,
+     "pts": 7
+    },
+    {
+     "pos": 5,
      "t": "Vancouver Goldeneyes",
      "gp": 5,
      "w": 2,
@@ -558,18 +570,6 @@
      "gf": 7,
      "ga": 8,
      "pts": 6
-    },
-    {
-     "pos": 5,
-     "t": "Vegas Vanguards",
-     "gp": 4,
-     "w": 1,
-     "otw": 1,
-     "otl": 0,
-     "l": 2,
-     "gf": 8,
-     "ga": 11,
-     "pts": 5
     },
     {
      "pos": 6,
@@ -588,50 +588,50 @@
     {
      "pos": 1,
      "t": "Boston Fleet",
-     "gp": 6,
+     "gp": 7,
      "w": 3,
      "otw": 1,
-     "otl": 0,
+     "otl": 1,
      "l": 2,
-     "gf": 12,
-     "ga": 14,
-     "pts": 11
+     "gf": 13,
+     "ga": 16,
+     "pts": 12
     },
     {
      "pos": 2,
      "t": "Toronto Sceptres",
-     "gp": 5,
+     "gp": 6,
      "w": 2,
-     "otw": 1,
+     "otw": 2,
      "otl": 1,
      "l": 1,
-     "gf": 21,
-     "ga": 13,
-     "pts": 9
+     "gf": 24,
+     "ga": 15,
+     "pts": 11
     },
     {
      "pos": 3,
      "t": "Ottawa Charge",
-     "gp": 6,
+     "gp": 7,
      "w": 0,
-     "otw": 3,
+     "otw": 4,
      "otl": 1,
      "l": 2,
-     "gf": 14,
-     "ga": 16,
-     "pts": 7
+     "gf": 17,
+     "ga": 18,
+     "pts": 9
     },
     {
      "pos": 4,
      "t": "Montréal Victoire",
-     "gp": 4,
+     "gp": 5,
      "w": 2,
      "otw": 0,
-     "otl": 0,
+     "otl": 1,
      "l": 2,
-     "gf": 10,
-     "ga": 8,
-     "pts": 6
+     "gf": 12,
+     "ga": 11,
+     "pts": 7
     },
     {
      "pos": 5,
@@ -648,20 +648,47 @@
     {
      "pos": 6,
      "t": "Hamilton Havoc",
-     "gp": 4,
+     "gp": 5,
      "w": 0,
      "otw": 1,
-     "otl": 1,
+     "otl": 2,
      "l": 2,
-     "gf": 7,
-     "ga": 16,
-     "pts": 3
+     "gf": 9,
+     "ga": 19,
+     "pts": 4
     }
    ],
    "u": "https://en.wikipedia.org/wiki/2026%E2%80%9327_PWHL_season"
   }
  },
  "items": [
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "Minnesota Football vs. UCF: The Elite, the Meh & the Ugly",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42342/minnesota-football-vs-ucf-the-elite-the-meh-the-ugly",
+   "ts": "2026-12-27T13:45:00.000Z",
+   "desc": "The Minnesota Golden Gophers (6-7) ended their season in dreadful fashion on Saturday in an embarrassing 24-3 loss to the Scott Frost-coached UCF Knights (7-6) in the Cactus Bowl. The Ugly A record-breaking offensive performance… for all the wrong reasons. Minnesota set a new standard for offensive ineptitude with a program-worst bowl game performance. The […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30665316185081990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Blake Ruane"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Sky isn't falling, but Wild's recent slide reveals concerns in several areas: 'It’s a wake-up call'",
+   "url": "https://www.nytimes.com/athletic/7890314/2026/12/27/wild-jets-loss-wake-up-call-marcus-foligno/",
+   "ts": "2026-12-27T12:00:56.000Z",
+   "desc": "Nothing is coming easy right now for Minnesota, which is 3-2-1 after six games of a seven-game homestand after a loss to the Winnipeg Jets.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/27013947/2026-12-26T234312Z_443825009_MT1USATODAY30665001_RTRMADP_3_NHL-WINNIPEG-JETS-AT-MINNESOTA-WILD.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Five extra points: This ‘soft’ call on Vikings changed the game vs. Commanders",
+   "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-game-kevin-oconnell-jalen-redmond-penalty-stats-nfl-week-16/601950637",
+   "ts": "2026-12-27T10:45:00.000Z",
+   "desc": "The third-quarter roughing the passer call on defensive tackle Jalen Redmond helped set up Washington’s game-tying touchdown in its comeback victory."
+  },
   {
    "team": "vikings",
    "src": "Star Tribune",
@@ -738,10 +765,10 @@
   {
    "team": "twins",
    "src": "Pioneer Press",
-   "title": "Charley Walters: Will Vikings be resting starters down stretch, or fighting for their playoff lives?",
+   "title": "Charley Walters: Are the Vikings saving up for a big swing at quarterback?",
    "url": "https://www.twincities.com/2026/12/26/charley-walters-will-vikings-be-resting-starters-down-stretch-or-fighting-for-their-playoff-lives/",
    "ts": "2026-12-26T17:40:32.000Z",
-   "desc": "The Vikings have a chance to clinch a postseason spot with a victory over Washington on Saturday night.",
+   "desc": "That could be why the Vikings haven’t reached deals with some of their own impending free agents.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-L-VIKINGS-A1-1222.jpg?w=1400px&#038;strip=all",
    "by": "Charley Walters"
   },
@@ -1159,16 +1186,6 @@
   },
   {
    "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
-   "ts": "2026-12-20T18:50:00.000Z",
-   "desc": "Who needs football?",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
-   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "OPEN THREAD: Gophers and Alcorn State on Sunday afternoon",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42296/open-thread-gophers-and-alcorn-state-on-sunday-afternoon",
@@ -1491,15 +1508,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHF2amVaa0w3alFNYnNfQVpvTmc0ZXFKMUpsNDBTV21WV2d5Mnltamx0ck41cUpsdmVHejEwR0FDbzhDaElsaldodzNNQTdXYXEtTlJWTFlNVmUtbXpMbHpQc1o1V0Q3U3hxVnlraHhmbENjbktNS0JWLXI1am1jZnBfWVg0OG0yb21nRmI3UXhTbFo0T3VMN3RlZURjWXQ2V25TYmNOeE5TazBtUWtIeTZYVVFzTnNucF9qeTE1UjlnZzk4YndvQ1c4QnJoWm1FYnI0?oc=5",
    "ts": "2026-12-16T11:30:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Playoffs 2026: Latest projections",
-   "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/",
-   "ts": "2026-12-16T10:55:46.000Z",
-   "desc": "",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/13161701/NHL_Forecast.jpg"
   },
   {
    "team": "wild",
