@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-28T00:35:47.052Z",
+ "updated": "2026-12-28T07:44:05.558Z",
  "status": {
-  "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|The Athletic": "ok 15",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
-  "wild|The Athletic": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Yahoo Sports": "ok 15",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|The Athletic": "ok 15",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 16 matched)",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "gophers|The Daily Gopher": "ok 10",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "wild|The Athletic": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "frost|Pioneer Press": "ok 4 from https://www.twincities.com/tag/minnesota-frost/feed/ (4 of 4 matched)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 15 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "vikings|Star Tribune": "ok 13 (1 of 13 in the feed now)",
-  "timberwolves|Star Tribune": "ok 10 (1 of 13 in the feed now)",
-  "twins|Star Tribune": "ok 1 (0 of 13 in the feed now)",
-  "wild|Star Tribune": "ok 5 (0 of 13 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 13 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 13 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 13 in the feed now)",
-  "gophers|Star Tribune": "ok 5 (0 of 13 in the feed now)",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "vikings|Star Tribune": "ok 13 (0 of 12 in the feed now)",
+  "timberwolves|Star Tribune": "ok 10 (1 of 12 in the feed now)",
+  "twins|Star Tribune": "ok 1 (0 of 12 in the feed now)",
+  "wild|Star Tribune": "ok 5 (0 of 12 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
+  "gophers|Star Tribune": "ok 5 (0 of 12 in the feed now)",
   "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -42,22 +42,19 @@
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
   "pwhl|frost": "ok 25 games",
-  "pwhl|standings": "ok 2026-27, updated December 26, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 27, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
   "games": [
    {
     "id": "397",
-    "d": "2026-12-27T23:00:00.000Z",
+    "d": "2026-12-27T17:00:00.000Z",
+    "tbd": 1,
     "home": 0,
     "opp": "Seattle Torrent",
-    "venue": "Climate Pledge Arena | Seattle, WA",
-    "tv": [
-     "FOX 9+",
-     "KONG",
-     "Youtube Ch.5"
-    ],
+    "venue": "",
+    "tv": [],
     "u": "https://www.thepwhl.com/en/stats/game-center/397"
    },
    {
@@ -363,22 +360,34 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 26, 2026",
+   "upd": "December 27, 2026",
    "overall": [
     {
      "pos": 1,
      "t": "Seattle Torrent",
-     "gp": 5,
+     "gp": 6,
      "w": 4,
      "otw": 0,
      "otl": 0,
-     "l": 1,
-     "gf": 21,
-     "ga": 6,
+     "l": 2,
+     "gf": 23,
+     "ga": 10,
      "pts": 12
     },
     {
      "pos": 2,
+     "t": "Minnesota Frost",
+     "gp": 6,
+     "w": 4,
+     "otw": 0,
+     "otl": 0,
+     "l": 2,
+     "gf": 16,
+     "ga": 13,
+     "pts": 12
+    },
+    {
+     "pos": 3,
      "t": "Boston Fleet",
      "gp": 7,
      "w": 3,
@@ -390,7 +399,7 @@
      "pts": 12
     },
     {
-     "pos": 3,
+     "pos": 4,
      "t": "Toronto Sceptres",
      "gp": 6,
      "w": 2,
@@ -400,18 +409,6 @@
      "gf": 24,
      "ga": 15,
      "pts": 11
-    },
-    {
-     "pos": 4,
-     "t": "Minnesota Frost",
-     "gp": 5,
-     "w": 3,
-     "otw": 0,
-     "otl": 0,
-     "l": 2,
-     "gf": 12,
-     "ga": 11,
-     "pts": 9
     },
     {
      "pos": 5,
@@ -439,15 +436,15 @@
     },
     {
      "pos": 7,
-     "t": "Montréal Victoire",
-     "gp": 5,
+     "t": "San Jose Sea Lions",
+     "gp": 7,
      "w": 2,
      "otw": 0,
-     "otl": 1,
-     "l": 2,
-     "gf": 12,
-     "ga": 11,
-     "pts": 7
+     "otl": 2,
+     "l": 3,
+     "gf": 14,
+     "ga": 22,
+     "pts": 8
     },
     {
      "pos": 8,
@@ -463,18 +460,30 @@
     },
     {
      "pos": 9,
-     "t": "New York Sirens",
-     "gp": 4,
+     "t": "Montréal Victoire",
+     "gp": 5,
      "w": 2,
      "otw": 0,
-     "otl": 0,
+     "otl": 1,
      "l": 2,
-     "gf": 9,
-     "ga": 8,
-     "pts": 6
+     "gf": 12,
+     "ga": 11,
+     "pts": 7
     },
     {
      "pos": 10,
+     "t": "New York Sirens",
+     "gp": 5,
+     "w": 2,
+     "otw": 0,
+     "otl": 0,
+     "l": 3,
+     "gf": 10,
+     "ga": 11,
+     "pts": 6
+    },
+    {
+     "pos": 11,
      "t": "Vancouver Goldeneyes",
      "gp": 5,
      "w": 2,
@@ -484,18 +493,6 @@
      "gf": 7,
      "ga": 8,
      "pts": 6
-    },
-    {
-     "pos": 11,
-     "t": "San Jose Sea Lions",
-     "gp": 6,
-     "w": 1,
-     "otw": 0,
-     "otl": 2,
-     "l": 3,
-     "gf": 11,
-     "ga": 21,
-     "pts": 5
     },
     {
      "pos": 12,
@@ -514,26 +511,26 @@
     {
      "pos": 1,
      "t": "Seattle Torrent",
-     "gp": 5,
+     "gp": 6,
      "w": 4,
      "otw": 0,
      "otl": 0,
-     "l": 1,
-     "gf": 21,
-     "ga": 6,
+     "l": 2,
+     "gf": 23,
+     "ga": 10,
      "pts": 12
     },
     {
      "pos": 2,
      "t": "Minnesota Frost",
-     "gp": 5,
-     "w": 3,
+     "gp": 6,
+     "w": 4,
      "otw": 0,
      "otl": 0,
      "l": 2,
-     "gf": 12,
-     "ga": 11,
-     "pts": 9
+     "gf": 16,
+     "ga": 13,
+     "pts": 12
     },
     {
      "pos": 3,
@@ -549,6 +546,18 @@
     },
     {
      "pos": 4,
+     "t": "San Jose Sea Lions",
+     "gp": 7,
+     "w": 2,
+     "otw": 0,
+     "otl": 2,
+     "l": 3,
+     "gf": 14,
+     "ga": 22,
+     "pts": 8
+    },
+    {
+     "pos": 5,
      "t": "Vegas Vanguards",
      "gp": 5,
      "w": 1,
@@ -560,7 +569,7 @@
      "pts": 7
     },
     {
-     "pos": 5,
+     "pos": 6,
      "t": "Vancouver Goldeneyes",
      "gp": 5,
      "w": 2,
@@ -570,18 +579,6 @@
      "gf": 7,
      "ga": 8,
      "pts": 6
-    },
-    {
-     "pos": 6,
-     "t": "San Jose Sea Lions",
-     "gp": 6,
-     "w": 1,
-     "otw": 0,
-     "otl": 2,
-     "l": 3,
-     "gf": 11,
-     "ga": 21,
-     "pts": 5
     }
    ],
    "east": [
@@ -636,13 +633,13 @@
     {
      "pos": 5,
      "t": "New York Sirens",
-     "gp": 4,
+     "gp": 5,
      "w": 2,
      "otw": 0,
      "otl": 0,
-     "l": 2,
-     "gf": 9,
-     "ga": 8,
+     "l": 3,
+     "gf": 10,
+     "ga": 11,
      "pts": 6
     },
     {
@@ -664,11 +661,31 @@
  "items": [
   {
    "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "How the Timberwolves squandered a late lead in loss to Golden State",
+   "url": "https://www.twincities.com/2026/12/27/timberwolves-denied-victory-at-golden-state/",
+   "ts": "2026-12-28T04:22:45.000Z",
+   "desc": "The Warriors trailed 104-100 with less than a minute remaining.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1228_b48c41.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
+  },
+  {
+   "team": "timberwolves",
    "src": "Star Tribune",
-   "title": "Live: Wolves take on Warriors looking to rebound from Christmas Day loss",
+   "title": "Wolves lose another player to injury as rally against Warriors comes up short",
    "url": "https://www.startribune.com/minnesota-timberwolves-golden-state-warrio-score-today-nba-western-conference-lamelo-ball-stats/601946211",
-   "ts": "2026-12-28T00:30:00.000Z",
-   "desc": "The Timberwolves have lost four of five, including at home on Christmas. They are on the road taking on a Golden State team that also lost Friday."
+   "ts": "2026-12-28T04:21:42.000Z",
+   "desc": "The Timberwolves have now lost five of six games, and on Sunday night Jonathan Kuminga exited just after halftime and did not return."
+  },
+  {
+   "team": "frost",
+   "src": "Pioneer Press",
+   "title": "Frost win at Seattle, avenging home loss to Torrent",
+   "url": "https://www.twincities.com/2026/12/27/frost-win-at-seattle-avenging-home-loss-to-torrent/",
+   "ts": "2026-12-28T02:53:44.000Z",
+   "desc": "The Frost (4-0-0-2) have won three in a row and their 12 points this season are tie with Seattle for most in the Western Conference.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-FROST-1228-01.jpg?w=1400px&#038;strip=all",
+   "by": "The Associated Press"
   },
   {
    "team": "gophers",
@@ -696,6 +713,15 @@
    "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-game-kevin-oconnell-jalen-redmond-penalty-stats-nfl-week-16/601950637",
    "ts": "2026-12-27T10:45:00.000Z",
    "desc": "The third-quarter roughing the passer call on defensive tackle Jalen Redmond helped set up Washington’s game-tying touchdown in its comeback victory."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
+   "url": "https://www.nytimes.com/athletic/7687434/2026/12/27/minnesota-wild-news-schedule/",
+   "ts": "2026-12-27T10:25:03.000Z",
+   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
   },
   {
    "team": "vikings",
@@ -1386,15 +1412,6 @@
    "desc": "From Norse mythology to a secret photo shoot at Black Beach on Minnesota’s North Shore, here’s how the NFL Rivalries uniforms came together ahead of their debut against the Lions on “Sunday Night Football.”"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
-   "url": "https://www.nytimes.com/athletic/7687434/2026/12/18/minnesota-wild-news-schedule/",
-   "ts": "2026-12-18T10:25:03.000Z",
-   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
-  },
-  {
    "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "After a slow start, the Gophers pulled away from Texas Southern 72-55",
@@ -1714,15 +1731,6 @@
    "desc": "Zyon Pullin scores career-high 25 points in reserve role as Minnesota triumphs in desert.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-1213.jpg?w=1400px&#038;strip=all",
    "by": "The Associated Press"
-  },
-  {
-   "team": "frost",
-   "src": "PWHL",
-   "url": "https://www.thepwhl.com/en/news/2026/december/13/seattle-spoils-minnesota-home-opener-in-5-1-victory",
-   "title": "Seattle Spoils Minnesota Home Opener in 5-1 Victory",
-   "ts": "2026-12-13T00:00:00.000Z",
-   "desc": "Highlights and Press Conferences available on Minnesota and Seattle YouTube channels  ST. PAUL, MN (December 13, 2026) – A two-goal game from Julia Gosling helped Seattle play spoiler on Sunday afternoon, defeating the Minnesota Frost 5-1 in their home...",
-   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/12.13.26_MIN_SEA?_a=DATAiZUqZAA0"
   },
   {
    "team": "wild",
@@ -2775,16 +2783,6 @@
    "desc": "Lynx rookie guard caps standout first season with another top honor.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/08/STP-Z-LYNX-0809-03.jpg?w=1400px&#038;strip=all",
    "by": "News Services"
-  },
-  {
-   "team": "timberwolves",
-   "src": "Pioneer Press",
-   "title": "Timberwolves have little trouble with Magic",
-   "url": "https://www.twincities.com/2026/10/23/timberwolves-have-little-trouble-with-magic/",
-   "ts": "2026-10-24T02:10:17.000Z",
-   "desc": "Anthony Edwards and Jaden McDaniels each scored 15 as the Timberwolves improved to 2-0.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-WOLVES-1024.jpg?w=1400px&#038;strip=all",
-   "by": "Jason Beede"
   },
   {
    "team": "gophers",
