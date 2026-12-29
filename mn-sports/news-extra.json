@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-29T09:52:09.876Z",
+ "updated": "2026-12-29T17:43:18.832Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "twins|The Athletic": "ok 15",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "united|Yahoo Sports": "ok 15",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "vikings|Star Tribune": "ok 14 (1 of 12 in the feed now)",
-  "timberwolves|Star Tribune": "ok 11 (1 of 12 in the feed now)",
-  "twins|Star Tribune": "ok 1 (0 of 12 in the feed now)",
-  "wild|Star Tribune": "ok 6 (0 of 12 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
-  "gophers|Star Tribune": "ok 5 (0 of 12 in the feed now)",
+  "vikings|Star Tribune": "ok 14 (0 of 11 in the feed now)",
+  "timberwolves|Star Tribune": "ok 11 (0 of 11 in the feed now)",
+  "twins|Star Tribune": "ok 2 (1 of 11 in the feed now)",
+  "wild|Star Tribune": "ok 6 (0 of 11 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
+  "gophers|Star Tribune": "ok 5 (0 of 11 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -39,8 +39,8 @@
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
-  "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
-  "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
+  "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
+  "gophers|RandBall (Michael Rand)": "ok 5 (4 in the feed now)",
   "pwhl|frost": "ok 24 games",
   "pwhl|standings": "ok 2026-27, updated December 28, 2026"
  },
@@ -650,6 +650,50 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "3 Keys to beating UTSA Road Runners and how to watch",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42280/3-keys-to-beating-utsa-road-runners-and-how-to-watch",
+   "ts": "2026-12-29T13:00:00.000Z",
+   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 9-4KenPom Rank: 40 UTSA Road RunnersRecord: 6-7KenPom Rank: 285 The Road Runners are in the midst of a rocky season. Nick Bowman is the current interim head coach after Austin Claunch was […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "Rudy Gobert, Jaden McDaniels and the Wolves continue magical hold over the Nuggets",
+   "url": "https://www.nytimes.com/athletic/7895751/2026/12/29/rudy-gobert-jaden-mcdaniels-timberwolves-win-nuggets/",
+   "ts": "2026-12-29T12:28:31.000Z",
+   "desc": "Down six players and on the second night of a back-to-back, Minnesota found what it needed for inspiration: facing Denver in Ball Arena.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29065143/rude.png"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Rieger Lorenz makes his mark with first NHL goal as Wild journey continues",
+   "url": "https://www.nytimes.com/athletic/7895136/2026/12/29/wild-lorenz-kaprizov-passing-shabanov-power-play/",
+   "ts": "2026-12-29T11:45:16.000Z",
+   "desc": "Plus: Kirill Kaprizov's passing problem, Filip Gustavsson's adjustments and Max Shabanov's power-play adventures.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29002644/2026-12-28T191619Z_563428408_MT1USATODAY30672681_RTRMADP_3_NHL-VEGAS-GOLDEN-KNIGHTS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
+   "team": "twins",
+   "src": "Star Tribune",
+   "title": "Ranking Twins’ top prospects: What questions does each face for 2027 season?",
+   "url": "https://www.startribune.com/minnesota-twins-top-prospects-rankings-2027-mlb-roster-walker-jenkins-vahn-lackey-kaelen-culpepper/601951776",
+   "ts": "2026-12-29T11:45:00.000Z",
+   "desc": "The Twins’ farm system seems set for a drop-off this year, thought that’s not necessarily a bad thing since a lot of their top young talent will be in the majors."
+  },
+  {
+   "team": "gophers",
+   "src": "RandBall (Michael Rand)",
+   "title": "Amid Gophers football negativity, here are reasons to be positive in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOE5rdXRoVGw1LW1oaWtHZ1dRSTJka2ZKZFFsdk9fakt2MDdfTC00azFhY0FUVmpfRVY1V1lsbERHOWFrLXlfOXUtbEVIYjh4S2xUVERqRG5naU0tOWxrQTIxOVhEWjdnOV93VDdvQklJbklLV2tfYUJlWlNrMHhIS2ZpczV5V2tyVGo3TnFDYlI4Q3owVHl1M2NxTGdCak8zTG5rQXFOV2FHM0JXMlJRVGxPQ095dWQ4OUx0cDlISGR4dnJCUFUxaldoZUZtelRjQU53OA?oc=5",
+   "ts": "2026-12-29T11:30:00.000Z",
+   "desc": ""
+  },
+  {
    "team": "timberwolves",
    "src": "Star Tribune",
    "title": "Injury-ravaged Wolves pick up a key victory on the road in Denver",
@@ -702,15 +746,6 @@
    "desc": "The 2026 Gopher football season is over and it was undoubtedly a disappointing season that held some early promise after big wins over rivals Michigan and Iowa in October. And then the season ended with a loud thud in November and December as PJ Fleck’s program lost five of its final six games, managed to […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2023newsml_MT1USATODAY21490401697080401.jpg?quality=90&#038;strip=all&#038;crop=11.2,0,81,85.301148347785",
    "by": "gophernation"
-  },
-  {
-   "team": "twins",
-   "src": "The Athletic",
-   "title": "MLB's Strange But True 2026: The wildest games of the year",
-   "url": "https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/",
-   "ts": "2026-12-28T11:30:55.000Z",
-   "desc": "Here they come, the Strange But True Games of 2026, including some postseason classics and a minor-league detour to cap things off.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/06/11221130/GettyImages-2280062416-scaled.jpg"
   },
   {
    "team": "vikings",
@@ -1239,7 +1274,7 @@
    "src": "Chip Scoggins",
    "title": "Vikings’ loss to Lions exposes flaw that could derail their playoff run",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmxsbUVTaEFzbGlxYTJvTlFhYXhUd1BiNTgyYTg0YVplTGFraVlUYUp4R3J0WmVWRTlMT2xRWnEyNUF0dlFGcGsyeTJCQWxXNFRaUmsydnhuRzJDWG5DRXZfRTNTcG12dER1RkhvdVFIMlZzMVdZdV80VHpXZnRTbEVSbEtsTW9jcl9GMUFJWm04U053QlRPYUNBaDdrT1ZnMWNfSVlKUkRsRzJBcUttS1I4OEtmcVhIaHRSbVRFaFhzLWRUWGJnMk85UUw1VXZE?oc=5",
-   "ts": "2026-12-21T07:22:54.000Z",
+   "ts": "2026-12-21T08:00:00.000Z",
    "desc": ""
   },
   {
@@ -1267,16 +1302,6 @@
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-score-week-15-nfl-playoff-picture-nfc-north-standings-kirk-cousins/601942834",
    "ts": "2026-12-21T04:19:06.000Z",
    "desc": "With a playoff berth within reach, Kirk Cousins and the Vikings faltered in the fourth quarter against Detroit on “Sunday Night Football.”"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "What is the Protect College Sports Act?",
-   "url": "https://www.thedailygopher.com/general/42306/what-is-the-protect-college-sports-act",
-   "ts": "2026-12-21T02:12:36.000Z",
-   "desc": "In the early morning hours of Sunday, Dec. 20, the U.S. Senate passed the Protect College Sports Act by a bipartisan 71-27 vote. Earlier in the week, the bill cleared the U.S. House by a much narrower 218-205 vote. It now goes to the desk of President Donald Trump to be signed into law in […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2295062472.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
   },
   {
    "team": "gophers",
@@ -1412,15 +1437,6 @@
    "ts": "2026-12-19T05:32:08.000Z",
    "desc": "Facing a Minnesota team extra motivated to lock the Lakers down, Dončić and his backcourt partner torched the Wolves again.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19002135/GettyImages-2310614619-scaled.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Wild's power play finally erupts as Minnesota continues domination over Ducks: Takeaways",
-   "url": "https://www.nytimes.com/athletic/7874151/2026/12/19/wild-ducks-power-play-takeaways/",
-   "ts": "2026-12-19T05:16:48.000Z",
-   "desc": "The Wild's 3-2 win was their 10th in a row over the Ducks and 23rd victory in the past 24 meetings.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19001038/2026-12-19T012543Z_892953193_MT1USATODAY30623191_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-MINNESOTA-WILD-scaled-e1797657061528.jpg"
   },
   {
    "team": "timberwolves",
@@ -1651,14 +1667,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15063318/2309342474-scaled.jpeg"
   },
   {
-   "team": "wild",
-   "src": "RandBall (Michael Rand)",
-   "title": "What does Quinn Hughes want? It’s less clear each time the Wild star talks",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFBOUFpySERqQkdkQUphUDZMXzBsM1NkU1hHWHBLNUxrQTNkMGhaZFYzVzBJdnBPVm1kMlpYVUYwMFlHUVFzaHY1RnpmN1JZTDhwd19BWTRtWEtueWVfUUl5Q0hkZ05vUjNlR0YtN2E5eWRQbjRUUk9PSXFRXy1xaFJDbWc3dDV6cDBkb3NlS192c1FaOTB0MlNob2ZoeDQtREsyZnBsOGVYY3MwNk1DTEpDa01EeGlpOWVrT0FXWkZZR25fTTd6emV2dnlidnNXWEE?oc=5",
-   "ts": "2026-12-15T11:30:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?",
@@ -1668,13 +1676,12 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14200305/1215_NBA_TRADE-DEADLINE-TIERS-1.png"
   },
   {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "NBA trade season is here. Anthony Davis, Kyrie Irving and 18 more names that could be moved",
-   "url": "https://www.nytimes.com/athletic/7863368/2026/12/15/nba-trade-deadline-rumors-anthony-davis-kyrie-irving/",
-   "ts": "2026-12-15T10:42:00.000Z",
-   "desc": "NBA trade season is officially upon us. Why aren't bad teams selling? A look at the changing trade landscape and 20 names to watch.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14202624/GettyImages-2308250566-scaled.jpg"
+   "team": "wild",
+   "src": "RandBall (Michael Rand)",
+   "title": "What does Quinn Hughes want? It’s less clear each time the Wild star talks",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFBOUFpySERqQkdkQUphUDZMXzBsM1NkU1hHWHBLNUxrQTNkMGhaZFYzVzBJdnBPVm1kMlpYVUYwMFlHUVFzaHY1RnpmN1JZTDhwd19BWTRtWEtueWVfUUl5Q0hkZ05vUjNlR0YtN2E5eWRQbjRUUk9PSXFRXy1xaFJDbWc3dDV6cDBkb3NlS192c1FaOTB0MlNob2ZoeDQtREsyZnBsOGVYY3MwNk1DTEpDa01EeGlpOWVrT0FXWkZZR25fTTd6emV2dnlidnNXWEE?oc=5",
+   "ts": "2026-12-15T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -2330,6 +2337,15 @@
    "desc": "The Loons might have a new chief soccer officer / director / boss, and so Jonathan Harrison joined me to talk about it.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/11/20261017---MNUFCvsSLC4905-X2.jpg",
    "by": "Jon Marthaler"
+  },
+  {
+   "team": "twins",
+   "src": "The Athletic",
+   "title": "Royce Lewis wrestles with emotions after trade to Dodgers: 'A bittersweet goodbye'",
+   "url": "https://www.nytimes.com/athletic/7810577/2026/11/25/royce-lewis-emotions-trade-twins-dodgers/",
+   "ts": "2026-11-25T12:00:24.000Z",
+   "desc": "The Southern California native is excited to head home, while recognizing his connection to the Twins, who picked him No. 1 in 2017.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/24204153/GettyImages-2288807079-scaled.jpg"
   },
   {
    "team": "united",
@@ -3110,16 +3126,6 @@
    "desc": "On another inauspicious evening in the NBA offseason, Minnesota Timberwolves President of Basketball Operations, Tim Connelly, was wide awake. As first reported by ESPN’s Shams Charania, Minnesota traded Josh Green and cash to the Utah Jazz for Cody Williams and John Konchar. Charania followed up by sharing that Konchar, a 30-year-old wing rebounding specialist, will […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2268914611.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Leo Sun"
-  },
-  {
-   "team": "timberwolves",
-   "src": "Canis Hoopus",
-   "title": "Wolves Land Their Power Forward: Jonathan Kuminga",
-   "url": "https://www.canishoopus.com/timberwolves-news/68574/nba-breaking-jonathan-kuminga-anthony-edwards-lamelo-ball",
-   "ts": "2026-08-27T00:06:04.000Z",
-   "desc": "Wednesday afternoon, ESPN’s Shams Charania reported that after months of the Jonathan Kuminga sweepstakes, 23-year-old has decided to join the Minnesota Timberwolves on a two year, $13 million dollar deal. The Timberwolves had long reported interest in Kuminga. According to Charania and The Athletic’s Jon Krawczynski, Anthony Edwards, Chris Finch and Tim Connelly all spoke […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2215157373.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Benny Hughes"
   },
   {
    "team": "lynx",
