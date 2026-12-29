@@ -1,6 +1,6 @@
 {
  "radiok": {
-  "updated": "2026-12-29T23:36:53.817Z",
+  "updated": "2026-12-29T23:39:05.846Z",
   "show": {
    "name": "Tuesday 5-7pm",
    "dj": "dj bumpers"
@@ -341,9 +341,17 @@
   ]
  },
  "current": {
-  "updated": "2026-12-29T23:36:55.273Z",
+  "updated": "2026-12-29T23:39:05.035Z",
   "show": null,
   "plays": [
+   {
+    "id": "53589045",
+    "t": "2026-12-29T23:38:11.000Z",
+    "a": "Echo and the Bunnymen",
+    "s": "Bring On The Dancing Horses",
+    "r": "Songs To Learn and Sing",
+    "art": "https://albumart.publicradio.org/mb/f1/f11b9e43-0d39-39e0-9a55-f51db846867c_ba2b.jpg"
+   },
    {
     "id": "53588985",
     "t": "2026-12-29T23:33:49.000Z",
@@ -815,14 +823,6 @@
     "s": "Arctic",
     "r": "Hush",
     "art": "https://albumart.publicradio.org/mb/e9/e97d4ed6-81e2-4762-99ab-5c60ffb363dc_30e0.jpg"
-   },
-   {
-    "id": "53585881",
-    "t": "2026-12-29T19:32:34.000Z",
-    "a": "The Temptations",
-    "s": "Get Ready",
-    "r": "Gettin' Ready",
-    "art": "https://albumart.publicradio.org/mb/4e/4e092365-f3e4-326d-bcff-706a0f062d4b_b5b2.jpg"
    }
   ]
  }
