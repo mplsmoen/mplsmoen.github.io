@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-28T18:34:23.701Z",
+ "updated": "2026-12-29T02:09:48.573Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "frost|Pioneer Press": "ok 4 from https://www.twincities.com/tag/minnesota-frost/feed/ (4 of 4 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
+  "united|Yahoo Sports": "ok 15",
+  "twins|The Athletic": "ok 15",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "frost|Pioneer Press": "ok 4 from https://www.twincities.com/tag/minnesota-frost/feed/ (4 of 4 matched)",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 14 (1 of 12 in the feed now)",
   "timberwolves|Star Tribune": "ok 10 (0 of 12 in the feed now)",
@@ -29,7 +29,7 @@
   "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "gophers|Star Tribune": "ok 5 (0 of 12 in the feed now)",
-  "vikings|Chip Scoggins": "ok 5 (4 in the feed now)",
+  "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
   "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
@@ -650,6 +650,33 @@
  },
  "items": [
   {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Matt Boldy ends Wild’s skid in overtime with superb Hughes assist: Takeaways",
+   "url": "https://www.nytimes.com/athletic/7894696/2026/12/28/wild-golden-knights-homestand-boldy-lorenz-kiersted/",
+   "ts": "2026-12-28T23:26:57.000Z",
+   "desc": "Rieger Lorenz also scored his first career NHL goal and Matt Kiersted had his first multi-point game against the Golden Knights.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28182336/2026-12-28T203804Z_377390716_MT1USATODAY30673199_RTRMADP_3_NHL-VEGAS-GOLDEN-KNIGHTS-AT-MINNESOTA-WILD.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Pioneer Press",
+   "title": "Timberwolves suffer yet another significant injury loss",
+   "url": "https://www.twincities.com/2026/12/28/minnesota-timberwolves-jonathan-kuminga-injury-update/",
+   "ts": "2026-12-28T22:00:35.000Z",
+   "desc": "The Timberwolves had six rotational players listed as \"out\" ahead of Monday's tilt in Denver.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WOLVES-KUMINGA-INJURY-1229-01.jpg?w=1400px&#038;strip=all",
+   "by": "Jace Frederick"
+  },
+  {
+   "team": "wild",
+   "src": "Star Tribune",
+   "title": "Wild lose third-period lead, but still defeat Golden Knights in OT",
+   "url": "https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925",
+   "ts": "2026-12-28T21:45:22.000Z",
+   "desc": "Minnesota entered the final frame up 3-1, but Matt Boldy’s winner ensured the team ended its longest homestand of the season with a win."
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "NBA Power Rankings: Sixers are contenders again as we reflect on 2026",
@@ -657,14 +684,6 @@
    "ts": "2026-12-28T17:30:52.000Z",
    "desc": "Let's put together an end-of-the-year time capsule, though some teams might not want to see what's in there.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28094110/NBA_PRs_1228.jpg"
-  },
-  {
-   "team": "wild",
-   "src": "Star Tribune",
-   "title": "Live: Wild wrap up homestand with matinee vs. Golden Knights",
-   "url": "https://www.startribune.com/minnesota-wild-vegas-golden-knights-score-today-nhl-marcus-foligno-injury-quinn-hughes-stats/601918925",
-   "ts": "2026-12-28T17:30:00.000Z",
-   "desc": "The Wild are finishing a season-long, seven-game homestand with an early start against Vegas. Marcus Foligno is a game-time decision."
   },
   {
    "team": "gophers",
@@ -1410,15 +1429,6 @@
    "url": "https://www.startribune.com/minnesota-timberwolves-los-angeles-lakers-score-today-live-lamelo-ball-stats-luka-doncic-points/601938951",
    "ts": "2026-12-19T01:44:48.000Z",
    "desc": "The Timberwolves and Lakers played to a three-point thriller on Wednesday and are doing it all over again in Minneapolis."
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL Power Rankings: Can anyone challenge the Carolina Hurricanes?",
-   "url": "https://www.nytimes.com/athletic/7872734/2026/12/18/nhl-power-rankings-hurricanes-2/",
-   "ts": "2026-12-18T14:59:04.000Z",
-   "desc": "As a holiday send off, one Christmas song and an appropriate lyric describing each team’s season so far.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/18095434/1218_nhl.png"
   },
   {
    "team": "vikings",
@@ -2722,16 +2732,6 @@
    "img": "https://s.yimg.com/lo/mysterio/api/2da3c1ded1fa63cb7e5d7dc5124e7a22be4a3da25d2ac7d4441fbb5ec6a211e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fget_belgian_and_dutch_football_news_262%2F803ab2a2f54aa7f489cbff432ee6d51b.jpg"
   },
   {
-   "team": "timberwolves",
-   "src": "Pioneer Press",
-   "title": "Timberwolves Takeaways: Wolves look lost without Anthony Edwards",
-   "url": "https://www.twincities.com/2026/10/28/timberwolves-takeaways-wolves-fall-in-first-game-without-anthony-edwards/",
-   "ts": "2026-10-29T02:42:34.000Z",
-   "desc": "Steph Curry scored 42 points for Golden State to hand Minnesota second-straight defeat.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/10/stp-z-timberwolves-1030-02.jpg?w=1400px&#038;strip=all",
-   "by": "Jace Frederick"
-  },
-  {
    "team": "united",
    "src": "Pioneer Press",
    "title": "Loons stave off playoff elimination with 3-1 win over Kansas City",
@@ -3120,16 +3120,6 @@
    "desc": "On another inauspicious evening in the NBA offseason, Minnesota Timberwolves President of Basketball Operations, Tim Connelly, was wide awake. As first reported by ESPN’s Shams Charania, Minnesota traded Josh Green and cash to the Utah Jazz for Cody Williams and John Konchar. Charania followed up by sharing that Konchar, a 30-year-old wing rebounding specialist, will […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2268914611.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Leo Sun"
-  },
-  {
-   "team": "timberwolves",
-   "src": "Canis Hoopus",
-   "title": "Wolves Land Their Power Forward: Jonathan Kuminga",
-   "url": "https://www.canishoopus.com/timberwolves-news/68574/nba-breaking-jonathan-kuminga-anthony-edwards-lamelo-ball",
-   "ts": "2026-08-27T00:06:04.000Z",
-   "desc": "Wednesday afternoon, ESPN’s Shams Charania reported that after months of the Jonathan Kuminga sweepstakes, 23-year-old has decided to join the Minnesota Timberwolves on a two year, $13 million dollar deal. The Timberwolves had long reported interest in Kuminga. According to Charania and The Athletic’s Jon Krawczynski, Anthony Edwards, Chris Finch and Tim Connelly all spoke […]",
-   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2215157373.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Benny Hughes"
   },
   {
    "team": "lynx",
