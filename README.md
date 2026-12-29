@@ -11,6 +11,7 @@ A collection of simple, standalone HTML apps, hosted for free with GitHub Pages 
 | [Best Albums of 2026](./Music/2026/) | Year-end best album lists (Paste, The Line of Best Fit, Consequence) combined into one ranking, with Apple Music links. | [View live](https://mplsmoen.github.io/Music/2026/) |
 | [Favorite Albums](./Music/FavoriteAlbums/) | Every album I've favorited in Apple Music, by year. | [View live](https://mplsmoen.github.io/Music/FavoriteAlbums/) |
 | [Minnesota HS Sports](./hs-sports/) | High school basketball and hockey schedules and scores for a few Minneapolis-area teams. | [View live](https://mplsmoen.github.io/hs-sports/) |
+| [Radio](./radio/) | Listen to Radio K, The Current and KEXP, with recently played songs. | [View live](https://mplsmoen.github.io/radio/) |
  
 ## Minnesota Sports
  

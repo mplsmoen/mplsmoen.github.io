@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" data-st="radiok">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radio</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Radio">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Listen to Radio K, The Current and KEXP, with recently played songs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#f6f4f8;color-scheme:dark}
+[data-st=radiok]{--ac:#a259ff;--on:#000;--deep:#3b1370;--panel:#150a24;--line:#2f1b4b;--ink2:#b9a9cf}
+[data-st=current]{--ac:#f0303f;--on:#000;--deep:#6d0a14;--panel:#1d080b;--line:#45151b;--ink2:#cfacaf}
+[data-st=kexp]{--ac:#ffc42e;--on:#000;--deep:#5c4300;--panel:#191405;--line:#3d3210;--ink2:#c9bd9c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.4 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 20px calc(40px + env(safe-area-inset-bottom))}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.tabs button{padding:12px 4px 13px;white-space:nowrap;font:700 22px/1 "Barlow Condensed",sans-serif;color:var(--ink2);border-bottom:4px solid transparent;margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}
+.tabs [aria-pressed=true]{color:var(--ac);border-color:var(--ac)}
+.cols{display:grid;grid-template-columns:400px 1fr;gap:48px;margin-top:32px;align-items:start}
+.player{position:sticky;top:24px}
+h1{margin:0;font:italic 800 64px/.9 "Barlow Condensed",sans-serif;color:var(--ac)}
+.sub{margin:8px 0 20px;color:var(--ink2)}
+.cover{position:relative;aspect-ratio:1;background:var(--deep);border-radius:6px;overflow:hidden;display:grid;place-items:center}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover b{font:italic 800 88px/1 "Barlow Condensed",sans-serif;color:var(--ac)}
+.ctl{display:flex;align-items:center;gap:18px;margin-top:20px}
+#play{flex:none;width:72px;height:72px;border-radius:50%;background:var(--ac);color:var(--on);display:grid;place-items:center}
+#play:hover{filter:brightness(1.12)}
+#play svg{width:32px;height:32px;fill:currentColor}
+.i-stop,.i-wait,.on .i-play,.wait .i-play{display:none}
+.on .i-stop,.wait .i-wait{display:block}
+#play .i-wait{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.now{min-width:0}
+.now small{display:block;color:var(--ac);font-size:14px;font-weight:600}
+.now strong{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}
+.now span{color:var(--ink2);overflow-wrap:anywhere}
+.vol{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--ink2);font-size:14px}
+.vol input{flex:1;accent-color:var(--ac);height:24px;margin:0}
+.novol .vol{display:none}
+#msg{margin:14px 0 0;min-height:1.4em;color:var(--ink2);font-size:14px}
+.lh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2{margin:0;font:700 28px/1 "Barlow Condensed",sans-serif}
+.lh span{color:var(--ink2);font-size:14px}
+ol{list-style:none;margin:0;padding:0}
+li{border-bottom:1px solid var(--line)}
+li a{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:9px 6px}
+li a:hover{background:var(--panel)}
+.th{position:relative;width:52px;height:52px;border-radius:4px;background:var(--deep);overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.tx{min-width:0;overflow-wrap:anywhere}
+.tx b{display:block;font-weight:600;line-height:1.25}
+.tx span{color:var(--ink2);font-size:14.5px}
+time{color:var(--ink2);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.empty{padding:20px 6px;color:var(--ink2)}
+.more{margin-top:16px;padding:10px 18px;border:1px solid var(--ac);border-radius:99px;color:var(--ac);font-weight:600}
+.more:hover{background:var(--panel)}
+.src{margin-top:18px;color:var(--ink2);font-size:14px}
+.src a{color:var(--ac);text-decoration:underline;text-underline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:860px){
+  .wrap{padding:8px 14px calc(28px + env(safe-area-inset-bottom))}
+  .cols{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:20px}
+  .player{position:static}
+  h1{font-size:48px}
+  .sub{margin:6px 0 14px}
+  .top{display:grid;grid-template-columns:116px 1fr;gap:14px;align-items:center}
+  .top .cover b{font-size:32px}
+  .ctl{margin:0;gap:14px}
+  #play{width:60px;height:60px;order:2;margin-left:auto}
+  .now strong{font-size:22px}
+  .tabs button{font-size:20px}
+  li a{padding:8px 0}
+}
+@media(prefers-reduced-motion:reduce){#play .i-wait{animation-duration:4s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="tabs" id="tabs" aria-label="Stations"></nav>
+  <main class="cols">
+    <section class="player" aria-label="Player">
+      <h1 id="name"></h1>
+      <p class="sub" id="sub"></p>
+      <div class="top">
+        <div class="cover" id="cover"></div>
+        <div class="ctl">
+          <button id="play" aria-label="Play">
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>
+            <svg class="i-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z"/></svg>
+            <svg class="i-wait" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/></svg>
+          </button>
+          <div class="now" id="now"></div>
+        </div>
+      </div>
+      <label class="vol">Volume <input id="vol" type="range" min="0" max="1" step="0.01"></label>
+      <p id="msg" role="status"></p>
+    </section>
+    <section aria-label="Recently played">
+      <div class="lh"><h2>Recently played</h2><span id="upd"></span></div>
+      <ol id="list"></ol>
+      <button class="more" id="more" hidden>Show more songs</button>
+      <p class="src" id="src"></p>
+    </section>
+  </main>
+</div>
+<audio id="au" preload="none"></audio>
+<script>
+const ST = {
+  radiok: { name:'Radio K', short:'K', sub:'KUOM Minneapolis, real college radio',
+    streams:['https://radiok.broadcasttool.stream/play_256'],
+    src:'Spinitron', url:'https://spinitron.com/KUOM/', site:'https://radiok.org/' },
+  current: { name:'The Current', short:'TC', sub:'89.3 KCMP Minneapolis–St. Paul',
+    streams:['https://current.stream.publicradio.org/current.aac','https://current.stream.publicradio.org/current.mp3'],
+    src:'The Current', url:'https://www.thecurrent.org/playlist/the-current', site:'https://www.thecurrent.org/' },
+  kexp: { name:'KEXP', short:'KEXP', sub:'90.3 Seattle, where the music matters',
+    streams:['https://kexp.streamguys1.com/kexp160.aac'],
+    src:'KEXP', url:'https://www.kexp.org/playlist/', site:'https://www.kexp.org/' },
+};
+const FIRST = 20, $ = id => document.getElementById(id), au = $('au');
+const store = { get(k){ try { return localStorage.getItem(k) } catch { return null } },
+                set(k,v){ try { localStorage.setItem(k,v) } catch {} } };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const url = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
+// The big cover wants more pixels than the list: Apple's image size is part of the address
+const big = p => p.big || (p.art || '').replace(/\/\d+x\d+bb\./, '/600x600bb.');
+const clock = t => new Date(t).toLocaleTimeString([], { hour:'numeric', minute:'2-digit' });
+
+const fromHash = () => ST[location.hash.slice(1)] ? location.hash.slice(1) : null;
+let cur = fromHash() || (ST[store.get('radio-station')] ? store.get('radio-station') : 'radiok');
+let all = false;            // the whole list is shown
+const data = {};            // station id -> {updated, show, plays, err}
+
+/* ---------- playlists ---------- */
+async function json(u) {
+  const r = await fetch(u, { signal: AbortSignal.timeout(15000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+async function loadKexp() {
+  const [p, s] = await Promise.all([
+    json('https://api.kexp.org/v2/plays/?limit=60'),
+    json('https://api.kexp.org/v2/shows/?limit=1').catch(() => null)]);
+  const sh = s?.results?.[0];
+  data.kexp = {
+    updated: new Date().toISOString(),
+    show: sh && { name: sh.program_name, dj: (sh.host_names || []).join(', ') },
+    plays: p.results.filter(x => x.play_type === 'trackplay' && x.song).map(x => ({
+      id: String(x.id), t: x.airdate, a: x.artist, s: x.song, r: x.album, art: x.thumbnail_uri || x.image_uri, big: x.image_uri })),
+  };
+}
+async function loadLocal() {
+  const d = await json('playlists.json?t=' + Math.floor(Date.now() / 60000));
+  for (const id of ['radiok', 'current']) if (d[id]) data[id] = d[id];
+}
+async function load(id = cur) {
+  try { await (id === 'kexp' ? loadKexp() : loadLocal()); }
+  catch (e) { data[id] = { plays: [], ...data[id], err: true }; }
+  render();
+}
+
+/* ---------- page ---------- */
+function song(p) { return [p.a, p.s].filter(Boolean).join(' '); }
+function render() {
+  const st = ST[cur], d = data[cur], plays = d?.plays || [], top = plays[0];
+  document.documentElement.dataset.st = cur;
+  $('tabs').innerHTML = Object.entries(ST).map(([id, s]) =>
+    `<button data-id="${id}" aria-pressed="${id === cur}">${s.name}</button>`).join('');
+  $('name').textContent = st.name;
+  const show = d?.show?.name && [d.show.name, d.show.dj && 'with ' + d.show.dj].filter(Boolean).join(' ');
+  $('sub').textContent = show || st.sub;
+  // Only call it "now playing" when the newest song could still be on
+  const fresh = top && Date.now() - new Date(top.t) < 6 * 60000;
+  $('now').innerHTML = top
+    ? `<small>${fresh ? 'Now playing' : 'Last logged at ' + clock(top.t)}</small><strong>${esc(top.s)}</strong><span>${esc(top.a)}</span>`
+    : `<strong>${st.name}</strong><span>Live</span>`;
+  $('cover').innerHTML = `<b>${st.short}</b>` + (top?.art ? `<img src="${url(big(top))}" alt="">` : '');
+  const shown = all ? plays : plays.slice(0, FIRST);
+  $('list').innerHTML = shown.map(p => `<li><a href="https://music.apple.com/us/search?term=${encodeURIComponent(song(p))}" target="_blank" rel="noopener" title="Find on Apple Music">
+    <span class="th">${p.art ? `<img src="${url(p.art)}" alt="" loading="lazy">` : ''}</span>
+    <span class="tx"><b>${esc(p.s)}</b><span>${esc(p.a)}${p.r ? ' · ' + esc(p.r) : ''}</span></span>
+    <time datetime="${esc(p.t)}">${clock(p.t)}</time></a></li>`).join('')
+    || `<li class="empty">${d ? `The playlist didn't load. The stream still works.` : 'Loading songs…'}</li>`;
+  $('more').hidden = all || plays.length <= FIRST;
+  const min = d?.updated ? Math.round((Date.now() - new Date(d.updated)) / 60000) : null;
+  $('upd').textContent = min == null ? '' : min < 1 ? 'Updated just now'
+    : min < 90 ? `Updated ${min} min ago` : `Updated ${Math.round(min / 60)} hr ago`;
+  $('src').innerHTML = `Playlist from <a href="${st.url}" target="_blank" rel="noopener">${st.src}</a>. Station site: <a href="${st.site}" target="_blank" rel="noopener">${st.name}</a>`;
+  meta(top);
+}
+// A cover that fails to load gives way to the plain tile behind it
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.remove(); }, true);
+
+/* ---------- audio ---------- */
+let want = false, tries = 0, retry = 0, stall = 0;
+function ui(state) {              // '', 'wait' or 'on'
+  $('play').className = state;
+  $('play').setAttribute('aria-label', (state ? 'Stop ' : 'Play ') + ST[cur].name);
+  document.title = state === 'on' ? `▶ ${ST[cur].name}` : 'Radio';
+  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = state ? 'playing' : 'none';
+}
+function connect() {
+  clearTimeout(retry); clearTimeout(stall);
+  const s = ST[cur].streams;
+  au.src = s[tries % s.length];   // a fresh connection, so it always starts live
+  ui('wait');
+  stall = setTimeout(failed, 20000);
+  au.play().catch(e => {
+    if (e.name === 'NotAllowedError') { stop(); $('msg').textContent = 'Press play to start.'; }
+  });                             // other failures arrive as an 'error' event
+}
+function start() { want = true; tries = 0; $('msg').textContent = ''; connect(); }
+function stop() {
+  want = false; clearTimeout(retry); clearTimeout(stall);
+  au.pause(); au.removeAttribute('src'); au.load();
+  $('msg').textContent = ''; ui('');
+}
+function failed() {
+  if (!want) return;
+  clearTimeout(retry); clearTimeout(stall);
+  if (++tries > 6) { stop(); $('msg').textContent = `Can't reach the ${ST[cur].name} stream. Press play to try again.`; return; }
+  $('msg').textContent = 'Reconnecting…'; ui('wait');
+  retry = setTimeout(connect, Math.min(1000 * tries, 5000));
+}
+au.addEventListener('playing', () => { clearTimeout(stall); tries = 0; $('msg').textContent = ''; ui('on'); });
+au.addEventListener('waiting', () => { if (want) { ui('wait'); clearTimeout(stall); stall = setTimeout(failed, 20000); } });
+au.addEventListener('error', () => { if (au.getAttribute('src')) failed(); });
+au.addEventListener('ended', failed);
+// Paused from outside the page (headphones, a phone call): really stop, so play is live again
+au.addEventListener('pause', () => { if (want && $('play').className === 'on' && !au.ended) stop(); });
+
+function meta(p) {
+  if (!('mediaSession' in navigator)) return;
+  const st = ST[cur], fresh = p && Date.now() - new Date(p.t) < 6 * 60000;
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: fresh ? p.s : st.name, artist: fresh ? `${p.a} · ${st.name}` : st.sub,
+    artwork: [{ src: fresh && /^https:/.test(big(p)) ? big(p) : new URL('icon-512.png', location.href).href }] });
+}
+function pick(id) {
+  if (!ST[id] || id === cur) return;
+  const was = want;
+  if (was) stop();
+  cur = id; all = false;
+  store.set('radio-station', id);
+  history.replaceState(null, '', '#' + id);
+  render(); ui(''); $('msg').textContent = '';
+  if (was) start();
+  load();
+}
+const step = n => { const k = Object.keys(ST); pick(k[(k.indexOf(cur) + n + k.length) % k.length]); };
+
+if ('mediaSession' in navigator)
+  for (const [k, f] of Object.entries({ play: start, pause: stop, stop, previoustrack: () => step(-1), nexttrack: () => step(1) }))
+    try { navigator.mediaSession.setActionHandler(k, f); } catch {}
+
+$('play').onclick = () => want ? stop() : start();
+$('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { pick(b.dataset.id); $('tabs').querySelector('[aria-pressed=true]').focus(); } };
+$('more').onclick = () => { all = true; render(); };
+$('vol').value = au.volume = Math.min(1, Math.max(0, parseFloat(store.get('radio-vol') ?? '1') || 0));
+$('vol').oninput = e => { au.volume = +e.target.value; store.set('radio-vol', e.target.value); };
+{ const t = new Audio(); t.volume = .5; if (t.volume !== .5) document.body.classList.add('novol'); } // iPhones: buttons only
+addEventListener('hashchange', () => { const id = fromHash(); if (id) pick(id); });
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === ' ' && !/^(BUTTON|A|INPUT)$/.test(e.target.tagName)) { e.preventDefault(); $('play').click(); }
+  else if (/^[123]$/.test(e.key)) pick(Object.keys(ST)[e.key - 1]);
+});
+
+ui(''); render(); load();
+// KEXP is live; the other two change only when the Action runs. A hidden page
+// keeps refreshing only while it plays, for the lock screen's song title.
+setInterval(() => { if (!document.hidden || want) load(); }, 45000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
