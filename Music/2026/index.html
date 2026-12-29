@@ -27,7 +27,7 @@ html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
-.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
 header{border-bottom:1px solid var(--line);background:var(--panel)}
 header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .logo{font:italic 800 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;text-decoration:none;text-transform:uppercase;white-space:nowrap}
@@ -38,22 +38,28 @@ header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 h3{font:600 15px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.6px;margin:0;color:var(--ink3)}
 .muted{color:var(--ink3)}
 
-.controls{margin:22px 0 10px;display:grid;gap:14px}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.row h3{width:58px;flex:none}
+/* filters sidebar (left) beside the album list; stacks above it below 900px */
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;margin-top:22px}
+.side{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;display:grid;gap:20px;padding:2px 4px 8px 2px}
+.grp{display:grid;gap:8px}
+.stack{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.side .pill{width:100%;justify-content:flex-start;text-align:left}
+.side .pill .n{margin-left:auto}
+.src .pill{flex:1;min-width:0}
+.side .search,.side select{width:100%;min-width:0}
 .pill{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
 .pill:hover{background:var(--panel2)}
 .pill.on{background:var(--accent-soft);border-color:var(--accent)}
 .pill .ck{width:14px;height:14px;border-radius:4px;border:1.5px solid var(--ink3);display:grid;place-items:center;font-size:10px;line-height:1}
 .pill.on .ck{background:var(--accent);border-color:var(--accent);color:#fff}
 .pill .n{color:var(--ink3);font-size:12px}
-.src{display:inline-flex;align-items:center}
+.src{display:flex;align-items:center}
 .src .ext{color:var(--ink3);text-decoration:none;padding:4px 6px 4px 3px;font-size:13px}
 .src .ext:hover{color:var(--accent)}
 .search{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
 .search:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px}
 select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
-.summary{color:var(--ink2);font-size:14px;margin:16px 0 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.summary{color:var(--ink2);font-size:14px;margin:0 0 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 ol.albums{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--line)}
 .al{display:grid;grid-template-columns:44px 64px 1fr auto;gap:14px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line)}
@@ -80,6 +86,14 @@ ol.albums{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--l
 footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding:18px 0 40px}
 footer p{margin:0 0 6px}
 
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:18px}
+  .side{position:static;max-height:none;overflow:visible;gap:14px}
+  .stack{flex-direction:row;flex-wrap:wrap}
+  .side .pill{width:auto}
+  .side .pill .n{margin-left:0}
+  .src .pill{flex:none}
+}
 @media (max-width:640px){
   header .wrap{height:auto;padding-top:12px;padding-bottom:12px;flex-wrap:wrap;gap:4px 12px}
   .logo{font-size:26px}
@@ -102,17 +116,20 @@ footer p{margin:0 0 6px}
   </div>
 </header>
 
-<main class="wrap">
-  <div class="controls">
-    <div class="row" id="srcrow"><h3>Lists</h3></div>
-    <div class="row" id="viewrow"><h3>View</h3></div>
-    <div class="row">
-      <input class="search" id="q" type="search" placeholder="Search artist or album" aria-label="Search artist or album">
+<main class="wrap layout">
+  <aside class="side" aria-label="Filters">
+    <div class="grp">
+      <h3>Search</h3>
+      <input class="search" id="q" type="search" placeholder="Artist or album" aria-label="Search artist or album">
       <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
     </div>
-  </div>
-  <div class="summary"><span id="sum"></span><span id="upd" class="muted"></span></div>
-  <ol class="albums" id="list"><li class="empty">Loading…</li></ol>
+    <div class="grp"><h3>Lists</h3><div class="stack" id="srcrow"></div></div>
+    <div class="grp"><h3>View</h3><div class="stack" id="viewrow"></div></div>
+  </aside>
+  <section>
+    <div class="summary"><span id="sum"></span><span id="upd" class="muted"></span></div>
+    <ol class="albums" id="list"><li class="empty">Loading…</li></ol>
+  </section>
 </main>
 
 <footer>
@@ -147,10 +164,10 @@ const pts = (r, s) => s.ranked === false ? Math.floor(51 - (s.n + 1) / 2) : Math
 const best = (a, ss) => Math.min(...ss.filter(s => s.ranked !== false && a.ranks[s.id]).map(s => a.ranks[s.id]));
 
 function renderControls() {
-  $("srcrow").innerHTML = "<h3>Lists</h3>" + D.sources.map(s => `<span class="src">
+  $("srcrow").innerHTML = D.sources.map(s => `<span class="src">
     <button class="pill${off.has(s.id) ? "" : " on"}" data-s="${s.id}" aria-pressed="${!off.has(s.id)}"><span class="ck">${off.has(s.id) ? "" : "✓"}</span>${esc(s.name)} <span class="n">${s.n}</span></button>
     <a class="ext" href="${url(s.url)}" target="_blank" rel="noopener" title="Read the ${esc(s.name)} list" aria-label="Read the ${esc(s.name)} list">↗</a></span>`).join("");
-  $("viewrow").innerHTML = "<h3>View</h3>" + [{id: "all", name: "Combined"}, ...D.sources].map(s =>
+  $("viewrow").innerHTML = [{id: "all", name: "Combined"}, ...D.sources].map(s =>
     `<button class="pill${view === s.id ? " on" : ""}" data-v="${s.id}">${esc(s.id === "all" ? s.name : s.name + " list")}</button>`).join("");
   document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
     const id = b.dataset.s;
