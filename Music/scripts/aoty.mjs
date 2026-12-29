@@ -16,6 +16,9 @@ const SOURCES = {
     {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
     {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
     {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
+    // appleNames: the list has typos ("Phoebe Brdigers"), so albums only it lists take Apple Music's spelling
+    {id: "radiok", name: "Radio K", short: "Radio K", appleNames: true, url: "https://radiok.org/top-77-albums-2026",
+     fix: {"Jane REmover": "Jane Remover", "Erykha Badu + The Alchemist": "Erykah Badu & The Alchemist"}}, // typos on albums Apple doesn't have
     {id: "magnet", name: "Magnet", short: "Magnet", url: "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/"},
     {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", ranked: false,
      url: "https://www.albumoftheyear.org/list/2695-pitchforks-30-best-rock-albums-of-2026/?s=asc"}, // Pitchfork's list as mirrored by Album of the Year
@@ -42,6 +45,9 @@ export const PARSERS = {
     .map(m => { const t = dec(m[2]), i = t.lastIndexOf(" by "); return {rank: +m[1], artist: t.slice(i + 4), album: t.slice(0, i)}; }),
   // Pitchfork lists: <h2>Artist: <em>Album</em></h2>, sometimes numbered ("30. Artist: Album"), often unranked
   // Magnet: <strong>1) The Tubs</strong> <em>Hard Life</em> (Merge)<br> ... (number and artist sometimes in separate <strong>s)
+  // Radio K: one <table>, rows of <td>rank</td><td>artist</td><td>album</td> (header row ARTIST | ALBUM)
+  "radiok.org": html => [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)].map(r => [...r[1].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(c => dec(c[1])))
+    .filter(c => c.length >= 3 && /^\d{1,3}\.?$/.test(c[0]) && c[1] && c[2]).map(c => ({rank: parseInt(c[0]), artist: c[1], album: c[2]})),
   "magnetmagazine.com": html => html.split(/<br\s*\/?>|<\/p>/i).map(c => {
     const m = c.match(/^([\s\S]*?)<em>([\s\S]*?)<\/em>/i);
     const a = m && dec(m[1].replace(/^[\s\S]*<p\b[^>]*>/i, "")).match(/^(\d{1,3})\)\s*(.+)$/);
@@ -86,7 +92,7 @@ async function get(url, tries = 3) {
 async function readList(src) {
   const host = new URL(src.url).hostname.replace(/^www\./, "");
   const html = await get(src.url);
-  let items = (PARSERS[host] || generic)(html);
+  let items = (PARSERS[host] || generic)(html).map(i => i && src.fix ? {...i, artist: src.fix[i.artist] || i.artist, album: src.fix[i.album] || i.album} : i);
   if (!items.length && PARSERS[host]) items = generic(html);
   // unranked list (no numbers): keep page order, flag it so every entry scores the same
   const ranked = src.ranked !== false && items.some(i => i.rank);
@@ -197,7 +203,7 @@ async function main() {
   let albums = [];
   for (const s of sources) for (const it of lists[s.id]) {
     let a = albums.find(x => sameAlbum(x, it));
-    if (!a) albums.push(a = {artist: it.artist, album: it.album, ranks: {}});
+    if (!a) albums.push(a = {artist: it.artist, album: it.album, ranks: {}, ...(s.appleNames ? {fix: 1} : {})});
     if (!a.ranks[s.id] || it.rank < a.ranks[s.id]) a.ranks[s.id] = it.rank;
   }
 
@@ -209,6 +215,12 @@ async function main() {
     if (am && !(am.n && goodMatch(a.artist, a.album, {artistName: am.n.split(" — ")[0], collectionName: am.n.split(" — ").slice(1).join(" — "), releaseDate: am.y}))) am = null;
     if (!am) { am = await apple(a.artist, a.album); looked++; }
     if (am) a.am = am; else miss.push(`${a.artist} — ${a.album}`);
+    if (a.fix && am?.n) { // Apple's spelling of artist and title (match already checked), without its "- Single"/"(Deluxe)" tags
+      const [ar, ...t] = am.n.split(" — ");
+      a.artist = ar;
+      a.album = t.join(" — ").replace(/\s+-\s+(Single|EP)$/i, "").replace(/\s*[([][^)\]]*(deluxe|edition|version|remaster|expanded|bonus)[^)\]]*[)\]]/gi, "").trim() || a.album;
+    }
+    delete a.fix;
   }
   // albums that turned out to be the same Apple Music release (spelled differently in two lists) are merged
   const byId = new Map();
