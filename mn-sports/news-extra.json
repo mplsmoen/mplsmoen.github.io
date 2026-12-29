@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-29T02:09:48.573Z",
+ "updated": "2026-12-29T09:52:09.876Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 9 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (9 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "frost|Pioneer Press": "ok 4 from https://www.twincities.com/tag/minnesota-frost/feed/ (4 of 4 matched)",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "twins|The Athletic": "ok 15",
+  "united|Yahoo Sports": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Star Tribune": "ok 14 (1 of 12 in the feed now)",
-  "timberwolves|Star Tribune": "ok 10 (0 of 12 in the feed now)",
+  "timberwolves|Star Tribune": "ok 11 (1 of 12 in the feed now)",
   "twins|Star Tribune": "ok 1 (0 of 12 in the feed now)",
-  "wild|Star Tribune": "ok 6 (1 of 12 in the feed now)",
+  "wild|Star Tribune": "ok 6 (0 of 12 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 12 in the feed now)",
   "gophers|Star Tribune": "ok 5 (0 of 12 in the feed now)",
-  "vikings|Chip Scoggins": "ok 5 (5 in the feed now)",
+  "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
@@ -42,7 +42,7 @@
   "wild|RandBall (Michael Rand)": "ok 2 (1 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
   "pwhl|frost": "ok 24 games",
-  "pwhl|standings": "ok 2026-27, updated December 27, 2026"
+  "pwhl|standings": "ok 2026-27, updated December 28, 2026"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
@@ -350,7 +350,7 @@
   ],
   "standings": {
    "src": "Wikipedia",
-   "upd": "December 27, 2026",
+   "upd": "December 28, 2026",
    "overall": [
     {
      "pos": 1,
@@ -391,17 +391,29 @@
     {
      "pos": 4,
      "t": "Toronto Sceptres",
-     "gp": 6,
+     "gp": 7,
      "w": 2,
      "otw": 2,
      "otl": 1,
-     "l": 1,
-     "gf": 24,
-     "ga": 15,
+     "l": 2,
+     "gf": 27,
+     "ga": 19,
      "pts": 11
     },
     {
      "pos": 5,
+     "t": "Detroit Clutch",
+     "gp": 5,
+     "w": 3,
+     "otw": 0,
+     "otl": 2,
+     "l": 0,
+     "gf": 16,
+     "ga": 15,
+     "pts": 11
+    },
+    {
+     "pos": 6,
      "t": "Ottawa Charge",
      "gp": 7,
      "w": 0,
@@ -411,18 +423,6 @@
      "gf": 17,
      "ga": 18,
      "pts": 9
-    },
-    {
-     "pos": 6,
-     "t": "Detroit Clutch",
-     "gp": 4,
-     "w": 2,
-     "otw": 0,
-     "otl": 2,
-     "l": 0,
-     "gf": 12,
-     "ga": 12,
-     "pts": 8
     },
     {
      "pos": 7,
@@ -525,14 +525,14 @@
     {
      "pos": 3,
      "t": "Detroit Clutch",
-     "gp": 4,
-     "w": 2,
+     "gp": 5,
+     "w": 3,
      "otw": 0,
      "otl": 2,
      "l": 0,
-     "gf": 12,
-     "ga": 12,
-     "pts": 8
+     "gf": 16,
+     "ga": 15,
+     "pts": 11
     },
     {
      "pos": 4,
@@ -587,13 +587,13 @@
     {
      "pos": 2,
      "t": "Toronto Sceptres",
-     "gp": 6,
+     "gp": 7,
      "w": 2,
      "otw": 2,
      "otl": 1,
-     "l": 1,
-     "gf": 24,
-     "ga": 15,
+     "l": 2,
+     "gf": 27,
+     "ga": 19,
      "pts": 11
     },
     {
@@ -649,6 +649,14 @@
   }
  },
  "items": [
+  {
+   "team": "timberwolves",
+   "src": "Star Tribune",
+   "title": "Injury-ravaged Wolves pick up a key victory on the road in Denver",
+   "url": "https://www.startribune.com/minnesota-timberwolves-denver-nuggets-score-today-jonathan-kuminga-injury-update-lamelo-ball-stats/601946218",
+   "ts": "2026-12-29T06:39:03.000Z",
+   "desc": "The Timberwolves are contending with a long list of injured players but showed they can persevere with a convincing victory."
+  },
   {
    "team": "wild",
    "src": "The Athletic",
@@ -2256,14 +2264,6 @@
    "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/MIN_Roster_Updates_Header_Graphic?_a=DATAiZUqZAA0"
   },
   {
-   "team": "vikings",
-   "src": "Chip Scoggins",
-   "title": "Vikings defense responds from rare poor game with redemptive performance",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTFJPaklQeXRURno0MGJ0bU5razZjMi1YT083RFFSVGhRcmFIVTc2cmxFNEtmd3hHOUJndXdOUVlTeUhHMS1fRzRBbDJqYnBvdVRQZFV6MlZOTW5vZ0VBbW9wUmNHSlhLOFd3YXVsU1ZJUy1mNkJIaV9UbTlCcjRKMWctbTdOeWF1QnZoSzNfOGdUYVlZRXNBYjBCZkQxOHZ6dlo2WFVXVTNQSEpFZUg1TVpERnlnRlhwRlUxd2tCMlkyS29FMkJUejhDRVdXUQ?oc=5",
-   "ts": "2026-11-29T08:00:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "Twins sign utility player Edmundo Sosa to two-year, $17.5M deal: Sources",
@@ -2713,16 +2713,6 @@
    "by": "Andy York"
   },
   {
-   "team": "frost",
-   "src": "Pioneer Press",
-   "title": "Kendall Coyne Schofield taking PWHL season off after announcing pregnancy",
-   "url": "https://www.twincities.com/2026/10/29/kendall-coyne-schofield-taking-pwhl-season-off-after-announcing-pregnancy/",
-   "ts": "2026-10-30T01:09:49.000Z",
-   "desc": "Frost captain expecting her second child, taking leave from hockey.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/10/STP-Z-KCS-1030.jpg?w=1400px&#038;strip=all",
-   "by": "The Associated Press"
-  },
-  {
    "team": "united",
    "src": "Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/nac-breda-defender-earns-club-104900518.html",
@@ -3120,6 +3110,16 @@
    "desc": "On another inauspicious evening in the NBA offseason, Minnesota Timberwolves President of Basketball Operations, Tim Connelly, was wide awake. As first reported by ESPN’s Shams Charania, Minnesota traded Josh Green and cash to the Utah Jazz for Cody Williams and John Konchar. Charania followed up by sharing that Konchar, a 30-year-old wing rebounding specialist, will […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2268914611.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Leo Sun"
+  },
+  {
+   "team": "timberwolves",
+   "src": "Canis Hoopus",
+   "title": "Wolves Land Their Power Forward: Jonathan Kuminga",
+   "url": "https://www.canishoopus.com/timberwolves-news/68574/nba-breaking-jonathan-kuminga-anthony-edwards-lamelo-ball",
+   "ts": "2026-08-27T00:06:04.000Z",
+   "desc": "Wednesday afternoon, ESPN’s Shams Charania reported that after months of the Jonathan Kuminga sweepstakes, 23-year-old has decided to join the Minnesota Timberwolves on a two year, $13 million dollar deal. The Timberwolves had long reported interest in Kuminga. According to Charania and The Athletic’s Jon Krawczynski, Anthony Edwards, Chris Finch and Tim Connelly all spoke […]",
+   "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/08/gettyimages-2215157373.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Benny Hughes"
   },
   {
    "team": "lynx",
