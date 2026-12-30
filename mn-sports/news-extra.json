@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-30T11:34:02.729Z",
+ "updated": "2026-12-30T19:03:26.148Z",
  "status": {
-  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "timberwolves|The Athletic": "ok 15",
-  "wild|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "twins|The Athletic": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "lynx|Pioneer Press": "error: /tag/minnesota-lynx/feed/ HTTP 403; /tag/lynx/feed/ HTTP 403; /sports/minnesota-lynx/feed/ HTTP 403; /sports/wnba/minnesota-lynx/feed/ HTTP 403",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "twins|The Athletic": "ok 15",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "vikings|Star Tribune": "ok 14 (0 of 10 in the feed now)",
+  "vikings|Star Tribune": "ok 15 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 11 (0 of 10 in the feed now)",
-  "twins|Star Tribune": "ok 2 (1 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 2 (0 of 10 in the feed now)",
   "wild|Star Tribune": "ok 6 (0 of 10 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
@@ -31,14 +31,9 @@
   "gophers|Star Tribune": "ok 5 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
-  "vikings|Patrick Reusse": "error: HTTP 429",
-  "timberwolves|Patrick Reusse": "error: HTTP 429",
-  "twins|Patrick Reusse": "error: HTTP 429",
-  "wild|Patrick Reusse": "error: HTTP 429",
-  "united|Patrick Reusse": "error: HTTP 429",
-  "lynx|Patrick Reusse": "error: HTTP 429",
-  "frost|Patrick Reusse": "error: HTTP 429",
-  "gophers|Patrick Reusse": "error: HTTP 429",
+  "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
+  "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
+  "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
   "timberwolves|La Velle E. Neal III": "ok 1 (0 in the feed now)",
   "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
@@ -655,6 +650,16 @@
  },
  "items": [
   {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "#12/10 Gopher Women Face Toughest Test of Season At #20 Maryland",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42390/gopher-womens-basketball-maryland-terrapins",
+   "ts": "2026-12-30T15:00:00.000Z",
+   "desc": "The #12/10 ranked Minnesota Golden Gophers are one of just ten unbeaten teams remaining in the nation. They will put that to a significant test when they restart their season Wednesday afternoon at #20 Maryland. The terps are 16-1 all-time against the Gophers including a thrilling come from behind win at Williams Arena last season […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-29T211702.594.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
    "team": "wild",
    "src": "The Athletic",
    "title": "Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans",
@@ -664,22 +669,12 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29191017/2026-11-07T010539Z_688668700_MT1USATODAY30293429_RTRMADP_3_NHL-SAN-JOSE-SHARKS-AT-MINNESOTA-WILD-scaled-e1798589445294.jpg"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "NHL trade matchmaker: Predicting where top targets go by the deadline, Part 3",
-   "url": "https://www.nytimes.com/athletic/7896476/2026/12/30/nhl-trade-board-matchmaker-oreilly-binnington-rust/",
-   "ts": "2026-12-30T10:34:41.000Z",
-   "desc": "Where could Ryan O'Reilly, Jordan Binnington, Bryan Rust and Dmitri Voronkov end up by the deadline? Our insiders make their picks.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29141405/GettyImages-1157043978-scaled.jpg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "The Athletic NBA 2026 Rewind: Our favorite stories from this calendar year",
-   "url": "https://www.nytimes.com/athletic/7884374/2026/12/30/best-2026-athletic-nba-stories/",
-   "ts": "2026-12-30T10:15:20.000Z",
-   "desc": "The Knicks winning a championship was the talk of the NBA in 2026, but the league had a full year's worth of outstanding storylines.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28143858/1229_NBA_FAVORITE-STORIES-OF-2026-2.png"
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Kevin O’Connell’s Vikings offense has serious flaws. Here’s how to get things fixed.",
+   "url": "https://www.startribune.com/minnesota-vikings-new-york-jets-offense-kevin-oconnell-kirk-cousins-stats-nfl-week-17-game-playoffs/601955332",
+   "ts": "2026-12-30T11:00:00.000Z",
+   "desc": "Quarterback Kirk Cousins was acquired to elevate the Vikings, but they have regressed in a few critical areas on offense that have cost the team games."
   },
   {
    "team": "gophers",
@@ -1458,6 +1453,15 @@
    "by": "gophernation"
   },
   {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "How Wild's Filip Gustavsson is learning to trust himself again: 'It's only going to get better'",
+   "url": "https://www.nytimes.com/athletic/7874332/2026/12/19/wild-filip-gustavsson-hip-ducks/",
+   "ts": "2026-12-19T12:00:24.000Z",
+   "desc": "One game after getting pulled following the first period, Gustavsson stood tall, stopping 20 of 22 shots in a 3-2 win over the Ducks.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19011824/2026-12-19T020910Z_1747231818_MT1USATODAY30624767_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-MINNESOTA-WILD-scaled.jpg"
+  },
+  {
    "team": "vikings",
    "src": "Star Tribune",
    "title": "How the Vikings defense has become one of NFL’s best at picking off quarterbacks",
@@ -1709,6 +1713,15 @@
    "ts": "2026-12-15T11:54:59.000Z",
    "desc": "Ball had 29 points and seven assists in his first game back from a sprained left ankle, helping Minnesota hold off the Jazz on Monday.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15063318/2309342474-scaled.jpeg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?",
+   "url": "https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/",
+   "ts": "2026-12-15T10:55:48.000Z",
+   "desc": "Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14200305/1215_NBA_TRADE-DEADLINE-TIERS-1.png"
   },
   {
    "team": "wild",
@@ -2575,16 +2588,6 @@
    "title": "Lynx Roster Review: Maya Caldwell",
    "ts": "2026-11-12T15:37:51.000Z",
    "desc": ""
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gopher Gymnastics, Soccer and Women’s Basketball Ink Recruits on National Signing Day",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-womens-basketball/41675/minnesota-gophers-gymnastics-soccer-and-womens-basketball-national-signing-day",
-   "ts": "2026-11-12T01:26:57.000Z",
-   "desc": "Wednesday was national signing day for every sport except Football and several different Gophers teams announced their 2026 recruiting classes. Other sports not on this list also inked players today but have not released a full press release with their signing classes. They likely will do so in future days. One Gophers men’s team announced […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/resize-3.webp?quality=90&#038;strip=all&#038;crop=29.759999847412,1.947658889624,34.240006256104,51.865045699683",
-   "by": "Andy York"
   },
   {
    "team": "lynx",
