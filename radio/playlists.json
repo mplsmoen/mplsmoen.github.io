@@ -1,11 +1,74 @@
 {
  "radiok": {
-  "updated": "2026-12-29T23:39:05.846Z",
+  "updated": "2026-12-30T00:05:17.818Z",
   "show": {
    "name": "Tuesday 5-7pm",
    "dj": "dj bumpers"
   },
   "plays": [
+   {
+    "id": "470441780",
+    "t": "2026-12-30T00:04:00.000Z",
+    "a": "matt proxy",
+    "s": "UGS Cypher",
+    "r": "Matt Proxy Cypher Verse - Single"
+   },
+   {
+    "id": "470441766",
+    "t": "2026-12-30T00:03:00.000Z",
+    "a": "Phoebe Bridgers",
+    "s": "cowboys and horses",
+    "r": "lost demos",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/20/12/dd201210-c300-040b-3612-ebd1d42250b1/70953.jpg/150x150bb.jpg"
+   },
+   {
+    "id": "470441655",
+    "t": "2026-12-30T00:02:00.000Z",
+    "a": "Phoebe Bridgers",
+    "s": "alex lost boys",
+    "r": "lost demos",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/20/12/dd201210-c300-040b-3612-ebd1d42250b1/70953.jpg/150x150bb.jpg"
+   },
+   {
+    "id": "470441391",
+    "t": "2026-12-30T00:01:00.000Z",
+    "a": "Mitski",
+    "s": "Thursday Girl",
+    "r": "Puberty 2",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ee/82/7aee8209-a778-109f-0a98-bb415bc8e95d/656605142364.jpg/225x225bb.jpg"
+   },
+   {
+    "id": "470441358",
+    "t": "2026-12-29T23:58:00.000Z",
+    "a": "Radiohead",
+    "s": "Bullet Proof ... I Wish I Was",
+    "r": "The Bends",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1b/a9/5c/1ba95cac-b245-d386-63fb-6b857aa9dce8/634904078065.png/225x225bb.png"
+   },
+   {
+    "id": "470440777",
+    "t": "2026-12-29T23:51:00.000Z",
+    "a": "Black Sabbath",
+    "s": "Paranoid",
+    "r": "Paranoid",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/27/91/be279120-2285-16c6-c7ba-9d6643d4a948/075992732727.jpg/225x225bb.jpg"
+   },
+   {
+    "id": "470440249",
+    "t": "2026-12-29T23:44:00.000Z",
+    "a": "Electric Wizard",
+    "s": "Funeralopolis",
+    "r": "Dopethrone",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/4b/76/fe4b76d0-7545-d93b-8ffc-5c2dc0702298/889176384448.jpg/225x225bb.jpg"
+   },
+   {
+    "id": "470439978",
+    "t": "2026-12-29T23:39:00.000Z",
+    "a": "Sonic Youth",
+    "s": "Dirty Boots",
+    "r": "Goo",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/b5/df/ecb5dfa7-e50f-d44e-eef0-9a4c38abc76f/00602547570017.rgb.jpg/225x225bb.jpg"
+   },
    {
     "id": "470438284",
     "t": "2026-12-29T23:34:00.000Z",
@@ -45,6 +108,27 @@
     "s": "Teardrop",
     "r": "Mezzanine",
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/98/55/0a98555b-8d9d-3b46-660a-b91261557d17/00724384559953.rgb.jpg/225x225bb.jpg"
+   },
+   {
+    "id": "470437852",
+    "t": "2026-12-29T23:08:00.000Z",
+    "a": "New Order",
+    "s": "Ultraviolence",
+    "r": "Power, Corruption and Lies"
+   },
+   {
+    "id": "470437698",
+    "t": "2026-12-29T23:06:00.000Z",
+    "a": "2hollis",
+    "s": "Skin",
+    "r": "Pirouette"
+   },
+   {
+    "id": "470437572",
+    "t": "2026-12-29T23:04:00.000Z",
+    "a": "EsDeeKid",
+    "s": "Century",
+    "r": "Vanguard Mixtape 2/2/2026"
    },
    {
     "id": "470437351",
@@ -341,9 +425,57 @@
   ]
  },
  "current": {
-  "updated": "2026-12-29T23:39:05.035Z",
+  "updated": "2026-12-30T00:05:19.434Z",
   "show": null,
   "plays": [
+   {
+    "id": "53589511",
+    "t": "2026-12-30T00:02:59.000Z",
+    "a": "The Black Keys",
+    "s": "Gold On The Ceiling",
+    "r": "El Camino",
+    "art": "https://albumart.publicradio.org/mb/c2/c2eed4c1-5cd9-469a-9075-b82077093967_4b26.jpg"
+   },
+   {
+    "id": "53589289",
+    "t": "2026-12-29T23:57:49.000Z",
+    "a": "Tori Amos",
+    "s": "Crucify",
+    "r": "Little Earthquakes",
+    "art": "https://albumart.publicradio.org/mb/cb/cb10018e-e795-3b62-b9d6-f143d188e496_b227.jpg"
+   },
+   {
+    "id": "53589237",
+    "t": "2026-12-29T23:53:56.000Z",
+    "a": "Sea Wolf",
+    "s": "Old Friend",
+    "r": "Old World Romance",
+    "art": "https://albumart.publicradio.org/mb/ae/aed5e76b-7d92-4d78-aae5-57eb13c53ad9_0e9e.jpg"
+   },
+   {
+    "id": "53589189",
+    "t": "2026-12-29T23:50:37.000Z",
+    "a": "Brittany Howard",
+    "s": "Makings Of Tomorrow",
+    "r": "Makings Of Tomorrow (Single)",
+    "art": "https://albumart.publicradio.org/mb/ec/ec0100ef-d419-4909-9a0c-98fb245038ec_f020.jpg"
+   },
+   {
+    "id": "53589147",
+    "t": "2026-12-29T23:46:13.000Z",
+    "a": "Bobby Bland",
+    "s": "Turn On Your Love Light",
+    "r": "The Voice Duke Recordings 1959",
+    "art": "https://albumart.publicradio.org/mb/c0/c0acc990-5a75-325a-8c48-85c93ca6dd58_7659.jpg"
+   },
+   {
+    "id": "53589109",
+    "t": "2026-12-29T23:42:57.000Z",
+    "a": "Joy Oladokun",
+    "s": "Easy Company",
+    "r": "Hope Is A Heavy Thing",
+    "art": "https://albumart.publicradio.org/mb/39/3996ccca-7631-45c2-a5b3-01a51f4be2f4_7353.jpg"
+   },
    {
     "id": "53589045",
     "t": "2026-12-29T23:38:11.000Z",
@@ -775,54 +907,6 @@
     "s": "Searching For My Love",
     "r": "Raise the Roof",
     "art": "https://albumart.publicradio.org/mb/e7/e78a611d-b0c8-4796-abdf-d0412918fe60_ad81.jpg"
-   },
-   {
-    "id": "53586197",
-    "t": "2026-12-29T19:57:46.000Z",
-    "a": "Bob Moses",
-    "s": "Time of Your Life",
-    "r": "Blink",
-    "art": "https://albumart.publicradio.org/mb/ed/ed21a933-68b0-46b3-8632-e75eb9dce091_8df0.jpg"
-   },
-   {
-    "id": "53586137",
-    "t": "2026-12-29T19:53:29.000Z",
-    "a": "Megasound",
-    "s": "Dog Leash",
-    "r": "Megasound",
-    "art": "https://albumart.publicradio.org/mb/ee/eed0e6d5-19b5-4302-942f-230cac77ad5b_0038.jpg"
-   },
-   {
-    "id": "53586077",
-    "t": "2026-12-29T19:48:56.000Z",
-    "a": "Japanese Breakfast",
-    "s": "Orlando in Love",
-    "r": "For Melancholy Brunettes (and Sad Women)",
-    "art": "https://albumart.publicradio.org/mb/3c/3cc55d86-0df6-4721-9502-ac0822935202_5da9.jpg"
-   },
-   {
-    "id": "53586035",
-    "t": "2026-12-29T19:44:54.000Z",
-    "a": "Kings of Leon",
-    "s": "My Whole World",
-    "r": "O My Beloved",
-    "art": "https://albumart.publicradio.org/mb/23/234390ca-f8de-4025-a7f6-f5aeed78f5f9_5791.jpg"
-   },
-   {
-    "id": "53585967",
-    "t": "2026-12-29T19:38:40.000Z",
-    "a": "Fontaines D.C",
-    "s": "Where Is Gone? feat. ROSALIA",
-    "r": "Dopamine Chamber",
-    "art": "https://albumart.publicradio.org/mb/88/8897af6d-f344-4ad4-af70-83cb425d8397_1b01.jpg"
-   },
-   {
-    "id": "53585917",
-    "t": "2026-12-29T19:35:10.000Z",
-    "a": "Porch Light",
-    "s": "Arctic",
-    "r": "Hush",
-    "art": "https://albumart.publicradio.org/mb/e9/e97d4ed6-81e2-4762-99ab-5c60ffb363dc_30e0.jpg"
    }
   ]
  }
