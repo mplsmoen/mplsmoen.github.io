@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-29T23:07:01.720Z",
+ "updated": "2026-12-30T03:38:12.470Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "twins|The Athletic": "ok 15",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "twins|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 14 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 11 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 2 (1 of 10 in the feed now)",
@@ -652,6 +652,46 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Gophers drop the anvil on the UTSA Road Runners 91-59",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42288/gophers-drop-the-anvil-on-the-utsa-road-runners-91-59",
+   "ts": "2026-12-30T02:58:31.000Z",
+   "desc": "In their final tune-up before the rest of the Big Ten season, Minnesota took care of business and slowly ran the Road Runners of UT-San Antonio off the Barn floor with a 91-56 win. Malick Kordel continued his hot run, leading the Gophers with 21 points on five dunks and 9/10 shooting. He also contributed […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Asuma.jpg?quality=90&#038;strip=all&#038;crop=11.466667175293,17.300000997925,81.599995422363,70.699999368286",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "Gophers drop the anvil on the UTSA Road Runners 91-59",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42288/gophers-drop-the-anvil-on-the-utsa-road-runners-91-59",
+   "ts": "2026-12-30T02:58:31.000Z",
+   "desc": "In their final tune-up before the rest of the Big Ten season, Minnesota took care of business and slowly ran the Road Runners of UT-San Antonio off the Barn floor with a 91-56 win. Malick Kordel continued his hot run, leading the Gophers with 21 points on five dunks and 9/10 shooting. He also contributed […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/Asuma.jpg?quality=90&#038;strip=all&#038;crop=11.466667175293,17.300000997925,81.599995422363,70.699999368286",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "OPEN THREAD: Gopher hoops hosting UT-San Antonio",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42110/open-thread-gopher-hoops-hosting-ut-san-antonio",
+   "ts": "2026-12-30T00:50:00.000Z",
+   "desc": "One last sacrifiial road runner before the new year and Big Ten season.",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2022newsml_MT1USATODAY17673755632601518.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
+   "title": "OPEN THREAD: Gopher hoops hosting UT-San Antonio",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42110/open-thread-gopher-hoops-hosting-ut-san-antonio",
+   "ts": "2026-12-30T00:50:00.000Z",
+   "desc": "One last sacrifiial road runner before the new year and Big Ten season.",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2022newsml_MT1USATODAY17673755632601518.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
    "title": "3 Keys to beating UTSA Road Runners and how to watch",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42280/3-keys-to-beating-utsa-road-runners-and-how-to-watch",
    "ts": "2026-12-29T13:00:00.000Z",
@@ -1159,26 +1199,6 @@
    "desc": "Jonathan Harrison joins the podcast, which at least in theory is about the USMNT, the new Loons sporting director, and the MLS SuperDraft.",
    "img": "https://storage.ghost.io/c/76/61/766199cb-e7c7-4fad-8222-221ab756e8dd/content/images/2026/12/Screenshot-2026-12-22-at-11.19.58---AM-1.png",
    "by": "Jon Marthaler"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Minnesota Football: RoWINg to UCF – Opponent Preview",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42310/minnesota-football-rowing-to-ucf-opponent-preview",
-   "ts": "2026-12-22T14:45:00.000Z",
-   "desc": "The Minnesota Golden Gophers (6-6) will close out the season against the UCF Knights (6-6) in the Cactus Bowl on Saturday, Dec. 26, at 6:30 p.m. CST. The game will be televised on ESPN. Can UCF score on offense? Fifth-year quarterback and James Madison transfer Alonza Barnett III came into the season with high expectations […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2304755311.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Blake Ruane"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "Big Ten Hoops predictions",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41317/big-ten-hoops-predictions",
-   "ts": "2026-12-22T13:00:00.000Z",
-   "desc": "The early Big Ten season has come and gone with all teams having played twice before the holidays. Now everyone returns to some non-conference action before the new year and 18 more conference games to decide everyone’s postseason fate. Unfortunately for the Gophers, they got the two best teams in the league for their December […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30437135738923827.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "gophers",
@@ -1803,16 +1823,6 @@
    "by": "Ellie Bognar"
   },
   {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "Gophers drop another golden resume opportunity, lose in OT 85-84 to SMU",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42206/gophers-drop-another-golden-resume-opportunity-lose-in-ot-to-smu",
-   "ts": "2026-12-12T21:23:55.000Z",
-   "desc": "SMU made their first shot of the game and, for a while, essentially never looked back, running the Gophers out of the “neutral-site” contest for the better part of two halves. Minnesota took control with seven minutes left in the game in a stunning comeback to force OT and looked to be in complete control […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-1.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "zipsofakron"
-  },
-  {
    "team": "wild",
    "src": "Pioneer Press",
    "title": "Wild’s mental health video has more than 30 million views. Here’s the story behind it",
@@ -1821,16 +1831,6 @@
    "desc": "The viral video was created by Sophie's Squad.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-L-WILDAD-1211-01.jpg?w=1400px&#038;strip=all",
    "by": "Dane Mizutani"
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "OPEN THREAD: Gophers and SMU in Frisco",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42198/open-thread-gophers-and-smu-in-frisco",
-   "ts": "2026-12-12T18:15:00.000Z",
-   "desc": "Is Frisco the new Dunk City?",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY280486811183381965.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
   },
   {
    "team": "vikings",
