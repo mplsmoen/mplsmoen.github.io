@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30T03:38:12.470Z",
+ "updated": "2026-12-30T11:34:02.729Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "timberwolves|The Athletic": "ok 15",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "wild|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "twins|The Athletic": "ok 15",
   "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "united|Yahoo Sports": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "vikings|Star Tribune": "ok 14 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 11 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 2 (1 of 10 in the feed now)",
@@ -30,10 +30,15 @@
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "gophers|Star Tribune": "ok 5 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
-  "gophers|Chip Scoggins": "ok 2 (1 in the feed now)",
-  "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
-  "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
-  "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
+  "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
+  "vikings|Patrick Reusse": "error: HTTP 429",
+  "timberwolves|Patrick Reusse": "error: HTTP 429",
+  "twins|Patrick Reusse": "error: HTTP 429",
+  "wild|Patrick Reusse": "error: HTTP 429",
+  "united|Patrick Reusse": "error: HTTP 429",
+  "lynx|Patrick Reusse": "error: HTTP 429",
+  "frost|Patrick Reusse": "error: HTTP 429",
+  "gophers|Patrick Reusse": "error: HTTP 429",
   "timberwolves|La Velle E. Neal III": "ok 1 (0 in the feed now)",
   "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
@@ -650,6 +655,33 @@
  },
  "items": [
   {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans",
+   "url": "https://www.nytimes.com/athletic/7896909/2026/12/30/wild-quinn-hughes-luke-contract/",
+   "ts": "2026-12-30T11:31:06.000Z",
+   "desc": "It has been impressive how both Hughes and the Wild have not let the superstar’s looming contract status become a distraction.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29191017/2026-11-07T010539Z_688668700_MT1USATODAY30293429_RTRMADP_3_NHL-SAN-JOSE-SHARKS-AT-MINNESOTA-WILD-scaled-e1798589445294.jpg"
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "NHL trade matchmaker: Predicting where top targets go by the deadline, Part 3",
+   "url": "https://www.nytimes.com/athletic/7896476/2026/12/30/nhl-trade-board-matchmaker-oreilly-binnington-rust/",
+   "ts": "2026-12-30T10:34:41.000Z",
+   "desc": "Where could Ryan O'Reilly, Jordan Binnington, Bryan Rust and Dmitri Voronkov end up by the deadline? Our insiders make their picks.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29141405/GettyImages-1157043978-scaled.jpg"
+  },
+  {
+   "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "The Athletic NBA 2026 Rewind: Our favorite stories from this calendar year",
+   "url": "https://www.nytimes.com/athletic/7884374/2026/12/30/best-2026-athletic-nba-stories/",
+   "ts": "2026-12-30T10:15:20.000Z",
+   "desc": "The Knicks winning a championship was the talk of the NBA in 2026, but the league had a full year's worth of outstanding storylines.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/28143858/1229_NBA_FAVORITE-STORIES-OF-2026-2.png"
+  },
+  {
    "team": "gophers",
    "src": "The Daily Gopher",
    "title": "Gophers drop the anvil on the UTSA Road Runners 91-59",
@@ -733,7 +765,7 @@
    "title": "Ranking Twins’ top prospects: What questions does each face for 2027 season?",
    "url": "https://www.startribune.com/minnesota-twins-top-prospects-rankings-2027-mlb-roster-walker-jenkins-vahn-lackey-kaelen-culpepper/601951776",
    "ts": "2026-12-29T11:45:00.000Z",
-   "desc": "The Twins’ farm system seems set for a drop-off this year, thought that’s not necessarily a bad thing since a lot of their top young talent will be in the majors."
+   "desc": "The Twins’ farm system seems set for a drop-off this year, though that’s not necessarily a bad thing since a lot of their top young talent will be in the majors."
   },
   {
    "team": "gophers",
@@ -1426,30 +1458,12 @@
    "by": "gophernation"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "How Wild's Filip Gustavsson is learning to trust himself again: 'It's only going to get better'",
-   "url": "https://www.nytimes.com/athletic/7874332/2026/12/19/wild-filip-gustavsson-hip-ducks/",
-   "ts": "2026-12-19T12:00:24.000Z",
-   "desc": "One game after getting pulled following the first period, Gustavsson stood tall, stopping 20 of 22 shots in a 3-2 win over the Ducks.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/19011824/2026-12-19T020910Z_1747231818_MT1USATODAY30624767_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
    "team": "vikings",
    "src": "Star Tribune",
    "title": "How the Vikings defense has become one of NFL’s best at picking off quarterbacks",
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-brian-flores-defense-stats-nfl-interceptions-2026-byron-murphy-ints/601946241",
    "ts": "2026-12-19T11:15:00.000Z",
    "desc": "From Byron Murphy Jr. to rookie Charles Demmings, Vikings cornerbacks have capitalized on Brian Flores’ aggressive scheme to help the team rank third in NFL interceptions."
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Every NHL team's biggest celebrity fan, from Will Ferrell to Ariana Grande to Justin Bieber",
-   "url": "https://www.nytimes.com/athletic/7866183/2026/12/19/nhl-teams-biggest-celebrity-fans/",
-   "ts": "2026-12-19T10:13:49.000Z",
-   "desc": "From the Billboard charts to silver-screen credits, we found hockey’s most recognizable followers.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15164242/GettyImages-2191806417-scaled.jpg"
   },
   {
    "team": "wild",
@@ -1695,15 +1709,6 @@
    "ts": "2026-12-15T11:54:59.000Z",
    "desc": "Ball had 29 points and seven assists in his first game back from a sprained left ankle, helping Minnesota hold off the Jazz on Monday.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15063318/2309342474-scaled.jpeg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?",
-   "url": "https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/",
-   "ts": "2026-12-15T10:55:48.000Z",
-   "desc": "Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14200305/1215_NBA_TRADE-DEADLINE-TIERS-1.png"
   },
   {
    "team": "wild",
@@ -2242,14 +2247,6 @@
    "ts": "2026-11-30T19:32:24.000Z",
    "desc": "The Twins have aggressively attacked this offseason, and now they've locked up a pitcher they hope to build around.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30125014/GettyImages-2295835330-scaled-e1796068797991.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "Chip Scoggins",
-   "title": "Drake Lindsey’s transfer from Gophers goes deeper than dollars",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdG9sV3dTS21jeExIblhpZldTVURfdmF6cTBLTHVoelM2YUIyNkE1dFp6UTE4Vnotc1ZxZms0akp3YWV1QmoxQms5LW5TbkQyaFFSbkVvOTRUNE16MkY3Mi1sbnNEOFp3dWYycXV4T2tuaXpSb1M0Z3pVMFZGNVZYV2x5cWlFWVItM1hQYzhsV0dXc2RLY2xqNmlOQjY2VVJuejlvVlBhMkhkQnFVdjhDR0hCVHdockFoTkFZMXV2TjZTSTBtYW9NYVV0T0JuUy1a?oc=5",
-   "ts": "2026-11-30T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "timberwolves",
