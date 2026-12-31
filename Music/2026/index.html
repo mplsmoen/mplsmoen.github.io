@@ -27,35 +27,37 @@ html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
 header{border-bottom:1px solid var(--line);background:var(--panel)}
 header .wrap{display:flex;align-items:center;gap:16px;height:64px}
 .logo{font:italic 800 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;text-decoration:none;text-transform:uppercase;white-space:nowrap}
 .logo span{color:var(--accent)}
 .sub{color:var(--ink2);font-size:14px;flex:1}
-.iconbtn{margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center;flex:none}
+.hbtns{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.iconbtn{background:none;border:1px solid var(--line);border-radius:8px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center;flex:none}
 .iconbtn:hover{background:var(--panel2)}
 h3{font:600 15px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.6px;margin:0;color:var(--ink3)}
 .muted{color:var(--ink3)}
 
 /* filters sidebar (left) beside the album list; stacks above it below 900px */
-.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;margin-top:22px}
-.side{position:sticky;top:16px;display:grid;gap:16px;padding:2px 4px 8px 2px;z-index:10}
+/* search bar at the top of the page, above the list */
+.searchbar{display:flex;gap:8px;margin:20px 0 14px}
+.searchbar select{flex:none;max-width:45%}
 .grp{display:grid;gap:8px}
 .stack{display:flex;flex-direction:column;align-items:stretch;gap:6px}
 .setp .pill{width:100%;justify-content:flex-start;text-align:left}
 .setp .pill .n{margin-left:auto}
 /* Settings pop-up (Lists + View): opens under its button on the left, stays open while ticking, closes on outside click/Escape */
+/* gear button in the header (beside light/dark); its pop-up holds Lists + View */
 .setd{position:relative}
-.setd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.setd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;height:36px;padding:0 9px;border:1px solid var(--line);border-radius:8px;font-size:17px;line-height:1}
 .setd>summary::-webkit-details-marker{display:none}
 .setd>summary:hover,.setd[open]>summary{background:var(--panel2)}
 .setd>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-1px}
-.setd>summary b{font-weight:600}
-.setd>summary .st{color:var(--ink3);font-size:13px;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.setp{position:absolute;left:0;top:calc(100% + 6px);width:300px;max-width:calc(100vw - 32px);max-height:calc(100vh - 140px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:14px;display:grid;gap:16px}
+.setd>summary .st{color:var(--ink2);font-size:13px;white-space:nowrap}
+.setd>summary .st:empty{display:none}
+.setp{position:absolute;right:0;z-index:30;top:calc(100% + 6px);width:300px;max-width:calc(100vw - 32px);max-height:calc(100vh - 140px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:14px;display:grid;gap:16px}
 .src .pill{flex:1;min-width:0}
-.side .search,.side select{width:100%;min-width:0}
 .pill{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
 .pill:hover{background:var(--panel2)}
 .pill.on{background:var(--accent-soft);border-color:var(--accent)}
@@ -96,8 +98,6 @@ footer{color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding
 footer p{margin:0 0 6px}
 
 @media (max-width:900px){
-  .layout{grid-template-columns:1fr;gap:18px}
-  .side{position:relative;gap:10px}
   .setp{width:min(340px,calc(100vw - 32px));max-height:70vh}
 }
 @media (max-width:640px){
@@ -118,29 +118,26 @@ footer p{margin:0 0 6px}
   <div class="wrap">
     <a class="logo" href="./">Best of <span>2026</span></a>
     <div class="sub">Year-end album lists, combined into one ranking</div>
-    <button class="iconbtn" id="theme" title="Toggle light/dark" aria-label="Toggle light/dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
-  </div>
-</header>
-
-<main class="wrap layout">
-  <aside class="side" aria-label="Filters">
-    <div class="grp">
-      <h3>Search</h3>
-      <input class="search" id="q" type="search" placeholder="Artist or album" aria-label="Search artist or album">
-      <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
-    </div>
+    <div class="hbtns">
     <details class="setd" id="setd">
-      <summary aria-label="Settings: lists and view"><span aria-hidden="true">⚙️</span> <b>Settings</b> <span class="st" id="setst"></span></summary>
+      <summary title="Settings: lists and view" aria-label="Settings: lists and view"><span aria-hidden="true">⚙️</span><span class="st" id="setst"></span></summary>
       <div class="setp">
         <div class="grp"><h3>Lists</h3><div class="stack" id="srcrow"></div></div>
         <div class="grp"><h3>View</h3><div class="stack" id="viewrow"></div></div>
       </div>
     </details>
-  </aside>
-  <section>
-    <div class="summary"><span id="sum"></span><span id="upd" class="muted"></span></div>
-    <ol class="albums" id="list"><li class="empty">Loading…</li></ol>
-  </section>
+    <button class="iconbtn" id="theme" title="Toggle light/dark" aria-label="Toggle light/dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="searchbar">
+    <input class="search" id="q" type="search" placeholder="Search artist or album" aria-label="Search artist or album">
+    <select id="genre" aria-label="Genre"><option value="">All genres</option></select>
+  </div>
+  <div class="summary"><span id="sum"></span><span id="upd" class="muted"></span></div>
+  <ol class="albums" id="list"><li class="empty">Loading…</li></ol>
 </main>
 
 <footer>
@@ -189,7 +186,9 @@ function renderControls() {
     view = b.dataset.v; store.set(K + "-view", view); renderControls(); render();
   });
   const v = D.sources.find(s => s.id === view);
-  $("setst").textContent = `${D.sources.length - off.size} of ${D.sources.length} lists · ${v ? v.short : "Combined"}`;
+  // beside the gear only when something differs from the default (all lists, Combined)
+  $("setst").textContent = v ? v.short : off.size ? `${D.sources.length - off.size}/${D.sources.length}` : "";
+  $("setd").querySelector("summary").title = `Settings: ${D.sources.length - off.size} of ${D.sources.length} lists · ${v ? v.name + " list" : "Combined"}`;
 }
 // close the Settings pop-up on a click outside it or Escape (composedPath: pills are re-drawn on click)
 document.addEventListener("click", e => { const d = $("setd"); if (d.open && !e.composedPath().includes(d)) d.open = false; });
