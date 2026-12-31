@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-30T19:03:26.148Z",
+ "updated": "2026-12-31T00:34:32.895Z",
  "status": {
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
-  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "lynx|Pioneer Press": "error: /tag/minnesota-lynx/feed/ HTTP 403; /tag/lynx/feed/ HTTP 403; /sports/minnesota-lynx/feed/ HTTP 403; /sports/wnba/minnesota-lynx/feed/ HTTP 403",
   "wild|The Athletic": "ok 15",
   "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "twins|The Athletic": "ok 15",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "united|Yahoo Sports": "ok 15",
+  "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 15 (1 of 10 in the feed now)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "vikings|Star Tribune": "ok 15 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 11 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 2 (0 of 10 in the feed now)",
   "wild|Star Tribune": "ok 6 (0 of 10 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 5 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 6 (1 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -651,12 +651,32 @@
  "items": [
   {
    "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "#12/10 Gopher Women Face Toughest Test of Season At #20 Maryland",
+   "url": "https://www.thedailygopher.com/womens-college-basketball-content/42390/gopher-womens-basketball-maryland-terrapins",
+   "ts": "2026-12-30T15:00:00.000Z",
+   "desc": "The #12/10 ranked Minnesota Golden Gophers are one of just ten unbeaten teams remaining in the nation. They will put that to a significant test when they restart their season Wednesday afternoon at #20 Maryland. The terps are 16-1 all-time against the Gophers including a thrilling come from behind win at Williams Arena last season […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-29T211702.594.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
    "src": "Daily Gopher Basketball",
    "title": "#12/10 Gopher Women Face Toughest Test of Season At #20 Maryland",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42390/gopher-womens-basketball-maryland-terrapins",
    "ts": "2026-12-30T15:00:00.000Z",
    "desc": "The #12/10 ranked Minnesota Golden Gophers are one of just ten unbeaten teams remaining in the nation. They will put that to a significant test when they restart their season Wednesday afternoon at #20 Maryland. The terps are 16-1 all-time against the Gophers including a thrilling come from behind win at Williams Arena last season […]",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gallery_image-2026-12-29T211702.594.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "by": "Andy York"
+  },
+  {
+   "team": "gophers",
+   "src": "The Daily Gopher",
+   "title": "2026 Minnesota Golden Gophers in the NFL: Week 16",
+   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42386/2026-minnesota-golden-gophers-in-the-nfl-week-16",
+   "ts": "2026-12-30T14:00:00.000Z",
+   "desc": "Week 16 saw the career best game from Brevyn Span-Ford in Dallas and another big stats day from Blake Cashman. There were still a few injuries nagging some players, but overall it was a generally average week. Only two weeks left i the regular season and just a few teams fighting for playoff spots. Who […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2310968574.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "Andy York"
   },
   {
@@ -667,6 +687,14 @@
    "ts": "2026-12-30T11:31:06.000Z",
    "desc": "It has been impressive how both Hughes and the Wild have not let the superstar’s looming contract status become a distraction.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29191017/2026-11-07T010539Z_688668700_MT1USATODAY30293429_RTRMADP_3_NHL-SAN-JOSE-SHARKS-AT-MINNESOTA-WILD-scaled-e1798589445294.jpg"
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "Gophers’ P.J. Fleck plans to go after ‘big fish’ when football transfer portal opens",
+   "url": "https://www.startribune.com/minnesota-gophers-football-roster-transfer-portal-pj-fleck-drake-lindsey-nil-money-big-ten-qb/601952362",
+   "ts": "2026-12-30T11:15:00.000Z",
+   "desc": "Fleck’s 2026 transfer group included 20 players, several of whom made an impact this past season. This time around, his program plans to be more targeted in its approach."
   },
   {
    "team": "vikings",
@@ -1121,16 +1149,6 @@
    "by": "Dane Mizutani"
   },
   {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "3 Keys to beating UCF in the Cactus Bowl and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/41865/3-keys-to-beating-ucf-in-the-cactus-bowl-and-how-to-watch",
-   "ts": "2026-12-24T15:41:34.000Z",
-   "desc": "How to WatchTV: ABCTime: 6:30Stream: ESPN+ Can the Gophers get back-to-back Cactus Bowl wins? KEYS TO A GOPHER WIN Open this post in the browser to view the embed. Run the ball – Not sure how, but run the ball effectively. This is primarily to take the pressure off Max Shikenjanski. I expect we will […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/10/gettyimages-2297873710.jpg?quality=90&#038;strip=all&#038;crop=11.4,5.3967956525813,82.4,82.910147100159",
-   "by": "gophernation"
-  },
-  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "Timberwolves' Donte DiVincenzo to return to court just 8 months after tearing Achilles",
@@ -1172,16 +1190,6 @@
    "ts": "2026-12-23T16:56:00.000Z",
    "desc": "Minnesota players weren't trying to shirk responsibility after what could have been a demoralizing home loss to Los Angeles.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23113720/2026-12-23T021621Z_138430080_MT1USATODAY30653437_RTRMADP_3_NHL-LOS-ANGELES-KINGS-AT-MINNESOTA-WILD-scaled.jpg"
-  },
-  {
-   "team": "gophers",
-   "src": "The Daily Gopher",
-   "title": "2026 Minnesota Golden Gophers in the NFL: Week 15",
-   "url": "https://www.thedailygopher.com/minnesota-golden-gophers-football/42326/2026-minnesota-golden-gophers-in-the-nfl-week-15",
-   "ts": "2026-12-23T13:30:00.000Z",
-   "desc": "Week 15 was a week of new injuries and a week of resurgence. Daniel Faalele and Justin Walley both went down with injuries and did not return. But John-Michael Schmitz started for the first tie in over two months and helped the Giants to a huge win over the Browns. Jack Gibbons played a huge […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306300841325530348.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "Andy York"
   },
   {
    "team": "vikings",
