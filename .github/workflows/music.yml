@@ -12,6 +12,7 @@ on:
       - "Music/scripts/**"
       - "!Music/scripts/favorites.mjs"
       - "!Music/scripts/import-library.mjs"
+      - "Music/*/indieheads.txt"
       - ".github/workflows/music.yml"
 permissions:
   contents: write

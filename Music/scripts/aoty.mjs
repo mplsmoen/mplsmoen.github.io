@@ -22,6 +22,8 @@ const SOURCES = {
     {id: "magnet", name: "Magnet", short: "Magnet", url: "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/"},
     {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", ranked: false,
      url: "https://www.albumoftheyear.org/list/2695-pitchforks-30-best-rock-albums-of-2026/?s=asc"}, // Pitchfork's list as mirrored by Album of the Year
+    // file: read from Music/<year>/<file> ("Rank | Artist | Album" lines) instead of the page (Reddit is blocked here and from Actions); url is only the link
+    {id: "indieheads", name: "r/indieheads", short: "Indieheads", file: "indieheads.txt", url: "https://www.reddit.com/r/indieheads/s/AiEdJTd48y"},
 
   ],
 };
@@ -90,6 +92,13 @@ async function get(url, tries = 3) {
 }
 
 async function readList(src) {
+  if (src.file) {
+    const items = readFileSync(join(dirname(OUT), src.file), "utf8").split("\n").filter(l => l.trim() && !l.startsWith("#"))
+      .map(l => l.split("|").map(x => x.trim())).map(([r, artist, album]) => ({rank: +r, artist, album}));
+    console.log(`  from ${src.file}; first: ${items.slice(0, 3).map(i => `${i.rank}. ${i.artist} — ${i.album}`).join(" | ")}`);
+    items.ranked = true;
+    return items;
+  }
   const host = new URL(src.url).hostname.replace(/^www\./, "");
   const html = await get(src.url);
   let items = (PARSERS[host] || generic)(html).map(i => i && src.fix ? {...i, artist: src.fix[i.artist] || i.artist, album: src.fix[i.album] || i.album} : i);
