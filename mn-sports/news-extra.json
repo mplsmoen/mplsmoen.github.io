@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-31T00:34:32.895Z",
+ "updated": "2026-12-31T07:42:49.273Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
-  "gophers|The Daily Gopher": "ok 10",
-  "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "twins|The Athletic": "ok 15",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "united|Yahoo Sports": "ok 15",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "wild|The Athletic": "ok 15",
+  "gophers|The Daily Gopher": "ok 10",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "twins|The Athletic": "ok 15",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 7 from https://www.thepwhl.com/en/teams/minnesota-frost/news (7 of 14 matched)",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 15 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 11 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 2 (0 of 10 in the feed now)",
@@ -28,13 +28,13 @@
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 6 (1 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 7 (2 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
-  "timberwolves|La Velle E. Neal III": "ok 1 (0 in the feed now)",
+  "timberwolves|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (2 in the feed now)",
@@ -56,7 +56,8 @@
     "tv": [
      "Sportsnet East",
      "NESN",
-     "FOX 9+"
+     "FOX 9+",
+     "Youtube Ch.2"
     ],
     "u": "https://www.thepwhl.com/en/stats/game-center/403"
    },
@@ -651,6 +652,14 @@
  "items": [
   {
    "team": "gophers",
+   "src": "Star Tribune",
+   "title": "No. 12 Gophers suffer first loss at No. 20 Maryland as Big Ten gauntlet begins",
+   "url": "https://www.startribune.com/minnesota-gophers-womens-basketball-score-maryland-big-ten-wbb-game-natalie-kussow-mara-braun-stats/601943234",
+   "ts": "2026-12-30T23:14:59.000Z",
+   "desc": "The Gophers play in what is shaping up to be the deepest conference in women’s basketball, which will test their growth after last year’s Sweet 16 run."
+  },
+  {
+   "team": "gophers",
    "src": "The Daily Gopher",
    "title": "#12/10 Gopher Women Face Toughest Test of Season At #20 Maryland",
    "url": "https://www.thedailygopher.com/womens-college-basketball-content/42390/gopher-womens-basketball-maryland-terrapins",
@@ -703,6 +712,15 @@
    "url": "https://www.startribune.com/minnesota-vikings-new-york-jets-offense-kevin-oconnell-kirk-cousins-stats-nfl-week-17-game-playoffs/601955332",
    "ts": "2026-12-30T11:00:00.000Z",
    "desc": "Quarterback Kirk Cousins was acquired to elevate the Vikings, but they have regressed in a few critical areas on offense that have cost the team games."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
+   "url": "https://www.nytimes.com/athletic/7687434/2026/12/30/minnesota-wild-news-schedule/",
+   "ts": "2026-12-30T10:25:03.000Z",
+   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30215425/AP26357551939552-scaled.jpg"
   },
   {
    "team": "gophers",
@@ -932,15 +950,6 @@
    "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-game-kevin-oconnell-jalen-redmond-penalty-stats-nfl-week-16/601950637",
    "ts": "2026-12-27T10:45:00.000Z",
    "desc": "The third-quarter roughing the passer call on defensive tackle Jalen Redmond helped set up Washington’s game-tying touchdown in its comeback victory."
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Minnesota Wild live news: Michael Russo and Joe Smith bring you all the latest updates",
-   "url": "https://www.nytimes.com/athletic/7687434/2026/12/27/minnesota-wild-news-schedule/",
-   "ts": "2026-12-27T10:25:03.000Z",
-   "desc": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/12214557/GettyImages-2301957587-scaled-e1797129978273.jpg"
   },
   {
    "team": "vikings",
@@ -1264,14 +1273,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22020146/2026-12-22T001712Z_1754388916_MT1USATODAY30645105_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "RandBall (Michael Rand)",
-   "title": "Drake Lindsey, after leaving Gophers, could earn millions in the portal",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3lFVDlSOTAycUJWU0pWU1BuTzdQU0hpdk9aRXhpeGs1eU1wUElKb3BIanlpeS1DWHMzTWlwTWZGWDQxaTZLWGFEc3piU0ZYYUdIZVJhM0VoRzVRc3ZKeGVsTkJ3eWNNLS15TFp6UFg1XzJ2c1BNQ3lPeUp2eVVqMUpjRVZmaHVTVHJaMm5kRVRxb21vZUFWWV81dGIzMWZKY3VHMlhoODVpNGFPcUI5YXh4cGJuRjB6bkxiNzFXeW1Oamh4QzRZ?oc=5",
-   "ts": "2026-12-22T11:30:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "With owner and front office in lockstep, Twins' pre-lockout flurry could usher in a new era",
@@ -1279,6 +1280,14 @@
    "ts": "2026-12-22T11:26:21.000Z",
    "desc": "Tom Pohlad said he wanted to win back the trust of Twins fans. With Jeremy Zoll leading the way, the team is on its way to doing so.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04121838/120826_TwinsSpending.png"
+  },
+  {
+   "team": "gophers",
+   "src": "RandBall (Michael Rand)",
+   "title": "Drake Lindsey, after leaving Gophers, could earn millions in the portal",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3lFVDlSOTAycUJWU0pWU1BuTzdQU0hpdk9aRXhpeGs1eU1wUElKb3BIanlpeS1DWHMzTWlwTWZGWDQxaTZLWGFEc3piU0ZYYUdIZVJhM0VoRzVRc3ZKeGVsTkJ3eWNNLS15TFp6UFg1XzJ2c1BNQ3lPeUp2eVVqMUpjRVZmaHVTVHJaMm5kRVRxb21vZUFWWV81dGIzMWZKY3VHMlhoODVpNGFPcUI5YXh4cGJuRjB6bkxiNzFXeW1Oamh4QzRZ?oc=5",
+   "ts": "2026-12-22T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -1769,18 +1778,18 @@
    "by": "Jon Marthaler"
   },
   {
-   "team": "timberwolves",
-   "src": "La Velle E. Neal III",
-   "title": "Timberwolves’ Chris Finch is making a strong case for NBA Coach of the Year",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHdmMWd2QzE5VlEtSHp4cHNXc2JTWkFiZlFBWWJuRUYwSnZ2UF8wcWhmWldJeFREREJsTm9uNnQxdm9ESUdteHAzOTN5SmZTbHZRY0lJTVVmQ1lReDhLcWl5alNhSTdlQVlhdFBublVheS1qT1R0VE52OEV1TXNKTTg3b0tVUjdURzFQeVR4QzZDRHNsSUQ3ekdEZHgtY3FRMzVtanZfS0xCaEVqdVN6ZVIyc1VPa2diem5fNlZpU1FSZWozTFFzQUdMa2l6RXhVWmdN?oc=5",
-   "ts": "2026-12-14T11:15:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "frost",
    "src": "Patrick Reusse",
    "title": "Abbey Murphy brings signature swagger back to Minnesota in PWHL homecoming",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRlSWNVYVhPQVh0aEhNZjFmTldrWjVlcFNmRzlXVFREZERtdG8tM05GMHlwZ0pHWGNnOEZOS09Rb0tFRnFlSEcwNTNxcGRBRjhhckFUcElzVnl4bE5EbXp3S2w5eGdTZU50ZkxySWpyT3lCeWRmTklrZTVTNzdjZzFtMW1JNFU4ekQ1bHFoMkV1X1lLQ19MeGxkTG4xeHJIT3BpbWUxSkVydElmTU5maDhkajB2bnRfVk9vb2dxWFV0ZElOX0JwSzRFSGpfYzQ4?oc=5",
+   "ts": "2026-12-14T08:00:00.000Z",
+   "desc": ""
+  },
+  {
+   "team": "timberwolves",
+   "src": "La Velle E. Neal III",
+   "title": "Timberwolves’ Chris Finch is making a strong case for NBA Coach of the Year",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHdmMWd2QzE5VlEtSHp4cHNXc2JTWkFiZlFBWWJuRUYwSnZ2UF8wcWhmWldJeFREREJsTm9uNnQxdm9ESUdteHAzOTN5SmZTbHZRY0lJTVVmQ1lReDhLcWl5alNhSTdlQVlhdFBublVheS1qT1R0VE52OEV1TXNKTTg3b0tVUjdURzFQeVR4QzZDRHNsSUQ3ekdEZHgtY3FRMzVtanZfS0xCaEVqdVN6ZVIyc1VPa2diem5fNlZpU1FSZWozTFFzQUdMa2l6RXhVWmdN?oc=5",
    "ts": "2026-12-14T08:00:00.000Z",
    "desc": ""
   },
