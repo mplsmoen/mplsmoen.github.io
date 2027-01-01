@@ -1,34 +1,34 @@
 {
- "updated": "2027-01-01T10:04:56.455Z",
+ "updated": "2027-01-01T18:24:50.193Z",
  "status": {
-  "wild|The Athletic": "ok 15",
-  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
   "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
+  "twins|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "twins|The Athletic": "ok 15",
   "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 14 matched)",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
+  "wild|The Athletic": "ok 15",
+  "timberwolves|The Athletic": "ok 15",
   "united|Yahoo Sports": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Star Tribune": "ok 15 (0 of 11 in the feed now)",
-  "timberwolves|Star Tribune": "ok 13 (1 of 11 in the feed now)",
-  "twins|Star Tribune": "ok 2 (0 of 11 in the feed now)",
-  "wild|Star Tribune": "ok 6 (0 of 11 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
-  "gophers|Star Tribune": "ok 8 (0 of 11 in the feed now)",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Star Tribune": "ok 15 (1 of 14 in the feed now)",
+  "timberwolves|Star Tribune": "ok 13 (0 of 14 in the feed now)",
+  "twins|Star Tribune": "ok 2 (0 of 14 in the feed now)",
+  "wild|Star Tribune": "ok 6 (0 of 14 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 14 in the feed now)",
+  "gophers|Star Tribune": "ok 8 (0 of 14 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -40,22 +40,12 @@
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
-  "pwhl|frost": "ok 24 games",
+  "pwhl|frost": "ok 23 games",
   "pwhl|standings": "error: no standings table found"
  },
  "frost": {
   "src": "https://www.thepwhl.com/en/teams/minnesota-frost/schedule",
   "games": [
-   {
-    "id": "403",
-    "d": "2026-12-31T17:00:00.000Z",
-    "tbd": 1,
-    "home": 1,
-    "opp": "Hamilton Havoc",
-    "venue": "",
-    "tv": [],
-    "u": "https://www.thepwhl.com/en/stats/game-center/403"
-   },
    {
     "id": "406",
     "d": "2027-01-03T18:00:00.000Z",
@@ -647,6 +637,23 @@
  "items": [
   {
    "team": "timberwolves",
+   "src": "The Athletic",
+   "title": "For the Timberwolves, free throws have not been free. Against Denver, they were costly",
+   "url": "https://www.nytimes.com/athletic/7901754/2027/01/01/timberwolves-nuggets-free-throws-nba-score/",
+   "ts": "2027-01-01T11:30:39.000Z",
+   "desc": "Of the Timberwolves' 13 losses this season, seven have been decided with the help of missed free throws, including Thursday's defeat.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/31222803/2026-12-31T220209Z_478746070_MT1USATODAY30694085_RTRMADP_3_NBA-DENVER-NUGGETS-AT-MINNESOTA-TIMBERWOLVES-scaled-e1798782186960.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Does Vikings’ Kevin O’Connell deserve to be fired? The answer should be obvious.",
+   "url": "https://www.startribune.com/minnesota-vikings-coach-kevin-oconnell-hot-seat-new-york-jets-game-nfl-week-17-kirk-cousins-stats/601955972",
+   "ts": "2027-01-01T11:00:00.000Z",
+   "desc": "O’Connell has 10 wins with three starting quarterbacks this season and a career record of 53-30 in Minnesota. That should earn him patience, not a pink slip."
+  },
+  {
+   "team": "timberwolves",
    "src": "Star Tribune",
    "title": "Wolves fall to rival Nuggets in heated New Year’s Eve showdown",
    "url": "https://www.startribune.com/minnesota-timberwolves-denver-nuggets-score-today-new-years-eve-lamelo-ball-stats-kuminga-injury/601946229",
@@ -666,6 +673,16 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
+   "title": "Gopher basketball: Please schedule your year-end reviews",
+   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41845/gopher-basketball-please-schedule-your-year-end-reviews",
+   "ts": "2026-12-31T17:13:31.000Z",
+   "desc": "It’s that time of year when many of us in the corporate world sit down with our managers to review our performance. We discuss whether we’ve met expectations, highlight our accomplishments, identify opportunities for growth and establish objectives for the coming year. Why should Gopher basketball be any different? With the calendar about to turn […]",
+   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/gettyimages-2307389017.jpg?quality=90&#038;strip=all&#038;crop=6,3.8998781288085,56.4,90.400299990625",
+   "by": "gophernation"
+  },
+  {
+   "team": "gophers",
+   "src": "Daily Gopher Basketball",
    "title": "Gopher basketball: Please schedule your year-end reviews",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/41845/gopher-basketball-please-schedule-your-year-end-reviews",
    "ts": "2026-12-31T17:13:31.000Z",
@@ -808,7 +825,7 @@
   {
    "team": "gophers",
    "src": "The Daily Gopher",
-   "title": "Gophers drop the anvil on the UTSA Road Runners 91-59",
+   "title": "Gophers drop the anvil on the UTSA Road Runners 91-56",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42288/gophers-drop-the-anvil-on-the-utsa-road-runners-91-59",
    "ts": "2026-12-30T02:58:31.000Z",
    "desc": "In their final tune-up before the rest of the Big Ten season, Minnesota took care of business and slowly ran the Road Runners of UT-San Antonio off the Barn floor with a 91-56 win. Malick Kordel continued his hot run, leading the Gophers with 21 points on five dunks and 9/10 shooting. He also contributed […]",
@@ -1096,6 +1113,15 @@
    "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-score-today-nfl-week-16-live-updates-kirk-cousins-stats/601948134",
    "ts": "2026-12-27T01:23:05.000Z",
    "desc": "The Vikings will punch their ticket to the postseason as long as they don’t lose to Washington today. Follow live updates and observations from U.S. Bank Stadium."
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/27/minnesota-scores-three-in-the-third-to-stop-seattle-4-2",
+   "title": "Minnesota Scores Three in the Third to Stop Seattle 4-2",
+   "ts": "2026-12-27T00:00:00.000Z",
+   "desc": "Highlights and Press Conferences available on Minnesota and Seattle YouTube channelsSEATTLE, WA (December 27, 2026) - Klára Hymlárová notched the game winner as the Minnesota Frost scored three times in the third period to defeat the Seattle Torrent 4-...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/EO1_2624?_a=DATAiZl2ZAA0"
   },
   {
    "team": "frost",
@@ -1669,24 +1695,6 @@
    "desc": "Special teams coordinator Daniel Da Prato and tight ends coach Eric Koehler are leaving the Minnesota program for other opportunities."
   },
   {
-   "team": "vikings",
-   "src": "Star Tribune",
-   "title": "Vikings-Lions injury updates: Will help arrive for ‘Sunday Night Football?’",
-   "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-injury-report-nfl-week-15-isaiah-rodgers-myles-price-jahmyr-gibbs/601945213",
-   "ts": "2026-12-16T19:45:46.000Z",
-   "desc": "The Vikings are monitoring the statuses of Isaiah Rodgers and Myles Price before this week’s home game. Get the latest injury and availability news below."
-  },
-  {
-   "team": "gophers",
-   "src": "Daily Gopher Basketball",
-   "title": "3 Keys Gophers beating Texas Southern and how to watch",
-   "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42195/3-keys-gophers-beating-texas-southern-and-how-to-watch",
-   "ts": "2026-12-16T19:05:09.000Z",
-   "desc": "Open this post in the browser to view the embed. Open this post in the browser to view the embed. Minnesota Golden GophersRecord: 7-4KenPom Rank: 38 Texas Southern TigersRecord: 1-9KenPom Rank: 337 In the midst of a four-game losing streak, the Gophers are facing the first of three non-conference games against low-major opponents. The Texas […]",
-   "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/11/gettyimages-2303947178.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "by": "gophernation"
-  },
-  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "Ten years in, MNUFC is still waiting to launch",
@@ -1767,15 +1775,6 @@
    "ts": "2026-12-15T11:54:59.000Z",
    "desc": "Ball had 29 points and seven assists in his first game back from a sprained left ankle, helping Minnesota hold off the Jazz on Monday.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/15063318/2309342474-scaled.jpeg"
-  },
-  {
-   "team": "timberwolves",
-   "src": "The Athletic",
-   "title": "2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?",
-   "url": "https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/",
-   "ts": "2026-12-15T10:55:48.000Z",
-   "desc": "Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/14200305/1215_NBA_TRADE-DEADLINE-TIERS-1.png"
   },
   {
    "team": "wild",
