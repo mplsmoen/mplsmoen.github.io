@@ -13,6 +13,7 @@ const OUT = process.env.OUT || join(dirname(fileURLToPath(import.meta.url)), "..
 
 const SOURCES = {
   2026: [
+    {id: "mplsmoen", name: "MplsMoen", short: "MplsMoen", file: "mplsmoen.txt", url: ""}, // the site owner's own list, first in Settings
     {id: "paste", name: "Paste", short: "Paste", url: "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026"},
     {id: "lobf", name: "The Line of Best Fit", short: "LOBF", url: "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"},
     {id: "cos", name: "Consequence", short: "CoS", url: "https://consequence.net/list/50-best-albums-of-2026/"},
