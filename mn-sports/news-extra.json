@@ -1,34 +1,34 @@
 {
- "updated": "2027-01-01T18:24:50.193Z",
+ "updated": "2027-01-01T23:57:30.225Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
-  "twins|The Athletic": "ok 15",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "twins|The Athletic": "ok 15",
   "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
   "wild|The Athletic": "ok 15",
-  "timberwolves|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
   "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Yahoo Sports": "ok 15",
+  "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
+  "timberwolves|The Athletic": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 15 (1 of 14 in the feed now)",
-  "timberwolves|Star Tribune": "ok 13 (0 of 14 in the feed now)",
-  "twins|Star Tribune": "ok 2 (0 of 14 in the feed now)",
-  "wild|Star Tribune": "ok 6 (0 of 14 in the feed now)",
-  "united|Star Tribune": "ok 0 (0 of 14 in the feed now)",
-  "lynx|Star Tribune": "ok 0 (0 of 14 in the feed now)",
-  "frost|Star Tribune": "ok 0 (0 of 14 in the feed now)",
-  "gophers|Star Tribune": "ok 8 (0 of 14 in the feed now)",
+  "vikings|Star Tribune": "ok 15 (0 of 10 in the feed now)",
+  "timberwolves|Star Tribune": "ok 13 (0 of 10 in the feed now)",
+  "twins|Star Tribune": "ok 2 (0 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 7 (1 of 10 in the feed now)",
+  "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 8 (0 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -636,6 +636,24 @@
  },
  "items": [
   {
+   "team": "wild",
+   "src": "Star Tribune",
+   "title": "Live: Wild and Penguins trade early blows in New Year’s Day clash",
+   "url": "https://www.startribune.com/minnesota-wild-pittsburgh-penguins-score-today-channel-kirill-kaprizov-stats-jesper-wallstedt-saves/601950700",
+   "ts": "2027-01-01T23:48:54.000Z",
+   "desc": "The Minnesota Wild entered 2027 with the NHL’s third-best record but surrendered two first-period goals to a Pittsburgh Penguins team that has lost four straight."
+  },
+  {
+   "team": "wild",
+   "src": "Pioneer Press",
+   "title": "Matt Kiersted slotting into every night D role for Wild",
+   "url": "https://www.twincities.com/2027/01/01/matt-kiersted-slotting-into-every-night-d-role-for-wild/",
+   "ts": "2027-01-01T20:05:07.000Z",
+   "desc": "After prep hockey for Elk River and a few USHL seasons with Chicago, Kiersted played four years of college hockey at North Dakota, then signed as a free agent with Florida.",
+   "img": "https://www.twincities.com/wp-content/uploads/2026/12/STP-Z-WILD-1204.jpg?w=1400px&#038;strip=all",
+   "by": "Jess Myers"
+  },
+  {
    "team": "timberwolves",
    "src": "The Athletic",
    "title": "For the Timberwolves, free throws have not been free. Against Denver, they were costly",
@@ -835,7 +853,7 @@
   {
    "team": "gophers",
    "src": "Daily Gopher Basketball",
-   "title": "Gophers drop the anvil on the UTSA Road Runners 91-59",
+   "title": "Gophers drop the anvil on the UTSA Road Runners 91-56",
    "url": "https://www.thedailygopher.com/minnesota-gophers-mens-basketball/42288/gophers-drop-the-anvil-on-the-utsa-road-runners-91-59",
    "ts": "2026-12-30T02:58:31.000Z",
    "desc": "In their final tune-up before the rest of the Big Ten season, Minnesota took care of business and slowly ran the Road Runners of UT-San Antonio off the Barn floor with a 91-56 win. Malick Kordel continued his hot run, leading the Gophers with 21 points on five dunks and 9/10 shooting. He also contributed […]",
@@ -1362,14 +1380,6 @@
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22020146/2026-12-22T001712Z_1754388916_MT1USATODAY30645105_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MINNESOTA-TIMBERWOLVES-scaled.jpg"
   },
   {
-   "team": "gophers",
-   "src": "RandBall (Michael Rand)",
-   "title": "Drake Lindsey, after leaving Gophers, could earn millions in the portal",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3lFVDlSOTAycUJWU0pWU1BuTzdQU0hpdk9aRXhpeGs1eU1wUElKb3BIanlpeS1DWHMzTWlwTWZGWDQxaTZLWGFEc3piU0ZYYUdIZVJhM0VoRzVRc3ZKeGVsTkJ3eWNNLS15TFp6UFg1XzJ2c1BNQ3lPeUp2eVVqMUpjRVZmaHVTVHJaMm5kRVRxb21vZUFWWV81dGIzMWZKY3VHMlhoODVpNGFPcUI5YXh4cGJuRjB6bkxiNzFXeW1Oamh4QzRZ?oc=5",
-   "ts": "2026-12-22T11:30:00.000Z",
-   "desc": ""
-  },
-  {
    "team": "twins",
    "src": "The Athletic",
    "title": "With owner and front office in lockstep, Twins' pre-lockout flurry could usher in a new era",
@@ -1377,6 +1387,14 @@
    "ts": "2026-12-22T11:26:21.000Z",
    "desc": "Tom Pohlad said he wanted to win back the trust of Twins fans. With Jeremy Zoll leading the way, the team is on its way to doing so.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04121838/120826_TwinsSpending.png"
+  },
+  {
+   "team": "gophers",
+   "src": "RandBall (Michael Rand)",
+   "title": "Drake Lindsey, after leaving Gophers, could earn millions in the portal",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc3lFVDlSOTAycUJWU0pWU1BuTzdQU0hpdk9aRXhpeGs1eU1wUElKb3BIanlpeS1DWHMzTWlwTWZGWDQxaTZLWGFEc3piU0ZYYUdIZVJhM0VoRzVRc3ZKeGVsTkJ3eWNNLS15TFp6UFg1XzJ2c1BNQ3lPeUp2eVVqMUpjRVZmaHVTVHJaMm5kRVRxb21vZUFWWV81dGIzMWZKY3VHMlhoODVpNGFPcUI5YXh4cGJuRjB6bkxiNzFXeW1Oamh4QzRZ?oc=5",
+   "ts": "2026-12-22T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "timberwolves",
@@ -1434,14 +1452,6 @@
   },
   {
    "team": "vikings",
-   "src": "Chip Scoggins",
-   "title": "Vikings’ loss to Lions exposes flaw that could derail their playoff run",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmxsbUVTaEFzbGlxYTJvTlFhYXhUd1BiNTgyYTg0YVplTGFraVlUYUp4R3J0WmVWRTlMT2xRWnEyNUF0dlFGcGsyeTJCQWxXNFRaUmsydnhuRzJDWG5DRXZfRTNTcG12dER1RkhvdVFIMlZzMVdZdV80VHpXZnRTbEVSbEtsTW9jcl9GMUFJWm04U053QlRPYUNBaDdrT1ZnMWNfSVlKUkRsRzJBcUttS1I4OEtmcVhIaHRSbVRFaFhzLWRUWGJnMk85UUw1VXZE?oc=5",
-   "ts": "2026-12-21T08:00:00.000Z",
-   "desc": ""
-  },
-  {
-   "team": "vikings",
    "src": "Star Tribune",
    "title": "Kirk Cousins’ two picks keep Vikings from clinching playoff berth vs. Lions",
    "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-score-today-nfl-week-15-live-updates-kirk-cousins-stats-playoffs/601942833",
@@ -1493,6 +1503,14 @@
    "desc": "Who needs football?",
    "img": "https://platform.thedailygopher.com/wp-content/uploads/sites/159/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30497716572639990.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "by": "gophernation"
+  },
+  {
+   "team": "vikings",
+   "src": "Chip Scoggins",
+   "title": "Vikings’ loss to Lions exposes flaw that could derail their playoff run",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmxsbUVTaEFzbGlxYTJvTlFhYXhUd1BiNTgyYTg0YVplTGFraVlUYUp4R3J0WmVWRTlMT2xRWnEyNUF0dlFGcGsyeTJCQWxXNFRaUmsydnhuRzJDWG5DRXZfRTNTcG12dER1RkhvdVFIMlZzMVdZdV80VHpXZnRTbEVSbEtsTW9jcl9GMUFJWm04U053QlRPYUNBaDdrT1ZnMWNfSVlKUkRsRzJBcUttS1I4OEtmcVhIaHRSbVRFaFhzLWRUWGJnMk85UUw1VXZE?oc=5",
+   "ts": "2026-12-20T08:00:00.000Z",
+   "desc": ""
   },
   {
    "team": "wild",
@@ -2413,16 +2431,6 @@
    "desc": "The Minnesota Timberwolves officially announced on Tuesday morning that Donte DiVincenzo has been cleared for team basketball activities. As further detailed by The Athletic’s Jon Krawczynski, a source told him that DiVincenzo is eyeing a return in January 2027. ESPN’s Shams Charania also shared his update on DiVincenzo’s potential timeline, going on record as saying […]",
    "img": "https://platform.canishoopus.com/wp-content/uploads/sites/58/2026/11/gettyimages-2296521894.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,40.29630205922",
    "by": "Leo Sun"
-  },
-  {
-   "team": "wild",
-   "src": "Pioneer Press",
-   "title": "Red-hot Kirill Kaprizov leads Wild to 5-2 victory at San Jose",
-   "url": "https://www.twincities.com/2026/11/24/wild-wrap-up-road-trip-with-victory-at-san-jose/",
-   "ts": "2026-11-24T06:08:42.000Z",
-   "desc": "Kirill Kaprizov scored his 19th goal of the season as the Wild extended their points streak to a franchise-best 15 games.",
-   "img": "https://www.twincities.com/wp-content/uploads/2026/11/STP-Z-WILD-1124.jpg?w=1400px&#038;strip=all",
-   "by": "The Associated Press"
   },
   {
    "team": "vikings",
