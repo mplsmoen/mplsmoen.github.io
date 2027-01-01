@@ -20,8 +20,9 @@ const SOURCES = {
     {id: "radiok", name: "Radio K", short: "Radio K", appleNames: true, url: "https://radiok.org/top-77-albums-2026",
      fix: {"Jane REmover": "Jane Remover", "Erykha Badu + The Alchemist": "Erykah Badu & The Alchemist"}}, // typos on albums Apple doesn't have
     {id: "magnet", name: "Magnet", short: "Magnet", url: "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/"},
-    {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", ranked: false,
-     url: "https://www.albumoftheyear.org/list/2695-pitchforks-30-best-rock-albums-of-2026/?s=asc"}, // Pitchfork's list as mirrored by Album of the Year
+    // ranked list pasted by the user (pitchfork.com and its albumoftheyear.org mirror are blocked here and from Actions); #1 is a 3-way tie
+    {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", file: "p4k-rock.txt",
+     url: "https://pitchfork.com/story/the-30-best-rock-albums-of-2026/"},
     // file: read from Music/<year>/<file> ("Rank | Artist | Album" lines) instead of the page (Reddit is blocked here and from Actions); url is only the link
     {id: "indieheads", name: "r/indieheads", short: "Indieheads", file: "indieheads.txt", url: "https://www.reddit.com/r/indieheads/s/AiEdJTd48y"},
     {id: "solace", name: "Solace", short: "Solace", file: "solace.txt", url: ""}, // pasted by the user, no link
