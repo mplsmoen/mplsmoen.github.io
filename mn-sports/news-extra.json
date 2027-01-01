@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-01T02:27:49.279Z",
+ "updated": "2027-01-01T10:04:56.455Z",
  "status": {
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "wild|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "frost|PWHL": "ok 8 from https://www.thepwhl.com/en/teams/minnesota-frost/news (8 of 14 matched)",
-  "twins|The Athletic": "ok 15",
-  "united|Yahoo Sports": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "timberwolves|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "twins|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "frost|PWHL": "ok 9 from https://www.thepwhl.com/en/teams/minnesota-frost/news (9 of 14 matched)",
+  "united|Yahoo Sports": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
+  "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "vikings|Star Tribune": "ok 15 (0 of 11 in the feed now)",
   "timberwolves|Star Tribune": "ok 13 (1 of 11 in the feed now)",
   "twins|Star Tribune": "ok 2 (0 of 11 in the feed now)",
@@ -29,13 +29,12 @@
   "lynx|Star Tribune": "ok 0 (0 of 11 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 11 in the feed now)",
   "gophers|Star Tribune": "ok 8 (0 of 11 in the feed now)",
-  "vikings|Chip Scoggins": "ok 4 (3 in the feed now)",
+  "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
   "wild|Patrick Reusse": "ok 1 (1 in the feed now)",
   "frost|Patrick Reusse": "ok 1 (1 in the feed now)",
   "timberwolves|La Velle E. Neal III": "ok 1 (1 in the feed now)",
-  "twins|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
   "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
@@ -49,16 +48,12 @@
   "games": [
    {
     "id": "403",
-    "d": "2027-01-01T00:00:00.000Z",
+    "d": "2026-12-31T17:00:00.000Z",
+    "tbd": 1,
     "home": 1,
     "opp": "Hamilton Havoc",
-    "venue": "Grand Casino Arena | St. Paul, MN",
-    "tv": [
-     "Sportsnet East",
-     "NESN",
-     "FOX 9+",
-     "Youtube Ch.2"
-    ],
+    "venue": "",
+    "tv": [],
     "u": "https://www.thepwhl.com/en/stats/game-center/403"
    },
    {
@@ -653,9 +648,9 @@
   {
    "team": "timberwolves",
    "src": "Star Tribune",
-   "title": "Live: Wolves fall to rival Nuggets in heated New Year’s Eve showdown",
+   "title": "Wolves fall to rival Nuggets in heated New Year’s Eve showdown",
    "url": "https://www.startribune.com/minnesota-timberwolves-denver-nuggets-score-today-new-years-eve-lamelo-ball-stats-kuminga-injury/601946229",
-   "ts": "2026-12-31T23:39:03.000Z",
+   "ts": "2027-01-01T03:09:40.000Z",
    "desc": "The Wolves and Nuggets, who were playing for the second straight game, saw tempers flare more than a few times during Thursday’s matchup at Target Center."
   },
   {
@@ -719,6 +714,15 @@
    "ts": "2026-12-31T10:05:30.000Z",
    "desc": "Players of Kucherov’s caliber rarely become available, and while the list of interested GMs should be long, some teams are better fits.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30222834/GettyImages-2303748049-scaled-e1798687876764.jpg"
+  },
+  {
+   "team": "frost",
+   "src": "PWHL",
+   "url": "https://www.thepwhl.com/en/news/2026/december/31/minnesota-closes-out-2026-with-2-1-win-over-hamilton",
+   "title": "Minnesota Closes Out 2026 with 2-1 Win Over Hamilton",
+   "ts": "2026-12-31T00:00:00.000Z",
+   "desc": "Highlights and Press Conferences available on Hamilton and Minnesota YouTube channels  ST. PAUL, MN – Lee Stecklein scored the game-winning goal and the Minnesota Frost extended their winning streak to four games as they edged the Hamilton Havoc 2-1 in...",
+   "img": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,g_faces:auto,h_630,w_1200/q_auto/f_jpg/26.12.31_MN_Win?_a=DATAiZl2ZAA0"
   },
   {
    "team": "frost",
@@ -2258,14 +2262,6 @@
    "ts": "2026-12-02T10:30:51.000Z",
    "desc": "Which teams took care of business in this rushed free agency period, and which teams flopped?",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/02030644/GettyImages-2307746792-1-scaled.jpg"
-  },
-  {
-   "team": "twins",
-   "src": "La Velle E. Neal III",
-   "title": "MLB owners and players are fighting, and Twins fans get a lump of coal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNellrbEVZVURKcW9tU2J6OGk1Wk1KNG0wd09IRUpKWGlJdUhULW1KOFlLNjBkV2N1Y3BESExBekVOZm8wWllzcHRKLURJMlIyRm9Ea0VkUTM4VDdDV0t0V3dsZE5PNDNJSzFEWEMyVERTbVNiX29naFZjOWJHWHdoTllJODI0WDgxakx3R2puYVdWejE0bGgxRExhdGlCQ3ZuNGJ3QWNVb2FZREJSdVIxckQ1Ym5QZHNzWDJF?oc=5",
-   "ts": "2026-12-02T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "twins",
