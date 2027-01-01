@@ -174,7 +174,7 @@ const best = (a, ss) => Math.min(...ss.filter(s => s.ranked !== false && a.ranks
 function renderControls() {
   $("srcrow").innerHTML = D.sources.map(s => `<span class="src">
     <button class="pill${off.has(s.id) ? "" : " on"}" data-s="${s.id}" aria-pressed="${!off.has(s.id)}"><span class="ck">${off.has(s.id) ? "" : "✓"}</span>${esc(s.name)} <span class="n">${s.n}</span></button>
-    <a class="ext" href="${url(s.url)}" target="_blank" rel="noopener" title="Read the ${esc(s.name)} list" aria-label="Read the ${esc(s.name)} list">↗</a></span>`).join("");
+    ${s.url ? `<a class="ext" href="${url(s.url)}" target="_blank" rel="noopener" title="Read the ${esc(s.name)} list" aria-label="Read the ${esc(s.name)} list">↗</a>` : `<span class="ext" aria-hidden="true" style="visibility:hidden">↗</span>`}</span>`).join("");
   $("viewrow").innerHTML = [{id: "all", name: "Combined"}, ...D.sources].map(s =>
     `<button class="pill${view === s.id ? " on" : ""}" data-v="${s.id}">${esc(s.id === "all" ? s.name : s.name + " list")}</button>`).join("");
   document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
