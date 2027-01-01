@@ -20,6 +20,7 @@ const SOURCES = {
     // appleNames: the list has typos ("Phoebe Brdigers"), so albums only it lists take Apple Music's spelling
     {id: "radiok", name: "Radio K", short: "Radio K", appleNames: true, url: "https://radiok.org/top-77-albums-2026",
      fix: {"Jane REmover": "Jane Remover", "Erykha Badu + The Alchemist": "Erykah Badu & The Alchemist"}}, // typos on albums Apple doesn't have
+    {id: "kexp", name: "KEXP", short: "KEXP", url: "https://www.kexp.org/countdowns/best-albums-of-2026/"},
     {id: "magnet", name: "Magnet", short: "Magnet", url: "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/"},
     // ranked list pasted by the user (pitchfork.com and its albumoftheyear.org mirror are blocked here and from Actions); #1 is a 3-way tie
     {id: "p4k-rock", name: "Pitchfork (Rock)", short: "P4K Rock", file: "p4k-rock.txt",
@@ -53,6 +54,7 @@ export const PARSERS = {
   // Radio K: one <table>, rows of <td>rank</td><td>artist</td><td>album</td> (header row ARTIST | ALBUM)
   "radiok.org": html => [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)].map(r => [...r[1].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(c => dec(c[1])))
     .filter(c => c.length >= 3 && /^\d{1,3}\.?$/.test(c[0]) && c[1] && c[2]).map(c => ({rank: parseInt(c[0]), artist: c[1], album: c[2]})),
+  get "kexp.org"() { return this["radiok.org"]; }, // same rank | artist | album table
   "magnetmagazine.com": html => html.split(/<br\s*\/?>|<\/p>/i).map(c => {
     const m = c.match(/^([\s\S]*?)<em>([\s\S]*?)<\/em>/i);
     const a = m && dec(m[1].replace(/^[\s\S]*<p\b[^>]*>/i, "")).match(/^(\d{1,3})\)\s*(.+)$/);
