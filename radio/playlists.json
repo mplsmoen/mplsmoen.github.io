@@ -1,946 +1,900 @@
 {
  "radiok": {
-  "updated": "2027-01-01T22:45:40.585Z",
+  "updated": "2027-01-02T02:57:22.443Z",
   "show": {
-   "name": "Off The Record",
-   "dj": "grabba"
+   "name": "Radio K - KUOM Minneapolis, MN 1/1/27, 8:00 PM",
+   "dj": "Variety Mix"
   },
   "plays": [
    {
-    "id": "470735853",
-    "t": "2027-01-01T22:43:00.000Z",
-    "a": "sole",
-    "s": "Selling Live Water (Odd Nosdam Remix)",
-    "r": "Plutonium / Selling Live Water"
+    "id": "470754003",
+    "t": "2027-01-02T02:55:00.000Z",
+    "a": "Josephine Foster",
+    "s": "B-Bottom Girl",
+    "r": "The Bottom of My Heart (Songs of Michael Hurley)"
    },
    {
-    "id": "470735968",
-    "t": "2027-01-01T22:42:00.000Z",
-    "a": "matt proxy",
-    "s": "UGS Cypher",
-    "r": "Matt Proxy Cypher Verse - Single"
-   },
-   {
-    "id": "470734587",
-    "t": "2027-01-01T22:34:00.000Z",
-    "a": "Happy Apple",
-    "s": "Wishing Book",
-    "r": "Body Popping, Moon Walking, Top Rocking",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/03/c8/bc/mzi.hbkrwtjd.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470735225",
-    "t": "2027-01-01T22:32:00.000Z",
-    "a": "Bon Iver",
-    "s": "Lisbon, OH",
-    "r": "Bon Iver, Bon Iver",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/f9/a6/acf9a654-55d3-29b8-cac0-fef50ac5a5be/mzi.gshakpry.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470734084",
-    "t": "2027-01-01T22:26:00.000Z",
-    "a": "Deep Puddle Dynamics",
-    "s": "June 26th, 1998",
-    "r": "Taste of Rain... Why Kneel"
-   },
-   {
-    "id": "470732542",
-    "t": "2027-01-01T22:21:00.000Z",
-    "a": "Aesop Rock",
-    "s": "Leisureforce",
-    "r": "Skelethon (Deluxe Edition)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/ce/ad/a3ceadf3-c22a-66e5-8173-26e59ca308d2/cover.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470732594",
-    "t": "2027-01-01T22:08:00.000Z",
-    "a": "dosh",
-    "s": "Um, Circles and Squares (live)",
-    "r": "Triple Rock",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0e/3f/29/0e3f29fe-96be-881a-9f8d-1c1b6e44d843/artwork.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470732581",
-    "t": "2027-01-01T21:58:00.000Z",
-    "a": "Mount Eerie",
-    "s": "Pale Lights",
-    "r": "Ocean Roar",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/49/a8/5c/49a85cdd-dc97-5795-8b8b-61e4651cc388/cover.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470732039",
-    "t": "2027-01-01T21:48:00.000Z",
-    "a": "victoria",
-    "s": "double dragon adventure"
-   },
-   {
-    "id": "470731811",
-    "t": "2027-01-01T21:46:00.000Z",
-    "a": "Eyedea & Abilities",
-    "s": "junk",
-    "r": "By the Throat",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f8/9b/15/f89b1551-dbbf-0a81-d6d0-3e45e0ef4968/cover.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470731210",
-    "t": "2027-01-01T21:37:00.000Z",
-    "a": "Yes",
-    "s": "And You And I (Promo Radio Edit) [2025 Remaster]",
-    "r": "Close to the Edge (Super Deluxe Edition)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/0d/1d/b00d1dc7-92fe-0d81-9162-7b68801ae6b0/603497816149.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470731090",
-    "t": "2027-01-01T21:35:00.000Z",
-    "a": "Bob Dylan",
-    "s": "As I Went Out One Morning",
-    "r": "John Wesley Harding",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/90/ac/2e90ac6d-c8e9-0f42-8852-af968be471dd/mzi.uchoqyha.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470730827",
-    "t": "2027-01-01T21:35:00.000Z",
-    "a": "Stuart Davis",
-    "s": "Swim (Live)",
-    "r": "16 Nudes (Live) [Live]",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a2/a3/38/a2a338bf-8b28-e570-6438-fcff4869b3dd/artwork.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470730419",
-    "t": "2027-01-01T21:31:00.000Z",
-    "a": "Bon Iver",
-    "s": "Flume (live at Radio K 2007)",
-    "r": "For Emma, Forever Ago"
-   },
-   {
-    "id": "470728943",
-    "t": "2027-01-01T21:20:00.000Z",
-    "a": "Young Dudes",
-    "s": "(doin') crimes"
-   },
-   {
-    "id": "470729650",
-    "t": "2027-01-01T21:16:00.000Z",
-    "a": "Jimmy Eat World",
-    "s": "For Me This Is Heaven",
-    "r": "Clarity (Bonus Track Version)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/28/99/c2/2899c223-1f88-7a86-9edb-40cdd0396a3d/00094639816750.rgb.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470729528",
-    "t": "2027-01-01T21:13:00.000Z",
-    "a": "Hüsker Dü",
-    "s": "The Tooth Fairy and the Princess",
-    "r": "Zen Arcade",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/6e/e2/a46ee2c0-5082-5ff9-31bf-3aba75ea7e29/dj.ewnapbia.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470728893",
-    "t": "2027-01-01T21:12:00.000Z",
-    "a": "linus",
-    "s": "decatur",
-    "r": "OTR 11.8.2024"
-   },
-   {
-    "id": "470728802",
-    "t": "2027-01-01T21:05:00.000Z",
-    "a": "Cows",
-    "s": "Little Bit",
-    "r": "Effete And Impudent Snobs"
-   },
-   {
-    "id": "470727849",
-    "t": "2027-01-01T20:51:00.000Z",
-    "a": "King Harvest",
-    "s": "Dancin' in the Moonlight",
-    "r": "Thoroughbreds (Original Motion Picture Soundtrack)"
-   },
-   {
-    "id": "470719887",
-    "t": "2027-01-01T18:57:00.000Z",
-    "a": "FUGAZI",
-    "s": "Ex-Spectator"
-   },
-   {
-    "id": "470717792",
-    "t": "2027-01-01T18:53:00.000Z",
-    "a": "Always You",
-    "s": "Love Is The Resistance"
-   },
-   {
-    "id": "470717774",
-    "t": "2027-01-01T18:52:00.000Z",
-    "a": "Donna Summer",
-    "s": "Could It Be Magic",
-    "r": "A Love Trilogy",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d4/81/6c/d4816c29-65e6-9e18-cd0f-5f0bafdc9705/00602567831273.rgb.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470717437",
-    "t": "2027-01-01T18:42:00.000Z",
-    "a": "Magdalena Bay",
-    "s": "Dreamcatching",
-    "r": "Mercurial World",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cc/63/18/cc63183f-a3b2-a433-50a2-dc923339d021/196006633820.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470718267",
-    "t": "2027-01-01T18:38:00.000Z",
-    "a": "FKA twigs",
-    "s": "fallen alien",
-    "r": "MAGDALENE",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/90/ea/f590eabf-d737-e907-338b-73148d9fc898/889030019158.png/150x150bb.jpg"
-   },
-   {
-    "id": "470716867",
-    "t": "2027-01-01T18:35:00.000Z",
-    "a": "Santigold",
-    "s": "Lights Out",
-    "r": "Santigold",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/00/89/ab/0089ab23-4061-0b81-eb19-0ae5a01cd5b9/dj.lfccekgv.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470716294",
-    "t": "2027-01-01T18:28:00.000Z",
-    "a": "Jeff Buckley",
-    "s": "Hallelujah",
-    "r": "Grace",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/26/d6/e3/26d6e339-a7a9-d61e-1b5f-0852a5515a55/886445517880.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470716266",
-    "t": "2027-01-01T18:25:00.000Z",
-    "a": "Phoebe Bridgers",
-    "s": "If We Make It Through December",
-    "r": "If We Make It Through December - EP",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/74/91/48/749148c3-249e-98f6-84bb-7b27fb9a77df/dj.fnmzmcuu.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470716627",
-    "t": "2027-01-01T18:19:00.000Z",
+    "id": "470753577",
+    "t": "2027-01-02T02:49:00.000Z",
     "a": "Cameron Winter",
-    "s": "Cancer of the Skull",
-    "r": "Heavy Metal",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/74/90/267490c0-d04b-7268-76cc-c346cbbec1de/5400863168971_cover.jpg/150x150bb.jpg"
+    "s": "Nina + Field Of Cops (Clean)",
+    "r": "Heavy Metal"
    },
    {
-    "id": "470716382",
-    "t": "2027-01-01T18:16:00.000Z",
-    "a": "Sufjan Stevens",
-    "s": "On This Christmas (It Only Gets Better)",
-    "r": "On This Christmas (It Only Gets Better) - Single",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/b1/a1/cbb1a1db-c12f-de98-522d-9d50fc0fc002/68222.jpg/150x150bb.jpg"
+    "id": "470753283",
+    "t": "2027-01-02T02:44:00.000Z",
+    "a": "MAKTHAVERSKAN",
+    "s": "This Time",
+    "r": "For Allting"
    },
    {
-    "id": "470716326",
-    "t": "2027-01-01T18:13:00.000Z",
-    "a": "Elliott Smith",
-    "s": "Angel In the Snow",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/9f/a1/b39fa155-361b-7fd3-6ea8-7f133d670b58/mzi.ggfqdvpt.jpg/150x150bb.jpg"
+    "id": "470753120",
+    "t": "2027-01-02T02:42:00.000Z",
+    "a": "blair ellair",
+    "s": "No End to this World",
+    "r": "After the Last Winter"
    },
    {
-    "id": "470716592",
-    "t": "2027-01-01T18:10:00.000Z",
-    "a": "The Avalanches",
-    "s": "All The Time In The World (feat. Rivers Cuomo, Vegyn & Baby Marlboro)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/f2/3c/baf23ce1-3ebc-f950-024e-52d9b38e62e1/26UMGIM98135.rgb.jpg/150x150bb.jpg"
+    "id": "470752935",
+    "t": "2027-01-02T02:39:00.000Z",
+    "a": "Menahan Street Band",
+    "s": "City After City",
+    "r": "Illusions"
    },
    {
-    "id": "470716449",
-    "t": "2027-01-01T18:06:00.000Z",
+    "id": "470752790",
+    "t": "2027-01-02T02:37:00.000Z",
+    "a": "Ween",
+    "s": "Sarah",
+    "r": "Pure Guava"
+   },
+   {
+    "id": "470752481",
+    "t": "2027-01-02T02:33:00.000Z",
+    "a": "Soft Glas",
+    "s": "Rust"
+   },
+   {
+    "id": "470752055",
+    "t": "2027-01-02T02:27:00.000Z",
+    "a": "Jane Remover",
+    "s": "movies for guys",
+    "r": "Frailty (Deluxe)"
+   },
+   {
+    "id": "470751802",
+    "t": "2027-01-02T02:23:00.000Z",
+    "a": "The Paper Kites",
+    "s": "Without Your Love (feat. Julia Stone)"
+   },
+   {
+    "id": "470751528",
+    "t": "2027-01-02T02:19:00.000Z",
+    "a": "Citizen",
+    "s": "Winter Buds"
+   },
+   {
+    "id": "470751161",
+    "t": "2027-01-02T02:14:00.000Z",
+    "a": "Mac Miller",
+    "s": "Whats the Use (clean)",
+    "r": "Swimming"
+   },
+   {
+    "id": "470750911",
+    "t": "2027-01-02T02:11:00.000Z",
+    "a": "Tune-Yards",
+    "s": "nowhere man"
+   },
+   {
+    "id": "470750693",
+    "t": "2027-01-02T02:08:00.000Z",
+    "a": "Claud",
+    "s": "Soft Spot"
+   },
+   {
+    "id": "470750405",
+    "t": "2027-01-02T02:04:00.000Z",
+    "a": "The White Stripes",
+    "s": "My Doorbell",
+    "r": "Get Behind Me Satan"
+   },
+   {
+    "id": "470750114",
+    "t": "2027-01-02T02:00:00.000Z",
+    "a": "Flock of Dimes",
+    "s": "Two",
+    "r": "Head of Roses (Internal Use Only)"
+   },
+   {
+    "id": "470749918",
+    "t": "2027-01-02T01:58:00.000Z",
+    "a": "Pixies",
+    "s": "Wave of Mutilation",
+    "r": "Doolittle"
+   },
+   {
+    "id": "470749756",
+    "t": "2027-01-02T01:55:00.000Z",
+    "a": "Parquet Courts",
+    "s": "Borrowed Time",
+    "r": "Light Up Gold"
+   },
+   {
+    "id": "470749576",
+    "t": "2027-01-02T01:52:00.000Z",
+    "a": "Aerial East",
+    "s": "Brennen",
+    "r": "Try Harder"
+   },
+   {
+    "id": "470749278",
+    "t": "2027-01-02T01:48:00.000Z",
+    "a": "Greg Freeman",
+    "s": "Loser's Prize",
+    "r": "All Set The Bone"
+   },
+   {
+    "id": "470749015",
+    "t": "2027-01-02T01:44:00.000Z",
+    "a": "Bain Marie",
+    "s": "Easy",
+    "r": "Yes No Maybe"
+   },
+   {
+    "id": "470748764",
+    "t": "2027-01-02T01:40:00.000Z",
+    "a": "Robot Slide",
+    "s": "train song",
+    "r": "EXTEND"
+   },
+   {
+    "id": "470748582",
+    "t": "2027-01-02T01:37:00.000Z",
+    "a": "SPIRIT OF THE BEEHIVE",
+    "s": "The Server is Immersed",
+    "r": "ENTERTAINMENT, DEATH"
+   },
+   {
+    "id": "470748399",
+    "t": "2027-01-02T01:34:00.000Z",
+    "a": "Ben Gibbard",
+    "s": "Don’t Cry No Tears (Neil Young Cover)",
+    "r": "Heart of Gold: The Songs of Neil Young, Vol 3 - Into The Black"
+   },
+   {
+    "id": "470748243",
+    "t": "2027-01-02T01:32:00.000Z",
+    "a": "Juan Wauters",
+    "s": "Monsoon (with Homeshake)"
+   },
+   {
+    "id": "470748114",
+    "t": "2027-01-02T01:30:00.000Z",
+    "a": "Django Django",
+    "s": "Right The Wrongs"
+   },
+   {
+    "id": "470747867",
+    "t": "2027-01-02T01:27:00.000Z",
+    "a": "Juno Togiak",
+    "s": "FLY UP FROM FLOORBOARDS",
+    "r": "Dead Cold, a Liar"
+   },
+   {
+    "id": "470747705",
+    "t": "2027-01-02T01:24:00.000Z",
+    "a": "Sasha and the Valentines",
+    "s": "Flower",
+    "r": "So You Think You Found Love?"
+   },
+   {
+    "id": "470747508",
+    "t": "2027-01-02T01:21:00.000Z",
+    "a": "Katy Kirby",
+    "s": "Juniper"
+   },
+   {
+    "id": "470747353",
+    "t": "2027-01-02T01:19:00.000Z",
+    "a": "Henry Coke",
+    "s": "Ode To A God",
+    "r": "Let It Set Us Alight"
+   },
+   {
+    "id": "470747103",
+    "t": "2027-01-02T01:15:00.000Z",
+    "a": "Model/Actriz",
+    "s": "Poppy",
+    "r": "Pirouette"
+   },
+   {
+    "id": "470746672",
+    "t": "2027-01-02T01:09:00.000Z",
+    "a": "Stevie Wonder",
+    "s": "Front Line",
+    "r": "Stevie Wonder's Original Musiquarium 1 [Disc 1]"
+   },
+   {
+    "id": "470746493",
+    "t": "2027-01-02T01:07:00.000Z",
+    "a": "Star's Revenge",
+    "s": "Fine Line",
+    "r": "Star's Revenge II"
+   },
+   {
+    "id": "470746200",
+    "t": "2027-01-02T01:03:00.000Z",
+    "a": "Goat Girl",
+    "s": "Badibaba"
+   },
+   {
+    "id": "470745821",
+    "t": "2027-01-02T00:58:00.000Z",
+    "a": "DIIV",
+    "s": "Brown Paper Bag"
+   },
+   {
+    "id": "470745544",
+    "t": "2027-01-02T00:55:00.000Z",
+    "a": "Robert Lester Folsom",
+    "s": "Jericho (2026 Remastered Version)",
+    "r": "Music and Dreams: 50th Anniverary Edition"
+   },
+   {
+    "id": "470745328",
+    "t": "2027-01-02T00:52:00.000Z",
+    "a": "Cameron Winter",
+    "s": "We're Thinking the Same Thing",
+    "r": "Heavy Metal"
+   },
+   {
+    "id": "470745059",
+    "t": "2027-01-02T00:48:00.000Z",
+    "a": "Meat Puppets",
+    "s": "Six Gallon Pie"
+   },
+   {
+    "id": "470744851",
+    "t": "2027-01-02T00:45:00.000Z",
+    "a": "Katie Dey",
+    "s": "leaving (Laura Les remix)",
+    "r": "urdata"
+   },
+   {
+    "id": "470744687",
+    "t": "2027-01-02T00:43:00.000Z",
+    "a": "Hello Shark",
+    "s": "In Hell",
+    "r": "The River"
+   },
+   {
+    "id": "470744403",
+    "t": "2027-01-02T00:38:00.000Z",
+    "a": "XINA",
+    "s": "EASE (Local Vibes 1-21-22)"
+   },
+   {
+    "id": "470744110",
+    "t": "2027-01-02T00:34:00.000Z",
+    "a": "Sun June",
+    "s": "Everything I Had"
+   },
+   {
+    "id": "470743828",
+    "t": "2027-01-02T00:31:00.000Z",
+    "a": "The Weather Station",
+    "s": "Tried To Tell You",
+    "r": "Ignorance"
+   },
+   {
+    "id": "470743594",
+    "t": "2027-01-02T00:27:00.000Z",
+    "a": "Robin Carolan",
+    "s": "Werwulf",
+    "r": "Werwulf (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": "470743394",
+    "t": "2027-01-02T00:24:00.000Z",
+    "a": "Rosier",
+    "s": "Pontoise",
+    "r": "Légèrement"
+   },
+   {
+    "id": "470743155",
+    "t": "2027-01-02T00:21:00.000Z",
+    "a": "Cloe Wilder",
+    "s": "Call Me If You Need Me",
+    "r": "Teenage Lullabies EP"
+   },
+   {
+    "id": "470742824",
+    "t": "2027-01-02T00:16:00.000Z",
+    "a": "Albertine Sarges",
+    "s": "Oh My Love",
+    "r": "The Sticky Fingers"
+   },
+   {
+    "id": "470742561",
+    "t": "2027-01-02T00:13:00.000Z",
+    "a": "Cheekface",
+    "s": "Best Life"
+   },
+   {
+    "id": "470742324",
+    "t": "2027-01-02T00:10:00.000Z",
+    "a": "Alivenique",
+    "s": "Tune In [Prelude]"
+   },
+   {
+    "id": "470741940",
+    "t": "2027-01-02T00:05:00.000Z",
+    "a": "Faintlife",
+    "s": "Abracadabra",
+    "r": "Faintlife"
+   },
+   {
+    "id": "470741677",
+    "t": "2027-01-02T00:01:00.000Z",
+    "a": "isobel",
+    "s": "paracord",
+    "r": "scarlet"
+   },
+   {
+    "id": "470741397",
+    "t": "2027-01-01T23:58:00.000Z",
+    "a": "The Midnight Hour",
+    "s": "Til It All Falls Down (feat. Sam Dew)",
+    "r": "The Midnight Hour: Lost Tapes JID028"
+   },
+   {
+    "id": "470741143",
+    "t": "2027-01-01T23:54:00.000Z",
+    "a": "Madonna",
+    "s": "Burning Up",
+    "r": "Madonna"
+   },
+   {
+    "id": "470740881",
+    "t": "2027-01-01T23:51:00.000Z",
+    "a": "Jocelyn Mackenzie",
+    "s": "The Brave Ones",
+    "r": "PUSH"
+   },
+   {
+    "id": "470740643",
+    "t": "2027-01-01T23:47:00.000Z",
     "a": "Justice",
-    "s": "The Night's Coming (feat. Djo)",
-    "r": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/5b/40/9a5b405d-96b3-acf3-8388-abeb97f35d62/075679540898.jpg/150x150bb.jpg"
+    "s": "Starting from Zero (feat. Michael McDonald)",
+    "r": "Grand Theft Auto VI: Original Score"
    },
    {
-    "id": "470715370",
-    "t": "2027-01-01T18:01:00.000Z",
-    "a": "B.B. King",
-    "s": "Joe Cool",
-    "r": "Happy Anniversary, Charlie Brown!",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/66/f7/4d66f737-d9f7-4cc2-9133-5988ac45b15c/00011105959629.rgb.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470715581",
-    "t": "2027-01-01T17:57:00.000Z",
+    "id": "470740277",
+    "t": "2027-01-01T23:42:00.000Z",
     "a": "Hippo Campus",
     "s": "Ride or Die",
-    "r": "LP3",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/e3/0c/7de30c48-b139-2253-9b92-67aa65ea6542/196292441680.jpg/225x225bb.jpg"
+    "r": "LP3"
    },
    {
-    "id": "470714173",
-    "t": "2027-01-01T17:51:00.000Z",
-    "a": "Lady Gaga",
-    "s": "Heavy Metal Lover",
-    "r": "Born This Way",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/83/3a/43833abf-8cf3-2814-d4e0-e8c797d79cf5/11UMGIM12477.rgb.jpg/150x150bb.jpg"
+    "id": "470740088",
+    "t": "2027-01-01T23:39:00.000Z",
+    "a": "Babehoven",
+    "s": "Older",
+    "r": "Yellow has a pretty good reputation"
    },
    {
-    "id": "470714827",
-    "t": "2027-01-01T17:48:00.000Z",
-    "a": "Cocteau Twins",
-    "s": "Road, River and Rail",
-    "r": "Heaven Or Las Vegas (Remastered)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/150x150bb.jpg"
+    "id": "470739823",
+    "t": "2027-01-01T23:35:00.000Z",
+    "a": "Hot Flash Heat Wave",
+    "s": "Grudge"
    },
    {
-    "id": "470714855",
-    "t": "2027-01-01T17:42:00.000Z",
-    "a": "Ethel Cain",
-    "s": "Dust Bowl (Clean)",
-    "r": "Willoughby Tucker, I'll Always Love You"
-   },
-   {
-    "id": "470714704",
-    "t": "2027-01-01T17:39:00.000Z",
-    "a": "Elliott Smith",
-    "s": "Clementine"
-   },
-   {
-    "id": "470712294",
-    "t": "2027-01-01T17:36:00.000Z",
-    "a": "Robin Carolan",
-    "s": "Swere",
-    "r": "Werwulf (Original Motion Picture Soundtrack)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/f9/d2/daf9d233-267d-57e8-f62a-ceb434a07a26/1014.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470713850",
-    "t": "2027-01-01T17:31:00.000Z",
-    "a": "Sam Burton",
-    "s": "Free Again"
-   },
-   {
-    "id": "470713340",
-    "t": "2027-01-01T17:26:00.000Z",
-    "a": "DJ Bionic w/ ANIKA",
-    "s": "You Don't Love Me",
-    "r": "Digital Empire DJ Girl"
-   },
-   {
-    "id": "470713135",
-    "t": "2027-01-01T17:21:00.000Z",
-    "a": "Blueshift",
-    "s": "Heaven 27",
-    "r": "Lush Life Electronica"
-   },
-   {
-    "id": "470711367",
-    "t": "2027-01-01T17:11:00.000Z",
-    "a": "Underworld",
-    "s": "Born Slippy (Nuxx) [Live / Brussels, Belgium / 1999]",
-    "r": "Everything, Everything (Live)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fe/5e/69/fe5e699a-cb88-0627-1da0-42099e6f2a9f/00602537938766.rgb.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470712234",
-    "t": "2027-01-01T17:06:00.000Z",
+    "id": "470739611",
+    "t": "2027-01-01T23:32:00.000Z",
     "a": "Phoebe Bridgers",
-    "s": "Anything"
+    "s": "the governor's waltz (demo)",
+    "r": "lost demos"
    },
    {
-    "id": "470711393",
-    "t": "2027-01-01T17:02:00.000Z",
-    "a": "Fred again..",
-    "s": "Kahan (Last Year)"
+    "id": "470739386",
+    "t": "2027-01-01T23:28:00.000Z",
+    "a": "The Rolling Stones",
+    "s": "You Got Me Rocking",
+    "r": "Forty Licks"
    },
    {
-    "id": "470711997",
-    "t": "2027-01-01T17:00:00.000Z",
-    "a": "2hollis",
-    "s": "Hurt",
-    "r": "Pirouette",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/1f/b4/dd1fb404-93e5-4259-8230-27dec2c70675/26UM1IM13151.rgb.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470711843",
-    "t": "2027-01-01T16:57:00.000Z",
-    "a": "The Good Word",
-    "s": "Swan Song",
-    "r": "Curiosity Thrills",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/0a/ef/f20aefde-6538-54b7-5823-da13b9c5022f/885000448027.png/150x150bb.jpg"
-   },
-   {
-    "id": "470711338",
-    "t": "2027-01-01T16:50:00.000Z",
-    "a": "Bob Dylan",
-    "s": "It's Alright Ma (I'm Only Bleeding)"
-   },
-   {
-    "id": "470710433",
-    "t": "2027-01-01T16:43:00.000Z",
-    "a": "Boards of Canada",
-    "s": "Father And Son",
-    "r": "Inferno",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/225x225bb.png"
-   },
-   {
-    "id": "470710384",
-    "t": "2027-01-01T16:42:00.000Z",
-    "a": "Charlotte",
-    "s": "Boy",
-    "r": "Charlotte",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/24/98/062498b8-0185-53f2-1c30-1dd4edeecbd9/artwork.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470710324",
-    "t": "2027-01-01T16:36:00.000Z",
-    "a": "Foo Fighters",
-    "s": "Next Year",
-    "r": "There Is Nothing Left to Lose",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/02/55/ef025575-aa1d-efc2-f789-04f592275b8a/888880335630.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470710163",
-    "t": "2027-01-01T16:32:00.000Z",
-    "a": "The Jesus Lizard",
-    "s": "Monkey Trick",
-    "r": "Goat (Remaster / Reissue)",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/97/32/da97329e-8552-6843-b84f-3c71306fc348/cover.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470709776",
-    "t": "2027-01-01T16:28:00.000Z",
-    "a": "Fugazi",
-    "s": "Latin Roots",
-    "r": "Steady Diet of Nothing",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m03/d06/h06/s05.kofppfnx.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470709520",
-    "t": "2027-01-01T16:25:00.000Z",
-    "a": "Squirrel Bait",
-    "s": "Sun God",
-    "r": "Squirrel Bait - EP",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/78/c4/45/78c44501-6900-185f-9b3a-a092e1ec4756/078148410227.png/225x225bb.png"
-   },
-   {
-    "id": "470709099",
-    "t": "2027-01-01T16:22:00.000Z",
-    "a": "Lovescare",
-    "s": "Harbor",
-    "r": "All the Children Gather 'round",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/32/96/d53296b1-61be-cfc3-2953-c90eb6ba4215/artwork.jpg/150x150bb.jpg"
-   },
-   {
-    "id": "470709073",
-    "t": "2027-01-01T16:20:00.000Z",
-    "a": "Fugazi",
-    "s": "Provisional",
-    "r": "13 Songs",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/63/ce/5763ce8a-c306-dea5-0dd3-39293b4e94a4/dj.exghwciw.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470708146",
-    "t": "2027-01-01T16:16:00.000Z",
-    "a": "Gang of Four",
-    "s": "Damaged Goods",
-    "r": "Entertainment!",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/de/5d/41/de5d41cf-eed8-3819-86dc-9f0a136efabe/191401156462.png/150x150bb.jpg"
-   },
-   {
-    "id": "470708103",
-    "t": "2027-01-01T16:11:00.000Z",
-    "a": "U2",
-    "s": "New Year's Day",
-    "r": "War",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/31/a3/b531a32e-af0e-e306-2b89-ab4ff7765457/17UMGIM87714.rgb.jpg/225x225bb.jpg"
-   },
-   {
-    "id": "470708087",
-    "t": "2027-01-01T16:04:00.000Z",
-    "a": "Neil Young & Crazy Horse",
-    "s": "My My, Hey Hey (Out of the Blue)",
-    "r": "Rust Never Sleeps",
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/9a/65/18/9a6518c2-850f-f40a-5bad-540a9ef4ad70/093624924708.jpg/150x150bb.jpg"
+    "id": "470739147",
+    "t": "2027-01-01T23:25:00.000Z",
+    "a": "Test Subjects",
+    "s": "Interstate of Mind",
+    "r": "KSC 10/18/21"
    }
   ]
  },
  "current": {
-  "updated": "2027-01-01T22:45:39.977Z",
+  "updated": "2027-01-02T02:57:24.117Z",
   "show": null,
   "plays": [
    {
-    "id": "53644157",
-    "t": "2027-01-01T22:42:45.000Z",
-    "a": "Ber",
-    "s": "Good, Like It Should Be",
-    "r": "Good, Like It Should Be",
-    "art": "https://albumart.publicradio.org/mb/e4/e46cbaec-a643-4e26-a417-431ba4ea8f05_a931.jpg"
+    "id": "53647499",
+    "t": "2027-01-02T02:54:35.000Z",
+    "a": "Houndmouth",
+    "s": "Heavy Eyes",
+    "r": "Lordy",
+    "art": "https://albumart.publicradio.org/mb/fc/fcf90487-0f29-41fc-a8ea-60b2c35afeb7_e2d0.jpg"
    },
    {
-    "id": "53644135",
-    "t": "2027-01-01T22:41:05.000Z",
-    "a": "Jeremy Messersmith",
-    "s": "F*** This",
-    "r": "F*** This (Single)",
-    "art": "https://albumart.publicradio.org/mb/69/6997da3a-a7ca-444e-9898-8b37f0287e39_2f65.jpg"
-   },
-   {
-    "id": "53644081",
-    "t": "2027-01-01T22:37:01.000Z",
-    "a": "Sam Fender",
-    "s": "Rein Me In feat. Olivia Dean",
-    "r": "People Watching (Deluxe Edition)",
-    "art": "https://albumart.publicradio.org/mb/ef/ef7a4ce5-a5e8-4b6f-a90f-9867a73e13a4_d8c0.jpg"
-   },
-   {
-    "id": "53644039",
-    "t": "2027-01-01T22:33:43.000Z",
-    "a": "Metric",
-    "s": "Victim Of Luck",
-    "r": "Romanticize The Dive",
-    "art": "https://albumart.publicradio.org/mb/0a/0a6628f0-3700-4d36-a8f6-a0d6acce9270_9bac.jpg"
-   },
-   {
-    "id": "53643963",
-    "t": "2027-01-01T22:28:06.000Z",
-    "a": "The Jayhawks",
-    "s": "Keeping Our Heads Above Water",
-    "r": "Sanctuary Park",
-    "art": "https://albumart.publicradio.org/mb/30/30b7ac96-190f-4090-bb61-8e3219c53486_b7d2.jpg"
-   },
-   {
-    "id": "53643909",
-    "t": "2027-01-01T22:23:23.000Z",
-    "a": "Angine De Poitrine",
-    "s": "Sarniezz",
-    "r": "Vol.II",
-    "art": "https://albumart.publicradio.org/mb/e9/e94228ce-5394-45f9-b535-7469a6e57d02_c10f.jpg"
-   },
-   {
-    "id": "53643857",
-    "t": "2027-01-01T22:19:18.000Z",
-    "a": "Chastity Brown",
-    "s": "Year of Twenty-six",
-    "r": "Year of Twenty-six (Single)",
-    "art": "https://albumart.publicradio.org/mb/c4/c4714696-7898-4b00-be46-cbd131e9b9d8_1a79.jpg"
-   },
-   {
-    "id": "53643791",
-    "t": "2027-01-01T22:13:34.000Z",
-    "a": "Gregory Alan Isakov and Sylvan Esso",
-    "s": "Fade Into You",
-    "r": "Fade Into You (Single)",
-    "art": "https://albumart.publicradio.org/mb/97/9789c9da-cdb1-48de-bc2c-5b1b4b1f7790_c268.jpg"
-   },
-   {
-    "id": "53643753",
-    "t": "2027-01-01T22:10:22.000Z",
-    "a": "Blondshell",
-    "s": "Heart Has To Work So Hard",
-    "r": "Violins",
-    "art": "https://albumart.publicradio.org/mb/72/72620a9e-f7a7-425e-89cd-4607f4a41cd1_e645.jpg"
-   },
-   {
-    "id": "53643713",
-    "t": "2027-01-01T22:07:15.000Z",
-    "a": "Medium Build",
-    "s": "Home Depot",
-    "r": "King of Having Fun",
-    "art": "https://albumart.publicradio.org/mb/99/990a7042-28ad-477a-bb38-eb4b96461e7f_288b.jpg"
-   },
-   {
-    "id": "53643631",
-    "t": "2027-01-01T22:01:52.000Z",
-    "a": "Buffalo Traffic Jam",
-    "s": "Fool's Gold",
-    "r": "Take Me Home EP",
-    "art": "https://albumart.publicradio.org/mb/78/7852dc02-22aa-46b5-b876-5c09069101b3_0e62.jpg"
-   },
-   {
-    "id": "53643571",
-    "t": "2027-01-01T21:57:03.000Z",
-    "a": "Alabama Shakes",
-    "s": "American Dream",
-    "r": "I Must Be Dreaming",
-    "art": "https://albumart.publicradio.org/mb/c7/c72de48e-7eb4-4558-826b-f355b17835e2_2543.jpg"
-   },
-   {
-    "id": "53643533",
-    "t": "2027-01-01T21:53:57.000Z",
-    "a": "Laufey",
-    "s": "Madwoman",
-    "r": "A Matter of Time: The Final Hour",
-    "art": "https://albumart.publicradio.org/mb/12/123eb990-1ea2-4650-b3e3-aca458956d25_d1e0.jpg"
-   },
-   {
-    "id": "53643459",
-    "t": "2027-01-01T21:48:31.000Z",
-    "a": "Metric",
-    "s": "Time Is A Bomb",
-    "r": "Romanticize The Dive",
-    "art": "https://albumart.publicradio.org/mb/0a/0a6628f0-3700-4d36-a8f6-a0d6acce9270_9bac.jpg"
-   },
-   {
-    "id": "53643419",
-    "t": "2027-01-01T21:44:39.000Z",
-    "a": "Phoebe Bridgers",
-    "s": "Bobby",
-    "r": "Lost Weekend",
-    "art": "https://albumart.publicradio.org/mb/70/706578f8-fb48-47f2-806d-a047dc408332_2d6b.jpg"
-   },
-   {
-    "id": "53643371",
-    "t": "2027-01-01T21:40:50.000Z",
-    "a": "Cloud Cult",
-    "s": "Compassion",
-    "r": "Compassion (Single)",
-    "art": "https://albumart.publicradio.org/mb/95/9593f557-fb30-4ebe-9fc3-3bb0f9a74a76_2ec7.jpg"
-   },
-   {
-    "id": "53643301",
-    "t": "2027-01-01T21:35:26.000Z",
-    "a": "The Strokes",
-    "s": "Going Shopping",
-    "r": "Reality Awaits",
-    "art": "https://albumart.publicradio.org/mb/b9/b9df3445-4699-4221-9994-734c1c912468_7041.jpg"
-   },
-   {
-    "id": "53643259",
-    "t": "2027-01-01T21:32:12.000Z",
-    "a": "Gorillaz",
-    "s": "Orange County",
-    "r": "The Mountain",
-    "art": "https://albumart.publicradio.org/mb/b8/b82f59df-2659-4c23-a3b6-9eb2518b4327_1f90.jpg"
-   },
-   {
-    "id": "53643225",
-    "t": "2027-01-01T21:28:45.000Z",
+    "id": "53647449",
+    "t": "2027-01-02T02:50:39.000Z",
     "a": "Joy Oladokun",
-    "s": "Easy Company",
-    "r": "Hope Is A Heavy Thing",
-    "art": "https://albumart.publicradio.org/mb/39/3996ccca-7631-45c2-a5b3-01a51f4be2f4_7353.jpg"
+    "s": "I'd Miss The Birds",
+    "r": "Observations From a Crowded Room",
+    "art": "https://albumart.publicradio.org/mb/20/202c4a7c-a67d-43db-8881-d495c3218821_d257.jpg"
    },
    {
-    "id": "53643167",
-    "t": "2027-01-01T21:24:47.000Z",
-    "a": "The Mary Wallopers",
-    "s": "KitKat Club",
-    "r": "Paddywhackery",
-    "art": "https://albumart.publicradio.org/mb/91/91c599b9-a5c8-45c0-b023-0f7b280a41b0_cd4a.jpg"
+    "id": "53647401",
+    "t": "2027-01-02T02:46:38.000Z",
+    "a": "CHVRCHES",
+    "s": "Roses",
+    "r": "All The King's Men",
+    "art": "https://albumart.publicradio.org/mb/0f/0f03b3d3-6952-4e94-8f45-8ae1529a70b2_f995.jpg"
    },
    {
-    "id": "53643095",
-    "t": "2027-01-01T21:20:18.000Z",
+    "id": "53647333",
+    "t": "2027-01-02T02:40:43.000Z",
+    "a": "U2",
+    "s": "Bad",
+    "r": "The Unforgettable Fire",
+    "art": "https://albumart.publicradio.org/mb/c8/c84d00f4-afd3-3184-be62-6ae5f135aa38_ac9d.jpg"
+   },
+   {
+    "id": "53647295",
+    "t": "2027-01-02T02:36:46.000Z",
+    "a": "Michael Kiwanuka",
+    "s": "Just Another Moment",
+    "r": "FUDGE",
+    "art": "https://albumart.publicradio.org/mb/2f/2f49bef5-9a27-48c5-922a-43f466a1a681_1090.jpg"
+   },
+   {
+    "id": "53647241",
+    "t": "2027-01-02T02:32:28.000Z",
+    "a": "Porch Light",
+    "s": "James",
+    "r": "Hush",
+    "art": "https://albumart.publicradio.org/mb/c5/c51619e3-8356-428f-94e5-ee55df52fcfc_a1eb.jpg"
+   },
+   {
+    "id": "53647173",
+    "t": "2027-01-02T02:27:43.000Z",
+    "a": "The Rolling Stones",
+    "s": "Dancing With Mr. D",
+    "r": "Goat's Head Soup",
+    "art": "https://albumart.publicradio.org/mb/e8/e82ba8db-3712-3de0-bbe5-0311b89db7e2_02e4.jpg"
+   },
+   {
+    "id": "53647131",
+    "t": "2027-01-02T02:24:13.000Z",
+    "a": "Bon Iver",
+    "s": "Everything Is Peaceful Love",
+    "r": "SABLE, fABLE",
+    "art": "https://albumart.publicradio.org/mb/48/4843294e-a8ab-4a39-864b-36faa09a2dd8_3f39.jpg"
+   },
+   {
+    "id": "53647099",
+    "t": "2027-01-02T02:21:08.000Z",
+    "a": "Doechii and SZA",
+    "s": "girl, get up.",
+    "r": "girl, get up. (Single)",
+    "art": "https://albumart.publicradio.org/mb/7c/7ce52482-5f17-427c-892e-124011af0635_b649.jpg"
+   },
+   {
+    "id": "53647057",
+    "t": "2027-01-02T02:17:04.000Z",
+    "a": "Danielle Ponder",
+    "s": "The Only Way Out",
+    "r": "Some of us are Brave",
+    "art": "https://albumart.publicradio.org/mb/f4/f4d50168-4d2a-45df-8a26-a80574329e5c_7378.jpg"
+   },
+   {
+    "id": "53646997",
+    "t": "2027-01-02T02:12:54.000Z",
+    "a": "Queens of the Stone Age",
+    "s": "Insignificant Other",
+    "r": "Perfecth",
+    "art": "https://albumart.publicradio.org/mb/b8/b835704b-05f4-4572-ae8f-d0bb9d8a8f95_6a7f.jpg"
+   },
+   {
+    "id": "53646943",
+    "t": "2027-01-02T02:08:37.000Z",
+    "a": "The Strokes",
+    "s": "Hard to Explain",
+    "r": "Is This It",
+    "art": "https://albumart.publicradio.org/mb/ef/efea26d1-a016-30f6-b8e2-bc8c02336b0a_19c7.jpg"
+   },
+   {
+    "id": "53646889",
+    "t": "2027-01-02T02:04:45.000Z",
+    "a": "untitled (halo)",
+    "s": "easy rider",
+    "r": "untitled (halo)",
+    "art": "https://albumart.publicradio.org/mb/19/19e8fb68-37a9-46f7-a25b-a19c925d981f_e98d.jpg"
+   },
+   {
+    "id": "53646843",
+    "t": "2027-01-02T02:00:15.000Z",
+    "a": "The Decemberists",
+    "s": "O Valencia!",
+    "r": "The Crane Wife",
+    "art": "https://albumart.publicradio.org/mb/39/3958580d-8271-3cd2-90d4-c027515941dc_f1e7.jpg"
+   },
+   {
+    "id": "53646777",
+    "t": "2027-01-02T01:55:24.000Z",
+    "a": "Bruce Springsteen",
+    "s": "Streets of Minneapolis",
+    "r": "Streets of Minneapolis (Single)",
+    "art": "https://albumart.publicradio.org/mb/c8/c8e768c9-448b-4ebd-8e5e-4ae95609dd0b_76ea.jpg"
+   },
+   {
+    "id": "53646705",
+    "t": "2027-01-02T01:50:29.000Z",
+    "a": "Kacey Musgraves",
+    "s": "Dry Spell",
+    "r": "Middle of Nowhere",
+    "art": "https://albumart.publicradio.org/mb/f0/f0387d06-86d9-40e6-9bb3-c82de9002006_829e.jpg"
+   },
+   {
+    "id": "53646653",
+    "t": "2027-01-02T01:46:37.000Z",
+    "a": "Olivia Rodrigo",
+    "s": "stupid song",
+    "r": "you seem pretty sad for a girl so in love",
+    "art": "https://albumart.publicradio.org/mb/4c/4c4eee61-da1e-4115-8eb9-07e5b671fefe_1cfd.jpg"
+   },
+   {
+    "id": "53646603",
+    "t": "2027-01-02T01:42:25.000Z",
+    "a": "Phoebe Bridgers",
+    "s": "Lost Boys",
+    "r": "Lost Weekend",
+    "art": "https://albumart.publicradio.org/mb/48/48eb1a64-5440-4b62-8910-d080cdadf0b2_1464.jpg"
+   },
+   {
+    "id": "53646541",
+    "t": "2027-01-02T01:37:30.000Z",
+    "a": "Billy Strings",
+    "s": "Burn The Other End",
+    "r": "So Much For Goodbyes",
+    "art": "https://albumart.publicradio.org/mb/f2/f2a4d55d-a08f-4c2d-8180-95d9cc67172c_8917.jpg"
+   },
+   {
+    "id": "53646493",
+    "t": "2027-01-02T01:33:43.000Z",
     "a": "Jack White",
-    "s": "Neighbors Blues",
+    "s": "G.O.D. And The Broken Ribs",
     "r": "Frozen Charlotte",
-    "art": "https://albumart.publicradio.org/mb/03/0375c2ba-edd4-40e4-b856-72e951150c76_31b6.jpg"
+    "art": "https://albumart.publicradio.org/mb/ce/ce1a7410-96ee-44d2-8c5f-e87128533e20_d30c.jpg"
    },
    {
-    "id": "53643063",
-    "t": "2027-01-01T21:17:14.000Z",
-    "a": "KELS",
-    "s": "Gone",
-    "r": "Dirty Blues Princess EP",
-    "art": "https://albumart.publicradio.org/mb/dd/dde43437-6f3c-404c-abf2-0dc6345eeb33_a91e.jpg"
+    "id": "53646437",
+    "t": "2027-01-02T01:29:23.000Z",
+    "a": "Noah Kahan",
+    "s": "The Great Divide",
+    "r": "The Great Divide: The Last Of The Bugs",
+    "art": "https://albumart.publicradio.org/mb/1d/1d8b85bb-eda0-4564-89aa-111a584c430d_634b.jpg"
    },
    {
-    "id": "53643019",
-    "t": "2027-01-01T21:12:55.000Z",
-    "a": "Sylvan Esso",
-    "s": "Hot Slob",
-    "r": "Ow Infinity",
-    "art": "https://albumart.publicradio.org/mb/08/08475427-740d-43b5-963e-c453269d7fc1_97c3.jpg"
+    "id": "53646377",
+    "t": "2027-01-02T01:25:03.000Z",
+    "a": "Alabama Shakes",
+    "s": "I Feel Hope Coming",
+    "r": "I Must Be Dreaming",
+    "art": "https://albumart.publicradio.org/mb/a9/a978a34a-07c1-4a2c-95a7-f9966c3cb670_0f1e.jpg"
    },
    {
-    "id": "53642965",
-    "t": "2027-01-01T21:09:30.000Z",
-    "a": "The Black Keys",
-    "s": "You Got To Lose",
-    "r": "Peaches",
-    "art": "https://albumart.publicradio.org/mb/08/08921ee0-c9f0-4435-adad-89c9ae25be9a_7ac6.jpg"
+    "id": "53646363",
+    "t": "2027-01-02T01:23:37.000Z",
+    "a": "Jesse Welles",
+    "s": "GOOD vs ice",
+    "r": "GOOD vs ice (Single)",
+    "art": "https://albumart.publicradio.org/mb/c4/c47bab4a-dea7-4727-9a95-17445f0ee5f2_85ea.jpg"
    },
    {
-    "id": "53642931",
-    "t": "2027-01-01T21:06:16.000Z",
-    "a": "Hermanos Gutierrez",
-    "s": "Canto Andino",
-    "r": "Los Ojos Del Condor",
-    "art": "https://albumart.publicradio.org/mb/5d/5df27fb0-451d-4ef8-b3cc-a1af82c33e90_d03a.jpg"
+    "id": "53646311",
+    "t": "2027-01-02T01:19:50.000Z",
+    "a": "Remi Wolf",
+    "s": "Bottle",
+    "r": "Mud",
+    "art": "https://albumart.publicradio.org/mb/3d/3de0d7de-e0c1-481b-98f9-b31d88495a8d_976a.jpg"
    },
    {
-    "id": "53642847",
-    "t": "2027-01-01T21:00:12.000Z",
-    "a": "Lucinda Williams",
-    "s": "The World's Gone Wrong feat. Brittney Spencer",
-    "r": "World's Gone Wrong",
-    "art": "https://albumart.publicradio.org/mb/95/95970ab5-003f-41fa-a1e2-8557aa41ac04_2421.jpg"
-   },
-   {
-    "id": "53642789",
-    "t": "2027-01-01T20:55:51.000Z",
-    "a": "The Last Dinner Party",
-    "s": "Count The Ways",
-    "r": "From The Pyre",
-    "art": "https://albumart.publicradio.org/mb/12/12d66726-482c-40ce-9336-44c34cebc07e_8d40.jpg"
-   },
-   {
-    "id": "53642763",
-    "t": "2027-01-01T20:53:05.000Z",
-    "a": "Charli XCX",
-    "s": "SS26",
-    "r": "Music, Fashion, Film",
-    "art": "https://albumart.publicradio.org/mb/15/15010f36-5433-4a29-9b68-26c13fb4c7ec_9006.jpg"
-   },
-   {
-    "id": "53642713",
-    "t": "2027-01-01T20:48:35.000Z",
-    "a": "Geese",
-    "s": "Au Pays du Cocaine",
-    "r": "Getting Killed",
-    "art": "https://albumart.publicradio.org/mb/3c/3c18308c-9072-4810-b26e-0c573e46fb07_345c.jpg"
-   },
-   {
-    "id": "53642677",
-    "t": "2027-01-01T20:45:37.000Z",
-    "a": "Rodrigo Y Gabriela",
-    "s": "OurHome",
-    "r": "OurHome",
-    "art": "https://albumart.publicradio.org/mb/3e/3e80e037-a206-41e6-b278-2cbe3da1cdad_b671.jpg"
-   },
-   {
-    "id": "53642619",
-    "t": "2027-01-01T20:41:42.000Z",
-    "a": "Bleachers",
-    "s": "you and forever",
-    "r": "everyone for ten minutes",
-    "art": "https://albumart.publicradio.org/mb/37/37a9aa38-0809-42e6-bd41-5437ee38866d_da86.jpg"
-   },
-   {
-    "id": "53642569",
-    "t": "2027-01-01T20:37:37.000Z",
+    "id": "53646259",
+    "t": "2027-01-02T01:15:46.000Z",
     "a": "Olivia Dean",
-    "s": "So Easy (To Fall In Love)",
+    "s": "Man I Need",
     "r": "The Art of Loving",
     "art": "https://albumart.publicradio.org/mb/35/35eae658-4243-4bf5-91d6-5a391bbb3699_1d0f.jpg"
    },
    {
-    "id": "53642513",
-    "t": "2027-01-01T20:32:51.000Z",
-    "a": "New Constellations",
-    "s": "Hot Blooded",
-    "r": "It Comes in Waves",
-    "art": "https://albumart.publicradio.org/mb/14/142cb6ab-efc1-4d6a-bc9c-e519baffe5a2_486d.jpg"
+    "id": "53646197",
+    "t": "2027-01-02T01:09:42.000Z",
+    "a": "Mavis Staples",
+    "s": "Beautiful Strangers",
+    "r": "Sad and Beautiful World",
+    "art": "https://albumart.publicradio.org/mb/b0/b02361f2-3851-4a45-a687-8597ea7f4219_ea6f.jpg"
    },
    {
-    "id": "53642465",
-    "t": "2027-01-01T20:29:18.000Z",
-    "a": "Lucy Dacus",
-    "s": "Planting Tomatoes",
-    "r": "Planting Tomatoes (Single)",
-    "art": "https://albumart.publicradio.org/mb/a1/a148ef38-0c9a-49ef-b525-059fb5ddee7d_85b2.jpg"
+    "id": "53646159",
+    "t": "2027-01-02T01:07:20.000Z",
+    "a": "Mon Rovia",
+    "s": "Heavy Foot",
+    "r": "Bloodline",
+    "art": "https://albumart.publicradio.org/mb/b3/b317fe27-f11b-4a15-b9fa-40c26e0888e5_9aa8.jpg"
    },
    {
-    "id": "53642407",
-    "t": "2027-01-01T20:24:35.000Z",
-    "a": "Nur-D",
-    "s": "Go To Hell",
-    "r": "Hell",
-    "art": "https://albumart.publicradio.org/mb/e8/e8c7f326-aa26-4cb1-8285-ae9c44f78484_9982.jpg"
+    "id": "53646113",
+    "t": "2027-01-02T01:03:41.000Z",
+    "a": "Lily Allen",
+    "s": "Tennis",
+    "r": "West End Girl",
+    "art": "https://albumart.publicradio.org/mb/e0/e0a7dcaa-3d5c-49a0-bd7e-42e2c89dd43e_f853.jpg"
    },
    {
-    "id": "53642363",
-    "t": "2027-01-01T20:21:26.000Z",
-    "a": "Mitski",
-    "s": "Where's My Phone",
-    "r": "Nothing's About to Happen to Me",
-    "art": "https://albumart.publicradio.org/mb/f2/f24aa16e-4bb0-4ba3-8317-91c0a518f0a1_d2ed.jpg"
+    "id": "53646059",
+    "t": "2027-01-02T01:00:10.000Z",
+    "a": "Mumford and Sons",
+    "s": "Here feat. Chris Stapleton",
+    "r": "Prizefighter",
+    "art": "https://albumart.publicradio.org/mb/2f/2fe3f3c3-c7f3-463a-bafa-a55f3f976f45_eb1e.jpg"
    },
    {
-    "id": "53642303",
-    "t": "2027-01-01T20:15:55.000Z",
-    "a": "Thomas Sticha",
-    "s": "Mississippi Down",
-    "r": "Mississippi Down (Single)",
-    "art": "https://albumart.publicradio.org/mb/de/de3bd960-9091-47f7-b879-2baa96de0456_cdae.jpg"
+    "id": "53646011",
+    "t": "2027-01-02T00:55:50.000Z",
+    "a": "Beck",
+    "s": "Ride Lonesome feat. Sierra Ferrell",
+    "r": "Ride Lonesome (Single)",
+    "art": "https://albumart.publicradio.org/mb/ce/cee132ee-4104-4584-8765-080b60037824_3392.jpg"
    },
    {
-    "id": "53642243",
-    "t": "2027-01-01T20:11:19.000Z",
-    "a": "Weezer",
-    "s": "We Might as Well Be Strangers feat. Wednesday",
-    "r": "Weezer (The Gold Album)",
-    "art": "https://albumart.publicradio.org/mb/42/42cd8414-b667-4796-8843-b8c1986fece3_9506.jpg"
+    "id": "53645959",
+    "t": "2027-01-02T00:51:43.000Z",
+    "a": "Geese",
+    "s": "Taxes",
+    "r": "Getting Killed",
+    "art": "https://albumart.publicradio.org/mb/3c/3c18308c-9072-4810-b26e-0c573e46fb07_345c.jpg"
    },
    {
-    "id": "53642197",
-    "t": "2027-01-01T20:07:42.000Z",
-    "a": "Robyn",
-    "s": "Dopamine",
-    "r": "Sexistential",
-    "art": "https://albumart.publicradio.org/mb/a4/a44cdb79-a618-45a2-a3f1-d316e4c2c7eb_a4cc.jpg"
+    "id": "53645911",
+    "t": "2027-01-02T00:48:24.000Z",
+    "a": "RAYE",
+    "s": "Where Is My Husband",
+    "r": "THIS MUSIC MAY CONTAIN HOPE.",
+    "art": "https://albumart.publicradio.org/mb/ae/ae1ff272-3682-4e39-8f9b-2a9eb30eddc3_abfc.jpg"
    },
    {
-    "id": "53642163",
-    "t": "2027-01-01T20:04:29.000Z",
-    "a": "Jill Scott",
-    "s": "Be Great feat. Trombone Shorty",
-    "r": "To Whom This May Concern",
-    "art": "https://albumart.publicradio.org/mb/53/5351a021-c5cf-4642-999c-bbfc6d98212c_aa3b.jpg"
+    "id": "53645867",
+    "t": "2027-01-02T00:44:37.000Z",
+    "a": "Brandon Flowers",
+    "s": "Plans",
+    "r": "Thrasher",
+    "art": "https://albumart.publicradio.org/mb/1f/1fcd72ed-6716-40ff-a704-53504337b67c_11fe.jpg"
    },
    {
-    "id": "53642113",
-    "t": "2027-01-01T20:00:24.000Z",
-    "a": "Iron and Wine",
-    "s": "In Your Ocean",
-    "r": "Hen's Teeth",
-    "art": "https://albumart.publicradio.org/mb/3b/3b67b65e-1114-4c99-ab51-b105b9e405c6_e56e.jpg"
+    "id": "53645813",
+    "t": "2027-01-02T00:39:46.000Z",
+    "a": "Olivia Rodrigo",
+    "s": "drop dead",
+    "r": "you seem pretty sad for a girl so in love",
+    "art": "https://albumart.publicradio.org/mb/4c/4c4eee61-da1e-4115-8eb9-07e5b671fefe_1cfd.jpg"
    },
    {
-    "id": "53642051",
-    "t": "2027-01-01T19:56:06.000Z",
-    "a": "Tori Amos",
-    "s": "God",
-    "r": "Under the Pink",
-    "art": "https://albumart.publicradio.org/mb/ef/ef2b891f-ca73-3e14-b38b-a68699dab8c4_6e66.jpg"
+    "id": "53645763",
+    "t": "2027-01-02T00:36:18.000Z",
+    "a": "Jesse Welles",
+    "s": "Masks Off",
+    "r": "Masks Off",
+    "art": "https://albumart.publicradio.org/mb/57/573db991-8f10-468f-a738-4ab270803515_9635.jpg"
    },
    {
-    "id": "53641989",
-    "t": "2027-01-01T19:51:28.000Z",
-    "a": "Ber",
-    "s": "Good, Like It Should Be",
-    "r": "Good, Like It Should Be",
-    "art": "https://albumart.publicradio.org/mb/e4/e46cbaec-a643-4e26-a417-431ba4ea8f05_a931.jpg"
+    "id": "53645705",
+    "t": "2027-01-02T00:31:59.000Z",
+    "a": "Charlie Parr",
+    "s": "Rooming House",
+    "r": "Rooming House",
+    "art": "https://albumart.publicradio.org/mb/ac/acf3f367-dd2f-4864-b601-e640aac542e9_30cd.jpg"
    },
    {
-    "id": "53641927",
-    "t": "2027-01-01T19:46:06.000Z",
+    "id": "53645649",
+    "t": "2027-01-02T00:27:16.000Z",
+    "a": "Fontaines D.C.",
+    "s": "Marianne",
+    "r": "Dopamine Chamber",
+    "art": "https://albumart.publicradio.org/mb/88/8897af6d-f344-4ad4-af70-83cb425d8397_1b01.jpg"
+   },
+   {
+    "id": "53645585",
+    "t": "2027-01-02T00:21:46.000Z",
+    "a": "Johnny Blue Skies and the Dark Clouds",
+    "s": "Situation",
+    "r": "Mutiny After Midnight",
+    "art": "https://albumart.publicradio.org/mb/cd/cddab6fa-4c6a-404e-a78f-2e996fe53d40_ebdd.jpg"
+   },
+   {
+    "id": "53645557",
+    "t": "2027-01-02T00:19:17.000Z",
+    "a": "Lake Street Dive",
+    "s": "You're Never Around",
+    "r": "What About Flamingos?",
+    "art": "https://albumart.publicradio.org/mb/19/191f5877-a7e1-4a04-b50f-5c5ea553a766_579b.jpg"
+   },
+   {
+    "id": "53645495",
+    "t": "2027-01-02T00:15:02.000Z",
+    "a": "Cage The Elephant",
+    "s": "Beaches In Tennessee",
+    "r": "Beaches In Tennessee (Single)",
+    "art": "https://albumart.publicradio.org/mb/dd/dde1b6b3-651f-4948-bade-6fc054d0be32_f9a6.jpg"
+   },
+   {
+    "id": "53645447",
+    "t": "2027-01-02T00:11:15.000Z",
+    "a": "Kacey Musgraves",
+    "s": "Mexico Honey",
+    "r": "Middle of Nowhere",
+    "art": "https://albumart.publicradio.org/mb/f0/f0387d06-86d9-40e6-9bb3-c82de9002006_829e.jpg"
+   },
+   {
+    "id": "53645403",
+    "t": "2027-01-02T00:07:48.000Z",
+    "a": "Leon Bridges",
+    "s": "Light the Way",
+    "r": "Happiness Anytime",
+    "art": "https://albumart.publicradio.org/mb/6b/6bf5c44a-3f9c-418d-a027-0428c1fb5412_dc69.jpg"
+   },
+   {
+    "id": "53645337",
+    "t": "2027-01-02T00:02:12.000Z",
+    "a": "LAAMAR",
+    "s": "Who Is She To You",
+    "r": "Who Is She To You (Single)",
+    "art": "https://albumart.publicradio.org/mb/91/91b0f8c2-7d5e-426c-9fc2-c6c9c2699c9d_6ad0.jpg"
+   },
+   {
+    "id": "53645129",
+    "t": "2027-01-01T23:57:57.000Z",
+    "a": "Brigitte Calls Me Baby",
+    "s": "I Can Take the Sun Out of the Sky",
+    "r": "Irreversible",
+    "art": "https://albumart.publicradio.org/mb/6a/6a3bd40d-dec8-4282-a230-e8fb482cb85d_e855.jpg"
+   },
+   {
+    "id": "53645089",
+    "t": "2027-01-01T23:54:42.000Z",
+    "a": "Death Cab for Cutie",
+    "s": "Riptides",
+    "r": "I Built You A Tower",
+    "art": "https://albumart.publicradio.org/mb/55/554b417d-8885-41e6-86c7-ae935e62d571_9a1f.jpg"
+   },
+   {
+    "id": "53645025",
+    "t": "2027-01-01T23:49:59.000Z",
     "a": "Megasound",
-    "s": "Lemon Peel",
+    "s": "Supersize",
     "r": "Megasound",
     "art": "https://albumart.publicradio.org/mb/ee/eed0e6d5-19b5-4302-942f-230cac77ad5b_0038.jpg"
    },
    {
-    "id": "53641887",
-    "t": "2027-01-01T19:43:37.000Z",
-    "a": "U2",
-    "s": "Silencio",
-    "r": "Carnaval De Luz",
-    "art": "https://albumart.publicradio.org/mb/09/09f9581c-52b0-4d2b-bb1b-d5902830b8c1_d63f.jpg"
-   },
-   {
-    "id": "53641829",
-    "t": "2027-01-01T19:39:21.000Z",
-    "a": "Kurt Vile",
-    "s": "I'm an Outlaw",
-    "r": "b'lieve i'm goin down...",
-    "art": "https://albumart.publicradio.org/mb/62/62917949-8997-409b-94fb-af8a41ff3c52_0cf5.jpg"
-   },
-   {
-    "id": "53641779",
-    "t": "2027-01-01T19:35:12.000Z",
-    "a": "Madra Salach",
-    "s": "Ribbon Factory",
-    "r": "Gorta",
-    "art": "https://albumart.publicradio.org/mb/b7/b75b954d-9f47-466e-a83b-baffa6354124_ab6f.jpg"
-   },
-   {
-    "id": "53641725",
-    "t": "2027-01-01T19:31:07.000Z",
+    "id": "53644991",
+    "t": "2027-01-01T23:46:50.000Z",
     "a": "Michigander",
     "s": "Freaking Out",
     "r": "Over Before You Know It",
     "art": "https://albumart.publicradio.org/mb/9a/9a94f138-04fe-4268-a1da-b981866ac051_ec38.jpg"
    },
    {
-    "id": "53641689",
-    "t": "2027-01-01T19:28:45.000Z",
-    "a": "13th Floor Elevators",
-    "s": "You're Gonna Miss Me",
-    "r": "The Psychedelic Sounds of the 13th Floor Elevators",
-    "art": "https://albumart.publicradio.org/mb/65/6577ce2b-1be3-4ed0-92c6-f78175280bae_25cf.jpg"
+    "id": "53644945",
+    "t": "2027-01-01T23:44:02.000Z",
+    "a": "Hayley Williams",
+    "s": "Kill Me",
+    "r": "Ego Death At A Bachelorette Party",
+    "art": "https://albumart.publicradio.org/mb/15/15c3b397-9652-4537-a14b-7eb8489092ff_7659.jpg"
    },
    {
-    "id": "53641641",
-    "t": "2027-01-01T19:25:13.000Z",
-    "a": "Jesse Welles",
-    "s": "Horses",
-    "r": "Middle",
-    "art": "https://albumart.publicradio.org/mb/9d/9d0f7d03-a6cb-4f4d-ae73-ee4b44a7a876_e977.jpg"
+    "id": "53644871",
+    "t": "2027-01-01T23:37:18.000Z",
+    "a": "Harry Styles",
+    "s": "Aperture",
+    "r": "Kiss All The Time. Disco, Occasionally.",
+    "art": "https://albumart.publicradio.org/mb/86/8676b232-108c-4229-be09-f1b09b0ec5f6_7c77.jpg"
    },
    {
-    "id": "53641607",
-    "t": "2027-01-01T19:21:57.000Z",
-    "a": "Trampled By Turtles",
-    "s": "Good Dogs",
-    "r": "Good Dogs",
-    "art": "https://albumart.publicradio.org/mb/e0/e035a467-b1e6-4cec-8beb-b15d39a0bdc2_d296.jpg"
+    "id": "53644829",
+    "t": "2027-01-01T23:33:58.000Z",
+    "a": "Trampled By Turtles and Jeff Tweedy",
+    "s": "Love is Everywhere (Beware)",
+    "r": "Love is Everywhere (Beware) (Single)",
+    "art": "https://albumart.publicradio.org/mb/04/0488443e-6d6d-43c0-8dc4-70ec76d1a1cb_a6c2.jpg"
    },
    {
-    "id": "53641531",
-    "t": "2027-01-01T19:16:25.000Z",
-    "a": "A Tribe Called Quest",
-    "s": "Can I Kick It",
-    "r": "People's Instinctive Travels And The Paths Of Rhythm",
-    "art": "https://albumart.publicradio.org/mb/02/02adb8a7-496c-3a9a-a324-662df73fdba5_835a.jpg"
+    "id": "53644789",
+    "t": "2027-01-01T23:30:59.000Z",
+    "a": "sombr",
+    "s": "undressed",
+    "r": "I Barely Know Her",
+    "art": "https://albumart.publicradio.org/mb/38/38103ba1-04f5-4e4c-b2c4-b769c0ed2eee_521a.jpg"
    },
    {
-    "id": "53641493",
-    "t": "2027-01-01T19:13:29.000Z",
-    "a": "Justice",
-    "s": "Flower In A Hurricane feat. Tame Impala, SZA, and King Gizzard and The Lizard Wizard",
-    "r": "Grand Theft Auto VI: Original Score",
-    "art": "https://albumart.publicradio.org/mb/75/75d55a17-e338-4c48-9f81-e4233fb59a15_e3f1.jpg"
+    "id": "53644719",
+    "t": "2027-01-01T23:25:50.000Z",
+    "a": "The Womack Sisters",
+    "s": "If I Let You",
+    "r": "The Womack Sisters",
+    "art": "https://albumart.publicradio.org/mb/ce/ceb80373-f916-4041-9b3f-967d18bc9d2f_2eff.jpg"
    },
    {
-    "id": "53641449",
-    "t": "2027-01-01T19:09:38.000Z",
-    "a": "Black Pumas",
-    "s": "Ice Cream (Pay Phone)",
-    "r": "Chronicles of a Diamond",
-    "art": "https://albumart.publicradio.org/mb/67/673e7ff1-ea90-4253-8f86-a224c7505a11_43d2.jpg"
+    "id": "53644645",
+    "t": "2027-01-01T23:21:03.000Z",
+    "a": "Stephen Wilson Jr.",
+    "s": "Hardwired",
+    "r": "Hardwired (Single)",
+    "art": "https://albumart.publicradio.org/mb/9c/9ce7a27d-d404-4556-9768-03dad849feb6_7f59.jpg"
    },
    {
-    "id": "53641403",
-    "t": "2027-01-01T19:06:28.000Z",
-    "a": "Davina And The Vagabonds",
-    "s": "Find My Love",
-    "r": "Shoot for the Moon",
-    "art": "https://albumart.publicradio.org/mb/b9/b9374585-8581-4936-9228-1589ba078d0e_f15a.jpg"
+    "id": "53644605",
+    "t": "2027-01-01T23:17:18.000Z",
+    "a": "Noah Kahan",
+    "s": "Doors",
+    "r": "The Great Divide: The Last Of The Bugs",
+    "art": "https://albumart.publicradio.org/mb/09/09d6c4af-2545-468e-8b44-4d5eb3e9aa85_91a2.jpg"
    },
    {
-    "id": "53641349",
-    "t": "2027-01-01T19:02:17.000Z",
-    "a": "Jason Isbell And The 400 Unit",
-    "s": "Be Afraid",
-    "r": "Reunions",
-    "art": "https://albumart.publicradio.org/mb/8c/8cf356af-da3f-4725-925e-d86ed11838bf_7f57.jpg"
+    "id": "53644547",
+    "t": "2027-01-01T23:13:11.000Z",
+    "a": "RAYE",
+    "s": "Click Clack Symphony feat. Hans Zimmer",
+    "r": "THIS MUSIC MAY CONTAIN HOPE.",
+    "art": "https://albumart.publicradio.org/mb/ae/ae1ff272-3682-4e39-8f9b-2a9eb30eddc3_abfc.jpg"
    },
    {
-    "id": "53641281",
-    "t": "2027-01-01T18:57:31.000Z",
-    "a": "Glass Animals",
-    "s": "Gooey",
-    "r": "Zaba",
-    "art": "https://albumart.publicradio.org/mb/75/75f62ce7-2b19-4e54-8e53-c043eb847650_0b83.jpg"
+    "id": "53644505",
+    "t": "2027-01-01T23:09:50.000Z",
+    "a": "Jeff Tweedy",
+    "s": "Lou Reed Was My Babysitter",
+    "r": "Twilight Override",
+    "art": "https://albumart.publicradio.org/mb/ad/ad8aa827-01fb-4d2e-bc74-c8ace754ed1c_9d64.jpg"
    },
    {
-    "id": "53641239",
-    "t": "2027-01-01T18:54:43.000Z",
-    "a": "Fat Dog",
-    "s": "Call It What You Want",
-    "r": "Cancel Me (I'm Tired)",
-    "art": "https://albumart.publicradio.org/mb/c8/c8d3b8f4-cfe2-4ebc-b3a7-cadeb17fd2b9_61e4.jpg"
+    "id": "53644463",
+    "t": "2027-01-01T23:06:27.000Z",
+    "a": "Durry",
+    "s": "I Told You So",
+    "r": "I Told You So (Single)",
+    "art": "https://albumart.publicradio.org/mb/c1/c1465f82-f200-4bfa-844a-a1ce4ca26211_2543.jpg"
    },
    {
-    "id": "53641183",
-    "t": "2027-01-01T18:49:48.000Z",
-    "a": "The Pretenders",
-    "s": "Kid",
-    "r": "Pretenders",
-    "art": "https://albumart.publicradio.org/mb/44/448c8d23-3118-397f-9b81-a560c799f27a_2165.jpg"
+    "id": "53644399",
+    "t": "2027-01-01T23:01:42.000Z",
+    "a": "Harry Styles",
+    "s": "American Girls",
+    "r": "Kiss All The Time. Disco, Occasionally.",
+    "art": "https://albumart.publicradio.org/mb/86/8676b232-108c-4229-be09-f1b09b0ec5f6_7c77.jpg"
    },
    {
-    "id": "53641129",
-    "t": "2027-01-01T18:45:37.000Z",
-    "a": "Kacey Musgraves",
-    "s": "Loneliest Girl",
-    "r": "Middle of Nowhere",
-    "art": "https://albumart.publicradio.org/mb/f0/f0387d06-86d9-40e6-9bb3-c82de9002006_829e.jpg"
+    "id": "53644343",
+    "t": "2027-01-01T22:58:12.000Z",
+    "a": "Death Cab for Cutie",
+    "s": "Stone Over Water",
+    "r": "I Built You A Tower",
+    "art": "https://albumart.publicradio.org/mb/55/554b417d-8885-41e6-86c7-ae935e62d571_9a1f.jpg"
+   },
+   {
+    "id": "53644293",
+    "t": "2027-01-01T22:54:00.000Z",
+    "a": "The Decemberists",
+    "s": "The Better Part Of Bravery",
+    "r": "Wildwood (Original Motion Picture Soundtrack)",
+    "art": "https://albumart.publicradio.org/mb/fd/fd6c41cc-2ddf-4fe5-bf75-7c3fe55e9985_cb8e.jpg"
    }
   ]
  }
