@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-01T23:57:30.225Z",
+ "updated": "2027-01-02T05:32:12.338Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "twins|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "wild|The Athletic": "ok 15",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
-  "united|Yahoo Sports": "ok 15",
-  "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
   "timberwolves|The Athletic": "ok 15",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
+  "twins|The Athletic": "ok 15",
   "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "united|Yahoo Sports": "ok 15",
   "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
+  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
   "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
-  "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
+  "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
   "vikings|Star Tribune": "ok 15 (0 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 13 (0 of 10 in the feed now)",
@@ -638,10 +638,19 @@
   {
    "team": "wild",
    "src": "Star Tribune",
-   "title": "Live: Wild and Penguins trade early blows in New Year’s Day clash",
+   "title": "Quinn Hughes takes over as Wild storm past Penguins at season’s midpoint",
    "url": "https://www.startribune.com/minnesota-wild-pittsburgh-penguins-score-today-channel-kirill-kaprizov-stats-jesper-wallstedt-saves/601950700",
-   "ts": "2027-01-01T23:48:54.000Z",
-   "desc": "The Minnesota Wild entered 2027 with the NHL’s third-best record but surrendered two first-period goals to a Pittsburgh Penguins team that has lost four straight."
+   "ts": "2027-01-02T03:19:22.000Z",
+   "desc": "Hughes delivered two goals and an assist as the Minnesota Wild erased two one-goal deficits with four unanswered goals against the Pittsburgh Penguins."
+  },
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Furious John Hynes, brilliant Quinn Hughes lead Wild comeback in Pittsburgh",
+   "url": "https://www.nytimes.com/athletic/7902789/2027/01/01/wild-penguins-hynes-timeout-hughes/",
+   "ts": "2027-01-02T03:18:48.000Z",
+   "desc": "A second-period timeout with a blistering lecture from the Wild coach helped turn Minnesota's momentum around.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01221607/2027-01-02T001047Z_263103824_MT1USATODAY30699153_RTRMADP_3_NHL-MINNESOTA-WILD-AT-PITTSBURGH-PENGUINS-scaled.jpg"
   },
   {
    "team": "wild",
@@ -1511,15 +1520,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmxsbUVTaEFzbGlxYTJvTlFhYXhUd1BiNTgyYTg0YVplTGFraVlUYUp4R3J0WmVWRTlMT2xRWnEyNUF0dlFGcGsyeTJCQWxXNFRaUmsydnhuRzJDWG5DRXZfRTNTcG12dER1RkhvdVFIMlZzMVdZdV80VHpXZnRTbEVSbEtsTW9jcl9GMUFJWm04U053QlRPYUNBaDdrT1ZnMWNfSVlKUkRsRzJBcUttS1I4OEtmcVhIaHRSbVRFaFhzLWRUWGJnMk85UUw1VXZE?oc=5",
    "ts": "2026-12-20T08:00:00.000Z",
    "desc": ""
-  },
-  {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Dylan Larkin, the Minnesota Wild and the one who got away: 'A lot of emotions'",
-   "url": "https://www.nytimes.com/athletic/7876071/2026/12/20/dylan-larkin-wild-canadiens-nhl/",
-   "ts": "2026-12-20T05:19:35.000Z",
-   "desc": "Larkin scored a world-class overtime winner for the Canadiens and gave the Wild a painful reminder of why they tried so hard to acquire him.",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/20001530/AP26354111177233-scaled-e1797743760150.jpg"
   },
   {
    "team": "wild",
