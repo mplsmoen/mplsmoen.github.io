@@ -1,34 +1,34 @@
 {
- "updated": "2027-01-02T05:32:12.338Z",
+ "updated": "2027-01-02T13:02:47.108Z",
  "status": {
   "timberwolves|Canis Hoopus": "ok 8 from https://www.canishoopus.com/rss/timberwolves-news/index.xml (8 of 10 matched)",
+  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "wild|The Athletic": "ok 15",
   "gophers|The Daily Gopher": "ok 10",
   "gophers|Daily Gopher Basketball": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-basketball/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-basketball/index.xml (10)",
   "gophers|Daily Gopher Hockey": "ok 15 from https://www.thedailygopher.com/rss/minnesota-gophers-mens-hockey/index.xml (10) from https://www.thedailygopher.com/rss/minnesota-gophers-womens-hockey/index.xml (10)",
-  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
-  "timberwolves|The Athletic": "ok 15",
-  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
-  "lynx|Canis Hoopus": "ok 10 from https://www.canishoopus.com/rss/lynx-news/index.xml (10 of 10 matched)",
   "twins|The Athletic": "ok 15",
-  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
-  "united|Yahoo Sports": "ok 15",
-  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
-  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
+  "timberwolves|The Athletic": "ok 15",
+  "united|Jon Marthaler": "ok 15 from https://www.jonmarthaler.com/feed",
+  "lynx|Lynx": "ok 10 from https://lynx.wnba.com/news",
   "frost|PWHL": "ok 10 from https://www.thepwhl.com/en/teams/minnesota-frost/news (10 of 15 matched)",
+  "united|Yahoo Sports": "ok 15",
   "wild|Pioneer Press": "ok 10 from https://www.twincities.com/tag/wild/feed/",
-  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
-  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "twins|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-twins/feed/",
+  "frost|Pioneer Press": "ok 3 from https://www.twincities.com/tag/minnesota-frost/feed/ (3 of 3 matched)",
   "lynx|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-lynx/feed/",
+  "united|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-united/feed/",
+  "timberwolves|Pioneer Press": "ok 10 from https://www.twincities.com/tag/timberwolves/feed/",
   "gophers|Pioneer Press": "ok 10 from https://www.twincities.com/tag/minnesota-gophers/feed/ (10 of 10 matched)",
-  "vikings|Star Tribune": "ok 15 (0 of 10 in the feed now)",
+  "vikings|Pioneer Press": "ok 10 from https://www.twincities.com/tag/vikings/feed/",
+  "vikings|Star Tribune": "ok 15 (1 of 10 in the feed now)",
   "timberwolves|Star Tribune": "ok 13 (0 of 10 in the feed now)",
   "twins|Star Tribune": "ok 2 (0 of 10 in the feed now)",
-  "wild|Star Tribune": "ok 7 (1 of 10 in the feed now)",
+  "wild|Star Tribune": "ok 7 (0 of 10 in the feed now)",
   "united|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "lynx|Star Tribune": "ok 0 (0 of 10 in the feed now)",
   "frost|Star Tribune": "ok 0 (0 of 10 in the feed now)",
-  "gophers|Star Tribune": "ok 8 (0 of 10 in the feed now)",
+  "gophers|Star Tribune": "ok 9 (1 of 10 in the feed now)",
   "vikings|Chip Scoggins": "ok 4 (4 in the feed now)",
   "gophers|Chip Scoggins": "ok 1 (0 in the feed now)",
   "vikings|Patrick Reusse": "ok 2 (2 in the feed now)",
@@ -37,7 +37,7 @@
   "timberwolves|La Velle E. Neal III": "ok 1 (1 in the feed now)",
   "gophers|La Velle E. Neal III": "ok 5 (4 in the feed now)",
   "vikings|RandBall (Michael Rand)": "ok 3 (3 in the feed now)",
-  "timberwolves|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
+  "timberwolves|RandBall (Michael Rand)": "ok 1 (1 in the feed now)",
   "wild|RandBall (Michael Rand)": "ok 2 (2 in the feed now)",
   "gophers|RandBall (Michael Rand)": "ok 4 (3 in the feed now)",
   "pwhl|frost": "ok 23 games",
@@ -635,6 +635,31 @@
   }
  },
  "items": [
+  {
+   "team": "wild",
+   "src": "The Athletic",
+   "title": "Why Jesper Wallstedt's struggles may have come from playing less, not more",
+   "url": "https://www.nytimes.com/athletic/7903118/2027/01/02/jesper-wallstedt-wild-goalie-workload/",
+   "ts": "2027-01-02T11:32:23.000Z",
+   "desc": "Wallstedt had a tremendous start to the season but fell off after he started playing fewer games. Here's how he bounced back.",
+   "img": "https://static01.nyt.com/athletic/uploads/wp/2027/01/01235445/AP27002031810869-scaled-e1798866152344.jpg"
+  },
+  {
+   "team": "vikings",
+   "src": "Star Tribune",
+   "title": "Scoggins: What do Vikings and Gophers offenses have in common? Unfortunately, a lot.",
+   "url": "https://www.startribune.com/minnesota-vikings-gophers-football-offense-kevin-oconnell-pj-fleck-kirk-cousins-drake-lindsey-stats/601955969",
+   "ts": "2027-01-02T11:00:00.000Z",
+   "desc": "Poor play-calling, struggling offensive lines and immobile quarterbacks have made this season a slog for fans of both Minnesota football teams."
+  },
+  {
+   "team": "gophers",
+   "src": "Star Tribune",
+   "title": "Scoggins: What do Vikings and Gophers offenses have in common? Unfortunately, a lot.",
+   "url": "https://www.startribune.com/minnesota-vikings-gophers-football-offense-kevin-oconnell-pj-fleck-kirk-cousins-drake-lindsey-stats/601955969",
+   "ts": "2027-01-02T11:00:00.000Z",
+   "desc": "Poor play-calling, struggling offensive lines and immobile quarterbacks have made this season a slog for fans of both Minnesota football teams."
+  },
   {
    "team": "wild",
    "src": "Star Tribune",
@@ -1424,15 +1449,6 @@
    "by": "Frederick Melo"
   },
   {
-   "team": "wild",
-   "src": "The Athletic",
-   "title": "Charlie Stramel earns first Wild call-up as John Hynes says development is 'on the right track'",
-   "url": "https://www.nytimes.com/athletic/7881511/2026/12/21/charlie-stramel-wild-call-up/",
-   "ts": "2026-12-21T19:34:32.000Z",
-   "desc": "The 2023 first-rounder is \"playing a strong 200-foot game,\" said Hynes, adding: \"He is really taking some strides in his game.\"",
-   "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/21143056/IMG_9791-scaled.jpg"
-  },
-  {
    "team": "united",
    "src": "Jon Marthaler",
    "title": "New Aurora president Andrea Lepore's job is either the hardest, or best, in Minnesota",
@@ -1659,14 +1675,6 @@
    "ts": "2026-12-17T11:26:43.000Z",
    "desc": "“It was going on gut and instinct,” Redick said after the Lakers beat the Timberwolves on the road.",
    "img": "https://static01.nyt.com/athletic/uploads/wp/2026/12/17022414/AP26351196196958-scaled.jpg"
-  },
-  {
-   "team": "vikings",
-   "src": "Star Tribune",
-   "title": "Vikings’ crowded salary-cap picture has many veterans facing uncertain futures",
-   "url": "https://www.startribune.com/minnesota-vikings-blake-cashman-contract-kirk-cousins-nfl-salary-cap-detroit-lions-game-week-15/601946239",
-   "ts": "2026-12-17T11:15:00.000Z",
-   "desc": "Linebackers Blake Cashman and Andrew Van Ginkel are two of the many key pending free agents Minnesota will have this offseason."
   },
   {
    "team": "timberwolves",
@@ -2225,14 +2233,6 @@
    "desc": "The city and Wild are asking for $133.5 million in state funding to renovate the nearly 27-year old arena.",
    "img": "https://www.twincities.com/wp-content/uploads/2026/04/STP-L-RENOVATE-0417_04.jpg?w=1400px&#038;strip=all",
    "by": "John Shipley"
-  },
-  {
-   "team": "timberwolves",
-   "src": "RandBall (Michael Rand)",
-   "title": "Timberwolves missed the NBA Cup knockout round yet again. I don’t care.",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODVKcGhoYWMwN3lrOFNOS1lreDhnNnl5eU9uVl9GV2FvYlJHVVRFYnoxSW9kVVdDV241ellGenZFLW9vZEV2ZGE5SnBuMEVaejhnT3BoYzVvX0p1OHd5RTJWU3NBTVZ3Slg1Q2xsSjJ6NFFFZUM0N1NXcnU5Q0Q4Ylk0QWpEaGR5b0RlcUQ4T1NYT0lDaTBjVEVYcURtWm5EbWVOcW1RZk5vbHItR1NEYzdYdURadEhCb3V5bllaR1dGNWw2a1JaQU5Ua3JDNlZJ?oc=5",
-   "ts": "2026-12-03T08:00:00.000Z",
-   "desc": ""
   },
   {
    "team": "twins",
